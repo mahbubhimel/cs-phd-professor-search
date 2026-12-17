@@ -1,0 +1,58 @@
+{
+  "name": "NLP, LLMs and vision-language",
+  "note": "This is the default field. Its wording is already in the prompts, so editing this file does not change them. Copy it under a new name and edit the copy.",
+  "topics": [
+    "Natural language processing: summarization, machine translation, question answering, information extraction",
+    "Large language models: pre-training, fine-tuning, alignment, RAG, reasoning, hallucination",
+    "Vision-language models and multimodal learning: captioning, VQA, text-to-image",
+    "Generative AI: diffusion models, LLM-based generation, deepfake detection",
+    "Medical and clinical NLP: health records, radiology reports, biomedical LLMs",
+    "LLM agents and dialogue systems: tool use, planning, multi-agent systems",
+    "LLM safety, fairness and interpretability: bias, red-teaming, explainability",
+    "Multilingual and low-resource NLP: cross-lingual transfer, code-switching"
+  ],
+  "keywords": [
+    "natural language processing",
+    "large language model",
+    "multimodal",
+    "vision-language model",
+    "machine translation",
+    "question answering",
+    "text generation",
+    "transformer",
+    "instruction tuning",
+    "image captioning"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Information / Information Science / Information Systems",
+    "Statistics / Data Science (only if the research is machine learning or AI)",
+    "Linguistics (computational only)"
+  ],
+  "top_venues": [
+    "ACL",
+    "EMNLP",
+    "NAACL",
+    "TACL",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "CVPR",
+    "ICCV",
+    "ECCV",
+    "AAAI",
+    "IJCAI"
+  ],
+  "good_venues": [
+    "COLING",
+    "EACL",
+    "CoNLL",
+    "WACV",
+    "IEEE TPAMI",
+    "JAIR",
+    "Computational Linguistics",
+    "Information Processing & Management",
+    "Knowledge-Based Systems"
+  ]
+}

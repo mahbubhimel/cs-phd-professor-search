@@ -1,0 +1,51 @@
+{
+  "name": "Theory and algorithms",
+  "topics": [
+    "Algorithm design: approximation, online, randomized and streaming algorithms",
+    "Computational complexity",
+    "Graph theory and combinatorial optimization",
+    "Cryptography foundations",
+    "Learning theory",
+    "Algorithmic game theory and mechanism design",
+    "Quantum computing and quantum algorithms",
+    "Logic, automata and formal methods"
+  ],
+  "keywords": [
+    "algorithms",
+    "theoretical computer science",
+    "computational complexity",
+    "approximation algorithms",
+    "combinatorial optimization",
+    "learning theory",
+    "algorithmic game theory",
+    "quantum algorithms",
+    "graph algorithms",
+    "randomized algorithms"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Mathematics",
+    "Operations Research / Industrial Engineering"
+  ],
+  "top_venues": [
+    "STOC",
+    "FOCS",
+    "SODA",
+    "COLT",
+    "CRYPTO",
+    "Journal of the ACM",
+    "SIAM Journal on Computing"
+  ],
+  "good_venues": [
+    "ICALP",
+    "CCC",
+    "ITCS",
+    "ESA",
+    "EC",
+    "LICS",
+    "PODC",
+    "APPROX/RANDOM",
+    "Algorithmica",
+    "ACM Transactions on Algorithms"
+  ]
+}

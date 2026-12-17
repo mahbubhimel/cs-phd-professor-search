@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Builder: search professors in any field</title>
+<meta name="description" content="Choose a research field and a university. Get a detailed prompt that asks an AI research assistant to find the professors.">
+<meta property="og:title" content="Search professors in any field">
+<meta property="og:description" content="Choose a field and a university, then paste the prompt into an AI research assistant. No code needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html">
+<meta property="og:image" content="https://mahbubhimel.github.io/CS-PhD-Search/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230c1a3a'/><g fill='%235b8def'><circle cx='7' cy='7' r='3.6'/><circle cx='16' cy='7' r='3.6'/><circle cx='7' cy='16' r='3.6'/><circle cx='25' cy='16' r='3.6'/><circle cx='16' cy='25' r='3.6'/><circle cx='25' cy='25' r='3.6'/></g><g fill='%23ce8e00'><circle cx='25' cy='7' r='3.6'/><circle cx='16' cy='16' r='3.6'/><circle cx='7' cy='25' r='3.6'/></g></svg>">
+<link rel="stylesheet" href="style.css">
+<style>
+.intro { padding-block:14px 26px; }
+.build { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:20px; align-items:start; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+.steps { display:grid; gap:14px; }
+h2 { margin:0 0 4px; font-size:1.16rem; line-height:1.3; }
+h2 .n { color:var(--accent); margin-right:4px; }
+.note { margin:0 0 12px; color:var(--soft); font-size:.93rem; }
+.fields { display:flex; flex-wrap:wrap; gap:8px; }
+.fields .btn { min-height:40px; padding:7px 13px; border-radius:20px; text-align:left; transition:background-color .2s, border-color .2s; }
+.fields .own { border-style:dashed; border-color:var(--accent); }
+label { display:block; font-weight:600; margin-top:14px; }
+label small { font-weight:400; color:var(--soft); font-size:.86rem; }
+label input, label select, label textarea { display:block; width:100%; margin-top:5px; font-weight:400; }
+textarea { resize:vertical; line-height:1.45; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:0 14px; }
+details { margin-top:14px; border-top:1px solid var(--line); padding-top:12px; }
+summary { cursor:pointer; font-weight:600; color:var(--accent); }
+.modes { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.modes .btn { text-align:left; padding:12px 14px; transition:background-color .2s; }
+.modes b { display:block; }
+.modes span { font-size:.9rem; line-height:1.4; display:block; opacity:.85; }
+.result { position:sticky; top:14px; display:flex; flex-direction:column; max-height:calc(100vh - 28px); }
+.actions { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 12px; }
+.actions .main { font-weight:650; padding-inline:20px; }
+.how { margin:0 0 12px; padding-left:1.3em; }
+.how li { margin-bottom:3px; }
+.todo { margin:10px 0 12px; padding:9px 12px; border-radius:8px; }
+.seen { display:flex; flex-wrap:wrap; gap:4px 14px; justify-content:space-between; font-size:.88rem; color:var(--soft); margin-bottom:8px; }
+.seen mark { padding:1px 6px; }
+pre { margin:0; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; font:12.6px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:12px 14px; scrollbar-width:thin; }
+#preview { flex:1 1 400px; min-height:180px; position:relative; }
+#commands { max-height:46vh; margin-bottom:12px; white-space:pre; overflow-wrap:normal; }
+mark { background:var(--mark); color:inherit; border-radius:3px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+pre mark.new { animation:flash 1.3s var(--ease); }
+@keyframes flash { from { background:var(--mark-line); } }
+@media (max-width:950px) { .build { grid-template-columns:minmax(0,1fr); } .result { position:static; max-height:none; } #preview { max-height:60vh; } }
+@media (max-width:520px) { .two, .modes { grid-template-columns:1fr; } .card { padding:14px; } }
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <nav aria-label="Main"><a class="brand" href="./">CS PhD Professor Hub</a><a href="./">Professors</a><a href="prompt-builder.html" aria-current="page">Prompt Builder</a><a href="https://github.com/mahbubhimel/CS-PhD-Search">GitHub</a></nav>
+  <div class="intro">
+    <h1>Search professors in any field</h1>
+    <p>Choose a field and a university. You get a detailed prompt to paste into an AI assistant that can search the web. It needs no code and no API key.</p>
+  </div>
+</div></header>
+
+<main class="wrap build">
+  <form class="steps" id="form" autocomplete="off">
+    <section class="card">
+      <h2><span class="n">1.</span>Choose a field</h2>
+      <p class="note">Start from a ready-made field, or describe your own.</p>
+      <div class="fields" id="fields" role="group" aria-label="Field"></div>
+      <label>Field name<input id="name" placeholder="For example: Quantum computing" maxlength="120"></label>
+      <details id="more"><summary>Topics, keywords, departments and venues</summary>
+        <p class="note" style="margin-top:8px">Write one per line. For your own field, only the name is required. Adding topics and keywords gives better results.</p>
+        <label>Topics <small>who counts as a match</small><textarea id="topics" rows="6"></textarea></label>
+        <label>Keywords <small>the first 10 are used as search phrases</small><textarea id="keywords" rows="6"></textarea></label>
+        <label>Departments <small>where to look</small><textarea id="departments" rows="4"></textarea></label>
+        <div class="two">
+          <label>Top venues<textarea id="top_venues" rows="4"></textarea></label>
+          <label>Other good venues<textarea id="good_venues" rows="4"></textarea></label>
+        </div>
+      </details>
+    </section>
+    <section class="card">
+      <h2><span class="n">2.</span>Choose a university</h2>
+      <p class="note">Each country has its own prompt, with its funding agencies and application dates.</p>
+      <div class="two">
+        <label style="margin-top:0">Country<select id="country"></select></label>
+        <label style="margin-top:0">University<select id="uni"></select></label>
+      </div>
+      <div class="two" id="other" hidden>
+        <label>University name<input id="other-name" placeholder="Full name"></label>
+        <label>Its website<input id="other-domain" placeholder="For example: example.edu" inputmode="url"></label>
+      </div>
+    </section>
+    <section class="card">
+      <h2><span class="n">3.</span>Choose how to run it</h2>
+      <p class="note">If you are not sure, use a chat assistant.</p>
+      <div class="modes" role="group" aria-label="How to run it">
+        <button type="button" class="btn" id="mode-chat"><b>💬 Chat assistant</b><span>No code. One university at a time. You get a table.</span></button>
+        <button type="button" class="btn" id="mode-code"><b>⚙️ Python code</b><span>Many universities in one go. Needs a paid Gemini API key.</span></button>
+      </div>
+    </section>
+  </form>
+
+  <section class="card result" aria-label="Result">
+    <h2 id="title">Your prompt</h2>
+    <p class="todo warn" id="todo" hidden></p>
+    <div id="chat-steps">
+      <div class="actions"><button type="button" class="btn main" id="copy">Copy prompt</button><button type="button" class="btn" id="save">Download as file</button><button type="button" class="btn" id="share">Copy link to this setup</button></div>
+      <ol class="how">
+        <li>Open <a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a>, <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>, <a href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">Claude</a> or <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Perplexity</a>.</li>
+        <li><b>Turn on its research mode</b> (usually called Research or Deep Research).</li>
+        <li>Paste the prompt and send it. If it is too long to paste, attach the downloaded file.</li>
+        <li>Open the links in the answer and check each person before you write to them.</li>
+      </ol>
+    </div>
+    <div id="code-steps" hidden>
+      <div class="actions"><button type="button" class="btn main" id="copy-code">Copy commands</button><button type="button" class="btn" id="save-field">Download field file</button><a class="btn" href="https://github.com/mahbubhimel/CS-PhD-Search/blob/main/pipeline/README.md">Full guide</a></div>
+      <pre id="commands" tabindex="0" aria-label="Commands"></pre>
+    </div>
+    <div class="seen"><span><mark>Highlighted</mark> parts change with your field</span><span id="size"></span></div>
+    <pre id="preview" tabindex="0" aria-label="Prompt preview"></pre>
+    <span class="sr" id="live" role="status"></span>
+  </section>
+</main>
+<footer class="wrap">
+  <p><b>AI assistants make mistakes.</b> They can miss people, or give an old email address. Use the result as a starting list, then check each professor's own page.</p>
+  <p>Nothing you type here leaves your browser. <a href="https://github.com/mahbubhimel/CS-PhD-Search">Project on GitHub</a></p>
+</footer>
+<script src="prompt.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const ICONS = { "nlp-llm-vlm": "💬", "computer-vision": "👁️", robotics: "🤖", cybersecurity: "🔐", "human-computer-interaction": "📱", "systems-and-networking": "🌐", "software-engineering": "🧩", "databases-and-data-mining": "🗄️", "theory-and-algorithms": "📐", bioinformatics: "🧬", "materials-science": "🔬" };
+const LISTS = ["topics", "keywords", "departments", "top_venues", "good_venues"], OTHER = "other";
+let data, picked = "", mode = "chat", shown = "";      // picked: a ready-made field, or "" for your own
+
+const lines = text => text.split("\n").map(line => line.replace(/^\s*[-*•]\s+/, "").replace(/[{}]/g, "").trim()).filter(Boolean);
+const slugify = text => text.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "my-field";
+const typed = () => ({ name: $("name").value.replace(/[{}]/g, "").trim(), ...Object.fromEntries(LISTS.map(k => [k, lines($(k).value)])) });
+const fill = field => { $("name").value = field.name || ""; for (const k of LISTS) $(k).value = (field[k] || []).join("\n"); };
+const same = (a, b) => ["name", ...LISTS].every(k => String(a[k] || "") === String(b[k] || ""));
+const saved = { get() { try { return JSON.parse(localStorage.getItem("my-field")) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem("my-field", JSON.stringify(v)); } catch { /* storage unavailable */ } } };
+
+function field() {
+  if (picked) return { ...data.fields[picked], slug: picked };
+  const f = typed(), slug = slugify(f.name);
+  return { ...f, topics: f.topics.length ? f.topics : [f.name], keywords: f.keywords.length ? f.keywords : [f.name], default: false, slug: data.fields[slug] ? "my-" + slug : slug };
+}
+
+function university() {
+  const region = data.regions[$("country").value];
+  if ($("uni").value !== OTHER) return region.universities.find(u => u.domain === $("uni").value);
+  const name = $("other-name").value.trim(), domain = $("other-domain").value.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
+  return { university: name, short: name, domain, address: "find the address on " + domain };
+}
+
+function commands(f, u) {
+  const region = $("country").value, own = !picked, base = `python pipeline/faculty_deep_research.py --region ${region}${f.default ? "" : ` --field ${f.slug}${own ? ".json" : ""}`}`;
+  const listed = $("uni").value !== OTHER;
+  return [
+    "# Set up once", "git clone https://github.com/mahbubhimel/CS-PhD-Search.git", "cd CS-PhD-Search", "python3 -m venv .venv && source .venv/bin/activate     # Windows: python -m venv .venv, then .venv\\Scripts\\activate", "pip install -r requirements.txt", "",
+    ...(own ? [`# Put the downloaded ${f.slug}.json in this folder`, ""] : []),
+    ...(listed ? [] : [`# Add this line to pipeline/regions/${region}/universities.md`, `# | ${u.university} | (address) | ${u.domain} | ${u.short} |`, ""]),
+    "# 1. See the prompt. Free, no key needed", `${base} --only ${u.domain} --dry-run`, "",
+    "# 2. Run one university. This uses your paid API key", 'export GEMINI_API_KEY="your-key"     # Windows: set GEMINI_API_KEY=your-key', `${base} --only ${u.domain}`, "",
+    "# 3. Run every university in the list", base, "",
+    `# Results: output/${region}${f.default ? "" : "-" + f.slug}/professors.csv`].join("\n");
+}
+
+function render(jump = false) {
+  const f = field(), u = university(), chat = mode === "chat";
+  for (const b of $("fields").children) b.setAttribute("aria-pressed", b.dataset.field === picked);
+  for (const m of ["chat", "code"]) { $("mode-" + m).setAttribute("aria-pressed", m === mode); $(m + "-steps").hidden = m !== mode; }
+  $("other").hidden = $("uni").value !== OTHER;
+  const missing = !f.name ? "Type a field name to build the prompt." : !u.university || !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(u.domain) ? "Type the university's full name and its website, for example example.edu." : "";
+  $("todo").hidden = !missing; $("todo").textContent = missing;
+  for (const id of ["copy", "save", "copy-code", "save-field"]) $(id).disabled = !!missing;
+  $("save-field").hidden = !!picked;
+  $("title").textContent = missing ? "Your prompt" : chat ? `Your prompt: ${f.name} at ${u.university}` : `Commands: ${f.name}, ${data.regions[$("country").value].name.replace(/^\S+ /, "")}`;
+  $("commands").textContent = missing ? "" : commands(f, u);
+  $("commands").hidden = !!missing;
+
+  const now = new Date(), date = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(n => String(n).padStart(2, "0")).join("-");
+  const text = missing ? "" : PromptKit.build(data, { region: $("country").value, uni: u, field: f, chat, date });
+  if (text !== shown) {
+    const before = new Set([...$("preview").querySelectorAll("mark")].map(m => m.textContent)), parts = [];
+    let deep = 0;
+    for (const piece of text.split(/([\u0001\u0002])/)) {
+      if (piece === PromptKit.START) deep++;
+      else if (piece === PromptKit.END) deep--;
+      else if (piece && deep) { const m = document.createElement("mark"); m.textContent = piece; if (shown && !before.has(piece)) m.className = "new"; parts.push(m); }
+      else if (piece) parts.push(piece);
+    }
+    $("preview").replaceChildren(...parts);
+    const changed = $("preview").querySelector(".new");
+    if (changed && jump === true) $("preview").scrollTop = changed.offsetTop - 40;
+    shown = text;
+  }
+  $("size").textContent = text ? `About ${(Math.round(text.length / 1000) * 1000).toLocaleString("en")} characters` : "";
+  $("preview").hidden = !text;
+
+  const setup = { ...(picked ? { field: picked } : Object.fromEntries(Object.entries(typed()).map(([k, v]) => [k, [].concat(v).join("\n")]).filter(([, v]) => v))),
+    country: $("country").value, ...($("uni").value === OTHER ? { uni: OTHER, uniname: $("other-name").value.trim(), site: $("other-domain").value.trim() } : { uni: $("uni").value }), ...(chat ? {} : { run: "code" }) };
+  history.replaceState(null, "", "#" + new URLSearchParams(setup));
+}
+
+function choose(slug) {
+  picked = slug;
+  fill(slug ? data.fields[slug] : saved.get());
+  if (!slug) { $("more").open = true; if (!$("name").value) $("name").focus(); }
+  render(true);
+}
+
+function edited() {                                        // changing a ready-made field makes it your own
+  const now = typed();
+  picked = Object.keys(data.fields).find(k => same(data.fields[k], now)) || "";
+  if (!picked) saved.set(now);
+  render(true);
+}
+
+function listUniversities() {
+  $("uni").replaceChildren(...data.regions[$("country").value].universities.map(u => new Option(u.university, u.domain)).sort((a, b) => a.text.localeCompare(b.text)), new Option("Another university…", OTHER));
+  $("uni").value = data.regions[$("country").value].universities[0].domain;
+}
+
+const say = (button, text) => { const old = button.dataset.label ||= button.textContent; button.textContent = text; $("live").textContent = text; clearTimeout(button.timer); button.timer = setTimeout(() => { button.textContent = old; }, 2000); };
+async function copy(button, text) {
+  try { await navigator.clipboard.writeText(text); say(button, "✓ Copied"); }
+  catch { say(button, "Copy was blocked. Use the download."); }
+}
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  Object.assign(document.createElement("a"), { href: url, download: name }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function start() {
+  const response = await fetch("prompts.json");
+  if (!response.ok) throw new Error(response.status);
+  data = await response.json();
+  const button = (slug, text, extra = "") => { const b = Object.assign(document.createElement("button"), { type: "button", className: "btn" + extra, textContent: text, onclick: () => choose(slug) }); b.dataset.field = slug; return b; };
+  $("fields").append(...Object.entries(data.fields).sort(([, a], [, b]) => b.default - a.default).map(([slug, f]) => button(slug, `${ICONS[slug] || "📚"} ${f.name}`)), button("", "✏️ My own field", " own"));
+  $("country").append(...Object.entries(data.regions).map(([k, r]) => new Option(r.name, k)));
+
+  const link = new URLSearchParams(location.hash.slice(1));
+  if (data.regions[link.get("country")]) $("country").value = link.get("country");
+  listUniversities();
+  if ([...$("uni").options].some(o => o.value === link.get("uni"))) $("uni").value = link.get("uni");
+  $("other-name").value = link.get("uniname") || ""; $("other-domain").value = link.get("site") || "";
+  if (link.get("run") === "code") mode = "code";
+  if (link.get("name")) { fill({ name: link.get("name"), ...Object.fromEntries(LISTS.map(k => [k, (link.get(k) || "").split("\n")])) }); $("more").open = true; edited(); }
+  else choose(data.fields[link.get("field")] ? link.get("field") : Object.keys(data.fields).find(k => data.fields[k].default));
+
+  let timer;
+  for (const id of ["name", ...LISTS]) $(id).oninput = () => { clearTimeout(timer); timer = setTimeout(edited, 200); };
+  for (const id of ["other-name", "other-domain"]) $(id).oninput = render;
+  $("country").onchange = () => { listUniversities(); render(); };
+  $("uni").onchange = () => { render(); if ($("uni").value === OTHER) $("other-name").focus(); };
+  for (const m of ["chat", "code"]) $("mode-" + m).onclick = () => { mode = m; render(); };
+  $("form").onsubmit = event => event.preventDefault();
+  $("copy").onclick = () => copy($("copy"), PromptKit.plain(shown));
+  $("copy-code").onclick = () => copy($("copy-code"), $("commands").textContent);
+  $("share").onclick = () => copy($("share"), location.href);
+  $("save").onclick = () => download(`${field().slug}-${slugify(university().university)}-prompt.txt`, PromptKit.plain(shown), "text/plain");
+  $("save-field").onclick = () => {
+    const { slug, default: _, ...f } = field();
+    download(slug + ".json", JSON.stringify(Object.fromEntries(Object.entries(f).filter(([, v]) => v.length)), null, 2) + "\n", "application/json");
+  };
+}
+start().catch(error => {
+  console.error(error);
+  $("todo").hidden = false;
+  $("todo").textContent = location.protocol === "file:" ? "Browsers block this page when it is opened as a file. Run “python -m http.server” in the docs folder and open http://localhost:8000/prompt-builder.html." : "Could not load the prompts. Please reload the page.";
+});
+</script>
+</body>
+</html>

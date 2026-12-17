@@ -1,0 +1,53 @@
+{
+  "name": "Computer vision",
+  "topics": [
+    "Recognition: image classification, object detection, segmentation",
+    "3D vision: reconstruction, neural rendering, point clouds, SLAM",
+    "Video understanding: action recognition, tracking, temporal localization",
+    "Generative models for images and video: diffusion models, editing, synthesis",
+    "Medical image analysis: segmentation, diagnosis, registration",
+    "Self-supervised and representation learning for visual data",
+    "Computational photography and low-level vision: restoration, super-resolution",
+    "Vision for autonomous driving and robotics"
+  ],
+  "keywords": [
+    "computer vision",
+    "object detection",
+    "image segmentation",
+    "3D reconstruction",
+    "video understanding",
+    "diffusion models",
+    "medical image analysis",
+    "visual recognition",
+    "neural rendering",
+    "self-supervised learning"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Statistics / Data Science (only if the research is machine learning or vision)",
+    "Biomedical Engineering (medical imaging)"
+  ],
+  "top_venues": [
+    "CVPR",
+    "ICCV",
+    "ECCV",
+    "NeurIPS",
+    "ICML",
+    "ICLR",
+    "IEEE TPAMI",
+    "IJCV"
+  ],
+  "good_venues": [
+    "WACV",
+    "BMVC",
+    "3DV",
+    "ACCV",
+    "MICCAI",
+    "IEEE TIP",
+    "IEEE TMI",
+    "Medical Image Analysis",
+    "CVIU",
+    "Pattern Recognition"
+  ]
+}

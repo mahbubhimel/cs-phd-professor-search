@@ -3,12 +3,15 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFESSORS = ROOT / "professors"
 REGIONS = ROOT / "pipeline" / "regions"
+sys.path.insert(0, str(ROOT / "pipeline"))
+import prompts  # noqa: E402  (pipeline/prompts.py, standard library only)
 
 REPO = "mahbubhimel/CS-PhD-Search"
 SITE_URL = "https://mahbubhimel.github.io/CS-PhD-Search/"

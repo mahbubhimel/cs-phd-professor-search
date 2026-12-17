@@ -1,0 +1,51 @@
+{
+  "name": "Human-computer interaction",
+  "topics": [
+    "Interaction techniques and user interfaces",
+    "Human-AI interaction: explanations, trust, co-creation",
+    "Accessibility and assistive technology",
+    "Social computing and computer-supported cooperative work",
+    "Virtual, augmented and mixed reality",
+    "Ubiquitous and wearable computing: sensing, mobile health",
+    "Information visualization and visual analytics",
+    "Design research, ethics and technology in society"
+  ],
+  "keywords": [
+    "human-computer interaction",
+    "user interface",
+    "human-AI interaction",
+    "accessibility",
+    "social computing",
+    "virtual reality",
+    "ubiquitous computing",
+    "information visualization",
+    "user study",
+    "interaction design"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Information / Information Science / Information Systems",
+    "Human-Centered Design / Interaction Design",
+    "Cognitive Science / Psychology (only if the research is about technology)",
+    "Media / Communication (only if the research is about interactive systems)"
+  ],
+  "top_venues": [
+    "CHI",
+    "UIST",
+    "CSCW",
+    "IMWUT / UbiComp",
+    "IEEE VIS",
+    "ACM TOCHI"
+  ],
+  "good_venues": [
+    "DIS",
+    "ASSETS",
+    "IUI",
+    "TEI",
+    "MobileHCI",
+    "IEEE VR",
+    "INTERACT",
+    "International Journal of Human-Computer Studies",
+    "Human–Computer Interaction"
+  ]
+}

@@ -8,11 +8,15 @@ A faculty member qualifies as _active_ in a target area only if they meet at lea
 - Supervises or has recently supervised a doctoral researcher whose thesis topic falls in a target area
 - Has an active grant, lab, or project explicitly involving a target area
 
+<!-- field:cite -->
 Faculty who merely _cite_ NLP/LLM/VLM work in passing, or whose only relevant work predates 2018 with no recent activity, should be flagged (not excluded) and noted as "Legacy/borderline — verify manually."
+<!-- /field:cite -->
 
 Cast a wide net — it is better to include a borderline candidate than to miss a relevant one.
 
 Follow every step in order. Do not stop early.
+<!-- field:note -->
+<!-- /field:note -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TEMPORAL CONTEXT — READ FIRST
@@ -43,7 +47,9 @@ often expected — so a faculty member with an active group and funding is a val
 outreach target even without a currently advertised opening.
 
 Recency of research activity (apply this throughout):
+<!-- field:era -->
 - 2023–present = strongest signal of an active, LLM-era agenda.
+<!-- /field:era -->
 - 2020–2022 = still counts as active.
 - 2018–2019 = borderline; retain but flag.
 - Older but highly cited work (300+ citations) with a still-active profile is
@@ -106,8 +112,11 @@ EXCLUDE (or flag, never silently include):
 DEPARTMENT ELIGIBILITY FILTER
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:dept_rule -->
 **Only include faculty whose PRIMARY appointment is in a CS or CS-adjacent unit.**
+<!-- /field:dept_rule -->
 
+<!-- field:departments -->
 ELIGIBLE units (include faculty from any of these; Finnish universities organize
 by school/faculty + department/unit — typical names below):
 
@@ -144,11 +153,13 @@ INELIGIBLE units (exclude unless they hold a JOINT appointment with an eligible 
 > and note both units. The CS-side appointment satisfies the eligibility requirement.
 > HIIT/FCAI affiliations frequently span Aalto and the University of Helsinki — attribute each
 > person to the university of their PRIMARY employment and note the cross-affiliation.
+<!-- /field:departments -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TARGET RESEARCH AREAS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:areas -->
 ── CORE AREAS ──
 
 1.  Natural Language Processing (NLP): text classification, NER, summarization, machine translation, QA, information extraction
@@ -178,6 +189,7 @@ TARGET RESEARCH AREAS
 19. Low-resource, Multilingual & Cross-lingual NLP: multilingual LLMs, cross-lingual transfer, code-switching
     (NOTE: Finland is a hub for this area — Finnish/Uralic/Nordic language modeling,
     e.g., national LLM efforts and multilingual model projects — weight it accordingly)
+<!-- /field:areas -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 STEP 1: FACULTY DISCOVERY — USE ALL 5 ROUTES
@@ -190,6 +202,7 @@ the results — a faculty member found through ANY one route should be added to 
 ── ROUTE 1: Department / Unit Roster Pages ──
 Search and visit the official staff/faculty listing pages for every ELIGIBLE unit
 (see Department Eligibility Filter above) at [TARGET_UNIVERSITY].
+<!-- field:route1 -->
 Specifically target: Computer Science / Computing Sciences / Information Technology,
 Electrical & Communications Engineering, Information Studies, Statistics / Data Science,
 Language Technology (computational only), and any named AI/ML institutes or centers
@@ -197,11 +210,13 @@ Language Technology (computational only), and any named AI/ML institutes or cent
 finder" / research portal (most Finnish universities run a research-portal site such
 as researchportal.helsinki.fi, research.aalto.fi, researchportal.tuni.fi — these list
 staff with their units and publications and are excellent for enumeration).
+<!-- /field:route1 -->
 If a page is JavaScript-rendered and cannot be fully loaded, note it and proceed to
 other routes — do not stop.
 
 ── ROUTE 2: Google Site Search (bypasses JS-rendered pages) ──
 Run the following Google searches using [UNIVERSITY_DOMAIN] and collect all faculty names:
+<!-- field:site -->
 site:[UNIVERSITY_DOMAIN] "natural language processing"
 site:[UNIVERSITY_DOMAIN] "large language model"
 site:[UNIVERSITY_DOMAIN] "machine learning" "NLP"
@@ -210,17 +225,20 @@ site:[UNIVERSITY_DOMAIN] "text generation" OR "summarization"
 site:[UNIVERSITY_DOMAIN] "deep learning" "text"
 site:[UNIVERSITY_DOMAIN] "language technology" OR "kieliteknologia"
 site:[UNIVERSITY_DOMAIN] "transformer" OR "BERT" OR "GPT"
+<!-- /field:site -->
 Collect every faculty name that appears and add to your candidate list.
 After collecting names, apply the Department Eligibility Filter — note (but do not yet
 drop) anyone who appears to be in an ineligible unit.
 
 ── ROUTE 3: Google Scholar Organization Search ──
 Go to Google Scholar and search:
+<!-- field:scholar -->
 "[TARGET_UNIVERSITY]" NLP
 "[TARGET_UNIVERSITY]" "language model"
 "[TARGET_UNIVERSITY]" multimodal
 "[TARGET_UNIVERSITY]" "question answering"
 "[TARGET_UNIVERSITY]" "computing" "deep learning"
+<!-- /field:scholar -->
 Collect all affiliated faculty profiles and add to your candidate list.
 Also try searching the university's Google Scholar organization page directly if one exists.
 NOTE: Google Scholar frequently blocks automated access. If you cannot load Scholar pages,
@@ -230,7 +248,9 @@ Route Audit that Scholar was substituted.
 
 ── ROUTE 4: Semantic Scholar + DBLP + OpenAlex + Research.fi ──
 Search Semantic Scholar (semanticscholar.org), DBLP (dblp.org), and OpenAlex (openalex.org) for:
+<!-- field:indexes -->
 affiliation:"[TARGET_UNIVERSITY]" with topic filters for NLP, ML, AI
+<!-- /field:indexes -->
 OpenAlex is the most automation-friendly of these (open API, institution and concept
 filters) — prefer it when Google Scholar or Semantic Scholar are rate-limited or blocked.
 ALSO use Research.fi (https://research.fi/en) — Finland's national research information
@@ -240,6 +260,7 @@ and funding.
 Collect any faculty names not already found through Routes 1–3.
 
 ── ROUTE 5: Research Group & Lab Pages ──
+<!-- field:groups -->
 Search for named AI/NLP/ML research groups, labs, or centers at [TARGET_UNIVERSITY].
 Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] NLP group"
@@ -247,6 +268,7 @@ Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] AI research center"
 "[UNIVERSITY_SHORT_NAME] natural language processing lab"
 "[UNIVERSITY_SHORT_NAME] language technology"
+<!-- /field:groups -->
 "[TARGET_UNIVERSITY] FCAI" (Finnish Center for Artificial Intelligence membership)
 "[REGIONAL_AI_INSTITUTE]" ← ★ filled in from the configuration at the top of the prompt
 Visit each group page found and collect all listed faculty members.
@@ -277,18 +299,22 @@ For each candidate who passed Stage 2A, visit their university staff profile pag
 personal/lab page. Retain them if they meet the "actively works" definition AND their
 stated research interests OR any publication since 2018 matches a target area.
 
+<!-- field:keywords -->
 Keywords to check: language model, text generation, machine translation, question answering,
 sentiment analysis, visual question answering, image captioning, video
 understanding, multimodal, transformer, BERT, GPT, fine-tuning, instruction tuning,
 language technology, or any model/method name strongly associated with NLP/LLM/VLM research.
+<!-- /field:keywords -->
 
 Retention rules:
 
 - RETAIN: Clear match on research interests AND recent publication (2020+)
 - RETAIN + FLAG: Research interests match but most recent relevant publication is 2018–2019
 - RETAIN + FLAG "Legacy/borderline": Only older work (pre-2018) with no clear current activity
+<!-- field:applied -->
 - RETAIN + FLAG "Borderline — applied domain": Work is in an applied domain where LLM use is
   incidental rather than central
+<!-- /field:applied -->
 - DROP: No match on research interests AND no relevant publication found
 - When in doubt, retain and flag — never silently drop
 
@@ -314,6 +340,7 @@ below plus Google Scholar h-index and citation counts as your ranking signal.
 
 Assess and record their tier level as follows:
 
+<!-- field:venues -->
 ── TIER A — Strong (top conferences/journals) ──
 NLP/LLM: ACL, EMNLP, NAACL, COLING, EACL, CoNLL, TACL
 ML/Deep Learning: NeurIPS, ICML, ICLR
@@ -332,6 +359,7 @@ Knowledge-Based Systems, Expert Systems with Applications
 Nordic/European CL venues: NoDaLiDa (Nordic Conference on Computational Linguistics),
 LREC — count these as Tier B when they are the venue of strong recent work
 → Label: "Tier B"
+<!-- /field:venues -->
 
 Note: Faculty whose research clearly aligns but who have no Google Scholar profile,
 or whose publication record could not be verified through any source, should still
@@ -457,6 +485,7 @@ Flag any entry where unit eligibility was confirmed through only one source.
 OUTPUT FORMAT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:output -->
 Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape:
 
 {
@@ -488,10 +517,12 @@ Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape
 }
 
 ORDERING (so the most relevant survive if the list is long or output is truncated):
+<!-- field:order -->
 List faculty in PRIORITY order — core-area researchers (NLP / LLM / VLM / multimodal) and
 Tier A profiles first; applied-domain, borderline, and unverified entries last. Set "rank"
 to this order. If you are running low on output budget, emit the highest-priority faculty
 first rather than stopping mid-list.
+<!-- /field:order -->
 
 JSON formatting rules (CRITICAL — the output is parsed by a program):
 
@@ -508,6 +539,7 @@ JSON formatting rules (CRITICAL — the output is parsed by a program):
 - For any field you cannot verify, use the string "Not found" — or an empty array [] for
   the two list fields. Never omit a key, and never guess a value (especially emails).
 - Exactly one object per faculty member in the "faculty" array.
+<!-- /field:output -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GLOBAL RULES
@@ -524,4 +556,6 @@ GLOBAL RULES
 - When in doubt about inclusion, include and flag — do not silently drop candidates
 - Use English page versions when available, but do not skip Finnish-only profiles
 - This data will be used for real academic collaboration and PhD outreach
+<!-- field:reader -->
 - Assume the reader is a prospective PhD student in CS — prioritize completeness and accuracy
+<!-- /field:reader -->

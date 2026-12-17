@@ -1,0 +1,51 @@
+{
+  "name": "Databases and data mining",
+  "topics": [
+    "Database systems: query optimization, indexing, transactions",
+    "Data management for and with machine learning",
+    "Data mining: graphs, time series, anomaly detection",
+    "Recommender systems and web search",
+    "Graph data management and graph neural networks",
+    "Data integration, cleaning and data quality",
+    "Spatial, streaming and time-series data",
+    "Privacy, fairness and provenance in data systems"
+  ],
+  "keywords": [
+    "database systems",
+    "data management",
+    "data mining",
+    "query optimization",
+    "recommender systems",
+    "graph mining",
+    "knowledge discovery",
+    "data integration",
+    "time series",
+    "stream processing"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Information / Information Science / Information Systems",
+    "Statistics / Data Science"
+  ],
+  "top_venues": [
+    "SIGMOD",
+    "VLDB",
+    "ICDE",
+    "KDD",
+    "The Web Conference (WWW)",
+    "SIGIR"
+  ],
+  "good_venues": [
+    "WSDM",
+    "CIKM",
+    "ICDM",
+    "SDM",
+    "EDBT",
+    "RecSys",
+    "PODS",
+    "IEEE TKDE",
+    "The VLDB Journal",
+    "ACM TODS"
+  ]
+}

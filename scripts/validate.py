@@ -4,6 +4,7 @@ Check the hub before it is published. Exits with 1 if anything is wrong.
 
   * every faculty.json has the expected fields and allowed values
   * emails are well formed and are not personal webmail addresses
+  * every file in pipeline/fields/ can be used as a research field
   * no file that Git would publish contains something shaped like an API key
 
 Usage (from the repository root):
@@ -14,7 +15,7 @@ from __future__ import annotations
 import json
 import subprocess
 
-from hublib import COUNTRIES, EMAIL_RE, PROFESSORS, ROOT, SECRET_RE, WEBMAIL_RE
+from hublib import COUNTRIES, EMAIL_RE, PROFESSORS, ROOT, SECRET_RE, WEBMAIL_RE, prompts
 
 ALLOWED = {
     "email_status": {"listed", "double-check", "withheld", "missing"},
@@ -70,6 +71,12 @@ def main() -> int:
         for p in uni["professors"]:
             people += 1
             errors += [f"{where}: {p.get('name')}: {e}" for e in check_professor(p)]
+
+    for name in prompts.available_fields():
+        try:
+            prompts.load_field(name)
+        except ValueError as e:
+            errors.append(str(e))
 
     listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
     files = [f for f in listed.split("\0") if f and (ROOT / f).is_file()]

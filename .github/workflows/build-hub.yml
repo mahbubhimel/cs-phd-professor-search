@@ -4,7 +4,7 @@ name: Build hub
 on:
   push:
     branches: [main]
-    paths: ["professors/**", "pipeline/**", "scripts/**", "README.md", ".github/workflows/build-hub.yml"]
+    paths: ["professors/**", "pipeline/**", "scripts/**", "docs/**", "README.md", ".github/workflows/build-hub.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -24,6 +24,7 @@ jobs:
           python-version: "3.12"
       - run: python scripts/build_hub.py
       - run: python scripts/validate.py
+      - run: python scripts/check_prompts.py
 
   publish:
     needs: check

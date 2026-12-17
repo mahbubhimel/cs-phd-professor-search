@@ -15,6 +15,8 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+from prompts import DEFAULT_FIELD, field_folder, load_field
+
 MISSING_VALUES = ("", "not found", "n/a", "none", "null", "unknown", "tbd")
 
 
@@ -67,10 +69,14 @@ def main() -> int:
     output_root = Path(__file__).resolve().parent.parent / "output"
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--region", default="usa", help="Region folder under output/ (default: usa).")
+    ap.add_argument("--field", default=DEFAULT_FIELD, help="The --field you used for the search (default: %(default)s).")
     ap.add_argument("--root", type=Path, default=None,
                     help="Directory holding All_faculty_combined.json and per-university folders.")
     args = ap.parse_args()
-    args.root = args.root or output_root / args.region
+    try:
+        args.root = args.root or output_root / field_folder(args.region, load_field(args.field))
+    except ValueError as e:
+        ap.error(str(e))
     if not (args.root / "All_faculty_combined.json").exists():
         ap.error(f"No results in {args.root}. Run faculty_deep_research.py first, or pass --root.")
 

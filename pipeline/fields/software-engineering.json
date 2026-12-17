@@ -1,0 +1,53 @@
+{
+  "name": "Software engineering and programming languages",
+  "topics": [
+    "Software testing, debugging and program repair",
+    "Program analysis and verification",
+    "AI for software engineering: code generation, code review, code LLMs",
+    "Empirical software engineering and mining repositories",
+    "Programming languages: type systems, semantics, compilers",
+    "Software architecture, maintenance and evolution",
+    "Requirements engineering and human factors of developers",
+    "Engineering of AI-based and safety-critical systems"
+  ],
+  "keywords": [
+    "software engineering",
+    "software testing",
+    "program analysis",
+    "program repair",
+    "code generation",
+    "formal verification",
+    "programming languages",
+    "mining software repositories",
+    "software maintenance",
+    "requirements engineering"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Information / Information Science / Information Systems"
+  ],
+  "top_venues": [
+    "ICSE",
+    "FSE",
+    "ASE",
+    "ISSTA",
+    "PLDI",
+    "POPL",
+    "OOPSLA",
+    "IEEE TSE",
+    "ACM TOSEM"
+  ],
+  "good_venues": [
+    "ICSME",
+    "SANER",
+    "MSR",
+    "ICPC",
+    "ICST",
+    "RE",
+    "ECOOP",
+    "CAV",
+    "Empirical Software Engineering",
+    "Journal of Systems and Software"
+  ]
+}

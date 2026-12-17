@@ -380,6 +380,8 @@ def parse_args(argv):
     )
     ap.add_argument("--region", default=fdr.DEFAULT_REGION, choices=fdr.available_regions(),
                     help="Which folder under regions/ to use.")
+    ap.add_argument("--field", default=fdr.DEFAULT_FIELD,
+                    help="The --field you used for the search, so the right results are read.")
     ap.add_argument("--output-dir", default=None, help="Folder with the per-university faculty.json files (default: output/<region>/).")
     ap.add_argument("--search-dir", default=None, help="Folder for the search audit trail (default: output/<region>-missing-emails/).")
     ap.add_argument("--api-keys-file", default=None, help=f"API keys file (default: {fdr.API_KEYS_FILE} or env vars).")
@@ -397,7 +399,12 @@ def parse_args(argv):
                     help="Just (re)write summary.txt in the search folder from current data, then exit. No API.")
     ap.add_argument("--dry-run", action="store_true", help="Show the plan (who/how many); make NO API calls.")
     ap.add_argument("--verbose", action="store_true", help="Debug-level logging.")
-    return ap.parse_args(argv)
+    args = ap.parse_args(argv)
+    try:
+        args.field_cfg = fdr.load_field(args.field)
+    except ValueError as e:
+        ap.error(str(e))
+    return args
 
 
 def _match_only(rec: dict, only: list[str]) -> bool:
@@ -412,7 +419,7 @@ def main(argv=None) -> int:
     fdr.setup_logging(args.verbose)
 
     global REGION
-    REGION = fdr.load_region(args.region)
+    REGION = fdr.load_region(args.region, args.field_cfg)
     out_dir = Path(args.output_dir or REGION["output_dir"])
     search_dir = Path(args.search_dir or f"{REGION['output_dir']}-missing-emails")
     if not out_dir.is_dir():

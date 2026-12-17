@@ -8,11 +8,15 @@ A faculty member qualifies as _active_ in a target area only if they meet at lea
 - Supervises or has recently supervised a graduate student whose thesis topic falls in a target area
 - Has an active grant, lab, or project explicitly involving a target area
 
+<!-- field:cite -->
 Faculty who merely _cite_ NLP/LLM/VLM work in passing, or whose only relevant work predates 2018 with no recent activity, should be flagged (not excluded) and noted as "Legacy/borderline — verify manually."
+<!-- /field:cite -->
 
 Cast a wide net — it is better to include a borderline candidate than to miss a relevant one.
 
 Follow every step in order. Do not stop early.
+<!-- field:note -->
+<!-- /field:note -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TEMPORAL CONTEXT — READ FIRST
@@ -35,7 +39,9 @@ most visible from June through October ahead of the main rounds, so weight
 recent "joining"/"recruiting" posts accordingly.
 
 Recency of research activity (apply this throughout):
+<!-- field:era -->
 - 2023–present = strongest signal of an active, LLM-era agenda.
+<!-- /field:era -->
 - 2020–2022 = still counts as active.
 - 2018–2019 = borderline; retain but flag.
 - Older but highly cited work (300+ citations) with a still-active profile is
@@ -64,13 +70,16 @@ with CSIRO's Data61 (search "ARC Centres of Excellence" and "Data61 university p
 DEPARTMENT ELIGIBILITY FILTER
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:dept_rule -->
 **Only include faculty whose PRIMARY appointment is in a CS or CS-adjacent department/school.**
+<!-- /field:dept_rule -->
 
 Note on Australian academic titles: levels run Lecturer → Senior Lecturer →
 Associate Professor → Professor (a Lecturer is the equivalent of a US assistant
 professor and DOES supervise PhD students). Include ALL of these levels, plus
 research-only fellows (e.g., DECRA/Future Fellows) who supervise students.
 
+<!-- field:departments -->
 ELIGIBLE departments/schools (include faculty from any of these):
 
 - School / Department / Faculty of Computer Science / Computing / Information Technology /
@@ -98,11 +107,13 @@ INELIGIBLE departments (exclude unless they hold a JOINT appointment with an eli
 
 > If a faculty member holds a JOINT appointment (e.g., Medicine + Computer Science), INCLUDE them
 > and note both departments. The CS-side appointment satisfies the eligibility requirement.
+<!-- /field:departments -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TARGET RESEARCH AREAS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:areas -->
 ── CORE AREAS ──
 
 1.  Natural Language Processing (NLP): text classification, NER, summarization, machine translation, QA, information extraction
@@ -130,6 +141,7 @@ TARGET RESEARCH AREAS
 17. 3D / Point Cloud + Language: 3D scene understanding, language-guided 3D generation
 18. Graph Neural Networks + NLP: graph-based text reasoning, GNN + LLM integration
 19. Low-resource, Multilingual & Cross-lingual NLP: multilingual LLMs, cross-lingual transfer, code-switching
+<!-- /field:areas -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 STEP 1: FACULTY DISCOVERY — USE ALL 5 ROUTES
@@ -142,15 +154,18 @@ the results — a faculty member found through ANY one route should be added to 
 ── ROUTE 1: Department Roster Pages ──
 Search and visit the official staff/faculty listing pages for every ELIGIBLE department
 (see Department Eligibility Filter above) at [TARGET_UNIVERSITY].
+<!-- field:route1 -->
 Specifically target: Computer Science / Computing / Information Technology, Electrical &
 Electronic Engineering / EECS, Information / Information Science, Statistics / Data Science,
 Linguistics (computational only), Cognitive Science (CS-facing only), and any named AI/ML
 institutes or centers.
+<!-- /field:route1 -->
 If a page is JavaScript-rendered and cannot be fully loaded, note it and proceed to
 other routes — do not stop.
 
 ── ROUTE 2: Google Site Search (bypasses JS-rendered pages) ──
 Run the following Google searches using [UNIVERSITY_DOMAIN] and collect all faculty names:
+<!-- field:site -->
 site:[UNIVERSITY_DOMAIN] "natural language processing"
 site:[UNIVERSITY_DOMAIN] "large language model"
 site:[UNIVERSITY_DOMAIN] "machine learning" "NLP"
@@ -159,17 +174,20 @@ site:[UNIVERSITY_DOMAIN] "text generation" OR "summarization"
 site:[UNIVERSITY_DOMAIN] "deep learning" "text"
 site:[UNIVERSITY_DOMAIN] "computing" "NLP" OR "language model"
 site:[UNIVERSITY_DOMAIN] "transformer" OR "BERT" OR "GPT"
+<!-- /field:site -->
 Collect every faculty name that appears and add to your candidate list.
 After collecting names, apply the Department Eligibility Filter — note (but do not yet
 drop) anyone who appears to be in an ineligible department.
 
 ── ROUTE 3: Google Scholar Organization Search ──
 Go to Google Scholar and search:
+<!-- field:scholar -->
 "[TARGET_UNIVERSITY]" NLP
 "[TARGET_UNIVERSITY]" "language model"
 "[TARGET_UNIVERSITY]" multimodal
 "[TARGET_UNIVERSITY]" "question answering"
 "[TARGET_UNIVERSITY]" "computing" "deep learning"
+<!-- /field:scholar -->
 Collect all affiliated faculty profiles and add to your candidate list.
 Also try searching the university's Google Scholar organization page directly if one exists.
 NOTE: Google Scholar frequently blocks automated access. If you cannot load Scholar pages,
@@ -179,12 +197,15 @@ Route Audit that Scholar was substituted.
 
 ── ROUTE 4: Semantic Scholar + DBLP + OpenAlex ──
 Search Semantic Scholar (semanticscholar.org), DBLP (dblp.org), and OpenAlex (openalex.org) for:
+<!-- field:indexes -->
 affiliation:"[TARGET_UNIVERSITY]" with topic filters for NLP, ML, AI
+<!-- /field:indexes -->
 OpenAlex is the most automation-friendly of these (open API, institution and concept
 filters) — prefer it when Google Scholar or Semantic Scholar are rate-limited or blocked.
 Collect any faculty names not already found through Routes 1–3.
 
 ── ROUTE 5: Research Group & Lab Pages ──
+<!-- field:groups -->
 Search for named AI/NLP/ML research groups, labs, or centers at [TARGET_UNIVERSITY].
 Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] NLP group"
@@ -192,6 +213,7 @@ Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] AI research center"
 "[UNIVERSITY_SHORT_NAME] natural language processing lab"
 "[UNIVERSITY_SHORT_NAME] computational linguistics"
+<!-- /field:groups -->
 "[REGIONAL_AI_INSTITUTE]" ← ★ filled in from the configuration at the top of the prompt
 Visit each group page found and collect all listed faculty members.
 
@@ -219,18 +241,22 @@ For each candidate who passed Stage 2A, visit their university staff profile pag
 personal/lab page. Retain them if they meet the "actively works" definition AND their
 stated research interests OR any publication since 2018 matches a target area.
 
+<!-- field:keywords -->
 Keywords to check: language model, text generation, machine translation, question answering,
 sentiment analysis, visual question answering, image captioning, video
 understanding, multimodal, transformer, BERT, GPT, fine-tuning, instruction tuning,
 or any model/method name strongly associated with NLP/LLM/VLM research.
+<!-- /field:keywords -->
 
 Retention rules:
 
 - RETAIN: Clear match on research interests AND recent publication (2020+)
 - RETAIN + FLAG: Research interests match but most recent relevant publication is 2018–2019
 - RETAIN + FLAG "Legacy/borderline": Only older work (pre-2018) with no clear current activity
+<!-- field:applied -->
 - RETAIN + FLAG "Borderline — applied domain": Work is in an applied domain where LLM use is
   incidental rather than central
+<!-- /field:applied -->
 - DROP: No match on research interests AND no relevant publication found
 - When in doubt, retain and flag — never silently drop
 
@@ -257,6 +283,7 @@ Scholar h-index and citation counts as your ranking signal.
 
 Assess and record their tier level as follows:
 
+<!-- field:venues -->
 ── TIER A — Strong (top conferences/journals) ──
 NLP/LLM: ACL, EMNLP, NAACL, COLING, EACL, CoNLL, TACL
 ML/Deep Learning: NeurIPS, ICML, ICLR
@@ -273,6 +300,7 @@ ACM TIST, Artificial Intelligence (Elsevier)
 Pattern Recognition, Neural Networks, Information Processing & Management
 Knowledge-Based Systems, Expert Systems with Applications
 → Label: "Tier B"
+<!-- /field:venues -->
 
 Note: Faculty whose research clearly aligns but who have no Google Scholar profile,
 or whose publication record could not be verified through any source, should still
@@ -389,6 +417,7 @@ Flag any entry where department eligibility was confirmed through only one sourc
 OUTPUT FORMAT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:output -->
 Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape:
 
 {
@@ -420,10 +449,12 @@ Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape
 }
 
 ORDERING (so the most relevant survive if the list is long or output is truncated):
+<!-- field:order -->
 List faculty in PRIORITY order — core-area researchers (NLP / LLM / VLM / multimodal) and
 Tier A profiles first; applied-domain, borderline, and unverified entries last. Set "rank"
 to this order. If you are running low on output budget, emit the highest-priority faculty
 first rather than stopping mid-list.
+<!-- /field:order -->
 
 JSON formatting rules (CRITICAL — the output is parsed by a program):
 
@@ -438,6 +469,7 @@ JSON formatting rules (CRITICAL — the output is parsed by a program):
 - For any field you cannot verify, use the string "Not found" — or an empty array [] for
   the two list fields. Never omit a key, and never guess a value (especially emails).
 - Exactly one object per faculty member in the "faculty" array.
+<!-- /field:output -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GLOBAL RULES
@@ -451,4 +483,6 @@ GLOBAL RULES
 - Write "Not found" for any field you cannot verify — never leave it ambiguous
 - When in doubt about inclusion, include and flag — do not silently drop candidates
 - This data will be used for real academic collaboration and PhD outreach
+<!-- field:reader -->
 - Assume the reader is a prospective PhD student in CS — prioritize completeness and accuracy
+<!-- /field:reader -->

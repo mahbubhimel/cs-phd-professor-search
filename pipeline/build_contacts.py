@@ -20,6 +20,8 @@ import json
 import re
 from pathlib import Path
 
+from prompts import DEFAULT_FIELD, field_folder, load_field
+
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
 
 
@@ -70,13 +72,18 @@ def main() -> int:
     output_root = Path(__file__).resolve().parent.parent / "output"
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--region", default="usa", help="Region folder under output/ (default: usa).")
+    ap.add_argument("--field", default=DEFAULT_FIELD, help="The --field you used for the search (default: %(default)s).")
     ap.add_argument("--source", type=Path, default=None, help="Combined faculty JSON to read from.")
     ap.add_argument("--outdir", type=Path, default=None, help="Where to write contacts.json / contacts.csv.")
     ap.add_argument("--include-missing", action="store_true",
                     help="Also include faculty whose email is 'Not found' (default: skip them).")
     args = ap.parse_args()
-    args.source = args.source or output_root / args.region / "All_faculty_combined.json"
-    args.outdir = args.outdir or output_root / args.region
+    try:
+        results = output_root / field_folder(args.region, load_field(args.field))
+    except ValueError as e:
+        ap.error(str(e))
+    args.source = args.source or results / "All_faculty_combined.json"
+    args.outdir = args.outdir or results
     if not args.source.exists():
         ap.error(f"{args.source} not found. Run faculty_deep_research.py first, or pass --source.")
 

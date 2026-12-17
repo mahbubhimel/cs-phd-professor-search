@@ -1,0 +1,51 @@
+{
+  "name": "Robotics",
+  "topics": [
+    "Robot learning: reinforcement learning, imitation learning, sim-to-real",
+    "Manipulation: grasping, dexterous hands, contact-rich tasks",
+    "Motion planning and control: trajectory optimization, model predictive control",
+    "Perception for robots: SLAM, state estimation, sensor fusion",
+    "Autonomous vehicles and drones",
+    "Human-robot interaction and assistive robotics",
+    "Legged, soft and bio-inspired robots",
+    "Multi-robot systems and swarms"
+  ],
+  "keywords": [
+    "robotics",
+    "robot learning",
+    "manipulation",
+    "motion planning",
+    "SLAM",
+    "human-robot interaction",
+    "autonomous vehicles",
+    "legged locomotion",
+    "soft robotics",
+    "multi-robot systems"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Mechanical Engineering",
+    "Aerospace Engineering",
+    "Robotics"
+  ],
+  "top_venues": [
+    "ICRA",
+    "IROS",
+    "RSS",
+    "CoRL",
+    "IEEE Transactions on Robotics",
+    "IJRR",
+    "Science Robotics"
+  ],
+  "good_venues": [
+    "IEEE RA-L",
+    "HRI",
+    "WAFR",
+    "ISRR",
+    "Humanoids",
+    "CASE",
+    "Autonomous Robots",
+    "Journal of Field Robotics"
+  ]
+}

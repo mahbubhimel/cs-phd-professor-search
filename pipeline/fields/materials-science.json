@@ -1,0 +1,49 @@
+{
+  "name": "Materials science",
+  "topics": [
+    "Energy materials: batteries, solar cells, catalysts",
+    "Nanomaterials and two-dimensional materials",
+    "Polymers and soft matter",
+    "Metals, alloys and mechanical behaviour",
+    "Ceramics and composites",
+    "Electronic, magnetic and quantum materials",
+    "Biomaterials",
+    "Computational materials science and machine learning for materials"
+  ],
+  "keywords": [
+    "materials science",
+    "energy materials",
+    "nanomaterials",
+    "polymers",
+    "alloys",
+    "composites",
+    "semiconductors",
+    "biomaterials",
+    "computational materials",
+    "additive manufacturing"
+  ],
+  "departments": [
+    "Materials Science & Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Chemistry",
+    "Physics"
+  ],
+  "top_venues": [
+    "Nature Materials",
+    "Nature Energy",
+    "Advanced Materials",
+    "Joule",
+    "JACS",
+    "Physical Review Letters"
+  ],
+  "good_venues": [
+    "Advanced Functional Materials",
+    "ACS Nano",
+    "Nano Letters",
+    "Acta Materialia",
+    "Chemistry of Materials",
+    "Journal of Materials Chemistry A",
+    "npj Computational Materials"
+  ]
+}

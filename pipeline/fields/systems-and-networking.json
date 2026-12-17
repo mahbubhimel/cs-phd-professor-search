@@ -1,0 +1,52 @@
+{
+  "name": "Computer systems and networking",
+  "topics": [
+    "Operating systems and virtualization",
+    "Distributed systems and cloud computing",
+    "Computer networks: datacenter, wireless, programmable networks",
+    "Systems for machine learning: training, serving, accelerators",
+    "Storage and file systems",
+    "Computer architecture: processors, memory, domain-specific hardware",
+    "Compilers and runtime systems",
+    "Performance, energy efficiency and reliability"
+  ],
+  "keywords": [
+    "operating systems",
+    "distributed systems",
+    "cloud computing",
+    "computer networks",
+    "systems for machine learning",
+    "storage systems",
+    "computer architecture",
+    "compilers",
+    "edge computing",
+    "serverless computing"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering"
+  ],
+  "top_venues": [
+    "OSDI",
+    "SOSP",
+    "NSDI",
+    "SIGCOMM",
+    "ASPLOS",
+    "ISCA",
+    "MICRO"
+  ],
+  "good_venues": [
+    "EuroSys",
+    "USENIX ATC",
+    "FAST",
+    "HPCA",
+    "MobiCom",
+    "IMC",
+    "CoNEXT",
+    "SC",
+    "PLDI",
+    "SoCC",
+    "IEEE/ACM Transactions on Networking",
+    "ACM TOCS"
+  ]
+}

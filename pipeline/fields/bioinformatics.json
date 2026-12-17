@@ -1,0 +1,50 @@
+{
+  "name": "Bioinformatics and computational biology",
+  "topics": [
+    "Genomics and sequence analysis",
+    "Single-cell and spatial omics",
+    "Protein structure, function and design",
+    "Machine learning for drug discovery",
+    "Systems and network biology",
+    "Cancer and clinical genomics",
+    "Population genetics and evolution",
+    "Microbiome and metagenomics"
+  ],
+  "keywords": [
+    "bioinformatics",
+    "computational biology",
+    "genomics",
+    "single-cell",
+    "protein structure",
+    "drug discovery",
+    "systems biology",
+    "sequence analysis",
+    "metagenomics",
+    "cancer genomics"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Biology / Molecular Biology / Genetics",
+    "Biomedical Informatics / Biomedical Engineering",
+    "Statistics / Biostatistics",
+    "Bioinformatics / Computational Biology"
+  ],
+  "top_venues": [
+    "Nature Methods",
+    "Nature Biotechnology",
+    "Genome Biology",
+    "Genome Research",
+    "Nucleic Acids Research",
+    "RECOMB",
+    "ISMB"
+  ],
+  "good_venues": [
+    "Bioinformatics",
+    "PLOS Computational Biology",
+    "Briefings in Bioinformatics",
+    "BMC Bioinformatics",
+    "Cell Systems",
+    "PSB",
+    "ACM-BCB"
+  ]
+}

@@ -8,11 +8,15 @@ A faculty member qualifies as _active_ in a target area only if they meet at lea
 - Supervises or has recently supervised a doctoral researcher whose thesis topic falls in a target area
 - Has an active grant, lab, center role, or project explicitly involving a target area
 
+<!-- field:cite -->
 Faculty who merely _cite_ NLP/LLM/VLM work in passing, or whose only relevant work predates 2018 with no recent activity, should be flagged (not excluded) and noted as "Legacy/borderline — verify manually."
+<!-- /field:cite -->
 
 Cast a wide net — it is better to include a borderline candidate than to miss a relevant one.
 
 Follow every step in order. Do not stop early.
+<!-- field:note -->
+<!-- /field:note -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TEMPORAL CONTEXT — READ FIRST
@@ -48,7 +52,9 @@ context throughout:
    programmes that often convert into PhD admission.
 
 Recency of research activity (apply this throughout):
+<!-- field:era -->
 - 2023–present = strongest signal of an active, LLM-era agenda.
+<!-- /field:era -->
 - 2020–2022 = still counts as active.
 - 2018–2019 = borderline; retain but flag.
 - Older but highly cited work (300+ citations) with a still-active profile is
@@ -126,6 +132,7 @@ EXCLUDE (or flag, never silently include):
 DEPARTMENT ELIGIBILITY FILTER
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:departments -->
 MBZUAI is a graduate research university DEDICATED to AI, so — unlike a general
 university — essentially ALL of its academic departments are eligible. Known
 departments include (enumerate ALL departments from the live site rather than
@@ -161,11 +168,13 @@ ALIGNMENT, applied strictly per person:
 > If a faculty member belongs to multiple departments/centers (common at MBZUAI,
 > e.g., NLP + IFM), record all affiliations and attribute them to their primary
 > department.
+<!-- /field:departments -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 TARGET RESEARCH AREAS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:areas -->
 ── CORE AREAS ──
 
 1.  Natural Language Processing (NLP): text classification, NER, summarization, machine translation, QA, information extraction
@@ -197,6 +206,7 @@ TARGET RESEARCH AREAS
     LLMs (e.g., the Jais family and the Institute of Foundation Models' open model
     releases such as LLM360/K2), Arabic NLP resources, and dialectal/low-resource
     modeling — weight it accordingly)
+<!-- /field:areas -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 STEP 1: FACULTY DISCOVERY — USE ALL 5 ROUTES
@@ -218,6 +228,7 @@ other routes — do not stop.
 
 ── ROUTE 2: Google Site Search (bypasses JS-rendered pages) ──
 Run the following Google searches using [UNIVERSITY_DOMAIN] and collect all faculty names:
+<!-- field:site -->
 site:[UNIVERSITY_DOMAIN] "natural language processing"
 site:[UNIVERSITY_DOMAIN] "large language model"
 site:[UNIVERSITY_DOMAIN] "machine learning" "NLP"
@@ -227,17 +238,20 @@ site:[UNIVERSITY_DOMAIN] "deep learning" "text"
 site:[UNIVERSITY_DOMAIN] "Arabic NLP" OR "multilingual"
 site:[UNIVERSITY_DOMAIN] "transformer" OR "BERT" OR "GPT"
 site:[UNIVERSITY_DOMAIN] "assistant professor" OR "associate professor" OR "professor"
+<!-- /field:site -->
 Collect every faculty name that appears and add to your candidate list.
 After collecting names, apply the Department Eligibility Filter — note (but do not yet
 drop) anyone who appears to be adjunct/affiliated rather than resident.
 
 ── ROUTE 3: Google Scholar Organization Search ──
 Go to Google Scholar and search:
+<!-- field:scholar -->
 "[TARGET_UNIVERSITY]" NLP
 "MBZUAI" "language model"
 "MBZUAI" multimodal
 "MBZUAI" "question answering"
 "MBZUAI" "Arabic" "NLP"
+<!-- /field:scholar -->
 Also open Google Scholar's ORGANIZATION page for [TARGET_UNIVERSITY] (Scholar
 groups verified @[UNIVERSITY_DOMAIN] profiles under one institution view) and
 enumerate the researchers listed there.
@@ -248,8 +262,10 @@ Route Audit that Scholar was substituted.
 
 ── ROUTE 4: Semantic Scholar + DBLP + OpenAlex ──
 Search Semantic Scholar (semanticscholar.org), DBLP (dblp.org), and OpenAlex (openalex.org) for:
+<!-- field:indexes -->
 affiliation:"Mohamed bin Zayed University of Artificial Intelligence" (and the
 abbreviation "MBZUAI") with topic filters for NLP, ML, AI, and multimodal learning.
+<!-- /field:indexes -->
 OpenAlex is the most automation-friendly of these (open API, institution and concept
 filters) — prefer it when Google Scholar or Semantic Scholar are rate-limited or blocked.
 Recent *ACL / NeurIPS / ICML / CVPR author lists with MBZUAI affiliations are an
@@ -257,6 +273,7 @@ excellent cross-check for people the directory misses.
 Collect any faculty names not already found through Routes 1–3.
 
 ── ROUTE 5: Research Group, Lab & Institute Pages ──
+<!-- field:groups -->
 Search for named AI/NLP/ML research groups, labs, or centers at [TARGET_UNIVERSITY].
 Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] NLP department faculty"
@@ -265,6 +282,7 @@ Search patterns to use:
 "[UNIVERSITY_SHORT_NAME] natural language processing group"
 "[UNIVERSITY_SHORT_NAME] Arabic LLM" OR "Jais LLM"
 "[UNIVERSITY_SHORT_NAME] LLM360" OR "K2 model"
+<!-- /field:groups -->
 "[REGIONAL_AI_INSTITUTE]" ← ★ filled in from the configuration at the top of the prompt
 Visit each group/lab/institute page found and collect all listed faculty members.
 
@@ -298,19 +316,23 @@ For each candidate who passed Stage 2A, visit their MBZUAI profile page and/or
 personal/lab page. Retain them if they meet the "actively works" definition AND their
 stated research interests OR any publication since 2018 matches a target area.
 
+<!-- field:keywords -->
 Keywords to check: language model, text generation, machine translation, question answering,
 sentiment analysis, visual question answering, image captioning, video
 understanding, multimodal, transformer, BERT, GPT, fine-tuning, instruction tuning,
 Arabic NLP, multilingual, foundation model, or any model/method name strongly
 associated with NLP/LLM/VLM research.
+<!-- /field:keywords -->
 
 Retention rules:
 
 - RETAIN: Clear match on research interests AND recent publication (2020+)
 - RETAIN + FLAG: Research interests match but most recent relevant publication is 2018–2019
 - RETAIN + FLAG "Legacy/borderline": Only older work (pre-2018) with no clear current activity
+<!-- field:applied -->
 - RETAIN + FLAG "Borderline — applied domain": Work is in an applied domain where LLM use is
   incidental rather than central
+<!-- /field:applied -->
 - DROP: No match on research interests AND no relevant publication found
 - When in doubt, retain and flag — never silently drop
 
@@ -334,6 +356,7 @@ the Notes column. CSRankings.org is a useful cross-reference for venue profiles.
 
 Assess and record their tier level as follows:
 
+<!-- field:venues -->
 ── TIER A — Strong (top conferences/journals) ──
 NLP/LLM: ACL, EMNLP, NAACL, COLING, EACL, CoNLL, TACL
 ML/Deep Learning: NeurIPS, ICML, ICLR
@@ -353,6 +376,7 @@ Specialist CL venues: LREC, and ArabicNLP / WANLP (the Arabic NLP conference,
 relevant to MBZUAI's regional strength) — count these as Tier B when they are
 the venue of strong recent work
 → Label: "Tier B"
+<!-- /field:venues -->
 
 Note: Faculty whose research clearly aligns but who have no Google Scholar profile,
 or whose publication record could not be verified through any source, should still
@@ -465,6 +489,7 @@ only one source.
 OUTPUT FORMAT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+<!-- field:output -->
 Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape:
 
 {
@@ -496,10 +521,12 @@ Produce the result as a SINGLE valid JSON object (UTF-8) with EXACTLY this shape
 }
 
 ORDERING (so the most relevant survive if the list is long or output is truncated):
+<!-- field:order -->
 List faculty in PRIORITY order — core-area researchers (NLP / LLM / VLM / multimodal) and
 Tier A profiles first; applied-domain, borderline, adjunct-flagged, and unverified entries
 last. Set "rank" to this order. If you are running low on output budget, emit the
 highest-priority faculty first rather than stopping mid-list.
+<!-- /field:order -->
 
 JSON formatting rules (CRITICAL — the output is parsed by a program):
 
@@ -517,6 +544,7 @@ JSON formatting rules (CRITICAL — the output is parsed by a program):
 - For any field you cannot verify, use the string "Not found" — or an empty array [] for
   the two list fields. Never omit a key, and never guess a value (especially emails).
 - Exactly one object per faculty member in the "faculty" array.
+<!-- /field:output -->
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GLOBAL RULES
@@ -534,4 +562,6 @@ GLOBAL RULES
 - Write "Not found" for any field you cannot verify — never leave it ambiguous
 - When in doubt about inclusion, include and flag — do not silently drop candidates
 - This data will be used for real academic collaboration and PhD outreach
+<!-- field:reader -->
 - Assume the reader is a prospective PhD student in CS/AI — prioritize completeness and accuracy
+<!-- /field:reader -->

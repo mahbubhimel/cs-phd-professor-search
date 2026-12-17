@@ -1,31 +1,44 @@
-# 🎓 CS PhD Professor Hub
+<a href="https://mahbubhimel.github.io/CS-PhD-Search/"><img src="docs/banner.svg" alt="Find your PhD supervisor. One dot for each professor in the hub, grouped by country." width="100%"></a>
 
-**Find a PhD supervisor in NLP, LLMs, computer vision and AI, organised university by university.**
+# CS PhD Professor Hub
+
+**Find a PhD supervisor in NLP, LLMs, computer vision and AI. Or build the same search for your own field.**
 
 <!-- AUTO:STATS:START -->
 ![Professors: 3,375](https://img.shields.io/badge/Professors-3%2C375-2563eb?style=for-the-badge) ![Universities: 246](https://img.shields.io/badge/Universities-246-7c3aed?style=for-the-badge) ![Countries: 6](https://img.shields.io/badge/Countries-6-0891b2?style=for-the-badge) ![PhD signals: 1,039](https://img.shields.io/badge/PhD%20signals-1%2C039-16a34a?style=for-the-badge) ![Newest data: 2026-07-30](https://img.shields.io/badge/Newest%20data-2026--07--30-64748b?style=for-the-badge)
 <!-- AUTO:STATS:END -->
 
-Each entry gives the professor's research focus, university email and sample papers. Where they were found, it also has their website, Google Scholar link, lab, funding and any sign that they are taking PhD students. Most entries link their sources, so you can check them yourself.
+## 🚀 Start here
 
-## ✨ Filter by country, university and topic
+| I want to… | Open | You need |
+|---|---|---|
+| **Find professors in AI, NLP or computer vision** | [**▶ Professor table**](https://mahbubhimel.github.io/CS-PhD-Search/) | A browser |
+| **Find professors in another field**, such as robotics, security or materials science | [**▶ Prompt Builder**](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html) | A browser and an AI assistant such as Gemini, ChatGPT, Claude or Perplexity |
+| **Search many universities in one go** | [Run the code](#-run-the-code-yourself) | Python and a paid Gemini API key |
 
-[![Animated preview: choosing Canada, then the University of Toronto, then a topic, while the table and counts update](docs/preview.gif)](https://mahbubhimel.github.io/CS-PhD-Search/)
-
-**[▶ Open the live table](https://mahbubhimel.github.io/CS-PhD-Search/)**. Click a country, a university or a topic, in any order. The counts show how many professors each choice would leave. You can also search by keyword, sort, save a shortlist and download your results as CSV. The address keeps your filters, so you can bookmark or share a view.
-
-Try one: [🇨🇦 Canada + NLP](https://mahbubhimel.github.io/CS-PhD-Search/#country=canada&topic=nlp) · [🇺🇸 United States + robotics](https://mahbubhimel.github.io/CS-PhD-Search/#country=usa&topic=robotics) · [🇦🇺 Australia + medical AI](https://mahbubhimel.github.io/CS-PhD-Search/#country=australia&topic=health-medical) · [🇫🇮 Finland, openings mentioned](https://mahbubhimel.github.io/CS-PhD-Search/#country=finland&phd=1)
+Prefer to read on GitHub? Browse [by country](#-browse-by-country), [by research area](#-browse-by-research-area), or see [who mentioned PhD openings](PHD_OPENINGS.md).
 
 ## 🔎 Find a professor
 
-| I want to… | Go to |
-|---|---|
-| **Filter by country, university and topic**, and save a shortlist | [**Open the live table**](https://mahbubhimel.github.io/CS-PhD-Search/) |
-| Look through one country or university | [Browse by country](#-browse-by-country) |
-| Find people in my research area | [Browse by research area](#-browse-by-research-area) |
-| See who mentioned PhD openings | [Signs of PhD openings](PHD_OPENINGS.md) |
-| Work in Excel, Google Sheets or Python | [Use the data](#-use-the-data) |
-| Run this search for another country or field | [Run the code](#-run-the-code-yourself) |
+[![Animated preview: choosing Canada, then the University of Toronto, then a topic, while the dots, the table and the counts update](docs/preview.gif)](https://mahbubhimel.github.io/CS-PhD-Search/)
+
+Click a country, a university or a topic, in any order. Each dot at the top is one professor, and the ones that match stay lit. You can also search by keyword, sort, save a shortlist and download your results as CSV. The address keeps your filters, so you can bookmark or share a view.
+
+Try one: [🇨🇦 Canada + NLP](https://mahbubhimel.github.io/CS-PhD-Search/#country=canada&topic=nlp) · [🇺🇸 United States + robotics](https://mahbubhimel.github.io/CS-PhD-Search/#country=usa&topic=robotics) · [🇦🇺 Australia + medical AI](https://mahbubhimel.github.io/CS-PhD-Search/#country=australia&topic=health-medical) · [🇫🇮 Finland, openings mentioned](https://mahbubhimel.github.io/CS-PhD-Search/#country=finland&phd=1)
+
+Each entry gives the professor's research focus, university email and sample papers. Where they were found, it also has their website, Google Scholar link, lab, funding and any sign that they are taking PhD students.
+
+## 🧭 Search your own field
+
+[![Animated preview: choosing Robotics, then Bioinformatics, then typing Quantum computing, while the highlighted parts of the prompt change](docs/builder.gif)](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html)
+
+1. Open the **[Prompt Builder](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html)** and choose a field, or type your own. Only the name is required.
+2. Choose a country and a university. The topics, keywords, departments and venues in the prompt change for you.
+3. Copy the prompt, paste it into Gemini, ChatGPT, Claude or Perplexity, and **turn on its research mode**. You get a table of professors with links.
+
+Ready-made fields: [Computer vision](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=computer-vision) · [Robotics](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=robotics) · [Cybersecurity](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=cybersecurity) · [Human-computer interaction](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=human-computer-interaction) · [Systems and networking](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=systems-and-networking) · [Software engineering](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=software-engineering) · [Databases and data mining](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=databases-and-data-mining) · [Theory](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=theory-and-algorithms) · [Bioinformatics](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=bioinformatics) · [Materials science](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=materials-science)
+
+> The professors in this hub were found with the NLP prompt. The other fields follow the same steps but have not been run at scale yet, so check their results with extra care.
 
 ## 🌍 Browse by country
 
@@ -123,36 +136,33 @@ For the full record (papers, funding, lab, sources), use `faculty.json` in each 
 
 ## 🛠 Run the code yourself
 
-The pipeline uses Google's Gemini Deep Research agent to read university websites. You need Python 3.10+ and your own [Gemini API key](https://aistudio.google.com/apikey).
+The code uses Google's Gemini Deep Research agent to read university websites. You need Python 3.10+ and your own [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
 git clone https://github.com/mahbubhimel/CS-PhD-Search.git
 cd CS-PhD-Search
-python3 -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+python3 -m venv .venv && source .venv/bin/activate     # Windows: python -m venv .venv, then .venv\Scripts\activate
 pip install -r requirements.txt
 
 # 1. See the exact prompt. Free, no key needed.
-python pipeline/faculty_deep_research.py --region usa --only buffalo.edu --dry-run
+python pipeline/faculty_deep_research.py --region canada --field robotics --only ubc.ca --dry-run
 
 # 2. Run one university for real.
 export GEMINI_API_KEY="your-key"                       # Windows: set GEMINI_API_KEY=your-key
-python pipeline/faculty_deep_research.py --region usa --only buffalo.edu
+python pipeline/faculty_deep_research.py --region canada --field robotics --only ubc.ca
 ```
+
+The result is a spreadsheet: `output/canada-robotics/professors.csv`.
+
+| To change | Use | Choices |
+|---|---|---|
+| The field | `--field` | A name from [`pipeline/fields/`](pipeline/fields), or your own file from the Prompt Builder: `--field my-field.json`. Leave it out for NLP and LLMs |
+| The country | `--region` | `usa`, `canada`, `australia`, `new-zealand`, `finland`, `uae` |
+| The university | `--only` | Any part of its name or web address. Leave it out to run the whole country |
 
 > **Deep Research is a paid, slow API.** One university can take many minutes. Start with one, check the cost in your Google account, then scale up.
 
-```mermaid
-flowchart LR
-    A[universities.md<br>+ prompt.md] --> B[faculty_deep_research.py]
-    B --> C{Emails<br>missing?}
-    C -- yes --> D[missing_email_search.py]
-    C -- no --> E[import_results.py]
-    D --> E
-    E --> F[build_hub.py]
-    F --> G[This README, university pages,<br>CSV files and live table]
-```
-
-**[Full guide: every script, adding a new country, changing the research field, fixing errors →](pipeline/README.md)**
+**[Full guide: every script, adding a country, filling in missing emails, fixing errors →](pipeline/README.md)**
 
 ## 📁 What is in this repository
 
@@ -164,18 +174,20 @@ professors/<country>/                 the hub
     <university>/faculty.json         full data (the only file you edit)
 topics/                               professors by research area
 PHD_OPENINGS.md                       signs of PhD openings
-docs/                                 the live table
+docs/                                 the website: professor table and Prompt Builder
 pipeline/                             code that collects the data
+    fields/<field>.json               topics, keywords, departments and venues
     regions/<country>/                prompt, university list and settings
 scripts/                              code that builds the pages from the data
 ```
 
-The numbers, tables and pages rebuild themselves through GitHub Actions whenever a `faculty.json` changes.
+The numbers, tables and pages rebuild themselves through GitHub Actions whenever the data or a prompt changes.
 
 ## 🤝 Help keep it accurate
 
 - **Something wrong?** [Report a correction](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=correction.yml).
 - **Want a university added?** [Request it](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=new-university.yml), or run the pipeline and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Is your field missing?** Share your field file so others can use it. See [CONTRIBUTING.md](CONTRIBUTING.md#add-a-research-field).
 - **Are you listed here and want your entry changed or removed?** [Tell us](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=removal.yml). No reason needed.
 
 If this helped your search, a ⭐ helps other applicants find it.

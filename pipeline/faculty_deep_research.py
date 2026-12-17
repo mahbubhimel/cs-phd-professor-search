@@ -4,8 +4,8 @@ Faculty Deep Research Pipeline (Gemini Deep Research API)
 =========================================================
 
 Runs Gemini's **Deep Research** agent (https://ai.google.dev/gemini-api/docs/deep-research)
-over a list of universities to discover NLP / LLM / VLM faculty, then writes one JSON
-file per university plus a combined JSON.
+over a list of universities to find professors in a research field, then writes one JSON
+file per university plus a combined JSON and a spreadsheet.
 
 Everything country-specific lives in `regions/<region>/`, so one script serves all
 countries:
@@ -13,6 +13,9 @@ countries:
   regions/usa/prompt.md         the search instructions sent to the agent
   regions/usa/universities.md   the table of universities to process
   regions/usa/region.json       AI institutes, email domains and search hints
+
+The research field lives in `fields/<field>.json` (see prompts.py). The default is
+NLP, LLMs and vision-language.
 
 Agent tools
 -----------
@@ -33,17 +36,22 @@ Usage (from the repository root)
   # One university first, to check cost and quality:
   python pipeline/faculty_deep_research.py --region usa --only buffalo.edu
 
+  # Another research field, ready-made or your own:
+  python pipeline/faculty_deep_research.py --region usa --field robotics --only mit.edu
+  python pipeline/faculty_deep_research.py --region usa --field my-field.json --only mit.edu
+
   # Every university in the region (resumes: finished ones are skipped):
   python pipeline/faculty_deep_research.py --region usa
 
   # Rebuild the combined JSON + summary from existing folders (no API):
   python pipeline/faculty_deep_research.py --region usa --rebuild
 
-Outputs (under output/<region>/ by default)
+Outputs (under output/<region>/, or output/<region>-<field>/ for another field)
   <University_Name>/faculty.json  structured faculty records
   <University_Name>/report.md     the raw agent report
   <University_Name>/prompt.txt    the exact prompt that was sent
   All_faculty_combined.json       every university merged
+  professors.csv                  the same list for Excel or Google Sheets
   summary.txt                     totals + missing emails by university
   api_key_status.txt              per-key usage report
 
@@ -56,6 +64,7 @@ response_mime_type="application/json" + response_schema to coerce valid JSON.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import logging
 import os
@@ -66,6 +75,10 @@ from pathlib import Path
 
 from google import genai
 from google.genai import types
+
+from prompts import (  # noqa: F401  (some names are re-exported for the other scripts)
+    DEFAULT_FIELD, DEFAULT_REGION, apply_field, available_regions, fill_prompt, load_field, load_region, parse_uni_list,
+)
 
 try:
     from tqdm import tqdm
@@ -101,11 +114,6 @@ DEEP_RESEARCH_MODEL = "deep-research-max-preview-04-2026"
 # Faster / lighter variant, selectable with --speed.
 DEEP_RESEARCH_MODEL_FAST = "deep-research-preview-04-2026"
 
-PIPELINE_DIR = Path(__file__).resolve().parent
-REGIONS_DIR = PIPELINE_DIR / "regions"          # One folder per country
-DEFAULT_REGION = "usa"
-OUTPUT_ROOT = PIPELINE_DIR.parent / "output"    # Results go to output/<region>/ (git-ignored)
-
 API_KEYS_FILE = "all_api.txt"        # Default API keys file (git-ignored)
 CALLS_PER_DAY = 500                    # Max API calls per key per day
 RATE_LIMIT_DELAY = 5.0                 # Delay between API calls (seconds)
@@ -137,20 +145,6 @@ TERMINAL_FAILURE = {"failed", "error", "errored", "cancelled", "canceled", "expi
 NEEDS_INPUT = {"awaiting_input", "requires_action", "needs_input", "paused", "awaiting_approval"}
 
 
-def available_regions() -> list[str]:
-    return sorted(p.parent.name for p in REGIONS_DIR.glob("*/region.json"))
-
-
-def load_region(name: str) -> dict:
-    """Read regions/<name>/region.json and add the paths that belong to it."""
-    folder = REGIONS_DIR / name
-    cfg = json.loads((folder / "region.json").read_text(encoding="utf-8"))
-    cfg["prompt_file"] = folder / "prompt.md"
-    cfg["uni_list"] = folder / "universities.md"
-    cfg["output_dir"] = OUTPUT_ROOT / name
-    return cfg
-
-
 # Official-email priority now lives in the prompt itself (Step 4 + Global Rules),
 # so nothing is appended at runtime. The script only substitutes [CURRENT_DATE].
 
@@ -164,6 +158,9 @@ def load_region(name: str) -> dict:
 # the report into valid JSON.
 JSON_REPAIR_MODEL = "gemini-3.1-flash-lite"   # model for the fallback JSON-repair pass
 COMBINED_JSON_NAME = "All_faculty_combined.json"   # global file, at the output-dir root
+CSV_NAME = "professors.csv"                        # the same list as a spreadsheet
+CSV_COLUMNS = ["university", "full_name", "department", "research_focus", "official_email", "personal_or_lab_url",
+               "google_scholar_url", "phd_recruiting", "activity_level", "publication_strength", "notes_flags"]
 
 # response_schema for the repair pass (OpenAPI-style dict, like the pipeline's schema).
 FACULTY_RESPONSE_SCHEMA = {
@@ -618,112 +615,6 @@ def slugify(name: str) -> str:
     return s or "university"
 
 
-def parse_uni_list(path: str | Path, region: dict) -> list[dict]:
-    """
-    Parse the markdown table in universities.md into a list of dicts with keys:
-    university, address, domain, short, institute.
-
-    Columns expected (in order):
-      TARGET_UNIVERSITY | TARGET_UNIVERSITY_FULL_ADDRESS | UNIVERSITY_DOMAIN | UNIVERSITY_SHORT_NAME
-    """
-    p = Path(path)
-    if not p.exists():
-        logger.error(f"University list not found: {path}")
-        return []
-
-    unis: list[dict] = []
-    for raw in p.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
-        if not line.startswith("|"):
-            continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        if len(cells) < 4:
-            continue
-        joined = "".join(cells)
-        # Skip the header row and the |---|---| separator row.
-        if "target_university" in joined.lower():
-            continue
-        if set(joined) <= set("-: "):
-            continue
-
-        university, address, domain, short = cells[0], cells[1], cells[2], cells[3]
-        if not university or not domain:
-            continue
-
-        institute = region["institutes"].get(domain.lower()) or (
-            region["institute_hint"].format(university=university, short=short)
-        )
-        unis.append({
-            "university": university,
-            "address": address,
-            "domain": domain,
-            "short": short,
-            "institute": institute,
-        })
-
-    logger.info(f"Parsed {len(unis)} universit(y/ies) from {path}")
-    return unis
-
-
-# ════════════════════════════════════════════════════════════════════════════════
-# Prompt templating
-# ════════════════════════════════════════════════════════════════════════════════
-
-def build_config_block(uni: dict) -> str:
-    """Clean, unambiguous replacement for the prompt's box-drawing placeholder
-    table, filled with this university's concrete values."""
-    rows = [
-        ("TARGET_UNIVERSITY", uni["university"]),
-        ("TARGET_UNIVERSITY_FULL_ADDRESS", uni["address"]),
-        ("UNIVERSITY_DOMAIN", uni["domain"]),
-        ("UNIVERSITY_SHORT_NAME", uni["short"]),
-        ("REGIONAL_AI_INSTITUTE", uni["institute"]),
-    ]
-    w = max(len(k) for k, _ in rows)
-    lines = ["=" * 64, "TARGET CONFIGURATION (filled in for this run)", "=" * 64]
-    lines += [f"{k.ljust(w)} : {v}" for k, v in rows]
-    lines.append("=" * 64)
-    return "\n".join(lines)
-
-
-def fill_prompt(template: str, uni: dict) -> str:
-    """
-    Produce the final prompt for one university:
-      1. Replace the box-drawing reference table (the only place with hard-coded
-         example values) with a clean filled-in config block.
-      2. Substitute every [PLACEHOLDER] token (including [CURRENT_DATE]) in the body.
-
-    Note: [Full Name], [Faculty Full Name], etc. are instructions to the agent
-    and are intentionally left untouched — only the five configuration tokens
-    are substituted.
-    """
-    config_block = build_config_block(uni)
-
-    # Replace the first box-drawing table (┌ ... ┘) with the config block.
-    # A function replacement avoids backslash/group interpretation in re.subn.
-    text, n = re.subn(r"┌[\s\S]*?┘", lambda _m: config_block, template, count=1)
-    if n == 0:
-        logger.warning("Reference placeholder table not found; prepending config block.")
-        text = config_block + "\n\n" + template
-
-    # Anchor temporal language ("current"/"active"/"recruiting") to the run date.
-    today = time.strftime("%Y-%m-%d")
-
-    # Longest token first is not strictly required (closing ']' makes them
-    # non-overlapping), but kept for clarity.
-    for token, value in [
-        ("[TARGET_UNIVERSITY_FULL_ADDRESS]", uni["address"]),
-        ("[TARGET_UNIVERSITY]", uni["university"]),
-        ("[UNIVERSITY_DOMAIN]", uni["domain"]),
-        ("[UNIVERSITY_SHORT_NAME]", uni["short"]),
-        ("[REGIONAL_AI_INSTITUTE]", uni["institute"]),
-        ("[CURRENT_DATE]", today),
-    ]:
-        text = text.replace(token, value)
-
-    return text
-
-
 # ════════════════════════════════════════════════════════════════════════════════
 # Deep Research call + polling
 # ════════════════════════════════════════════════════════════════════════════════
@@ -1123,7 +1014,20 @@ def write_combined_json(results: list[tuple[dict, dict]], out_path: Path, model:
     logger.info(
         f"Wrote combined JSON ({len(all_faculty)} faculty, {len(results)} universities): {out_path}"
     )
+    write_csv(all_faculty, out_path.with_name(CSV_NAME))
     return len(all_faculty)
+
+
+def write_csv(all_faculty: list[dict], out_path: Path) -> None:
+    """The combined list as a spreadsheet. The BOM makes Excel read accents correctly."""
+    def tidy(value) -> str:
+        text = re.sub(r"\s*\[cite:[^\]]*\]", "", str(value or ""))
+        return "'" + text if text[:1] in "=+-@" and text else text     # never let a cell run as a formula
+    with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=CSV_COLUMNS)
+        writer.writeheader()
+        writer.writerows({k: tidy(f.get(k)) for k in CSV_COLUMNS} for f in all_faculty)
+    logger.info(f"Wrote spreadsheet: {out_path}")
 
 
 def discover_records(out_dir: Path) -> list[tuple[dict, dict]]:
@@ -1309,6 +1213,8 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     )
     ap.add_argument("--region", default=DEFAULT_REGION, choices=available_regions(),
                     help="Which folder under regions/ to use.")
+    ap.add_argument("--field", default=DEFAULT_FIELD,
+                    help="Research field: a name from pipeline/fields/ or the path to your own .json file.")
     ap.add_argument("--prompt-file", default=None, help="Override the region's prompt.md.")
     ap.add_argument("--uni-list", default=None, help="Override the region's universities.md.")
     ap.add_argument("--output-dir", default=None, help="Override the output folder (output/<region>/).")
@@ -1331,7 +1237,11 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
                     help="Write the filled prompt(s) only; make no API calls.")
     ap.add_argument("--verbose", action="store_true", help="Debug-level logging.")
     args = ap.parse_args(argv)
-    args.region_cfg = load_region(args.region)
+    try:
+        args.field_cfg = load_field(args.field)
+    except ValueError as e:
+        ap.error(str(e))
+    args.region_cfg = load_region(args.region, args.field_cfg)
     args.prompt_file = args.prompt_file or args.region_cfg["prompt_file"]
     args.uni_list = args.uni_list or args.region_cfg["uni_list"]
     args.output_dir = args.output_dir or args.region_cfg["output_dir"]
@@ -1355,7 +1265,7 @@ def main(argv: list[str] | None = None) -> int:
     if not template_path.exists():
         logger.error(f"Prompt template not found: {args.prompt_file}")
         return 2
-    template = template_path.read_text(encoding="utf-8")
+    template = apply_field(template_path.read_text(encoding="utf-8"), args.field_cfg)
 
     unis = parse_uni_list(args.uni_list, args.region_cfg)
     unis = filter_unis(unis, args.only)
@@ -1367,6 +1277,7 @@ def main(argv: list[str] | None = None) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     logger.info(f"Universities to process: {', '.join(u['short'] or u['university'] for u in unis)}")
+    logger.info(f"Field: {args.field_cfg['name']}")
     logger.info(f"Model: {model}")
     logger.info(f"Tools: {[t['type'] for t in DEEP_RESEARCH_TOOLS]}")
 

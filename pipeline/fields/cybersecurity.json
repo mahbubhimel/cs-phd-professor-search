@@ -1,0 +1,52 @@
+{
+  "name": "Cybersecurity and privacy",
+  "topics": [
+    "Systems and software security: vulnerabilities, fuzzing, memory safety, malware",
+    "Network and web security: intrusion detection, DNS, browser security",
+    "Applied cryptography: protocols, zero-knowledge proofs, secure computation",
+    "Privacy: differential privacy, anonymity, data protection",
+    "Security and privacy of machine learning: adversarial examples, data poisoning",
+    "Hardware and IoT security: side channels, trusted execution",
+    "Usable security: authentication, human factors, phishing",
+    "Blockchain and smart contract security"
+  ],
+  "keywords": [
+    "cybersecurity",
+    "software security",
+    "network security",
+    "applied cryptography",
+    "differential privacy",
+    "malware analysis",
+    "adversarial machine learning",
+    "side channel",
+    "usable security",
+    "fuzzing"
+  ],
+  "departments": [
+    "Computer Science / Computing / Software Engineering",
+    "Electrical & Computer Engineering",
+    "Information / Information Science / Information Systems",
+    "Cybersecurity",
+    "Mathematics (cryptography only)"
+  ],
+  "top_venues": [
+    "IEEE S&P",
+    "USENIX Security",
+    "ACM CCS",
+    "NDSS",
+    "CRYPTO",
+    "EUROCRYPT"
+  ],
+  "good_venues": [
+    "IEEE EuroS&P",
+    "ACSAC",
+    "RAID",
+    "ESORICS",
+    "AsiaCCS",
+    "PETS",
+    "SOUPS",
+    "TCC",
+    "IEEE TIFS",
+    "IEEE TDSC"
+  ]
+}
