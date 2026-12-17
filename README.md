@@ -8,11 +8,19 @@
 
 Each entry gives the professor's research focus, university email and sample papers. Where they were found, it also has their website, Google Scholar link, lab, funding and any sign that they are taking PhD students. Most entries link their sources, so you can check them yourself.
 
+## ✨ Filter by country, university and topic
+
+[![Animated preview: choosing Canada, then the University of Toronto, then a topic, while the table and counts update](docs/preview.gif)](https://mahbubhimel.github.io/CS-PhD-Search/)
+
+**[▶ Open the live table](https://mahbubhimel.github.io/CS-PhD-Search/)**. Click a country, a university or a topic, in any order. The counts show how many professors each choice would leave. You can also search by keyword, sort, save a shortlist and download your results as CSV. The address keeps your filters, so you can bookmark or share a view.
+
+Try one: [🇨🇦 Canada + NLP](https://mahbubhimel.github.io/CS-PhD-Search/#country=canada&topic=nlp) · [🇺🇸 United States + robotics](https://mahbubhimel.github.io/CS-PhD-Search/#country=usa&topic=robotics) · [🇦🇺 Australia + medical AI](https://mahbubhimel.github.io/CS-PhD-Search/#country=australia&topic=health-medical) · [🇫🇮 Finland, openings mentioned](https://mahbubhimel.github.io/CS-PhD-Search/#country=finland&phd=1)
+
 ## 🔎 Find a professor
 
 | I want to… | Go to |
 |---|---|
-| **Search and filter everything**, and save a shortlist | [**Open the search page**](https://mahbubhimel.github.io/CS-PhD-Search/) |
+| **Filter by country, university and topic**, and save a shortlist | [**Open the live table**](https://mahbubhimel.github.io/CS-PhD-Search/) |
 | Look through one country or university | [Browse by country](#-browse-by-country) |
 | Find people in my research area | [Browse by research area](#-browse-by-research-area) |
 | See who mentioned PhD openings | [Signs of PhD openings](PHD_OPENINGS.md) |
@@ -141,7 +149,7 @@ flowchart LR
     C -- no --> E[import_results.py]
     D --> E
     E --> F[build_hub.py]
-    F --> G[This README, university pages,<br>CSV files and search page]
+    F --> G[This README, university pages,<br>CSV files and live table]
 ```
 
 **[Full guide: every script, adding a new country, changing the research field, fixing errors →](pipeline/README.md)**
@@ -156,7 +164,7 @@ professors/<country>/                 the hub
     <university>/faculty.json         full data (the only file you edit)
 topics/                               professors by research area
 PHD_OPENINGS.md                       signs of PhD openings
-docs/                                 the search page
+docs/                                 the live table
 pipeline/                             code that collects the data
     regions/<country>/                prompt, university list and settings
 scripts/                              code that builds the pages from the data

@@ -4,43 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CS PhD Professor Hub</title>
-<meta name="description" content="Search professors in NLP, LLMs, computer vision and AI by country, university and research area.">
+<meta name="description" content="Filter professors in NLP, LLMs, computer vision and AI by country, university and research topic.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
 <style>
-:root { --bg:#f6f7f9; --card:#fff; --ink:#1a2230; --soft:#566176; --line:#dde2ea; --accent:#1d4ed8; --on-accent:#fff; --tag:#eaf0fd; --good:#166534; --good-bg:#dcfce7; --bad:#991b1b; --bad-bg:#fee2e2; --warn:#854d0e; --warn-bg:#fef3c7; color-scheme:light dark; }
-@media (prefers-color-scheme:dark) { :root { --bg:#10141b; --card:#191f29; --ink:#e8ecf3; --soft:#a3aec0; --line:#2d3645; --accent:#8ab0ff; --on-accent:#0d1626; --tag:#222d42; --good:#86efac; --good-bg:#12351f; --bad:#fca5a5; --bad-bg:#431a1a; --warn:#fcd34d; --warn-bg:#3b2c0b; } }
+:root { --bg:#f5f7fa; --card:#fff; --ink:#172033; --soft:#55617a; --line:#dce2ec; --accent:#1d4ed8; --on-accent:#fff; --bar:#dbe6ff; --hover:#eef3fd; --good:#166534; --good-bg:#dcfce7; --bad:#991b1b; --bad-bg:#fee2e2; --warn:#854d0e; --warn-bg:#fef3c7; --ease:cubic-bezier(.2,.8,.2,1); color-scheme:light dark; }
+@media (prefers-color-scheme:dark) { :root { --bg:#0f131a; --card:#181e28; --ink:#e8ecf3; --soft:#a3aec0; --line:#2b3443; --accent:#8ab0ff; --on-accent:#0d1626; --bar:#253a66; --hover:#202939; --good:#86efac; --good-bg:#12351f; --bad:#fca5a5; --bad-bg:#431a1a; --warn:#fcd34d; --warn-bg:#3b2c0b; } }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
 a { color:var(--accent); }
-.wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
-header.wrap { padding-block:28px 16px; }
-h1 { margin:0 0 4px; font-size:1.7rem; line-height:1.2; }
+.wrap { max-width:1380px; margin:0 auto; padding-inline:20px; }
+header.wrap { padding-block:26px 18px; }
+h1 { margin:0 0 4px; font-size:1.7rem; line-height:1.2; text-wrap:balance; }
 header p { margin:0; color:var(--soft); }
-.panel { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 0; }
-.filters { display:grid; gap:8px; grid-template-columns:repeat(5,minmax(0,1fr)); }
-.filters .search { grid-column:1/-1; }
-input,select,button { font:inherit; color:inherit; min-height:42px; border:1px solid var(--line); border-radius:8px; background:var(--card); padding:8px 12px; width:100%; }
-button { width:auto; cursor:pointer; }
-button:hover { border-color:var(--accent); }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+input,select,button { font:inherit; color:inherit; }
+input,select,.btn { min-height:42px; border:1px solid var(--line); border-radius:8px; background:var(--card); padding:8px 12px; }
+button { cursor:pointer; }
+.btn:hover { border-color:var(--accent); }
+.btn[aria-pressed=true], .more { background:var(--accent); color:var(--on-accent); border-color:var(--accent); }
 :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-.bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:14px 0; }
-.bar strong { margin-right:auto; }
-.bar button[aria-pressed=true], .more { background:var(--accent); color:var(--on-accent); border-color:var(--accent); }
-.list { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 12px; }
-.card h2 { margin:0; font-size:1.08rem; overflow-wrap:anywhere; }
-.where { margin:0; color:var(--soft); font-size:.93rem; }
-.focus { margin:6px 0 0; grid-column:1/-1; }
-.row { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; margin-top:6px; font-size:.95rem; }
-.row a, .row span { overflow-wrap:anywhere; }
-.pill { font-size:.82rem; padding:2px 9px; border-radius:99px; background:var(--tag); }
+
+.layout { display:grid; grid-template-columns:284px minmax(0,1fr); gap:20px; align-items:start; }
+.side { position:sticky; top:0; max-height:100vh; overflow-y:auto; display:grid; gap:12px; padding-block:2px 16px; scrollbar-width:thin; }
+.facet { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px; }
+.facet summary { cursor:pointer; font-weight:650; padding:2px 4px; }
+.facet summary span { color:var(--accent); font-weight:500; }
+.facet input { width:100%; min-height:38px; margin-top:8px; }
+.options { display:grid; gap:2px; margin-top:8px; max-height:262px; overflow-y:auto; scrollbar-width:thin; }
+.option { position:relative; overflow:hidden; display:flex; gap:8px; justify-content:space-between; align-items:center; min-height:34px; flex-shrink:0; width:100%; text-align:left; border:0; border-radius:6px; background:none; padding:5px 8px; font-size:.92rem; line-height:1.3; transition:opacity .25s; }
+.option::before { content:""; position:absolute; inset:0; background:var(--bar); border-radius:6px; transform-origin:left; transform:scaleX(var(--w,0)); transition:transform .55s var(--ease), background-color .2s; }
+.option > * { position:relative; }
+.option b { font-weight:500; font-variant-numeric:tabular-nums; color:var(--soft); }
+.option:hover { background:var(--hover); }
+.option[aria-pressed=true] { color:var(--on-accent); font-weight:600; }
+.option[aria-pressed=true]::before { background:var(--accent); transform:none; }
+.option[aria-pressed=true] b { color:inherit; }
+.option.none { opacity:.45; }
+.option[hidden] { display:none; }
+
+.tools { display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:8px; }
+.bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 0; }
+.total { font-size:1.15rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-right:auto; }
+.chip { border:0; border-radius:99px; min-height:32px; padding:4px 12px; background:var(--accent); color:var(--on-accent); font-size:.9rem; animation:pop .3s var(--ease); }
+@keyframes pop { from { opacity:0; transform:scale(.8); } }
+
+.table { background:var(--card); border:1px solid var(--line); border-radius:10px; }
+.row { display:grid; grid-template-columns:44px minmax(140px,1fr) minmax(140px,1.05fr) minmax(190px,1.8fr) minmax(170px,1.15fr) 112px; gap:4px 14px; padding:12px 14px; border-top:1px solid var(--line); align-items:start; background:var(--card); }
+.row:last-child { border-radius:0 0 10px 10px; }
+.body .row { transition:background-color .2s; }
+.body .row:hover { background:var(--hover); }
+.head { position:sticky; top:0; z-index:2; border-top:0; border-bottom:1px solid var(--line); border-radius:10px 10px 0 0; padding-block:6px; font-size:.88rem; color:var(--soft); align-items:center; }
+.head + .body .row:first-child { border-top:0; }
+.head button { border:0; background:none; padding:6px 0; font-weight:650; color:inherit; }
+.head button::after { content:"↑"; display:inline-block; margin-left:5px; opacity:0; transform:translateY(5px); transition:opacity .2s, transform .3s var(--ease); }
+.head button:hover { color:var(--accent); }
+.head [aria-sort=ascending] button { color:var(--accent); }
+.head [aria-sort=ascending] button::after { opacity:1; transform:none; }
+.cell { min-width:0; overflow-wrap:anywhere; }
+.name { font-weight:650; }
+.sub { color:var(--soft); font-size:.88rem; }
+.text { border:0; background:none; padding:0; text-align:left; color:var(--accent); }
+.text:hover { text-decoration:underline; }
+.clamp { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.tags { display:flex; flex-wrap:wrap; gap:4px; margin-top:6px; }
+.tag { border:1px solid var(--line); background:none; border-radius:99px; padding:2px 9px; font-size:.79rem; color:var(--soft); transition:color .2s, border-color .2s, background-color .2s; }
+.tag:hover, .tag.on { border-color:var(--accent); color:var(--accent); }
+.tag.on { background:var(--bar); color:var(--ink); }
+.links { display:flex; flex-wrap:wrap; gap:2px 12px; font-size:.88rem; }
+.pill { display:inline-block; font-size:.8rem; line-height:1.35; padding:3px 9px; border-radius:8px; }
 .good { background:var(--good-bg); color:var(--good); } .bad { background:var(--bad-bg); color:var(--bad); } .warn { background:var(--warn-bg); color:var(--warn); }
-.star { align-self:start; min-width:42px; padding:4px; font-size:1.25rem; line-height:1; }
-details { grid-column:1/-1; margin-top:6px; font-size:.95rem; } summary { cursor:pointer; color:var(--soft); } details p { margin:6px 0 0; overflow-wrap:anywhere; }
-.empty { text-align:center; padding:48px 16px; color:var(--soft); }
+.star { width:40px; height:40px; border:0; border-radius:8px; background:none; font-size:1.3rem; line-height:1; color:var(--soft); }
+.star:hover { background:var(--bar); }
+.star[aria-pressed=true] { color:var(--accent); animation:pop .35s var(--ease); }
+.extra { grid-column:2/-1; display:grid; grid-template-rows:0fr; transition:grid-template-rows .35s var(--ease); }
+.extra > div { overflow:hidden; min-height:0; }
+.extra p { margin:8px 0 0; max-width:80ch; }
+.open .extra { grid-template-rows:1fr; }
+.empty { text-align:center; padding:56px 16px; color:var(--soft); }
+.ghost { height:74px; border-top:1px solid var(--line); background:linear-gradient(100deg,transparent 30%,var(--hover) 50%,transparent 70%) 0 0/200% 100%; animation:shine 1.2s linear infinite; }
+@keyframes shine { from { background-position:150% 0; } to { background-position:-50% 0; } }
 .more { display:block; margin:18px auto; padding-inline:24px; }
-footer.wrap { color:var(--soft); font-size:.93rem; padding-block:24px 40px; border-top:1px solid var(--line); margin-top:24px; }
-@media (max-width:760px) { .panel { position:static; } .filters { grid-template-columns:1fr 1fr; } .bar strong { flex-basis:100%; } }
+[hidden] { display:none !important; }
+footer.wrap { color:var(--soft); font-size:.92rem; padding-block:22px 40px; }
+
+@media (max-width:1250px) {
+  .layout { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .side { position:static; max-height:none; overflow:visible; padding:0; }
+}
+@media (min-width:701px) and (max-width:1250px) { .side { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; } }
+@media (max-width:950px) {
+  .head { display:none; }
+  .row { grid-template-columns:minmax(0,1fr) 44px; padding:14px; gap:6px 8px; }
+  .body .row:first-child { border-radius:10px 10px 0 0; }
+  .cell { grid-column:1/-1; }
+  .cell.who { grid-column:1; grid-row:1; } .cell.mark { grid-column:2; grid-row:1; }
+  .extra { grid-column:1/-1; }
+}
+@media (max-width:700px) { .wrap { padding-inline:14px; } .tools { grid-template-columns:1fr 1fr; } .tools input { grid-column:1/-1; } .tools select { min-width:0; width:100%; } .options { max-height:50vh; } .option { min-height:42px; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
@@ -48,148 +110,268 @@ footer.wrap { color:var(--soft); font-size:.93rem; padding-block:24px 40px; bord
   <h1>🎓 CS PhD Professor Hub</h1>
   <p id="intro">Find a PhD supervisor in NLP, LLMs, computer vision and AI.</p>
 </header>
-<div class="panel"><form class="wrap filters" id="filters" role="search">
-  <input class="search" type="search" id="q" aria-label="Search" placeholder="Search a name, topic, department or university, e.g. multilingual speech" autocomplete="off">
-  <select id="country" aria-label="Country"><option value="">All countries</option></select>
-  <select id="uni" aria-label="University"><option value="">All universities</option></select>
-  <select id="topic" aria-label="Research area"><option value="">All research areas</option></select>
-  <select id="phd" aria-label="PhD openings"><option value="">Any PhD status</option><option value="1">Openings mentioned</option><option value="0">Hide “not taking students”</option></select>
-  <select id="sort" aria-label="Sort by"><option value="">Sort: best match</option><option value="rank">Sort: US News CS rank</option><option value="uni">Sort: university A–Z</option><option value="name">Sort: name A–Z</option></select>
-</form></div>
-<main class="wrap">
-  <div class="bar">
-    <strong id="count" aria-live="polite">Loading…</strong>
-    <button type="button" id="saved" aria-pressed="false">★ Shortlist (0)</button>
-    <button type="button" id="csv">Download these as CSV</button>
-    <button type="button" id="reset">Clear filters</button>
-  </div>
-  <ul class="list" id="list"></ul>
-  <button type="button" class="more" id="more" hidden>Show more</button>
-</main>
+<div class="wrap layout">
+  <aside class="side" aria-label="Filters">
+    <details class="facet" open><summary>🌍 Country <span id="country-now"></span></summary><div class="options" id="country"></div></details>
+    <details class="facet" open><summary>🏛 University <span id="uni-now"></span></summary>
+      <input type="search" id="find" aria-label="Find a university" placeholder="Find a university" autocomplete="off"><div class="options" id="uni"></div></details>
+    <details class="facet" open><summary>🧠 Topic <span id="topic-now"></span></summary><div class="options" id="topic"></div></details>
+  </aside>
+  <main>
+    <div class="tools" role="search">
+      <input type="search" id="q" aria-label="Search" placeholder="Search a name, keyword or department" autocomplete="off">
+      <select id="phd" aria-label="PhD openings"><option value="">Any PhD status</option><option value="1">Openings mentioned</option><option value="0">Hide “not taking students”</option></select>
+      <select id="sort" aria-label="Sort by"><option value="">Sort: best match</option><option value="rank">Sort: US News CS rank</option><option value="name">Sort: professor A–Z</option><option value="uni">Sort: university A–Z</option><option value="phd">Sort: PhD openings first</option></select>
+    </div>
+    <div class="bar">
+      <span class="total" id="total" aria-hidden="true">Loading…</span><span class="sr" id="live" role="status"></span>
+      <div class="chips" id="chips"></div>
+      <button type="button" class="btn" id="saved" aria-pressed="false">★ Shortlist (0)</button>
+      <button type="button" class="btn" id="csv">Download CSV</button>
+      <button type="button" class="btn" id="reset">Clear all</button>
+    </div>
+    <div class="table" role="table" aria-label="Professors">
+      <div class="row head" role="row" id="head">
+        <span role="columnheader"><span class="sr">Shortlist</span></span>
+        <span role="columnheader" data-sort="name"><button type="button">Professor</button></span>
+        <span role="columnheader" data-sort="uni"><button type="button">University</button></span>
+        <span role="columnheader">Research focus and topics</span>
+        <span role="columnheader">Contact</span>
+        <span role="columnheader" data-sort="phd"><button type="button">PhD</button></span>
+      </div>
+      <div class="body" role="rowgroup" id="list"><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div></div>
+    </div>
+    <button type="button" class="btn more" id="more" hidden>Show more</button>
+  </main>
+</div>
 <footer class="wrap">
-  <p><b>Check before you write.</b> An AI research agent collected this from public pages between June and July 2026. “Openings mentioned” describes what a page said then, not an open position today. Your shortlist stays in this browser.</p>
+  <p><b>Check before you write.</b> An AI research agent collected this from public pages in June and July 2026. “Openings mentioned” describes what a page said then, not an open position today. Your shortlist stays in this browser.</p>
   <p><a href="https://github.com/mahbubhimel/CS-PhD-Search">Project on GitHub</a> · <a href="https://github.com/mahbubhimel/CS-PhD-Search/issues/new/choose">Report a correction or ask to be removed</a></p>
 </footer>
 <script>
 "use strict";
 const REPO = "https://github.com/mahbubhimel/CS-PhD-Search/blob/main/professors/";
-const PAGE = 40, FIELDS = ["q", "country", "uni", "topic", "phd", "sort"];
+const PAGE = 40, EASE = "cubic-bezier(.2,.8,.2,1)";
 const $ = id => document.getElementById(id);
 const fold = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-let data, results = [], shown = PAGE, onlySaved = false, saved = new Set();
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const state = { q: "", country: "", uni: "", topic: "", phd: "", sort: "" };
+const options = { country: new Map(), uni: new Map(), topic: new Map() };
+let data, results = [], shown = PAGE, onlySaved = false, saved = new Set(), rows = new Map();
 try { saved = new Set(JSON.parse(localStorage.getItem("shortlist") || "[]")); } catch { /* storage unavailable */ }
 
 function el(tag, props = {}, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
+  const { role, ...rest } = props, node = Object.assign(document.createElement(tag), rest);
+  if (role) node.setAttribute("role", role);
   node.append(...children.filter(c => c != null && c !== ""));
   return node;
 }
 const link = (text, href) => href ? el("a", { href, textContent: text, target: "_blank", rel: "noopener noreferrer" }) : null;
+const cell = (name, ...children) => el("div", { className: "cell " + name, role: "cell" }, ...children);
+const university = key => data.universities.find(u => u[2] + "/" + u[3] === key);
 
-function card(p) {
-  const [uni, , country, slug, rank] = data.universities[p.u];
-  const star = el("button", { type: "button", className: "star", textContent: saved.has(p.id) ? "★" : "☆" });
-  const mark = () => {
-    star.setAttribute("aria-pressed", saved.has(p.id));
-    star.setAttribute("aria-label", (saved.has(p.id) ? "Remove from" : "Add to") + " shortlist: " + p.n);
-  };
-  mark();
-  star.onclick = () => {
-    saved.has(p.id) ? saved.delete(p.id) : saved.add(p.id);
-    try { localStorage.setItem("shortlist", JSON.stringify([...saved])); } catch { /* storage unavailable */ }
-    star.textContent = saved.has(p.id) ? "★" : "☆";
-    mark(); savedLabel();
-    if (onlySaved) run(false);
-  };
-  const where = el("p", { className: "where" }, link(uni, REPO + country + "/" + slug + "/README.md"), ` · ${data.countries[country]}`, rank ? ` · US News CS #${rank}` : "", p.d ? ` · ${p.d}` : "");
-  const row = el("div", { className: "row" },
-    p.e ? el("a", { href: "mailto:" + p.e, textContent: p.e }) : el("span", { textContent: "Email: see links" }),
-    p.x ? el("span", { className: "pill warn", textContent: "double-check email" }) : null,
-    link("Website", p.w), link("Scholar", p.g), link("DBLP/S2", p.b), link("Source", p.s),
-    p.o === 1 ? el("span", { className: "pill good", textContent: "PhD openings mentioned" }) : null,
-    p.o === -1 ? el("span", { className: "pill bad", textContent: "Not taking students" }) : null,
-    p.h && p.o !== -1 ? el("span", { className: "pill warn", textContent: "Read the notes" }) : null);
-  const more = p.on || p.nt ? el("details", {}, el("summary", { textContent: "Notes" }),
-    p.on ? el("p", {}, el("b", { textContent: "PhD openings: " }), p.on) : null,
-    p.nt ? el("p", {}, el("b", { textContent: "Notes: " }), p.nt) : null) : null;
-  return el("li", { className: "card" }, el("div", {}, el("h2", { textContent: p.n }), where), star, p.r ? el("p", { className: "focus", textContent: p.r }) : null, row, more);
+/* ---------- filters ---------- */
+function pick(key, value) {
+  state[key] = state[key] === value ? "" : value;          // a second click clears it
+  if (key === "country" && state.uni && state.country && !state.uni.startsWith(state.country + "/")) state.uni = "";
+  run();
 }
 
-function savedLabel() { $("saved").textContent = `★ Shortlist (${saved.size})`; }
+function buildFacet(key, entries) {
+  for (const [value, label] of entries) {
+    const count = el("b"), button = el("button", { type: "button", className: "option", onclick: () => pick(key, value) }, el("span", { textContent: label }), count);
+    options[key].set(value, { button, count, text: fold(label) });
+    $(key).append(button);
+  }
+}
 
-function fillUniversities() {
-  const country = $("country").value, keep = $("uni").value;
-  const options = data.universities.map((u, i) => [u, i]).filter(([u]) => !country || u[2] === country).sort((a, b) => a[0][0].localeCompare(b[0][0]));
-  $("uni").replaceChildren(new Option("All universities", ""), ...options.map(([u]) => new Option(u[0], u[2] + "/" + u[3])));
-  $("uni").value = keep;
-  if ($("uni").selectedIndex < 0) $("uni").value = "";
+function updateFacet(key, counts) {
+  const top = Math.max(1, ...counts.values()), find = key === "uni" ? fold($("find").value.trim()) : "";
+  for (const [value, { button, count, text }] of options[key]) {
+    const n = counts.get(value) || 0, on = state[key] === value;
+    count.textContent = n.toLocaleString("en");
+    button.style.setProperty("--w", n / top);
+    button.setAttribute("aria-pressed", on);
+    button.classList.toggle("none", !n && !on);
+    if (key === "uni") button.hidden = !on && (!n || !text.includes(find));
+  }
+}
+
+const label = { country: v => data.countries[v], uni: v => university(v)[0], topic: v => data.topics[v] };
+function updateChips() {
+  const active = Object.keys(label).filter(k => state[k]);
+  for (const k of Object.keys(label)) $(k + "-now").textContent = state[k] ? "· " + (k === "uni" ? university(state.uni)[1] || label.uni(state.uni) : label[k](state[k])) : "";
+  const have = new Map([...$("chips").children].map(c => [c.dataset.key, c]));
+  $("chips").replaceChildren(...active.map(k => {
+    const key = k + ":" + state[k];
+    if (have.has(key)) return have.get(key);
+    const chip = el("button", { type: "button", className: "chip", textContent: label[k](state[k]) + " ✕", ariaLabel: "Remove filter: " + label[k](state[k]), onclick: () => pick(k, state[k]) });
+    chip.dataset.key = key;
+    return chip;
+  }));
 }
 
 function run(resetPage = true) {
   if (resetPage) shown = PAGE;
-  const words = fold($("q").value).split(/\s+/).filter(Boolean), [country, uni, topic, phd, sort] = FIELDS.slice(1).map(id => $(id).value);
-  const score = p => words.reduce((n, w) => n + (p.kn.includes(w) ? 4 : 0) + (p.kr.includes(w) ? 2 : 0), 0);
-  results = data.professors.filter(p => {
-    const u = data.universities[p.u];
-    return (!onlySaved || saved.has(p.id)) && (!country || u[2] === country) && (!uni || u[2] + "/" + u[3] === uni) && (!topic || (p.t || []).includes(topic))
-      && (phd === "" || (phd === "1" ? p.o === 1 : p.o !== -1)) && words.every(w => p.k.includes(w));
-  });
+  const words = fold(state.q).split(/\s+/).filter(Boolean), counts = { country: new Map(), uni: new Map(), topic: new Map() };
+  const add = (map, key) => map.set(key, (map.get(key) || 0) + 1);
+  results = [];
+  for (const p of data.professors) {
+    if ((onlySaved && !saved.has(p.id)) || (state.phd === "1" && p.o !== 1) || (state.phd === "0" && p.o === -1) || !words.every(w => p.k.includes(w))) continue;
+    const c = !state.country || p.c === state.country, u = !state.uni || p.uk === state.uni, t = !state.topic || p.t.includes(state.topic);
+    if (t) add(counts.country, p.c);                        // each list shows what its options would give
+    if (c && t) add(counts.uni, p.uk);
+    if (c && u) for (const topic of p.t) add(counts.topic, topic);
+    if (c && u && t) results.push(p);
+  }
   const U = p => data.universities[p.u], rank = p => U(p)[4] || 1e6, byUni = (a, b) => U(a)[0].localeCompare(U(b)[0]);
-  if (sort === "rank") results.sort((a, b) => rank(a) - rank(b) || byUni(a, b));
-  else if (sort === "uni") results.sort(byUni);
-  else if (sort === "name") results.sort((a, b) => a.n.localeCompare(b.n));
-  else if (words.length) results.sort((a, b) => score(b) - score(a));
-  draw();
-  const params = new URLSearchParams(FIELDS.map(id => [id, $(id).value.trim()]).filter(([, v]) => v));
-  history.replaceState(null, "", params.size ? "#" + params : location.pathname + location.search);
+  const score = p => words.reduce((n, w) => n + (p.kn.includes(w) ? 4 : 0) + (p.kr.includes(w) ? 2 : 0), 0);
+  const order = { rank: (a, b) => rank(a) - rank(b) || byUni(a, b), uni: byUni, name: (a, b) => a.n.localeCompare(b.n), phd: (a, b) => (b.o || 0) - (a.o || 0) }[state.sort] || (words.length ? (a, b) => score(b) - score(a) : null);
+  if (order) results.sort(order);
+
+  for (const key of Object.keys(counts)) updateFacet(key, counts[key]);
+  for (const h of $("head").querySelectorAll("[data-sort]")) h.setAttribute("aria-sort", h.dataset.sort === state.sort ? "ascending" : "none");
+  for (const id of ["q", "phd", "sort"]) if ($(id).value !== state[id]) $(id).value = state[id];
+  updateChips(); countTo(results.length); draw();
+  const table = $("head").parentElement;
+  if (resetPage && table.getBoundingClientRect().top < -80) table.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+  const params = new URLSearchParams(Object.entries(state).map(([k, v]) => [k, v.trim()]).filter(([, v]) => v));
+  history.replaceState(null, "", String(params) ? "#" + params : location.pathname + location.search);
+}
+
+/* ---------- animated table ---------- */
+let ticking;
+function countTo(target) {
+  const node = $("total"), from = Number(node.dataset.n || 0), start = performance.now(), noun = target === 1 ? " professor" : " professors";
+  $("live").textContent = target.toLocaleString("en") + noun;
+  node.dataset.n = target;
+  cancelAnimationFrame(ticking);
+  if (calm.matches || from === target) { node.textContent = target.toLocaleString("en") + noun; return; }
+  (function tick(now) {
+    const t = Math.min(1, Math.max(0, now - start) / 500), eased = 1 - (1 - t) ** 3;
+    node.textContent = Math.round(from + (target - from) * eased).toLocaleString("en") + noun;
+    if (t < 1) ticking = requestAnimationFrame(tick);
+  })(start);
 }
 
 function draw() {
-  $("count").textContent = `${results.length.toLocaleString("en")} professor${results.length === 1 ? "" : "s"}`;
-  $("list").replaceChildren(...results.slice(0, shown).map(card));
-  if (!results.length) $("list").append(el("li", { className: "empty", textContent: onlySaved && !saved.size ? "Your shortlist is empty. Press ☆ on a professor to save them here." : "No one matches. Try fewer words or clear a filter." }));
+  const list = $("list"), before = new Map();
+  if (!calm.matches) for (const [p, node] of rows) before.set(p, node.getBoundingClientRect().top);
+  const next = new Map(results.slice(0, shown).map(p => [p, rows.get(p) || makeRow(p)]));
+  for (const node of rows.values()) for (const a of node.getAnimations()) a.cancel();
+  list.replaceChildren(...next.values());
+  rows = next;
+  for (const [p, node] of rows) for (const tag of node.querySelectorAll(".tag")) tag.classList.toggle("on", tag.dataset.topic === state.topic);
+  if (!results.length) list.append(el("div", { className: "empty", textContent: onlySaved && !saved.size ? "Your shortlist is empty. Press ☆ next to a professor to save them here." : "No one matches. Remove a filter or try fewer words." }));
   $("more").hidden = results.length <= shown;
   $("csv").disabled = !results.length;
+  if (calm.matches) return;
+
+  // Rows that stay slide to their new place; new rows fade in one after another.
+  const after = [...rows].map(([p, node]) => [p, node, node.getBoundingClientRect().top]);
+  let fresh = 0;
+  for (const [p, node, top] of after) {
+    if (top > innerHeight + 80 || top < -200) continue;
+    if (before.has(p)) {
+      const shift = Math.max(-innerHeight, Math.min(innerHeight, before.get(p) - top));
+      if (Math.abs(shift) > 1) node.animate([{ transform: `translateY(${shift}px)` }, { transform: "none" }], { duration: 450, easing: EASE });
+    } else {
+      node.animate([{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 380, delay: 35 * fresh++, easing: EASE, fill: "backwards" });
+    }
+  }
 }
+
+function makeRow(p) {
+  const [uni, short, country, slug, rank] = data.universities[p.u];
+  const star = el("button", { type: "button", className: "star" });
+  const mark = () => {
+    const on = saved.has(p.id);
+    star.textContent = on ? "★" : "☆";
+    star.setAttribute("aria-pressed", on);
+    star.setAttribute("aria-label", "Save to shortlist: " + p.n);
+  };
+  star.onclick = () => {
+    saved.has(p.id) ? saved.delete(p.id) : saved.add(p.id);
+    try { localStorage.setItem("shortlist", JSON.stringify([...saved])); } catch { /* storage unavailable */ }
+    mark(); savedLabel();
+    if (onlySaved) run(false);
+  };
+  mark();
+
+  const tags = el("div", { className: "tags" }, ...p.t.slice(0, 4).map(t => {
+    const tag = el("button", { type: "button", className: "tag", textContent: data.topics[t], title: "Filter by this topic", onclick: () => pick("topic", t) });
+    tag.dataset.topic = t;
+    return tag;
+  }));
+  const extra = el("div", { className: "extra", role: "cell", inert: true }, el("div", {},
+    p.on ? el("p", {}, el("b", { textContent: "PhD openings: " }), p.on) : null,
+    p.nt ? el("p", {}, el("b", { textContent: "Notes: " }), p.nt) : null,
+    el("p", {}, link("Papers, funding and sources", REPO + country + "/" + slug + "/README.md"))));
+  const toggle = el("button", { type: "button", className: "text", textContent: "Details", ariaExpanded: "false" });
+  const row = el("div", { className: "row", role: "row" },
+    cell("mark", star),
+    cell("who", el("div", { className: "name", textContent: p.n }), p.d ? el("div", { className: "sub", textContent: p.d }) : null),
+    cell("", el("button", { type: "button", className: "text", textContent: uni, title: "Filter by this university", onclick: () => pick("uni", p.uk) }),
+      el("div", { className: "sub", textContent: data.countries[country] + (rank ? ` · US News CS #${rank}` : "") })),
+    cell("", p.r ? el("div", { className: "clamp", textContent: p.r, title: p.r }) : null, tags),
+    cell("", p.e ? el("a", { href: "mailto:" + p.e }, p.e.split("@")[0], el("wbr"), "@" + p.e.split("@")[1]) : el("span", { className: "sub", textContent: "Email: see links" }),
+      el("div", { className: "links" }, link("Website", p.w), link("Scholar", p.g), link("DBLP/S2", p.b), link("Source", p.s)),
+      p.x ? el("span", { className: "pill warn", textContent: "double-check email" }) : null),
+    cell("", p.o === 1 ? el("span", { className: "pill good", textContent: "Openings mentioned" }) : p.o === -1 ? el("span", { className: "pill bad", textContent: "Not taking students" }) : null,
+      p.h && p.o !== -1 ? el("span", { className: "pill warn", textContent: "Read the notes" }) : null, el("div", {}, toggle)),
+    extra);
+  toggle.onclick = () => {
+    const open = row.classList.toggle("open");
+    toggle.ariaExpanded = String(open); toggle.textContent = open ? "Hide" : "Details"; extra.inert = !open;
+  };
+  return row;
+}
+
+const savedLabel = () => { $("saved").textContent = `★ Shortlist (${saved.size})`; };
 
 function download() {
   // A leading = + - @ would run as a formula in a spreadsheet, so neutralise it.
-  const cell = v => `"${String(v ?? "").replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
-  const rows = [["Professor", "University", "Country", "Department", "Research focus", "Email", "Double-check email", "PhD status", "PhD note", "Website", "Google Scholar", "Notes"],
-    ...results.map(p => { const u = data.universities[p.u]; return [p.n, u[0], data.countries[u[2]].replace(/^\S+ /, ""), p.d, p.r, p.e, p.x ? "yes" : "", { 1: "openings mentioned", "-1": "not taking students" }[p.o], p.on, p.w || p.s, p.g, p.nt]; })];
-  const url = URL.createObjectURL(new Blob(["﻿" + rows.map(r => r.map(cell).join(",")).join("\r\n")], { type: "text/csv" }));
+  const quote = v => `"${String(v ?? "").replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
+  const lines = [["Professor", "University", "Country", "Department", "Research focus", "Topics", "Email", "Double-check email", "PhD status", "PhD note", "Website", "Google Scholar", "Notes"],
+    ...results.map(p => [p.n, data.universities[p.u][0], data.countries[p.c].replace(/^\S+ /, ""), p.d, p.r, p.t.map(t => data.topics[t]).join("; "), p.e, p.x ? "yes" : "", { 1: "openings mentioned", "-1": "not taking students" }[p.o], p.on, p.w || p.s, p.g, p.nt])];
+  const url = URL.createObjectURL(new Blob(["﻿" + lines.map(r => r.map(quote).join(",")).join("\r\n")], { type: "text/csv" }));
   el("a", { href: url, download: "professors.csv" }).click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+/* ---------- start ---------- */
 async function start() {
   const response = await fetch("data.json");
   if (!response.ok) throw new Error(response.status);
   data = await response.json();
   for (const p of data.professors) {
     const u = data.universities[p.u];
-    p.id = `${u[2]}/${u[3]}/${p.n}`; p.kn = fold(p.n); p.kr = fold(p.r); p.k = [p.kn, p.kr, fold([p.d, u[0], u[1], data.countries[u[2]], ...(p.t || []).map(t => data.topics[t])].join(" "))].join(" ");
+    p.t ||= []; p.c = u[2]; p.uk = u[2] + "/" + u[3]; p.id = p.uk + "/" + p.n; p.kn = fold(p.n); p.kr = fold(p.r);
+    p.k = [p.kn, p.kr, fold([p.d, u[0], u[1], data.countries[u[2]], ...p.t.map(t => data.topics[t])].join(" "))].join(" ");
   }
-  $("intro").textContent = `${data.professors.length.toLocaleString("en")} professors in NLP, LLMs, computer vision and AI at ${data.universities.length} universities. Data from ${new Date(data.updated + "T00:00").toLocaleDateString("en", { month: "long", year: "numeric" })} or earlier.`;
-  $("country").append(...Object.entries(data.countries).map(([v, t]) => new Option(t, v)));
-  $("topic").append(...Object.entries(data.topics).map(([v, t]) => new Option(t, v)));
-  const params = new URLSearchParams(location.hash.slice(1));
-  $("country").value = params.get("country") || ""; fillUniversities();
-  for (const id of FIELDS) if (params.has(id)) $(id).value = params.get(id);
-  for (const id of FIELDS.slice(1)) if ($(id).selectedIndex < 0) $(id).value = "";
+  $("intro").textContent = `${data.professors.length.toLocaleString("en")} professors in NLP, LLMs, computer vision and AI at ${data.universities.length} universities. Pick a country, a university or a topic, in any order.`;
+  buildFacet("country", Object.entries(data.countries));
+  buildFacet("uni", data.universities.map(u => [u[2] + "/" + u[3], u[0]]).sort((a, b) => a[1].localeCompare(b[1])));
+  buildFacet("topic", Object.entries(data.topics));
+  for (const [k, v] of new URLSearchParams(location.hash.slice(1))) if (k in state && (!options[k] || options[k].has(v))) state[k] = v;
+  for (const id of ["phd", "sort"]) { $(id).value = state[id]; if ($(id).selectedIndex < 0) state[id] = $(id).value = ""; }
+  if (matchMedia("(max-width:1250px)").matches) for (const d of document.querySelectorAll(".facet")) d.open = false;
+
   let timer;
-  $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(run, 120); };
-  for (const id of FIELDS.slice(1)) $(id).onchange = () => { if (id === "country") fillUniversities(); run(); };
-  $("filters").onsubmit = e => e.preventDefault();
+  $("q").oninput = () => { clearTimeout(timer); timer = setTimeout(() => { state.q = $("q").value; run(); }, 140); };
+  $("find").oninput = () => { const find = fold($("find").value.trim()); for (const [v, o] of options.uni) o.button.hidden = state.uni !== v && (o.button.classList.contains("none") || !o.text.includes(find)); };
+  for (const id of ["phd", "sort"]) $(id).onchange = () => { state[id] = $(id).value; run(); };
+  for (const h of $("head").querySelectorAll("[data-sort]")) h.firstElementChild.onclick = () => pick("sort", h.dataset.sort);
   $("more").onclick = () => { shown += PAGE; draw(); };
   $("csv").onclick = download;
-  $("reset").onclick = () => { $("filters").reset(); fillUniversities(); onlySaved = false; $("saved").setAttribute("aria-pressed", "false"); run(); };
+  $("reset").onclick = () => { for (const k in state) state[k] = ""; $("find").value = ""; onlySaved = false; $("saved").setAttribute("aria-pressed", "false"); run(); };
   $("saved").onclick = () => { onlySaved = !onlySaved; $("saved").setAttribute("aria-pressed", onlySaved); run(); };
   savedLabel(); run();
 }
 start().catch(error => {
   console.error(error);
-  $("count").textContent = location.protocol === "file:"
+  $("list").replaceChildren();
+  $("total").textContent = location.protocol === "file:"
     ? "Browsers block this page when it is opened as a file. Run “python -m http.server” in the docs folder and open http://localhost:8000."
     : "Could not load the professor list. Please reload the page.";
 });
