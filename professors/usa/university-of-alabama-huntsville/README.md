@@ -110,4 +110,4 @@ Click a name for publications, funding, lab, notes and sources.
 </details>
 
 ---
-Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=correction.yml&title=Correction%3A%20University%20of%20Alabama%2C%20Huntsville).
+Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=correction.yml&title=Correction%3A%20University%20of%20Alabama%2C%20Huntsville).

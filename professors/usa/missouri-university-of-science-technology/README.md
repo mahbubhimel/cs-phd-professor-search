@@ -126,4 +126,4 @@ Click a name for publications, funding, lab, notes and sources.
 </details>
 
 ---
-Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=correction.yml&title=Correction%3A%20Missouri%20University%20of%20Science%20%26%20Technology).
+Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=correction.yml&title=Correction%3A%20Missouri%20University%20of%20Science%20%26%20Technology).

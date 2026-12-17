@@ -53,4 +53,4 @@ Click a name for publications, funding, lab, notes and sources.
 </details>
 
 ---
-Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=correction.yml&title=Correction%3A%20Royal%20Military%20College%20of%20Canada).
+Something wrong or out of date? [Report a correction](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=correction.yml&title=Correction%3A%20Royal%20Military%20College%20of%20Canada).

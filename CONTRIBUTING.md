@@ -22,7 +22,7 @@ Please edit only `faculty.json`. The README pages, CSV files, topic pages and se
 
 A field is one small file that lets anyone search for professors in that area.
 
-1. Build it in the [Prompt Builder](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html): choose "My own field", fill in the topics, keywords, departments and venues, choose "Python code", then "Download field file".
+1. Build it in the [Prompt Builder](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html): choose "My own field", fill in the topics, keywords, departments and venues, choose "Python code", then "Download field file".
 2. Put the file in `pipeline/fields/`. Its name is what people type after `--field`, so keep it short, for example `quantum-computing.json`.
 3. Try it on one university, and say in your pull request how good the results were.
 

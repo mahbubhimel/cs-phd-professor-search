@@ -8,8 +8,8 @@
 <meta property="og:title" content="CS PhD Professor Hub">
 <meta property="og:description" content="Find a PhD supervisor by country, university and topic, or build a search for your own field.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mahbubhimel.github.io/CS-PhD-Search/">
-<meta property="og:image" content="https://mahbubhimel.github.io/CS-PhD-Search/social.png">
+<meta property="og:url" content="https://mahbubhimel.github.io/cs-phd-professor-search/">
+<meta property="og:image" content="https://mahbubhimel.github.io/cs-phd-professor-search/social.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230c1a3a'/><g fill='%235b8def'><circle cx='7' cy='7' r='3.6'/><circle cx='16' cy='7' r='3.6'/><circle cx='7' cy='16' r='3.6'/><circle cx='25' cy='16' r='3.6'/><circle cx='16' cy='25' r='3.6'/><circle cx='25' cy='25' r='3.6'/></g><g fill='%23ce8e00'><circle cx='25' cy='7' r='3.6'/><circle cx='16' cy='16' r='3.6'/><circle cx='7' cy='25' r='3.6'/></g></svg>">
 <link rel="stylesheet" href="style.css">
@@ -104,12 +104,13 @@
 </head>
 <body>
 <header class="hero"><div class="wrap">
-  <nav aria-label="Main"><a class="brand" href="./">CS PhD Professor Hub</a><a href="./" aria-current="page">Professors</a><a href="prompt-builder.html">Prompt Builder</a><a href="https://github.com/mahbubhimel/CS-PhD-Search">GitHub</a></nav>
+  <nav aria-label="Main"><a class="brand" href="./">CS PhD Professor Hub</a><a href="./" aria-current="page">Professors</a><a href="prompt-builder.html">Prompt Builder</a><a href="https://github.com/mahbubhimel/cs-phd-professor-search">GitHub</a></nav>
   <div class="top">
     <div>
       <h1>Find your PhD supervisor</h1>
       <p id="intro">Professors in NLP, LLMs, computer vision and AI. Pick a country, a university or a topic, in any order.</p>
       <a class="btn" href="prompt-builder.html">Not your field? Build your own search →</a>
+      <p class="by">Made by <b>Mahbub E Sobhani Himel</b>, PhD applicant. <a href="https://mahbubhimel.github.io">See my portfolio →</a></p>
     </div>
     <div class="map" id="map" hidden>
       <canvas id="dots" role="img"></canvas>
@@ -155,11 +156,11 @@
 </div>
 <footer class="wrap">
   <p><b>Check before you write.</b> An AI research agent collected this from public pages in June and July 2026. “Openings mentioned” describes what a page said then, not an open position today. Your shortlist stays in this browser.</p>
-  <p><a href="https://github.com/mahbubhimel/CS-PhD-Search">Project on GitHub</a> · <a href="https://github.com/mahbubhimel/CS-PhD-Search/issues/new/choose">Report a correction or ask to be removed</a></p>
+  <p><a href="https://github.com/mahbubhimel/cs-phd-professor-search">Project on GitHub</a> · <a href="https://mahbubhimel.github.io">Author's portfolio</a> · <a href="https://github.com/mahbubhimel/cs-phd-professor-search/issues/new/choose">Report a correction or ask to be removed</a></p>
 </footer>
 <script>
 "use strict";
-const REPO = "https://github.com/mahbubhimel/CS-PhD-Search/blob/main/professors/";
+const REPO = "https://github.com/mahbubhimel/cs-phd-professor-search/blob/main/professors/";
 const PAGE = 40, EASE = "cubic-bezier(.2,.8,.2,1)";
 const $ = id => document.getElementById(id);
 const fold = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

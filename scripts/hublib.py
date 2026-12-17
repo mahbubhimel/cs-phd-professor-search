@@ -13,8 +13,8 @@ REGIONS = ROOT / "pipeline" / "regions"
 sys.path.insert(0, str(ROOT / "pipeline"))
 import prompts  # noqa: E402  (pipeline/prompts.py, standard library only)
 
-REPO = "mahbubhimel/CS-PhD-Search"
-SITE_URL = "https://mahbubhimel.github.io/CS-PhD-Search/"
+REPO = "mahbubhimel/cs-phd-professor-search"
+SITE_URL = "https://mahbubhimel.github.io/cs-phd-professor-search/"
 
 # Folder name -> (display name, flag). The folder name matches pipeline/regions/<name>.
 COUNTRIES = {

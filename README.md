@@ -1,4 +1,4 @@
-<a href="https://mahbubhimel.github.io/CS-PhD-Search/"><img src="docs/banner.svg" alt="Find your PhD supervisor. One dot for each professor in the hub, grouped by country." width="100%"></a>
+<a href="https://mahbubhimel.github.io/cs-phd-professor-search/"><img src="docs/banner.svg" alt="Find your PhD supervisor. One dot for each professor in the hub, grouped by country." width="100%"></a>
 
 # CS PhD Professor Hub
 
@@ -8,35 +8,37 @@
 ![Professors: 3,375](https://img.shields.io/badge/Professors-3%2C375-2563eb?style=for-the-badge) ![Universities: 246](https://img.shields.io/badge/Universities-246-7c3aed?style=for-the-badge) ![Countries: 6](https://img.shields.io/badge/Countries-6-0891b2?style=for-the-badge) ![PhD signals: 1,039](https://img.shields.io/badge/PhD%20signals-1%2C039-16a34a?style=for-the-badge) ![Newest data: 2026-07-30](https://img.shields.io/badge/Newest%20data-2026--07--30-64748b?style=for-the-badge)
 <!-- AUTO:STATS:END -->
 
+> 👋 Made by **Mahbub E Sobhani Himel**, a PhD applicant working on efficient large language models and multimodal systems. **[See my portfolio →](https://mahbubhimel.github.io)**
+
 ## 🚀 Start here
 
 | I want to… | Open | You need |
 |---|---|---|
-| **Find professors in AI, NLP or computer vision** | [**▶ Professor table**](https://mahbubhimel.github.io/CS-PhD-Search/) | A browser |
-| **Find professors in another field**, such as robotics, security or materials science | [**▶ Prompt Builder**](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html) | A browser and an AI assistant such as Gemini, ChatGPT, Claude or Perplexity |
+| **Find professors in AI, NLP or computer vision** | [**▶ Professor table**](https://mahbubhimel.github.io/cs-phd-professor-search/) | A browser |
+| **Find professors in another field**, such as robotics, security or materials science | [**▶ Prompt Builder**](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html) | A browser and an AI assistant such as Gemini, ChatGPT, Claude or Perplexity |
 | **Search many universities in one go** | [Run the code](#-run-the-code-yourself) | Python and a paid Gemini API key |
 
 Prefer to read on GitHub? Browse [by country](#-browse-by-country), [by research area](#-browse-by-research-area), or see [who mentioned PhD openings](PHD_OPENINGS.md).
 
 ## 🔎 Find a professor
 
-[![Animated preview: choosing Canada, then the University of Toronto, then a topic, while the dots, the table and the counts update](docs/preview.gif)](https://mahbubhimel.github.io/CS-PhD-Search/)
+[![Animated preview: choosing Canada, then the University of Toronto, then a topic, while the dots, the table and the counts update](docs/preview.gif)](https://mahbubhimel.github.io/cs-phd-professor-search/)
 
 Click a country, a university or a topic, in any order. Each dot at the top is one professor, and the ones that match stay lit. You can also search by keyword, sort, save a shortlist and download your results as CSV. The address keeps your filters, so you can bookmark or share a view.
 
-Try one: [🇨🇦 Canada + NLP](https://mahbubhimel.github.io/CS-PhD-Search/#country=canada&topic=nlp) · [🇺🇸 United States + robotics](https://mahbubhimel.github.io/CS-PhD-Search/#country=usa&topic=robotics) · [🇦🇺 Australia + medical AI](https://mahbubhimel.github.io/CS-PhD-Search/#country=australia&topic=health-medical) · [🇫🇮 Finland, openings mentioned](https://mahbubhimel.github.io/CS-PhD-Search/#country=finland&phd=1)
+Try one: [🇨🇦 Canada + NLP](https://mahbubhimel.github.io/cs-phd-professor-search/#country=canada&topic=nlp) · [🇺🇸 United States + robotics](https://mahbubhimel.github.io/cs-phd-professor-search/#country=usa&topic=robotics) · [🇦🇺 Australia + medical AI](https://mahbubhimel.github.io/cs-phd-professor-search/#country=australia&topic=health-medical) · [🇫🇮 Finland, openings mentioned](https://mahbubhimel.github.io/cs-phd-professor-search/#country=finland&phd=1)
 
 Each entry gives the professor's research focus, university email and sample papers. Where they were found, it also has their website, Google Scholar link, lab, funding and any sign that they are taking PhD students.
 
 ## 🧭 Search your own field
 
-[![Animated preview: choosing Robotics, then Bioinformatics, then typing Quantum computing, while the highlighted parts of the prompt change](docs/builder.gif)](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html)
+[![Animated preview: choosing Robotics, then Bioinformatics, then typing Quantum computing, while the highlighted parts of the prompt change](docs/builder.gif)](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html)
 
-1. Open the **[Prompt Builder](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html)** and choose a field, or type your own. Only the name is required.
+1. Open the **[Prompt Builder](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html)** and choose a field, or type your own. Only the name is required.
 2. Choose a country and a university. The topics, keywords, departments and venues in the prompt change for you.
 3. Copy the prompt, paste it into Gemini, ChatGPT, Claude or Perplexity, and **turn on its research mode**. You get a table of professors with links.
 
-Ready-made fields: [Computer vision](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=computer-vision) · [Robotics](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=robotics) · [Cybersecurity](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=cybersecurity) · [Human-computer interaction](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=human-computer-interaction) · [Systems and networking](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=systems-and-networking) · [Software engineering](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=software-engineering) · [Databases and data mining](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=databases-and-data-mining) · [Theory](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=theory-and-algorithms) · [Bioinformatics](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=bioinformatics) · [Materials science](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html#field=materials-science)
+Ready-made fields: [Computer vision](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=computer-vision) · [Robotics](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=robotics) · [Cybersecurity](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=cybersecurity) · [Human-computer interaction](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=human-computer-interaction) · [Systems and networking](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=systems-and-networking) · [Software engineering](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=software-engineering) · [Databases and data mining](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=databases-and-data-mining) · [Theory](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=theory-and-algorithms) · [Bioinformatics](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=bioinformatics) · [Materials science](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html#field=materials-science)
 
 > The professors in this hub were found with the NLP prompt. The other fields follow the same steps but have not been run at scale yet, so check their results with extra care.
 
@@ -124,7 +126,7 @@ Every country has a `professors.csv` that opens in Excel or Google Sheets. On Gi
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/mahbubhimel/CS-PhD-Search/main/professors/usa/professors.csv"
+url = "https://raw.githubusercontent.com/mahbubhimel/cs-phd-professor-search/main/professors/usa/professors.csv"
 df = pd.read_csv(url)
 
 # Professors who work on multimodal topics and mentioned PhD openings
@@ -139,8 +141,8 @@ For the full record (papers, funding, lab, sources), use `faculty.json` in each 
 The code uses Google's Gemini Deep Research agent to read university websites. You need Python 3.10+ and your own [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
-git clone https://github.com/mahbubhimel/CS-PhD-Search.git
-cd CS-PhD-Search
+git clone https://github.com/mahbubhimel/cs-phd-professor-search.git
+cd cs-phd-professor-search
 python3 -m venv .venv && source .venv/bin/activate     # Windows: python -m venv .venv, then .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -185,10 +187,10 @@ The numbers, tables and pages rebuild themselves through GitHub Actions whenever
 
 ## 🤝 Help keep it accurate
 
-- **Something wrong?** [Report a correction](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=correction.yml).
-- **Want a university added?** [Request it](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=new-university.yml), or run the pipeline and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Something wrong?** [Report a correction](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=correction.yml).
+- **Want a university added?** [Request it](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=new-university.yml), or run the pipeline and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Is your field missing?** Share your field file so others can use it. See [CONTRIBUTING.md](CONTRIBUTING.md#add-a-research-field).
-- **Are you listed here and want your entry changed or removed?** [Tell us](https://github.com/mahbubhimel/CS-PhD-Search/issues/new?template=removal.yml). No reason needed.
+- **Are you listed here and want your entry changed or removed?** [Tell us](https://github.com/mahbubhimel/cs-phd-professor-search/issues/new?template=removal.yml). No reason needed.
 
 If this helped your search, a ⭐ helps other applicants find it.
 

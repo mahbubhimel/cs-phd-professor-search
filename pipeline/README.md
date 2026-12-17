@@ -116,7 +116,7 @@ python pipeline/faculty_deep_research.py --region usa --field robotics --only mi
 
 Ready-made fields are the files in [`fields/`](fields): `computer-vision`, `robotics`, `cybersecurity`, `human-computer-interaction`, `systems-and-networking`, `software-engineering`, `databases-and-data-mining`, `theory-and-algorithms`, `bioinformatics` and `materials-science`. Without `--field`, the search is for NLP, LLMs and vision-language (`nlp-llm-vlm`).
 
-**To make your own field**, use the [Prompt Builder](https://mahbubhimel.github.io/CS-PhD-Search/prompt-builder.html) (choose "Python code", then "Download field file"), or write the file by hand:
+**To make your own field**, use the [Prompt Builder](https://mahbubhimel.github.io/cs-phd-professor-search/prompt-builder.html) (choose "Python code", then "Download field file"), or write the file by hand:
 
 ```json
 {
