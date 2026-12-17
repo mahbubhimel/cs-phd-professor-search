@@ -21,10 +21,10 @@
 | **Luca de Alfaro** | Computer Science and Engineering | Natural language programming (AI to convert NL to code), ML fairness, computational ecology | luca@ucsc.edu | [Website](https://luca.dealfaro.com/) |  |
 | **Marilyn A Walker** | Computational Media | Computational models of dialogue, natural language generation, conversational agents, interactive stories | mawalker@ucsc.edu | [DBLP/S2](https://aclanthology.org/N18-1014/) |  |
 | **Yi Zhang** | Computer Science and Engineering | Natural language processing, conversational AI, personalized search, machine learning, Information Retrieval | yiz@ucsc.edu | [Website](https://sites.google.com/ucsc.edu/yizhang/home) |  |
-| **Lise C Getoor** | Computer Science and Engineering | Machine learning, graphs, text analytics, neuro-symbolic (NeSy) reasoning | getoor@ucsc.edu |  |  |
-| **Adwait Ratnaparkhi** | Computer Science and Engineering | Conversational AI, NLU, Large Language Models (LLMs), maximum entropy models | adratnap@ucsc.edu |  |  |
-| **Cormac A Flanagan** | Computer Science and Engineering | Programming Languages, NLP, LLM code generation, AI Agents | cormac@ucsc.edu |  |  |
-| **Narges Norouzi** | Computer Science and Engineering | Machine learning, NLP teaching, Vision Transformers, Semantic Segmentation | norouzi@berkeley.edu ⚠️ |  |  |
+| **Lise C Getoor** | Computer Science and Engineering | Machine learning, graphs, text analytics, neuro-symbolic (NeSy) reasoning | getoor@ucsc.edu | [Source](https://engineering.ucsc.edu/people/faculty/) |  |
+| **Adwait Ratnaparkhi** | Computer Science and Engineering | Conversational AI, NLU, Large Language Models (LLMs), maximum entropy models | adratnap@ucsc.edu | [Source](https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3) |  |
+| **Cormac A Flanagan** | Computer Science and Engineering | Programming Languages, NLP, LLM code generation, AI Agents | cormac@ucsc.edu | [Source](https://engineering.ucsc.edu/people/faculty/) |  |
+| **Narges Norouzi** | Computer Science and Engineering | Machine learning, NLP teaching, Vision Transformers, Semantic Segmentation | norouzi@berkeley.edu ⚠️ | [Source](https://engineering.ucsc.edu/departments/computer-science-and-engineering/research/) |  |
 | **Jean E Fox Tree** | Psychology | Psycholinguistics, discourse, spontaneous speech, hyperpartisan speech, sarcasm modeling | foxtree@ucsc.edu | [Website](https://foxtree.sites.ucsc.edu/publications/) |  |
 | **Ian Lane** | Computer Science and Engineering | Speech recognition, machine translation, conversational AI systems, Natural Language Processing | ialane@ucsc.edu | [Scholar](https://scholar.google.com/citations?user=t1_WKx4AAAAJ&hl=en) |  |
 

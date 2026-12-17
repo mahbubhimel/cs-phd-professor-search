@@ -19,8 +19,8 @@
 | **Mehak Gupta** | Computer Science | NLP in Clinical Data, Deep Learning for EHR, Representation Learning. | mehakg@smu.edu | [Website](https://mehak25.github.io/) · [Scholar](https://scholar.google.com/citations?user=Ls9V0rEAAAAJ&hl=en) |  |
 | **Jing Cao** | Statistics and Data Science | Sentiment Analysis, NLP, Machine Learning, Text Mining. | jcao@smu.edu | [Website](https://people.smu.edu/jingcao/) · [Scholar](https://scholar.google.com/citations?user=qvGskYYAAAAJ&hl=en) |  |
 | **Corey Clark** | Computer Science | Large Language Models, Generative AI, Knowledge Graphs, Human-in-the-loop AI. | coreyc@smu.edu | [Website](https://humingamelab.com/About/People/people/clark-corey.html) |  |
-| **Himanshu Thapliyal** | Electrical and Computer Engineering, Computer Science (Joint Appointment) | Code Generation Security, Hardware Security Verification with LLMs. | hthapliyal@smu.edu ⚠️ |  |  |
-| **Xihao Xie** | Computer Science | AI Immunology, Critical Learning AI, AI Safety and Interpretability. | xihaox@smu.edu |  |  |
+| **Himanshu Thapliyal** | Electrical and Computer Engineering, Computer Science (Joint Appointment) | Code Generation Security, Hardware Security Verification with LLMs. | hthapliyal@smu.edu ⚠️ | [Source](https://eecs.utk.edu/thapliyal-and-kim-improve-industry-cybersecurity/) |  |
+| **Xihao Xie** | Computer Science | AI Immunology, Critical Learning AI, AI Safety and Interpretability. | xihaox@smu.edu | [Source](https://www.smu.edu/lyle/departments/cs/people/faculty/xie-xihao) |  |
 | **Adel Alaeddini** | Mechanical Engineering, Computer Science (Joint Appointment) | Physics-Inspired Machine Learning, Graph Neural Networks, Generative AI Digital Twins. | aalaeddini@smu.edu | [Website](https://www.ai4dme.com/) · [Scholar](https://scholar.google.com/citations?user=NLV-WjgAAAAJ&hl=en) |  |
 
 ## Details

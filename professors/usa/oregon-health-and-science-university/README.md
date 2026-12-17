@@ -21,7 +21,7 @@
 | **Wei-Chun Lin** | Department of Medical Informatics and Clinical Epidemiology; Joint: Casey Eye Institute | Clinical NLP, Multimodal Deep Learning, Named Entity Recognition, Predictive Modeling in Ophthalmology | linw@ohsu.edu ⚠️ | [Website](https://www.ohsu.edu/people/wei-chun-lin) |  |
 | **Michelle R. Hribar** | Department of Medical Informatics and Clinical Epidemiology; Joint: Ophthalmology | Clinical NLP, EHR Data Quality, Information Extraction, Secondary use of EHR data | hribarm@ohsu.edu | [Website](https://www.ohsu.edu/people/michelle-r-hribar-phd-ms) |  |
 | **Eilis Boudreau** | Department of Neurology; Joint: Department of Medical Informatics and Clinical Epidemiology | Sleep Medicine, Neurology, NLP for Sleep Apnea Complications | boudreau@ohsu.edu | [Website](https://www.ohsu.edu/people/eilis-boudreau-md-phd) |  |
-| **Melanie Fried-Oken** | Institute on Development &amp; Disability / Pediatrics; Joint: Biomedical Engineering, Neurology | Brain-Computer Interfaces (BCI), Augmentative and Alternative Communication (AAC), Language Models for BCI | friedm@ohsu.edu |  |  |
+| **Melanie Fried-Oken** | Institute on Development &amp; Disability / Pediatrics; Joint: Biomedical Engineering, Neurology | Brain-Computer Interfaces (BCI), Augmentative and Alternative Communication (AAC), Language Models for BCI | friedm@ohsu.edu | [Source](https://www.aucd.org/directory-center?id=13) |  |
 | **Kemal Sonmez** | Computational Biology / OHSU Knight Cancer Institute; Joint: Medical Informatics and Clinical Epidemiology | Computational Biology, Machine Learning, Early Cancer Detection, Speech Recognition (Historical) | sonmezk@ohsu.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=fqq5R14AAAAJ) |  |
 
 ## Details

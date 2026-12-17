@@ -13,19 +13,19 @@
 | **Li "Harry" Zhang** | Computer Science | Natural Language Processing, Large Language Models, LLMs for planning and reasoning | harry.zhang@drexel.edu | [Website](https://zharry29.github.io/) · [Scholar](https://scholar.google.com/citations?user=_VLzlBIAAAAJ) · [DBLP/S2](https://dblp.org/pid/89/5992-3) | 🟢 |
 | **Feng Liu** | Computer Science | Vision-Language Models (VLM), Generative AI, 3D Computer Vision, Deepfake Detection | fl397@drexel.edu | [Website](https://liufeng2915.github.io/) | 🟢 |
 | **Rezvaneh (Shadi) Rezapour** | Information Science | Computational Social Science, Natural Language Processing, socially-aware NLP models, LLMs in Social Contexts | sr3563@drexel.edu | [Website](https://www.shadirezapour.com/) · [Scholar](https://scholar.google.com/citations?user=b6UNLaAAAAAJ) |  |
-| **Shahin Jabbari** | Computer Science | LLM Interpretability, Algorithmic Fairness, Concept-based Explanations, Natural Language Processing | shahin@drexel.edu |  |  |
+| **Shahin Jabbari** | Computer Science | LLM Interpretability, Algorithmic Fairness, Concept-based Explanations, Natural Language Processing | shahin@drexel.edu | [Source](https://drexel.edu/cci/academics/computer-science-department/faculty/) |  |
 | **Michael D. Ekstrand** | Information Science | Recommender systems, Algorithmic fairness, LLM recommendations (RecLLM), AI Ethics | mdekstrand@drexel.edu | [Website](https://md.ekstrandom.net/) · [Scholar](https://scholar.google.com/citations?user=4iy2zksAAAAJ) |  |
 | **Preetha Chatterjee** | Computer Science | LLM-Assisted Bug Resolution, AI Coding Agents, Software Engineering AI, NLP for SE | preethac@drexel.edu | [Website](https://preethac.github.io/) |  |
 | **Santiago Ontañón** | Computer Science | Natural Language Processing, Large Language Models, Transformers, Game AI | santi@cs.drexel.edu | [Website](https://sites.google.com/site/santiagoontanonvillar) |  |
 | **Rosina Weber** | Information Science | Explainable AI (XAI), LLM-orchestrated solutions, Natural Language Understanding, Case-based Reasoning | rosina@drexel.edu | [Website](https://www.cs.drexel.edu/~rw37/) |  |
-| **Yuan An** | Computer Science | LLM-Generated Retrieval Practice, LLM-based Ontology Development, Knowledge Graph Question Answering | ya45@drexel.edu |  |  |
+| **Yuan An** | Computer Science | LLM-Generated Retrieval Practice, LLM-based Ontology Development, Knowledge Graph Question Answering | ya45@drexel.edu | [Source](https://arxiv.org/html/2507.05629v1) |  |
 | **Colin Gordon** | Computer Science | Computational Linguistics, Programming Languages, Formal Methods | csg63@drexel.edu | [Website](https://www.cs.drexel.edu/~csgordon) |  |
 | **Jake Ryland Williams** | Information Science | Natural Language Processing, Text Analysis, Precision LMs | jake.williams@drexel.edu | [Website](https://jakerylandwilliams.github.io/) · [Scholar](https://scholar.google.com/citations?user=Xtj0EBAAAAAJ) |  |
-| **David Han** | Electrical and Computer Engineering | Machine Learning, Transformers, Computer Vision, Edge ML | dkh42@drexel.edu |  | 🟢 |
+| **David Han** | Electrical and Computer Engineering | Machine Learning, Transformers, Computer Vision, Edge ML | dkh42@drexel.edu | [Source](https://research.coe.drexel.edu/ece/imaple/people/) | 🟢 |
 | **Edward Kim** | Computer Science | Medical AI &amp; LLMs, Computer Vision, Neuromorphic Computing, Sparse Coding | ek826@drexel.edu | [Website](https://edwardkim.net/) |  |
 | **Hegler Tissot** | Information Science | NLP, Clinical Data Information Extraction, LLMs, Knowledge Representation | hegler.tissot@drexel.edu | [Website](http://hextrato.com/) |  |
 | **Joseph Alejandro Gallego Mejia** | Computer Science | Natural Language Processing, Large Language Models, Computer Vision, Quantum Machine Learning | jg3959@drexel.edu | [Website](https://allshaman.com/) |  |
-| **Fernand Cohen** | Electrical and Computer Engineering | Computer Vision, Pattern Recognition, Object Tracking | fsc22@drexel.edu |  |  |
+| **Fernand Cohen** | Electrical and Computer Engineering | Computer Vision, Pattern Recognition, Object Tracking | fsc22@drexel.edu | [Source](https://drexel.edu/engineering/about/faculty-staff/C/cohen-fernand/) |  |
 
 ## Details
 

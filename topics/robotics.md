@@ -50,7 +50,7 @@
 | Reza Ghanadan | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | AGI \| foundation models \| autonomous agents \| embodied AI \| robust/trustworthy AI \| … | regag@umd.edu ⚠️ |  |
 | Dinesh Manocha | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | robotics \| AI \| multi-agent simulation \| embodied AI with LLMs \| navigation | dmanocha@umd.edu | 🟢 |
 | Ming Lin | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | VR/computer graphics \| physically-based simulation \| multimodal interaction \| robotics \| … | lin@umd.edu ⚠️ |  |
-| Hao-Shu (Haoshu) Fang | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | robotic manipulation \| robot learning \| vision-tactile learning \| dexterous manipulation … | see website | 🟢 |
+| Hao-Shu (Haoshu) Fang | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | robotic manipulation \| robot learning \| vision-tactile learning \| dexterous manipulation … | see links | 🟢 |
 | Dinesh Jayaraman | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Vision-Language Representations, Robotics, Reinforcement Learning | dineshj@seas.upenn.edu ⚠️ |  |
 | Jiayuan Mao ℹ️ | [Penn](../professors/usa/university-of-pennsylvania/README.md) | NLP, Robotics, Neuro-Symbolic Concepts, Vision-Language | jiayuanm@seas.upenn.edu ⚠️ | 🟢 |
 | Pratik Chaudhari | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Deep Learning Theory, LLM-based Web Agents, Visual Perception in Robotics | pratikac@seas.upenn.edu |  |

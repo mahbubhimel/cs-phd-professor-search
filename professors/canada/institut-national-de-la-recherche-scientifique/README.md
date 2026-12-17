@@ -14,7 +14,7 @@
 | **Anderson Avila** | Énergie Matériaux Télécommunications Research Centre (Joint appointment: INRS-UQO Joint Research Unit in Cybersecurity) | Cyber Defense and Human Language Processing, LLM Code Generation Security, Spoken Language Understanding, Biometrics | anderson.avila@inrs.ca | [Website](https://aravila.github.io/) · [Scholar](https://scholar.google.com/citations?user=Q0hJ-hAAAAAJ&hl=en) | 🟢 |
 | **Long Bao Le** | Énergie Matériaux Télécommunications Research Centre | Text-Based Semantic Communication Systems, Generative Diffusion Models, Wireless AI, Edge Computing | long.le@inrs.ca | [Website](https://longbaole.github.io/) · [Scholar](https://scholar.google.com.vn/citations?user=-STl68rkz_kC&hl=vi) · [DBLP/S2](https://dblp.org/pid/41/2782) |  |
 | **Douglas O'Shaughnessy** | Énergie Matériaux Télécommunications Research Centre | Natural Language Processing for Information Systems, Speech Processing, Automatic Speech Emotion Recognition | douglas.oshaughnessy@inrs.ca | [Website](https://inrs.ca/en/research/professors/douglas-oshaughnessy/) · [Scholar](https://scholar.google.com/citations?user=AC1Hbw8AAAAJ&hl=en) |  |
-| **Martin Maier** | Énergie Matériaux Télécommunications Research Centre | Symbolic AI, Generative AI, Natural Language Processing, Social AI | martin.maier@inrs.ca |  |  |
+| **Martin Maier** | Énergie Matériaux Télécommunications Research Centre | Symbolic AI, Generative AI, Natural Language Processing, Social AI | martin.maier@inrs.ca | [Source](https://hsi2024.welcometohsi.org/keynote-speakers/) |  |
 
 ## Details
 

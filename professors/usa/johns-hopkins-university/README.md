@@ -35,7 +35,7 @@
 | **Chien-Ming Huang** | Department of Computer Science | Human-Robot Interaction, Human-Computer Interaction, LLM-Aided Robot Applications | chienming.huang@jhu.edu | [Website](https://www.cs.jhu.edu/~cmhuang/) · [Scholar](https://scholar.google.com/citations?user=0kTel90AAAAJ&hl=ja) | 🟢 |
 | **Peirong Liu** | Department of Electrical and Computer Engineering | Medical Image Computing, AI for Healthcare, Foundation Models | peirong@jhu.edu | [Website](https://peirong26.github.io/) | 🟢 |
 | **Raman Arora** | Department of Computer Science | Machine Learning, Robust Adversarial Learning, Representation Learning | arora@cs.jhu.edu | [Website](https://www.cs.jhu.edu/~raman/Home.html) · [Scholar](https://scholar.google.com/citations?user=Spe0xdkAAAAJ&hl=en) | 🟢 |
-| **Tal Linzen** | Department of Computer Science; Cognitive Science | Computational Psycholinguistics, NLP, Syntactic Generalization | tal.linzen@jhu.edu ⚠️ |  |  |
+| **Tal Linzen** | Department of Computer Science; Cognitive Science | Computational Psycholinguistics, NLP, Syntactic Generalization | tal.linzen@jhu.edu ⚠️ | [Source](https://www.ischool.berkeley.edu/events/2020/syntactic-generalization-natural-language-inference) |  |
 
 ## Details
 

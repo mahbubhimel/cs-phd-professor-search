@@ -25,7 +25,7 @@
 | **Rishabh Iyer** | Computer Science | Data-centric AI, LLM Efficiency, Combinatorial Representation Learning, Data Subset Selection | Rishabh.Iyer@utdallas.edu | [Website](https://sites.google.com/view/rishabhiyer/) · [Scholar](https://scholar.google.com/citations?user=l_XxJ1kAAAAJ) · [DBLP/S2](https://openreview.net/profile?id=~Rishabh_K_Iyer2) | 🟢 |
 | **Vibhav Gogate** | Computer Science | Probabilistic Graphical Models, Neuro-symbolic AI, Multi-Video Understanding Agents | vibhav.gogate@utdallas.edu | [Website](https://personal.utdallas.edu/~vibhav.gogate/) · [DBLP/S2](https://dblp.org/pid/14/4229) | 🟢 |
 | **Liang He** | Computer Science | Human-Computer Interaction (HCI), Physical Intelligence, LLM-Based Adaptive Coaching Feedback | liang.he@utdallas.edu | [Website](https://www.lianghe.me/) · [Scholar](https://scholar.google.com/citations?user=AXIunRIAAAAJ) | 🟢 |
-| **Dan Moldovan** | Computer Science | Natural Language Processing, Textual Entailment, Automated Question Answering | moldovan@utdallas.edu |  |  |
+| **Dan Moldovan** | Computer Science | Natural Language Processing, Textual Entailment, Automated Question Answering | moldovan@utdallas.edu | [Source](http://ccc.inaoep.mx/~villasen/bib/molovan.pdf) |  |
 | **Vincent Ng** | Computer Science | Natural Language Processing, Automated Essay Grading, Event Coreference Resolution, LLM-based Intelligent Tutoring Systems, Issue Reproduction | vince@utdallas.edu | [Website](https://vince-nlp.github.io/) · [DBLP/S2](https://www.researchgate.net/profile/Vincent-Ng-13) |  |
 
 ## Details

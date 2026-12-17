@@ -10,33 +10,33 @@
 
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
-| **Omar Khattab** | EECS | Core NLP, Scalable AI Systems, Information Retrieval | okhattab@mit.edu |  | 🟢 |
-| **Jacob Andreas** | EECS | Core NLP, LLMs, Test-time reasoning | jda@mit.edu |  | 🟢 |
-| **Yoon Kim** | EECS | Core NLP, Theoretical Machine Learning, Deep Learning | yoonkim@mit.edu |  | 🟢 |
-| **Roger Levy** | Brain and Cognitive Sciences (BCS) | Core NLP, LLM evaluation, Neurosymbolic reasoning | rplevy@mit.edu |  |  |
-| **Marzyeh Ghassemi** | EECS, joint IMES | Clinical Machine Learning, Medical NLP, LLM Fairness | mghassem@mit.edu |  |  |
-| **David Sontag ℹ️** | EECS, joint IMES | Clinical NLP, Clinical LLMs, Medical Information Extraction | dsontag@mit.edu |  |  |
-| **Collin Stultz** | EECS, joint IMES | Clinical NLP, Cardiovascular predictive modeling | cmstultz@mit.edu ⚠️ |  | 🟢 |
-| **Peter Szolovits** | EECS | Clinical NLP, predictive modeling, medical decision making | psz@mit.edu |  |  |
-| **Pulkit Agrawal** | EECS | Robotics, Embodied AI, Vision-Language Models | pulkitag@mit.edu |  | 🟢 |
-| **Phillip Isola** | EECS | Generative AI, Multimodal Learning, Vision-Language representation | phillipi@mit.edu |  | 🟢 |
-| **Antonio Torralba** | EECS | Multimodal Learning, VLM, Image/Video+Language Understanding | torralba@mit.edu |  |  |
-| **Vincent Sitzmann** | EECS | 3D Scene Representation, Generative AI, Multimodal Video-Language | sitzmann@mit.edu |  |  |
-| **Song Han** | EECS | Efficient AI architecture, tinyML, LLM systems engineering | songhan@mit.edu |  |  |
-| **Armando Solar-Lezama** | EECS | Code Generation, Program Synthesis, Neurosymbolic AI | asolar@csail.mit.edu |  | 🟢 |
-| **Dylan Hadfield-Menell** | EECS | LLM Safety, Fairness, AI Alignment | dylanhm@mit.edu |  |  |
-| **Stefanie Jegelka ℹ️** | EECS | Graph Neural Networks, LLM Safety/Fairness, representation learning | stefje@csail.mit.edu |  |  |
-| **Arvind Satyanarayan** | EECS | HCI, Visual Analytics, Conversational AI/LLMs | arvindsatya@mit.edu |  |  |
-| **Tommi Jaakkola** | EECS, joint IDSS | Generative AI for scientific domains, structural ML, NLP | tommi@csail.mit.edu |  |  |
-| **Boris Katz** | CSAIL | Natural Language Understanding, Question Answering, Multimodal Information Access | boris@csail.mit.edu |  |  |
-| **Jim Glass** | CSAIL | Speech Processing and Natural Language Processing | glass@mit.edu |  |  |
-| **Edward Gibson** | Brain and Cognitive Sciences (BCS) | Computational Linguistics and theoretical syntax | egibson@mit.edu |  |  |
-| **Robert Berwick** | EECS | Computational models of language acquisition and natural language processing | berwick@csail.mit.edu |  |  |
-| **Alexander Amini** | CSAIL | Generative AI, Robotics, and Deep Learning | amini@mit.edu |  | 🟢 |
-| **Regina Barzilay** | EECS | Clinical NLP, Natural Language Processing, deep learning for oncology/chemistry | regina@csail.mit.edu |  |  |
-| **Kaiming He** | EECS | Vision-Language representation, Computer Vision, Generative AI | kaiming@mit.edu |  | 🟢 |
-| **Tim Kraska** | EECS | LLM for Data Systems, Text-to-SQL, LLM Agents | kraska@mit.edu |  |  |
-| **Joshua Tenenbaum** | Brain and Cognitive Sciences (BCS) | Cognitive AI, probabilistic program induction, LLM common-sense reasoning | jbt@csail.mit.edu |  |  |
+| **Omar Khattab** | EECS | Core NLP, Scalable AI Systems, Information Retrieval | okhattab@mit.edu | [Website](https://omarkhattab.com) | 🟢 |
+| **Jacob Andreas** | EECS | Core NLP, LLMs, Test-time reasoning | jda@mit.edu | [Website](https://jda.mit.edu) | 🟢 |
+| **Yoon Kim** | EECS | Core NLP, Theoretical Machine Learning, Deep Learning | yoonkim@mit.edu | [Website](https://yoonkim.mit.edu) | 🟢 |
+| **Roger Levy** | Brain and Cognitive Sciences (BCS) | Core NLP, LLM evaluation, Neurosymbolic reasoning | rplevy@mit.edu | [Website](https://cpl.mit.edu) |  |
+| **Marzyeh Ghassemi** | EECS, joint IMES | Clinical Machine Learning, Medical NLP, LLM Fairness | mghassem@mit.edu | [Website](https://healthyml.org) |  |
+| **David Sontag ℹ️** | EECS, joint IMES | Clinical NLP, Clinical LLMs, Medical Information Extraction | dsontag@mit.edu | [Website](https://clinicalml.org) |  |
+| **Collin Stultz** | EECS, joint IMES | Clinical NLP, Cardiovascular predictive modeling | cmstultz@mit.edu ⚠️ | [Source](https://imes.mit.edu/people/faculty/collin-stultz) | 🟢 |
+| **Peter Szolovits** | EECS | Clinical NLP, predictive modeling, medical decision making | psz@mit.edu | [Source](https://www.csail.mit.edu/person/peter-szolovits) |  |
+| **Pulkit Agrawal** | EECS | Robotics, Embodied AI, Vision-Language Models | pulkitag@mit.edu | [Website](https://people.csail.mit.edu/pulkitag) | 🟢 |
+| **Phillip Isola** | EECS | Generative AI, Multimodal Learning, Vision-Language representation | phillipi@mit.edu | [Website](https://web.mit.edu/phillipi/) | 🟢 |
+| **Antonio Torralba** | EECS | Multimodal Learning, VLM, Image/Video+Language Understanding | torralba@mit.edu | [Source](https://www.csail.mit.edu/person/antonio-torralba) |  |
+| **Vincent Sitzmann** | EECS | 3D Scene Representation, Generative AI, Multimodal Video-Language | sitzmann@mit.edu | [Source](https://www.csail.mit.edu/person/vincent-sitzmann) |  |
+| **Song Han** | EECS | Efficient AI architecture, tinyML, LLM systems engineering | songhan@mit.edu | [Source](https://www.eecs.mit.edu/people/song-han/) |  |
+| **Armando Solar-Lezama** | EECS | Code Generation, Program Synthesis, Neurosymbolic AI | asolar@csail.mit.edu | [Source](https://www.csail.mit.edu/person/armando-solar-lezama) | 🟢 |
+| **Dylan Hadfield-Menell** | EECS | LLM Safety, Fairness, AI Alignment | dylanhm@mit.edu | [Source](https://meche.mit.edu/people/staff/dylanhm@mit.edu) |  |
+| **Stefanie Jegelka ℹ️** | EECS | Graph Neural Networks, LLM Safety/Fairness, representation learning | stefje@csail.mit.edu | [Source](https://idss.mit.edu/staff/stefanie-jegelka/) |  |
+| **Arvind Satyanarayan** | EECS | HCI, Visual Analytics, Conversational AI/LLMs | arvindsatya@mit.edu | [Source](https://www.csail.mit.edu/person/arvind-satyanarayan) |  |
+| **Tommi Jaakkola** | EECS, joint IDSS | Generative AI for scientific domains, structural ML, NLP | tommi@csail.mit.edu | [Source](https://www.csail.mit.edu/person/tommi-jaakkola) |  |
+| **Boris Katz** | CSAIL | Natural Language Understanding, Question Answering, Multimodal Information Access | boris@csail.mit.edu | [Source](https://www.csail.mit.edu/person/boris-katz) |  |
+| **Jim Glass** | CSAIL | Speech Processing and Natural Language Processing | glass@mit.edu | [Source](https://www.csail.mit.edu/person/jim-glass) |  |
+| **Edward Gibson** | Brain and Cognitive Sciences (BCS) | Computational Linguistics and theoretical syntax | egibson@mit.edu | [Source](https://bcs.mit.edu/directory/edward-gibson) |  |
+| **Robert Berwick** | EECS | Computational models of language acquisition and natural language processing | berwick@csail.mit.edu | [Source](https://www.csail.mit.edu/person/robert-berwick) |  |
+| **Alexander Amini** | CSAIL | Generative AI, Robotics, and Deep Learning | amini@mit.edu | [Website](https://aminialexander.com) | 🟢 |
+| **Regina Barzilay** | EECS | Clinical NLP, Natural Language Processing, deep learning for oncology/chemistry | regina@csail.mit.edu | [Website](https://regina.csail.mit.edu) |  |
+| **Kaiming He** | EECS | Vision-Language representation, Computer Vision, Generative AI | kaiming@mit.edu | [Website](https://people.csail.mit.edu/kaiming/) | 🟢 |
+| **Tim Kraska** | EECS | LLM for Data Systems, Text-to-SQL, LLM Agents | kraska@mit.edu | [Source](https://ldos.utexas.edu/events/researchschool/speakers) |  |
+| **Joshua Tenenbaum** | Brain and Cognitive Sciences (BCS) | Cognitive AI, probabilistic program induction, LLM common-sense reasoning | jbt@csail.mit.edu | [Website](https://cocosci.mit.edu) |  |
 
 ## Details
 

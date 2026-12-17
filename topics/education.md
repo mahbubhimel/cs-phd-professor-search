@@ -27,7 +27,7 @@
 | Virginia de Sa | [UCSD](../professors/usa/university-of-california-san-diego/README.md) | Machine Learning, Natural Language Processing for Medical Diagnosis, Generative AI in … | desa@ucsd.edu ⚠️ |  |
 | J.D. Zamfirescu-Pereira | [UCLA](../professors/usa/university-of-california-los-angeles/README.md) | HCI (Human-Computer Interaction)+AI, LLM prompts, AI assistants for CS education … | zamfi@cs.ucla.edu | 🟢 |
 | Wei Ai | [UMD](../professors/usa/university-of-maryland-college-park/README.md) | data science for social good \| AI for K-12 education \| recommender systems \| information … | aiwei@umd.edu ⚠️ | 🟢 |
-| Ryan Baker ℹ️ | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Educational Data Mining, Learning Analytics, Large Language Models in Education | see website |  |
+| Ryan Baker ℹ️ | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Educational Data Mining, Learning Analytics, Large Language Models in Education | see links |  |
 | Andrew Lan | [UMass](../professors/usa/university-of-massachusetts-amherst/README.md) | Machine Learning for Education, NLP methods for personalized learning, Generative AI for … | andrewlan@cs.umass.edu |  |
 | Kristin Stephens-Martinez | [Duke](../professors/usa/duke-university/README.md) | CS Education, Education Technology, LLM-powered Programming Assistants, Help-seeking with … | ksm@cs.duke.edu |  |
 | Diana Freed | [Brown](../professors/usa/brown-university/README.md) | Human-LLM Collaboration, Generative AI for Education, AI Governance | diana_freed@brown.edu |  |
@@ -38,7 +38,7 @@
 | Mark Warschauer | [UCI](../professors/usa/university-of-california-irvine/README.md) | Generative AI in education, AI literacy, automated essay scoring, and conversational … | markw@uci.edu |  |
 | Yan Chen | [VT](../professors/usa/virginia-tech/README.md) | Human-AI interaction \| LLM-powered &amp; conversational-AI tools for data workers and … | ych@vt.edu |  |
 | Chris (D. Chris) Brown | [VT](../professors/usa/virginia-tech/README.md) | Software engineering &amp; developer tools \| generative-AI / LLM assistants for developers \| … | dcbrown@vt.edu |  |
-| Danielle S. McNamara | [ASU](../professors/usa/arizona-state-university/README.md) | Intelligent tutoring systems, NLP, Cognitive Sciences, Educational Technology | see website | 🟢 |
+| Danielle S. McNamara | [ASU](../professors/usa/arizona-state-university/README.md) | Intelligent tutoring systems, NLP, Cognitive Sciences, Educational Technology | see links | 🟢 |
 | James H. Martin | [CU Boulder](../professors/usa/university-of-colorado-boulder/README.md) | Natural Language Processing, Computational Semantics, Conversational AI for Education | james.martin@colorado.edu ⚠️ |  |
 | Kevin Gold | [BU](../professors/usa/boston-university/README.md) | LLM-powered tutors, practice problem generation, AI in education | klgold@bu.edu |  |
 | Kristy Elizabeth Boyer | [UF](../professors/usa/university-of-florida/README.md) | AI in Education, Natural Language Dialogue, Conversational Agents, Intelligent Tutoring … | keboyer@ufl.edu |  |
@@ -142,7 +142,7 @@
 | Liang Chen | [UNBC](../professors/canada/university-of-northern-british-columbia/README.md) | Artificial Intelligence, Data Mining, Intelligent Language Tutoring Systems, Sentiment … | liang.chen@unbc.ca | 🟢 |
 | Vanessa Figueiredo | [URegina](../professors/canada/university-of-regina/README.md) | Large Language Models (LLM), Prompt Engineering, Cognitive Scaffolding, Intelligent … | vanessa.figueiredo@uregina.ca |  |
 | Julita Vassileva | [USask](../professors/canada/university-of-saskatchewan/README.md) | Conversational AI interaction, personalized persuasion, LLM interfaces, affective … | jiv@cs.usask.ca |  |
-| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see website |  |
+| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see links |  |
 | Roger Nkambou | [UQAM](../professors/canada/universite-du-quebec-a-montreal/README.md) | Intelligent Tutoring Systems, Knowledge-Based Systems, LLM for Education, Affective … | nkambou.roger@uqam.ca |  |
 | Haytham Qushtom | [Laurier](../professors/canada/wilfrid-laurier-university/README.md) | Large Language Models, Multi-agent AI Systems, AI-assisted Educational Technologies … | qushtom@wlu.ca |  |
 

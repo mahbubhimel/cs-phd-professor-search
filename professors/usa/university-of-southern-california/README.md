@@ -17,20 +17,20 @@
 | **Dani Yogatama** | Department of Computer Science | NLP, Large Language Models, Multimodal Foundation Models | yogatama@usc.edu | [Website](https://dyogatama.github.io/) |  |
 | **Xuezhe Ma** | Department of Computer Science | NLP, Large Language Models, Deep Generative Models, Representation Learning, Sequence Modeling | xuezhema@usc.edu | [Website](https://xuezhemax.github.io/) |  |
 | **Jesse Thomason** | Department of Computer Science | RoboNLP, Vision-Language-Action Models, Embodied AI, Grounding Language in Actions | jessetho@usc.edu | [Website](https://jessethomason.com/) · [Scholar](https://scholar.google.com/citations?user=8BeTDr0AAAAJ&hl=en) |  |
-| **Jonathan May** | Department of Computer Science | NLP, Machine Translation, Semantic Parsing, Dialogue Systems, Chatbots | jonmay@isi.edu |  |  |
+| **Jonathan May** | Department of Computer Science | NLP, Machine Translation, Semantic Parsing, Dialogue Systems, Chatbots | jonmay@isi.edu | [Source](https://www.isi.edu/directory/jonathan-may/) |  |
 | **Yue Wang** | Department of Computer Science | Robotics, Vision-Language Models for Physical World Understanding, Generative Data Engines | yue.w@usc.edu | [Website](https://yuewang.xyz/) | 🟢 |
 | **Willie Neiswanger** | Department of Computer Science | Generative AI, LLMs, AI-for-Science, Multimodal Models, Uncertainty Quantification | neiswang@usc.edu ⚠️ | [Website](https://willieneis.github.io/) |  |
-| **Shrikanth Narayanan** | Ming Hsieh Department of Electrical and Computer Engineering; Joint: Computer Science, Linguistics, Psychology | Speech Processing, NLP, Affective Computing, Conversational AI, Machine Intelligence | shri@sipi.usc.edu |  |  |
+| **Shrikanth Narayanan** | Ming Hsieh Department of Electrical and Computer Engineering; Joint: Computer Science, Linguistics, Psychology | Speech Processing, NLP, Affective Computing, Conversational AI, Machine Intelligence | shri@sipi.usc.edu | [Source](https://dornsife.usc.edu/profile/shrikanth-narayanan/) |  |
 | **Morteza Dehghani** | Department of Psychology; Joint: Computer Science | NLP for Computational Social Science, Moral Psychology, Hate Speech Detection | mdehghan@usc.edu | [Scholar](https://scholar.google.com/citations?user=my6AUyAAAAAJ&hl=en) |  |
 | **Emilio Ferrara** | Department of Computer Science; Joint: Communication | Computational Social Science, Generative AI Bias, Social Bots, Misinformation | emiliofe@usc.edu | [Website](http://www.emilio.ferrara.name) |  |
 | **Jay Pujara** | Department of Computer Science | Knowledge Graphs, Machine Learning, AI | jpujara@isi.edu | [Website](https://www.jaypujara.org) |  |
-| **Mayank Kejriwal** | Department of Industrial and Systems Engineering | Knowledge Graphs, Generative AI, NLP for Social Good, Neuro-symbolic AI | kejriwal@isi.edu |  |  |
+| **Mayank Kejriwal** | Department of Industrial and Systems Engineering | Knowledge Graphs, Generative AI, NLP for Social Good, Neuro-symbolic AI | kejriwal@isi.edu | [Source](https://viterbi.usc.edu/directory/faculty/Kejriwal/Mayank) |  |
 | **Craig Knoblock** | Department of Computer Science; Joint: Spatial Sciences | Knowledge Graphs, Semantic Web, Information Extraction | knoblock@isi.edu | [Website](https://usc-isi-i2.github.io/knoblock/) |  |
-| **Muhao Chen ℹ️** | Department of Computer Science | Natural Language Understanding, Knowledge Acquisition, Information Extraction | muhaoche@usc.edu |  |  |
+| **Muhao Chen ℹ️** | Department of Computer Science | Natural Language Understanding, Knowledge Acquisition, Information Extraction | muhaoche@usc.edu | [Source](https://viterbi.usc.edu/directory/faculty/Chen/Muhao) |  |
 | **Marjorie Freedman** | USC Information Sciences Institute | Information Extraction, Dialogue Systems, Question Answering, LLM Redaction | mrf@isi.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=m6rHMc0AAAAJ&hl=fr) · [DBLP/S2](https://dblp.org/pid/93/4232) |  |
-| **Pedro Szekely** | Department of Computer Science | Semantic Web, Knowledge Graphs | pszekely@isi.edu |  |  |
-| **Souti Chattopadhyay** | Department of Computer Science | Human-Computer Interaction, Software Engineering, AI Interfaces | schattop@usc.edu ⚠️ |  |  |
-| **Ralph Weischedel** | USC Information Sciences Institute | Natural Language Processing, Information Extraction | weisched@isi.edu ⚠️ |  |  |
+| **Pedro Szekely** | Department of Computer Science | Semantic Web, Knowledge Graphs | pszekely@isi.edu | [Source](https://viterbischool.usc.edu/news/2015/11/pedro-szekely-and-team-win-best-paper/) |  |
+| **Souti Chattopadhyay** | Department of Computer Science | Human-Computer Interaction, Software Engineering, AI Interfaces | schattop@usc.edu ⚠️ | [Source](https://viterbischool.usc.edu/news/2022/10/seven-new-faculty-join-uscs-department-of-computer-science/) |  |
+| **Ralph Weischedel** | USC Information Sciences Institute | Natural Language Processing, Information Extraction | weisched@isi.edu ⚠️ | [Source](https://www.isi.edu/research-groups-nlg/people/) |  |
 
 ## Details
 

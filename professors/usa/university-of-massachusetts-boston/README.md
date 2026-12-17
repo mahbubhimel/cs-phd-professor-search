@@ -18,9 +18,9 @@
 | **Ping Chen** | Engineering | Natural Language Processing, LLM-based Question Answering, R-RAG (Reference answer and rubric based Retrieval-Augmented Generation) for automatic grading | Ping.Chen@umb.edu | [Website](http://www.cs.umb.edu/~pchen) · [Scholar](https://scholar.google.com/citations?user=sVuVLNoAAAAJ&hl=en) |  |
 | **Wei Ding** | Computer Science | Computational semantics, NLP, Applied AI | wei.ding@umb.edu | [Website](https://www.cs.umb.edu/~ding/) |  |
 | **Tarikul Islam Papon** | Computer Science | Data systems for LLMs, agentic workflows, KV (Key-Value) cache footprint optimization for LLM inference | T.Papon@umb.edu | [Scholar](https://scholar.google.com/citations?user=dwKLrWIAAAAJ&hl=en) |  |
-| **Stephen Chang** | Computer Science | Software Engineering AI, CodeGen models, evaluating code generation with NLP metrics | Stephen.Chang@umb.edu |  |  |
+| **Stephen Chang** | Computer Science | Software Engineering AI, CodeGen models, evaluating code generation with NLP metrics | Stephen.Chang@umb.edu | [Source](https://www.iccq.ru/2023.html) |  |
 | **Yinxin Wan** | Computer Science | LLM API (Application Programming Interface) security, behavioral consistency of commercial LLM gateways, Smart Home Agents | Yinxin.Wan@umb.edu | [Website](https://www.cs.umb.edu/~ywan/) · [Scholar](https://scholar.google.com.py/citations?user=7JufleoAAAAJ&hl=en) |  |
-| **Kenneth Fletcher** | Computer Science | Recommender systems utilizing Knowledge Graphs and NLP/Transformer architectures | Kenneth.Fletcher@umb.edu |  |  |
+| **Kenneth Fletcher** | Computer Science | Recommender systems utilizing Knowledge Graphs and NLP/Transformer architectures | Kenneth.Fletcher@umb.edu | [Source](https://scholarworks.umb.edu/doctoral_dissertations/712/) |  |
 | **George Mikros ℹ️** | Applied Linguistics | Computational stylistics, forensic linguistics, explainable AI in readability analysis | Georgios.Mikros@umb.edu ⚠️ | [Website](http://users.uoa.gr/~gmikros/) |  |
 
 ## Details

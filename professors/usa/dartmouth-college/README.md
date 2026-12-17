@@ -25,11 +25,11 @@
 | **Saeed Hassanpour** | Biomedical Data Science; Computer Science (Adjunct); Epidemiology | Clinical NLP, Clinical Text Mining, Medical Image Analysis, Deep Learning in Healthcare | Saeed.Hassanpour@dartmouth.edu | [Website](http://www.hassanpourlab.com) |  |
 | **Nicholas C. Jacobson** | Biomedical Data Science; Psychiatry; Computer Science | Digital Phenotyping, Generative AI Chatbots, Deep Learning Models for Mental Health | Nicholas.C.Jacobson@dartmouth.edu | [Website](https://www.nicholasjacobson.com/) | 🟢 |
 | **Andrew Thomas Campbell** | Computer Science | Ubiquitous Computing, Applied Machine Learning, Mental Health AI Assistants | Andrew.T.Campbell@dartmouth.edu | [Website](https://www.cs.dartmouth.edu/~campbell/) |  |
-| **Indrani Bhattacharya** | Biomedical Data Science | Multimodal Machine Learning for Healthcare, Medical Image Analysis, Social Signal Processing | Indrani.Bhattacharya@dartmouth.edu |  |  |
+| **Indrani Bhattacharya** | Biomedical Data Science | Multimodal Machine Learning for Healthcare, Medical Image Analysis, Social Signal Processing | Indrani.Bhattacharya@dartmouth.edu | [Source](https://www.c4tbh.org/meet-our-team/indrani-bhattacharya/) |  |
 | **Rolando Coto-Solano** | Linguistics; Computer Science (Adjunct) | NLP and ASR (Automatic Speech Recognition) in Indigenous Languages, Machine Translation, Computational Sociophonetics | Rolando.A.Coto.Solano@dartmouth.edu | [Website](https://www.rolandocoto.com/) |  |
-| **Eugene Santos Jr.** | Engineering | Nonlinear Decision-Making, Intent Inferencing, AI Hallucination, Adversarial Modeling | Eugene.Santos.Jr@dartmouth.edu |  |  |
-| **V.S. Subrahmanian** | Cybersecurity, Technology, and Society | Big Data Analytics, Social Network Data, Text Analytics, Cybersecurity | Venkatramanan.Siva.Subrahmanian@dartmouth.edu ⚠️ |  |  |
-| **Kenneth Lai** | Linguistics | Medical Natural Language Processing, Multimodal Meaning Representations, Computational Semantics | Kenneth.Han.Lai@dartmouth.edu ⚠️ |  |  |
+| **Eugene Santos Jr.** | Engineering | Nonlinear Decision-Making, Intent Inferencing, AI Hallucination, Adversarial Modeling | Eugene.Santos.Jr@dartmouth.edu | [Source](https://engineering.dartmouth.edu/community/faculty/eugene-santos-jr) |  |
+| **V.S. Subrahmanian** | Cybersecurity, Technology, and Society | Big Data Analytics, Social Network Data, Text Analytics, Cybersecurity | Venkatramanan.Siva.Subrahmanian@dartmouth.edu ⚠️ | [Source](https://faculty-directory.dartmouth.edu/vs-subrahmanian) |  |
+| **Kenneth Lai** | Linguistics | Medical Natural Language Processing, Multimodal Meaning Representations, Computational Semantics | Kenneth.Han.Lai@dartmouth.edu ⚠️ | [Source](https://faculty-directory.dartmouth.edu/kenneth-lai) |  |
 
 ## Details
 

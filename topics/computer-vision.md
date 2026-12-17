@@ -38,7 +38,7 @@
 | Justin Johnson | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Vision-Language Models, Generative AI, image generation, 3D reasoning, visual reasoning | justincj@umich.edu |  |
 | Stella Yu ℹ️ | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Vision-Language Models, unsupervised representation learning, sound-vision integration … | stellayu@umich.edu |  |
 | Emily Mower Provost | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Affective Computing, multimodal interfaces, emotion recognition, speech and video … | emilykmp@umich.edu ⚠️ |  |
-| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see website |  |
+| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see links |  |
 | Georgia Gkioxari | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Vision-Language Models (VLM), visual representation learning, Large Language Model (LLM) … | georgia@caltech.edu ⚠️ |  |
 | Katherine L. (Katie) Bouman | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Computational imaging, text-to-visual generation, integrating physics with machine … | klbouman@caltech.edu |  |
 | Carl Vondrick | [Columbia](../professors/usa/columbia-university/README.md) | Computer Vision, Vision-Language Models, Video-Language Understanding | vondrick@cs.columbia.edu ⚠️ |  |
@@ -162,7 +162,7 @@
 | Yang Li | [ISU](../professors/usa/iowa-state-university/README.md) | LLM acceleration, code generation, Video LLM compression, on-device AI | yangli1@iastate.edu | 🟢 |
 | Fuxin Li | [OSU](../professors/usa/oregon-state-university/README.md) | Computer Vision, Explainable Deep Learning, Analyzing Vision-Language Models (VLMs) | fuxin.li@oregonstate.edu | 🟢 |
 | Richard J. Radke | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Interaction, 3D Segmentation | rjradke@ecse.rpi.edu |  |
-| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see website |  |
+| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see links |  |
 | Barbara Cutler | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | CSCW, Interface Design, Integrating ML/NLP for Moderation, LLM Code Generation for … | cutleb@rpi.edu ⚠️ |  |
 | Mei Si | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Cognitive Modeling, Virtual Agents, Incremental Learning from 2D Images, NLP | sim@rpi.edu ⚠️ |  |
 | Senem Velipasalar | [Syracuse](../professors/usa/syracuse-university/README.md) | Machine learning, 3D point cloud segmentation, computer vision, and thermal/visible-range … | svelipas@syr.edu |  |

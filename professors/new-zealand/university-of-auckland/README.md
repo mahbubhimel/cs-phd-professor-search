@@ -23,7 +23,7 @@
 | **Seyed Reza Shahamiri** | Department of Electrical, Computer, and Software Engineering | Dysarthric Speech Recognition (speech recognition tailored for individuals with motor speech disorders affecting articulation), NLP, Deep Learning, AI in Healthcare, Speech and speaker identification | reza.shahamiri@auckland.ac.nz | [Scholar](https://scholar.google.com/citations?user=TBKXmF4AAAAJ&hl=en) |  |
 | **Catherine Watson** | Department of Electrical, Computer, and Software Engineering | Acoustic phonetics, Speech synthesis, te reo Māori Text-to-Speech (TTS), Pronunciation feedback, Vowel Space Visualisation | c.watson@auckland.ac.nz ⚠️ | [Scholar](https://scholar.google.com/citations?user=gwabgvAAAAAJ&hl=en) |  |
 | **Jesin James** | Department of Electrical, Computer, and Software Engineering | Speech Signal Processing, te reo Māori Text-To-Speech (TTS), Speech Emotion Recognition (Māori Emotional Speech Corpus), Engineering Education | jesin.james@auckland.ac.nz | [Website](https://profiles.auckland.ac.nz/jesin-james) · [Scholar](https://scholar.google.com/citations?user=XiDLb_sAAAAJ&hl=en) |  |
-| **Jim Warren** | School of Computer Science | Health Informatics, AI agents as mental health tools, Explainability of algorithms based on large data sets | jim@cs.auckland.ac.nz ⚠️ |  |  |
+| **Jim Warren** | School of Computer Science | Health Informatics, AI agents as mental health tools, Explainability of algorithms based on large data sets | jim@cs.auckland.ac.nz ⚠️ | [Source](https://www.ethicalcomputing.auckland.ac.nz/about/) |  |
 
 ## Details
 

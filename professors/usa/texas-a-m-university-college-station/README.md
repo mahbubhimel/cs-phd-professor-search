@@ -19,14 +19,14 @@
 | **Tomer Galanti** | Computer Science &amp; Engineering | Theoretical and algorithmic foundations of deep learning and large language models | galanti@tamu.edu | [Website](https://tomergalanti.github.io/) |  |
 | **Shuiwang Ji** | Computer Science &amp; Engineering | AI for science and engineering, physics-informed machine learning, language models and agents | sji@tamu.edu | [Website](https://people.tamu.edu/~sji/) · [Scholar](https://scholar.google.com/citations?user=BZGj6sAAAAAJ&hl=en) |  |
 | **Yi Zhou** | Computer Science &amp; Engineering | LLM learning theory, in-context learning, nonconvex optimization, reinforcement learning | yi.zhou@tamu.edu | [Website](https://sites.google.com/site/yizhouhomepage/home) · [Scholar](https://scholar.google.com/citations?user=4fK8bYIAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/01/1901) | 🟢 |
-| **James Caverlee** | Computer Science &amp; Engineering | Recommender systems, natural language processing | caverlee@tamu.edu |  |  |
+| **James Caverlee** | Computer Science &amp; Engineering | Recommender systems, natural language processing | caverlee@tamu.edu | [Source](https://texas-nlp.github.io/) |  |
 | **Xiaoning Qian** | Electrical &amp; Computer Engineering; joint Computer Science &amp; Engineering | Bayesian methods, bioinformatics, uncertainty quantification for LLMs, prompt optimization | xqian@tamu.edu | [Website](https://xqian37.github.io/) | 🟢 |
 | **Dileep Kalathil** | Electrical &amp; Computer Engineering; joint Computer Science &amp; Engineering | Reinforcement learning theory, deep reinforcement learning, fine-tuning of language models | dileep.kalathil@tamu.edu | [Website](http://people.tamu.edu/~dileep.kalathil/) · [Scholar](https://scholar.google.com/citations?user=S24XFwwAAAAJ&hl=en) |  |
 | **Nitesh Saxena** | Computer Science &amp; Engineering | Cybersecurity, AI Security, LLM jailbreaks, phishing detection using LLM reasoning frameworks | nsaxena@tamu.edu | [Website](https://nsaxena.engr.tamu.edu/) |  |
 | **Zhiyuan Yu** | Computer Science &amp; Engineering | AI Security, jailbreak prompts against LLMs, cyber-physical systems | zhiyuanyu@tamu.edu | [Website](https://zhiyuanyu.org/) |  |
-| **Hadi Salman** | Statistics | Applied Machine Learning, LLM reasoning, LLM security, Bioinformatics | hadi.salman@tamu.edu |  |  |
+| **Hadi Salman** | Statistics | Applied Machine Learning, LLM reasoning, LLM security, Bioinformatics | hadi.salman@tamu.edu | [Source](https://artsci.tamu.edu/statistics/contact/profiles/hadi-salman.html) |  |
 | **Nick Duffield** | Electrical &amp; Computer Engineering; joint Computer Science &amp; Engineering | Data and network science, natural language processing for Earth Science data, graph stream sampling | duffieldng@tamu.edu | [Website](https://nickduffield.net/) |  |
-| **Ricardo Gutierrez-Osuna** | Computer Science &amp; Engineering | Speech processing, affective computing, integrating emotion nuance into LLM responses | rgutier@tamu.edu |  |  |
+| **Ricardo Gutierrez-Osuna** | Computer Science &amp; Engineering | Speech processing, affective computing, integrating emotion nuance into LLM responses | rgutier@tamu.edu | [Source](https://engineering.tamu.edu/cse/profiles/gutierrez-osuna-ricardo.html) |  |
 | **Jian Tao** | Performance, Visualization &amp; Fine Arts; joint Electrical &amp; Computer Engineering | Digital twins, agentic architectures, multi-modal retrieval-augmented generation (RAG) | jtao@tamu.edu | [Website](https://tx.ag/jtao) |  |
 
 ## Details

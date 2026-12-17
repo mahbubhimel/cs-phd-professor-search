@@ -103,9 +103,9 @@ function card(p) {
   };
   const where = el("p", { className: "where" }, link(uni, REPO + country + "/" + slug + "/README.md"), ` · ${data.countries[country]}`, rank ? ` · US News CS #${rank}` : "", p.d ? ` · ${p.d}` : "");
   const row = el("div", { className: "row" },
-    p.e ? el("a", { href: "mailto:" + p.e, textContent: p.e }) : el("span", { textContent: "Email: see website" }),
+    p.e ? el("a", { href: "mailto:" + p.e, textContent: p.e }) : el("span", { textContent: "Email: see links" }),
     p.x ? el("span", { className: "pill warn", textContent: "double-check email" }) : null,
-    link("Website", p.w), link("Scholar", p.g), link("DBLP/S2", p.b),
+    link("Website", p.w), link("Scholar", p.g), link("DBLP/S2", p.b), link("Source", p.s),
     p.o === 1 ? el("span", { className: "pill good", textContent: "PhD openings mentioned" }) : null,
     p.o === -1 ? el("span", { className: "pill bad", textContent: "Not taking students" }) : null,
     p.h && p.o !== -1 ? el("span", { className: "pill warn", textContent: "Read the notes" }) : null);
@@ -156,7 +156,7 @@ function download() {
   // A leading = + - @ would run as a formula in a spreadsheet, so neutralise it.
   const cell = v => `"${String(v ?? "").replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
   const rows = [["Professor", "University", "Country", "Department", "Research focus", "Email", "Double-check email", "PhD status", "PhD note", "Website", "Google Scholar", "Notes"],
-    ...results.map(p => { const u = data.universities[p.u]; return [p.n, u[0], data.countries[u[2]].replace(/^\S+ /, ""), p.d, p.r, p.e, p.x ? "yes" : "", { 1: "openings mentioned", "-1": "not taking students" }[p.o], p.on, p.w, p.g, p.nt]; })];
+    ...results.map(p => { const u = data.universities[p.u]; return [p.n, u[0], data.countries[u[2]].replace(/^\S+ /, ""), p.d, p.r, p.e, p.x ? "yes" : "", { 1: "openings mentioned", "-1": "not taking students" }[p.o], p.on, p.w || p.s, p.g, p.nt]; })];
   const url = URL.createObjectURL(new Blob(["﻿" + rows.map(r => r.map(cell).join(",")).join("\r\n")], { type: "text/csv" }));
   el("a", { href: url, download: "professors.csv" }).click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);

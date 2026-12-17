@@ -18,7 +18,7 @@
 | **Saeid Tizpaz-Niari** | Computer Science | Responsible AI, software engineering, algorithmic fairness, LLM safety, AI debugging | saeid@uic.edu | [Website](https://tizpaz.github.io/) · [Scholar](https://scholar.google.com/citations?user=eQnKAqsAAAAJ&hl=en) |  |
 | **Abolfazl Asudeh** | Computer Science | Data Equity Systems, Algorithmic Fairness, Data-centric AI, LLM bias mitigation | asudeh@uic.edu | [Scholar](https://scholar.google.com/citations?user=cJXIgasAAAAJ&hl=en) |  |
 | **Xinhua Zhang** | Computer Science | Machine learning, large language models, trustworthy learning, inverse reinforcement learning | zhangx@uic.edu | [Website](https://www.cs.uic.edu/~zhangx) · [Scholar](https://scholar.google.com/citations?user=jrkrn3sAAAAJ&hl=en) |  |
-| **Sathya Ravi** | Computer Science | Computer vision, vision-language models, CLIP, patent analysis, multimodal retrieval | sathya@uic.edu |  |  |
+| **Sathya Ravi** | Computer Science | Computer vision, vision-language models, CLIP, patent analysis, multimodal retrieval | sathya@uic.edu | [Source](https://cs.uic.edu/profiles/sathya/) |  |
 | **Gyu-Ho Shin** | Linguistics | Computational language science, natural language processing, language acquisition, explainability, AI literacy | ghshin@uic.edu | [Website](https://gyuhoshin.weebly.com/) · [Scholar](https://scholar.google.com/citations?user=sN5DVoIAAAAJ&hl=en) |  |
 | **Philip S. Yu** | Computer Science | Big data, data mining, NLP, social networks, data stream | psyu@uic.edu | [Scholar](https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en) |  |
 

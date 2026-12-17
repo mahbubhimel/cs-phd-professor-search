@@ -15,8 +15,8 @@
 | **Yanqiu (Autumn) Wu** | School of Computing | Artificial Intelligence, LLM Alignment, Deep Reinforcement Learning, Quantum Machine Learning | yanqiu.wu@mq.edu.au | [Website](https://sites.google.com/nyu.edu/yanqiu-autumn-wu/home) |  |
 | **Amin Beheshti** | School of Computing | Applied Artificial Intelligence, Cognitive Computing, NLP Applications | amin.beheshti@mq.edu.au | [Scholar](https://scholar.google.com/citations?user=nl4wL14AAAAJ) |  |
 | **Shan (Emma) Xue** | School of Computing | Generative Artificial Intelligence, Deep Probabilistic Models, Machine Learning, Graph Representation | emma.xue@mq.edu.au | [Scholar](https://scholar.google.com/citations?user=sQ3V9VIAAAAJ) |  |
-| **Antonio Di Ieva** | Macquarie Medical School; Joint appointment: Centre for Applied Artificial Intelligence, School of Computing | Medical NLP, Large Language Models in Neurosurgery | Antonio.diieva@mq.edu.au |  |  |
-| **Mark Johnson** | School of Computing | Computational Linguistics, Large Language Models, Agentic Architectures | mark.johnson@mq.edu.au ⚠️ |  |  |
+| **Antonio Di Ieva** | Macquarie Medical School; Joint appointment: Centre for Applied Artificial Intelligence, School of Computing | Medical NLP, Large Language Models in Neurosurgery | Antonio.diieva@mq.edu.au | [Source](https://pubmed.ncbi.nlm.nih.gov/39523266/) |  |
+| **Mark Johnson** | School of Computing | Computational Linguistics, Large Language Models, Agentic Architectures | mark.johnson@mq.edu.au ⚠️ | [Source](https://www.mq.edu.au/__data/assets/pdf_file/0006/1332870/Mark-Johnson.pdf) |  |
 | **Diego Molla-Aliod** | School of Computing | Natural Language Processing, Computational Linguistics, Question Answering, Medical Texts, Agentic Design | diego.molla-aliod@mq.edu.au | [Website](http://comp.mq.edu.au/~diego/) · [Scholar](https://scholar.google.com/citations?user=g5hZcUgAAAAJ) |  |
 | **Rolf Schwitter** | School of Computing | Natural Language Processing, Computational Linguistics, Language Technology, Controlled Natural Languages | Rolf.Schwitter@mq.edu.au | [Website](http://web.science.mq.edu.au/~rolfs/) |  |
 

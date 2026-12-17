@@ -1,4 +1,4 @@
-university,professor,department,research_focus,email,email_status,phd_openings,website
+university,professor,department,research_focus,email,email_status,phd_openings,link
 Mohamed bin Zayed University of Artificial Intelligence,Preslav Nakov,Natural Language Processing,"Fake news detection, fact-checking, disinformation, LLM hallucinations, machine-generated text detection, Arabic LLMs (Jais).",preslav.nakov@mbzuai.ac.ae,listed,unknown,https://mbzuai.ac.ae/study/faculty/preslav-nakov/
 Mohamed bin Zayed University of Artificial Intelligence,Timothy Baldwin,Natural Language Processing,"Natural language processing, deep learning, algorithmic fairness, computational social science, social media analytics.",timothy.baldwin@mbzuai.ac.ae,listed,unknown,https://mbzuai.ac.ae/study/faculty/timothy-baldwin/
 Mohamed bin Zayed University of Artificial Intelligence,Fahad Shahbaz Khan,Computer Vision,"Vision-Language Models (VLMs), Multimodal LLMs, pixel grounding, object detection, remote sensing.",fahad.khan@mbzuai.ac.ae,listed,unknown,https://sites.google.com/view/fahadkhans/home

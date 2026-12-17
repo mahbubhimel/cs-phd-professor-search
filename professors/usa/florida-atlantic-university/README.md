@@ -19,8 +19,8 @@
 | **Taghi M. Khoshgoftaar** | Department of Electrical Engineering and Computer Science | Data Augmentation for NLP, Big Data Analytics, Text Mining, Deep Learning | khoshgof@fau.edu | [Website](https://www.fau.edu/engineering/directory/faculty/khoshgoftaar/) |  |
 | **Borko Furht** | Department of Electrical Engineering and Computer Science | Multimedia Systems, Applied NLP Data Augmentation, Deep Learning | bfurht@fau.edu | [Website](https://www.cse.fau.edu/~borko) |  |
 | **Dingding Wang** | Department of Electrical Engineering and Computer Science | Information Retrieval, Text Mining, Document Understanding, Teaching Large Language Models | wangd@fau.edu | [Website](https://faculty.eng.fau.edu/wangd/) |  |
-| **Hari Kalva** | Department of Electrical Engineering and Computer Science | LLM-based approaches for analyzing public discourse, Generative AI in education | hari.kalva@fau.edu ⚠️ |  |  |
-| **Hanqi Zhuang** | Department of Electrical Engineering and Computer Science | LLM-based approaches for analyzing public discourse | zhuang@fau.edu ⚠️ |  |  |
+| **Hari Kalva** | Department of Electrical Engineering and Computer Science | LLM-based approaches for analyzing public discourse, Generative AI in education | hari.kalva@fau.edu ⚠️ | [Source](https://www.fau.edu/engineering/news/2507-devito-nsf-graduate-fellowship/) |  |
+| **Hanqi Zhuang** | Department of Electrical Engineering and Computer Science | LLM-based approaches for analyzing public discourse | zhuang@fau.edu ⚠️ | [Source](https://www.fau.edu/engineering/news/2507-devito-nsf-graduate-fellowship/) |  |
 | **Xingquan (Hill) Zhu** | Department of Electrical Engineering and Computer Science | GNNs (Graph Neural Networks), Big Data Analytics, Text/Fraud analysis | xzhu3@fau.edu | [Website](https://faculty.eng.fau.edu/xqzhu/) · [Scholar](https://scholar.google.com/citations?user=YhKZXtcAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/26/4253) |  |
 
 ## Details

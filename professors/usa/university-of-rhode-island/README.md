@@ -13,9 +13,9 @@
 | **Yu Bi** | Department of Electrical, Computer and Biomedical Engineering | Hardware Security, Deep Learning, Large Language Model Backdoors, NLP Adversarial Attacks | yu_bi@uri.edu | [Scholar](https://scholar.google.com/citations?user=c6cEeigAAAAJ) |  |
 | **Kaleel Mahmood** | Department of Computer Science and Statistics | Adversarial Machine Learning, Natural Language Processing, Large Language Models, Security | kaleel.mahmood@uri.edu | [Website](https://web.uri.edu/cs/meet/kaleel-mahmood/) · [Scholar](https://scholar.google.com/citations?user=axn5PtMAAAAJ) | 🟢 |
 | **Abdeltawab Hendawi** | Department of Computer Science and Statistics | AI, Big Data, LLM Inference Benchmarking, RAG-LLM (Retrieval-Augmented Generation) Frameworks, NLP for Drug Interactions | hendawi@uri.edu | [Website](https://csl.illinois.edu/abdeltawab-hendawi) · [Scholar](https://scholar.google.com/citations?user=aTdGyJIAAAAJ) |  |
-| **Shaun Wallace** | Department of Computer Science and Statistics | Human-Computer Interaction, LLMs for Reading Interfaces, Text Summarization | shaun.wallace@uri.edu |  |  |
+| **Shaun Wallace** | Department of Computer Science and Statistics | Human-Computer Interaction, LLMs for Reading Interfaces, Text Summarization | shaun.wallace@uri.edu | [Source](https://web.uri.edu/cs/meet/shaun-wallace/) |  |
 | **Zhu (Drew) Zhang** | College of Business; Computer Science | Artificial Intelligence, Business Analytics, Natural Language Processing, LLM-based Mental Health Detection, Financial NLP | zhuzhang@uri.edu | [Website](https://web.uri.edu/business/meet/drew-zhang/) |  |
-| **Lutz Hamel** | Department of Computer Science and Statistics | Machine Learning, Data Mining, Natural Language Processing, LLM-based Model Explanation | lutzhamel@uri.edu |  |  |
+| **Lutz Hamel** | Department of Computer Science and Statistics | Machine Learning, Data Mining, Natural Language Processing, LLM-based Model Explanation | lutzhamel@uri.edu | [Source](https://web.uri.edu/cs/academics/computer-science/faculty/) |  |
 | **Sarah M. Brown** | Department of Computer Science and Statistics | Machine Learning, Sociotechnical AI Evaluation, LLM Safety, Fairness, and Bias Mitigation | brownsarahm@uri.edu | [Website](https://ml4sts.com/) · [Scholar](https://scholar.google.com/citations?user=01V-PE4AAAAJ) |  |
 
 ## Details

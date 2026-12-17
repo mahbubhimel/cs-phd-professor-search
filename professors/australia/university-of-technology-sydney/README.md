@@ -16,7 +16,7 @@
 | **Wei Liu** | School of Computer Science | Generative AI, LLM Robustness, Model Hallucination, Adversarial Attacks on NLP | Wei.Liu@uts.edu.au | [Website](https://wei-research.github.io/) |  |
 | **Marian-Andrei Rizoiu** | Data Science Institute / School of Computer Science | NLP, Mis/Disinformation Detection, Psycholinguistics, Online Influence Operations | Marian-Andrei.Rizoiu@uts.edu.au | [Website](https://www.rizoiu.eu/) · [Scholar](https://scholar.google.com/citations?user=J9sjxXYAAAAJ) |  |
 | **Ying Zhang** | School of Software / Australian Artificial Intelligence Institute (AAII) | LLMs for Text-Attributed Graphs, Joinable Table Discovery with LLMs, Self-Evolving LLM Agents | ying.zhang@uts.edu.au | [DBLP/S2](https://dblp.org/pid/13/6769-1) |  |
-| **Min Xu** | School of Computer Science | Vision-Language Models (VLM), Multimodal Recommendation, VLM for Video Analysis | min.xu@uts.edu.au |  |  |
+| **Min Xu** | School of Computer Science | Vision-Language Models (VLM), Multimodal Recommendation, VLM for Video Analysis | min.xu@uts.edu.au | [Source](https://www.researchgate.net/profile/Min-Xu-77) |  |
 | **Guandong Xu ℹ️** | School of Computer Science / Advanced Analytics Institute | NLP, Recommender Systems, Text Mining, Source Code LLMs | Guandong.Xu@uts.edu.au | [Website](https://sites.google.com/view/guandong-xu) · [Scholar](https://scholar.google.com/citations?user=kcrdCq4AAAAJ) · [DBLP/S2](https://dblp.org/pid/59/2340) |  |
 | **Jie Lu** | School of Computer Science / Australian Artificial Intelligence Institute (AAII) | Fuzzy Machine Learning, Concept Drift, LLM-Driven Healthcare Recommender Systems, LLM-powered Research Assistants | Jie.Lu@uts.edu.au | [DBLP/S2](https://dblp.org/pid/39/2936-1) |  |
 | **Xiaojun Chang** | Australian Artificial Intelligence Institute (AAII) / School of Computer Science | VLM, Multimodal Foundation Models, Embodied AI, Video Analysis | Xiaojun.Chang@uts.edu.au | [Website](https://www.xiaojun.ai/) · [Scholar](https://scholar.google.com/citations?user=8suupocAAAAJ) · [DBLP/S2](https://openreview.net/profile?id=~Xiaojun_Chang1) |  |
@@ -28,10 +28,10 @@
 | **Xueping Peng** | School of Computer Science / Australian Artificial Intelligence Institute (AAII) | Traditional Chinese Medicine LLM, Prompt-Learning, Medical AI | Xueping.Peng@uts.edu.au | [Website](https://github.com/xueping) |  |
 | **Lin Tian** | Data Science Institute | Misinformation Detection, LLM Cascades, NLP, Rumour Detection | Lin.Tian-3@uts.edu.au | [Website](https://lintian.io/) · [Scholar](https://scholar.google.com/citations?user=G2LnPnUAAAAJ) |  |
 | **Zijing Shi** | Australian Artificial Intelligence Institute (AAII) | LLM Agents, Value Alignment, Text-based Games, AI Safety | Zijing.Shi@uts.edu.au | [Website](https://winni18.github.io/) |  |
-| **Catarina Pinto Moreira** | Data Science Institute | Explainable AI, Multimodal Deep Learning, Human-centered AI | Catarina.PintoMoreira@uts.edu.au |  |  |
-| **Farookh Hussain** | School of Computer Science / Australian Artificial Intelligence Institute (AAII) | Explainable AI over biomedical Knowledge Graphs (KGs), AI Chatbots, Business Intelligence | Farookh.Hussain@uts.edu.au |  |  |
+| **Catarina Pinto Moreira** | Data Science Institute | Explainable AI, Multimodal Deep Learning, Human-centered AI | Catarina.PintoMoreira@uts.edu.au | [Source](https://profiles.uts.edu.au/Catarina.PintoMoreira) |  |
+| **Farookh Hussain** | School of Computer Science / Australian Artificial Intelligence Institute (AAII) | Explainable AI over biomedical Knowledge Graphs (KGs), AI Chatbots, Business Intelligence | Farookh.Hussain@uts.edu.au | [Source](https://profiles.uts.edu.au/Farookh.Hussain) |  |
 | **Amara Atif** | School of Computer Science | Educational Technology &amp; LLMs, Gen-AI tools perceptions, Learning Analytics | Amara.Atif@uts.edu.au | [Scholar](https://scholar.google.com/citations?user=svrwqjYAAAAJ) |  |
-| **Mukesh Prasad** | School of Computer Science | NLP, Machine Learning, Big Data | Mukesh.Prasad@uts.edu.au |  |  |
+| **Mukesh Prasad** | School of Computer Science | NLP, Machine Learning, Big Data | Mukesh.Prasad@uts.edu.au | [Source](https://profiles.uts.edu.au/Mukesh.Prasad) |  |
 
 ## Details
 

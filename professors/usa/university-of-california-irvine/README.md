@@ -14,7 +14,7 @@
 | **Stephan Mandt** | Computer Science and Statistics | Generative AI, probabilistic ML, neural compression, and efficient LLM inference. His recent innovation includes the Parallel Token Prediction (PTP) framework for faster LLM decoding. | mandt@uci.edu | [Website](https://www.stephanmandt.com/) · [Scholar](https://scholar.google.com/citations?user=HOrGe7wAAAAJ) |  |
 | **Unnat Jain** | Computer Science | Vision-Language-Action (VLA) models for robotic control, robot learning, embodied intelligence, and multi-agent collaboration. | unnatj@uci.edu | [Website](https://unnat.github.io) | 🟢 |
 | **Judy Hoffman** | Computer Science | Vision-language, multimodal learning, data-efficient adaptation, and robust ML systems. | judy.hoffman@uci.edu | [Website](https://jhoffman.github.io) |  |
-| **Alexander Berg** | Computer Science | Vision-language integration, multimodal systems, and visual grounding. | bergac@uci.edu |  |  |
+| **Alexander Berg** | Computer Science | Vision-language integration, multimodal systems, and visual grounding. | bergac@uci.edu | [Source](https://en.wikipedia.org/wiki/Alexander_Berg) |  |
 | **Charless Fowlkes** | Computer Science | Vision-language, text-to-image generation, camera control for T2I, and multimodal image retrieval. | fowlkes@ics.uci.edu | [Website](https://www.ics.uci.edu/~fowlkes/) · [Scholar](https://scholar.google.com/citations?user=yLQF4mkAAAAJ) |  |
 | **Mohsen Imani** | Computer Science | Vision-Language Models, brain-inspired computing, neuro-symbolic AI, and hyperdimensional computing. | m.imani@uci.edu | [Website](http://mohsenimani.com) | 🟢 |
 | **Thomas Zimmermann** | Informatics | AI-assisted software tools, LLMs in software engineering, and developer productivity in the AI era. | tzimmer@uci.edu | [Website](http://thomas-zimmermann.com) |  |
@@ -24,16 +24,16 @@
 | **Jing Zhang** | Computer Science | Genomic language models, Multiomics cell type annotation via LLMs, and deep learning for genomics. | zhang.jing@uci.edu | [Website](https://sites.uci.edu/zhanglab) |  |
 | **Roy Fox** | Computer Science | Language Model Actors, reinforcement learning, Skill Set Optimization (SSO), and embodied planning. | royf@uci.edu | [Website](http://royf.org) |  |
 | **Sven Koenig** | Computer Science | AI, Multi-agent path finding using LLMs, and reasoning capabilities of LLMs. | svenk@uci.edu | [Website](http://idm-lab.org) |  |
-| **Marco Levorato** | Computer Science | Edge computing, LLM inference optimization, and Speculative Decoding for LLMs. | levorato@uci.edu |  |  |
+| **Marco Levorato** | Computer Science | Edge computing, LLM inference optimization, and Speculative Decoding for LLMs. | levorato@uci.edu | [Source](https://www.ics.uci.edu/faculty/) |  |
 | **Hengrui Cai** | Statistics | LLM alignment, LLM-as-a-Judge, reinforcement learning, and causal inference. | hengrc1@uci.edu | [Website](https://hengruicai.github.io) |  |
 | **Padhraic Smyth** | Computer Science (Joint appointment with Statistics) | Machine Learning, LLM Calibration, and Linguistic uncertainty in LLMs. | smyth@ics.uci.edu | [Website](https://www.ics.uci.edu/~smyth/) |  |
 | **Mark Warschauer** | Education (Affiliated with Informatics, Language Science, and Psychological Science) | Generative AI in education, AI literacy, automated essay scoring, and conversational agents for children. | markw@uci.edu | [Website](http://markwarschauer.com) |  |
-| **Mark Steyvers** | Cognitive Sciences (Affiliated with Center for Machine Learning) | LLM calibration, uncertainty communication, and human-AI decision making. | mark.steyvers@uci.edu |  |  |
+| **Mark Steyvers** | Cognitive Sciences (Affiliated with Center for Machine Learning) | LLM calibration, uncertainty communication, and human-AI decision making. | mark.steyvers@uci.edu | [Source](https://www.ics.uci.edu/faculty/) |  |
 | **Richard Futrell** | Language Science | Computational linguistics, neural language models, information theory, and cognitive constraints. | rfutrell@uci.edu | [Website](https://langprocgroup.github.io) |  |
-| **Gregory Scontras** | Language Science | Computational linguistics, Rational Speech Act (RSA) modeling (probabilistic framework modeling how listeners and speakers reason about each other), and representations within language models. | g.scontras@uci.edu |  |  |
+| **Gregory Scontras** | Language Science | Computational linguistics, Rational Speech Act (RSA) modeling (probabilistic framework modeling how listeners and speakers reason about each other), and representations within language models. | g.scontras@uci.edu | [Source](https://www.ics.uci.edu/faculty/) |  |
 | **Ian G. Harris** | Computer Science | NLP, LLM Safety, Jailbreak defense, and synthetic data generation. | iharris@uci.edu | [Website](https://www.ics.uci.edu/~iharris/) |  |
 | **Pierre Baldi** | Computer Science | LLMs in healthcare/veterinary medicine and chemistry. | pfbaldi@ics.uci.edu | [Website](http://igb.uci.edu/~pfbaldi) |  |
-| **Rina Dechter** | Computer Science | Constraint processing, reasoning, and LLMs for knowledge curation. | dechter@ics.uci.edu |  |  |
+| **Rina Dechter** | Computer Science | Constraint processing, reasoning, and LLMs for knowledge curation. | dechter@ics.uci.edu | [Source](https://www.ics.uci.edu/faculty/) |  |
 | **Lisa Pearl** | Language Science / Cognitive Sciences | Cognitive modeling, recurrent neural language models for child language acquisition. | lpearl@uci.edu | [Website](https://socsci.uci.edu/~lpearl) |  |
 | **Shuang Zhao ℹ️** | Computer Science | Large Language Models for 3D Reconstruction. | shzhao@illinois.edu ⚠️ | [Website](https://www.shuangz.com/personal/) |  |
 

@@ -19,7 +19,7 @@
 | **Matthew Mauriello** | Computer and Information Sciences | Affective Computing, Mental Health Chatbots, Conversational Agents | mlm@udel.edu | [Website](https://ud-hci-edu.cis.udel.edu/) |  |
 | **Sunita Chandrasekaran** | Computer and Information Sciences | High Performance Computing (HPC), AI Infrastructure, LLM scaling | schandra@udel.edu | [Website](https://first-state-ai.udel.edu/) |  |
 | **Kathleen McCoy** | Computer and Information Sciences | Natural Language Generation, Accessibility, Computational Linguistics | mccoy@udel.edu | [Website](https://www.cis.udel.edu/people/faculty/kathleen-mccoy/) |  |
-| **Austin J. Brockmeier** | Electrical and Computer Engineering; Joint appointment in Computer and Information Sciences | Text Mining, Machine Learning for Biomedical Signals | ajbrock@udel.edu |  |  |
+| **Austin J. Brockmeier** | Electrical and Computer Engineering; Joint appointment in Computer and Information Sciences | Text Mining, Machine Learning for Biomedical Signals | ajbrock@udel.edu | [Source](https://dsi.udel.edu/faculty/) |  |
 
 ## Details
 

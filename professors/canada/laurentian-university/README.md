@@ -12,12 +12,12 @@
 |---|---|---|---|---|:-:|
 | **Meng Cheng Lau** | School of Engineering and Computer Science | Intelligent mobile robotics, computer vision, humanoid robotics, Vision-Language-Action Models (VLA0M) | mclau@laurentian.ca | [Website](https://sites.google.com/laurentian.ca/limrl/home) · [Scholar](https://scholar.google.com/citations?user=jxcJG0gAAAAJ&hl=en) | 🟢 |
 | **Kalpdrum Passi** | Department of Mathematics &amp; Computer Science / School of Engineering and Computer Science | Web Data Management, Machine Learning, Data mining, NLP applied to Hate Speech, LLMs in Education Tech, Bioinformatics | kpassi@laurentian.ca | [DBLP/S2](https://dblp.org/pid/46/3527) |  |
-| **Amr Abdel-Dayem** | School of Engineering and Computer Science | Computer Vision, Image Segmentation, Deep Learning, Natural Language Processing, Transformer models | aabdeldayem@laurentian.ca |  |  |
+| **Amr Abdel-Dayem** | School of Engineering and Computer Science | Computer Vision, Image Segmentation, Deep Learning, Natural Language Processing, Transformer models | aabdeldayem@laurentian.ca | [Source](https://laurentian.ca/academics/faculty-directory/aabdeldayem) |  |
 | **Sujay Kalakala** | MA Program in Computational Sciences (School of Engineering and Computer Science) | Natural Language Processing, Sentiment Analysis, Opinion Mining | skalakala@laurentian.ca ⚠️ | [Website](https://www.researchgate.net/profile/Sujay_Kalakala) |  |
 | **Jaspreet Bhatia** | School of Engineering and Computer Science | Privacy, Natural Language Processing, Software Engineering, Applied Machine Learning | jbhatia@laurentian.ca | [Website](https://www.cs.cmu.edu/~jbhatia/) · [Scholar](https://scholar.google.com/citations?user=_v7BZBYAAAAJ&hl=en) |  |
-| **Oumar Gueye** | School of Engineering and Computer Science | Numerical methods, machine learning, data science, text classification | ogueye@laurentian.ca |  |  |
-| **Williams Nwadiugwu** | School of Engineering and Computer Science | Industrial IoT (Internet of Things), Wireless networks, AI frameworks, Deep learning, Assistive navigation | wnwadiugwu@laurentian.ca |  |  |
-| **Meysar Zeinali** | School of Engineering and Computer Science | AI-based control systems, Deep Learning, Human Robot Interaction, Object Recognition | mzeinali@laurentian.ca |  |  |
+| **Oumar Gueye** | School of Engineering and Computer Science | Numerical methods, machine learning, data science, text classification | ogueye@laurentian.ca | [Source](https://laurentian.ca/academics/schools/engineering-and-computer-science/about) |  |
+| **Williams Nwadiugwu** | School of Engineering and Computer Science | Industrial IoT (Internet of Things), Wireless networks, AI frameworks, Deep learning, Assistive navigation | wnwadiugwu@laurentian.ca | [Source](https://laurentian.ca/academics/faculty-directory/WNwadiugwu) |  |
+| **Meysar Zeinali** | School of Engineering and Computer Science | AI-based control systems, Deep Learning, Human Robot Interaction, Object Recognition | mzeinali@laurentian.ca | [Source](https://laurentian.ca/academics/faculty-directory/mzeinali) |  |
 
 ## Details
 

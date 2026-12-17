@@ -10,7 +10,7 @@
 
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
-| **Ekaterina Kochmar** | Department of Computer Science | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring Systems, Large Language Models | see website | [Website](https://ekochmar.github.io/about/) · [Scholar](https://scholar.google.com/citations?user=e2HTYnkAAAAJ&hl=en) |  |
+| **Ekaterina Kochmar** | Department of Computer Science | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring Systems, Large Language Models | see links | [Website](https://ekochmar.github.io/about/) · [Scholar](https://scholar.google.com/citations?user=e2HTYnkAAAAJ&hl=en) |  |
 | **Shengyao Lu** | Department of Computer Science | Explainable AI (XAI), Graph Neural Networks (GNNs), Large Language Models (LLMs) toward AGI, Reinforcement Learning for reasoning | shengyaolu@uvic.ca | [Website](https://sluxsr.github.io/) · [Scholar](https://scholar.google.co.uk/citations?user=C_85NNwAAAAJ&hl=ja) |  |
 | **Margaret-Anne Storey** | Department of Computer Science | Generative AI in Software Engineering, Developer Experience (DevEx) with AI tools, AI-assisted collaborative practices | mstorey@uvic.ca | [Website](https://margaretstorey.com/about/) · [Scholar](https://scholar.google.com/citations?user=WhjQewkAAAAJ&hl=en) |  |
 | **Neil Ernst** | Department of Computer Science | Code Generation &amp; Software Engineering AI, LLMs for SE, LLM-assisted code reviews, Empirical guidelines for LLMs | nernst@uvic.ca | [Website](https://neilernst.net/) | 🟢 |

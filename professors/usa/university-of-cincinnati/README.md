@@ -16,10 +16,10 @@
 | **Yu Zhao** | Department of Computer Science | Software Engineering, Software Testing, Natural Language Processing, Deep Learning | zhao3y3@ucmail.uc.edu | [Website](https://androidtestbugreport.github.io/yuzhao_cv/) · [Scholar](https://scholar.google.com/citations?user=jr-yACYAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/57/2056-43) | 🟢 |
 | **Chong Yu** | Department of Computer Science | Cybersecurity, Federated Learning, Code Comprehension with LLMs | yuc5@ucmail.uc.edu | [Website](https://homepages.uc.edu/~yuc5/) | 🟢 |
 | **Chaowen Guan** | Department of Computer Science | Quantum Machine Learning, LLM-driven search frameworks | guance@ucmail.uc.edu | [Website](https://chaoweng.github.io/) | 🟢 |
-| **Jun Bai** | Department of Computer Science | AI Drug Discovery, Medical Image Analysis, Protein Language Models, Generative AI | baiju@ucmail.uc.edu |  |  |
+| **Jun Bai** | Department of Computer Science | AI Drug Discovery, Medical Image Analysis, Protein Language Models, Generative AI | baiju@ucmail.uc.edu | [Source](https://researchdirectory.uc.edu/p/baiju) |  |
 | **Surya Prasath** | Department of Pediatrics; Joint appointment in Biomedical Informatics and Computer Science | Biomedical Informatics, Image Processing, Text Mining, Machine Learning | prasatsa@ucmail.uc.edu ⚠️ | [Website](https://www.prasathlab.com/) · [Scholar](https://scholar.google.com/citations?user=eglcf5EAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/24/2496) |  |
 | **Ali A. Minai** | Department of Electrical Engineering &amp; Computer Science | Neural Networks, Natural Language Processing, Computational Models of Cognition, Text Analysis | ali.minai@uc.edu | [Website](https://eecs.ceas.uc.edu/~minaiaa/) · [Scholar](https://scholar.google.com/citations?user=Sm-_3WQAAAAJ&hl=en) |  |
-| **Anca L. Ralescu** | Department of Computer Science | Machine Learning, Brain Computer Interface, Context-dependent Computing | ralescal@ucmail.uc.edu ⚠️ |  |  |
+| **Anca L. Ralescu** | Department of Computer Science | Machine Learning, Brain Computer Interface, Context-dependent Computing | ralescal@ucmail.uc.edu ⚠️ | [Source](https://researchdirectory.uc.edu/p/ralescal) |  |
 | **Seokki Lee** | Department of Computer Science | Databases, Data Provenance, Explainability, Spoken Conversations AI | lee5sk@ucmail.uc.edu ⚠️ | [Website](https://www.researchgate.net/lab/Seokki-Lee-Lab) · [Scholar](https://scholar.google.com/citations?user=IyEiD5QAAAAJ&hl=en) |  |
 
 ## Details

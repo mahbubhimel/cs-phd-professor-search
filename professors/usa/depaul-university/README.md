@@ -11,7 +11,7 @@
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
 | **Bamshad Mobasher** | School of Computing | Recommender Systems, Web Personalization, LLMs for temporal user context, AI Ethics | mobasher@cs.depaul.edu | [Website](https://bmobasher.com/) |  |
-| **Jay Cunningham** | School of Computing | Human-Centered AI, Responsible AI, NLP, Generative AI / Large Language Models, Technology Equity | jcunni37@depaul.edu ⚠️ |  | 🟢 |
+| **Jay Cunningham** | School of Computing | Human-Centered AI, Responsible AI, NLP, Generative AI / Large Language Models, Technology Equity | jcunni37@depaul.edu ⚠️ | [Source](https://www.depaul.edu/faculty/jay-cunningham) | 🟢 |
 | **DJ Kim** | School of Computing | LLM-driven software engineering, fault localization, software testing | dkim121@depaul.edu | [Scholar](https://scholar.google.com/citations?user=wbkVpgYAAAAJ&hl=en) |  |
 | **Jamshid Sourati** | School of Computing | Machine Learning, NLP, Scientific Discovery with LLMs, Active Learning | jsourati@depaul.edu | [Website](https://jsourati.github.io/) · [Scholar](https://scholar.google.com/citations?user=JeVyxh4AAAAJ&hl=en) |  |
 | **Casey Bennett** | School of Computing | Conversational AI (LLMs), Human-Robot Interaction, Robotics in Healthcare | cbenne33@depaul.edu | [Website](https://www.caseybennett.com/) |  |
@@ -19,7 +19,7 @@
 | **Noriko Tomuro** | School of Computing | Natural Language Processing, Machine Learning, Information Retrieval, Text-based games | tomuro@cs.depaul.edu | [Website](https://condor.depaul.edu/~ntomuro) |  |
 | **Peter Hastings** | School of Computing | Natural Language Processing, Cognitive Science, Intelligent Tutoring Systems | peterh@cdm.depaul.edu | [Website](https://reed.cs.depaul.edu/peterh) · [Scholar](https://scholar.google.com/citations?user=r-U50JwAAAAJ&hl=en) |  |
 | **Jacob D. Furst** | School of Computing | Medical Informatics, Computer Vision, Data Mining, Clinical NLP | jfurst@cdm.depaul.edu | [Website](https://cds.cdm.depaul.edu/teachers/jacob-furst/) |  |
-| **Daniela Stan Raicu** | School of Computing | Medical Imaging, Multimedia Retrieval, Data Mining | draicu@cdm.depaul.edu |  |  |
+| **Daniela Stan Raicu** | School of Computing | Medical Imaging, Multimedia Retrieval, Data Mining | draicu@cdm.depaul.edu | [Source](http://facweb.cs.depaul.edu/research/vc/faculty.html) |  |
 | **Alexander Rasin** | School of Computing | Cybersecurity, Database Forensics, NLP for Software Engineering | arasin@cdm.depaul.edu ⚠️ | [Website](https://www.depaul.edu/faculty/alexander-rasin) |  |
 
 ## Details

@@ -20,8 +20,8 @@
 | **Anthony Peruma** | Department of Information and Computer Sciences | Software Engineering for AI, Code Quality, Program Comprehension | peruma@hawaii.edu | [Website](https://www.peruma.me/) · [DBLP/S2](https://dblp.org/pid/200/2545) |  |
 | **June Zhang** | Department of Electrical Engineering | Network Science, Modeling the evolution of news using natural language processing | june.zhang@hawaii.edu | [Website](https://www.junezhang.net/) · [Scholar](https://scholar.google.com/citations?user=ts80jFcAAAAJ&hl=en) |  |
 | **Peter Sadowski** | Department of Information and Computer Sciences | Deep learning, AI for Science, Medical Imaging, AI-enhanced breast ultrasound screening | psadow@hawaii.edu | [Website](https://peterjsadowski.github.io/) |  |
-| **Katy Tarrit Mirakhorli** | Department of Information and Computer Sciences | Medical NLP, Digital Diagnostics, Application of AI/ML to Brain Data | katytm7@hawaii.edu |  |  |
-| **Kim Binsted** | Department of Information and Computer Sciences | Artificial Intelligence, Human-Computer Interfaces, Computational Models of Humor, NLP for Joke Analysis | binsted@hawaii.edu |  |  |
+| **Katy Tarrit Mirakhorli** | Department of Information and Computer Sciences | Medical NLP, Digital Diagnostics, Application of AI/ML to Brain Data | katytm7@hawaii.edu | [Source](https://www.hawaii.edu/cis/people/faculty/) |  |
+| **Kim Binsted** | Department of Information and Computer Sciences | Artificial Intelligence, Human-Computer Interfaces, Computational Models of Humor, NLP for Joke Analysis | binsted@hawaii.edu | [Source](https://www.ics.hawaii.edu/people/) |  |
 | **David Chin** | Department of Information and Computer Sciences | Natural Language Processing, User Modeling, Intelligent User Interfaces | chin@hawaii.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=7wZOBBwAAAAJ&hl=en) |  |
 | **Guylaine Poisson** | Department of Information and Computer Sciences | AI ethics, Bioinformatics, Computational Biology | guylaine@hawaii.edu | [Scholar](https://scholar.google.com/citations?user=NzzEb6gAAAAJ&hl=en) |  |
 

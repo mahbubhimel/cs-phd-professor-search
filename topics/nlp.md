@@ -324,7 +324,7 @@
 | Ben Zhou | [ASU](../professors/usa/arizona-state-university/README.md) | Controllable and trustworthy reasoning in NLP/AI systems, Neural symbolic approaches | benzhou@asu.edu | 🟢 |
 | Nakul Gopalan | [ASU](../professors/usa/arizona-state-university/README.md) | Language grounding and robot learning, Natural language descriptions for robotics | Nakul.Gopalan@asu.edu | 🟢 |
 | Huan Liu | [ASU](../professors/usa/arizona-state-university/README.md) | Social media mining, NLP intersections, LLMs for Fraud Detection | huanliu@asu.edu |  |
-| Danielle S. McNamara | [ASU](../professors/usa/arizona-state-university/README.md) | Intelligent tutoring systems, NLP, Cognitive Sciences, Educational Technology | see website | 🟢 |
+| Danielle S. McNamara | [ASU](../professors/usa/arizona-state-university/README.md) | Intelligent tutoring systems, NLP, Cognitive Sciences, Educational Technology | see links | 🟢 |
 | Yu Tian | [ASU](../professors/usa/arizona-state-university/README.md) | AI-powered tools for learning, Natural Language Processing, LLMs for multiple-choice … | ytian126@asu.edu |  |
 | Rui Zhang | [Penn State](../professors/usa/pennsylvania-state-university-university-park/README.md) | Trustworthy Human-Centered AI, LLM Agents, Multimodal Text-Image Generation. Integrates … | rmz5227@psu.edu |  |
 | Daniel Kifer | [Penn State](../professors/usa/pennsylvania-state-university-university-park/README.md) | Differential Privacy, RLHF (Reinforcement Learning from Human Feedback), LLM … | duk17@psu.edu |  |
@@ -1048,7 +1048,7 @@
 | David Ifeoluwa Adelani | [McGill](../professors/canada/mcgill-university/README.md) | Multilingual NLP, low-resource and underrepresented languages, speech processing … | david.adelani@mcgill.ca | 🟢 |
 | Siva Reddy | [McGill](../professors/canada/mcgill-university/README.md) | Natural Language Processing (NLP), representation learning, language agents for complex … | siva@cs.mcgill.ca |  |
 | Joelle Pineau | [McGill](../professors/canada/mcgill-university/README.md) | Reinforcement Learning, Natural Language Processing (NLP), Dialog systems, conversational … | jpineau@cs.mcgill.ca |  |
-| Dzmitry Bahdanau ℹ️ | [McGill](../professors/canada/mcgill-university/README.md) | Natural Language Processing (NLP), language user interfaces, semantic parsing, systematic … | see website |  |
+| Dzmitry Bahdanau ℹ️ | [McGill](../professors/canada/mcgill-university/README.md) | Natural Language Processing (NLP), language user interfaces, semantic parsing, systematic … | see links |  |
 | Reihaneh Rabbany | [McGill](../professors/canada/mcgill-university/README.md) | Network Science, Natural Language Processing (NLP), text classification with Large … | rrabba@cs.mcgill.ca |  |
 | Yue Li | [McGill](../professors/canada/mcgill-university/README.md) | Clinical Large Language Models (LLMs), Medical NLP, Hierarchical Autoregressive Language … | yueli@cs.mcgill.ca |  |
 | Derek Ruths | [McGill](../professors/canada/mcgill-university/README.md) | Natural Language Processing (NLP) for narrative extraction, stance detection using Large … | derek.ruths@mcgill.ca |  |
@@ -1181,7 +1181,7 @@
 | Barend Beekhuizen | [UofT](../professors/canada/university-of-toronto/README.md) | Computational linguistics, semantic typology, word meaning in use, computational … | barend.beekhuizen@utoronto.ca |  |
 | Ewan Dunbar | [UofT](../professors/canada/university-of-toronto/README.md) | Computational linguistics, speech perception, automatic speech recognition … | ewan.dunbar@utoronto.ca |  |
 | Gerald Penn | [UofT](../professors/canada/university-of-toronto/README.md) | Mathematical linguistics, spoken language processing, natural language processing | gpenn@cs.toronto.edu |  |
-| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see website |  |
+| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see links |  |
 | Alex Thomo ℹ️ | [UVic](../professors/canada/university-of-victoria/README.md) | Large Language Models and NLP, Retrieval-Augmented Generation (RAG) Pipelines … | thomo@uvic.ca |  |
 | Jens Weber | [UVic](../professors/canada/university-of-victoria/README.md) | Medical &amp; Clinical NLP, Health Informatics, Software Engineering | jens@uvic.ca |  |
 | Freda Haoyue Shi | [UWaterloo](../professors/canada/university-of-waterloo/README.md) | Computational Linguistics, Natural Language Processing, Language Grounding, Multimodal … | fhs@uwaterloo.ca | 🟢 |

@@ -11,7 +11,7 @@
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
 | **Amir Eaman** | Computer Science | Open-Domain Question Answering, Reinforcement Learning, AI-Enhanced Computer Security, Software Testing and Verification | amir.eaman@acadiau.ca | [Website](https://aeaman.bitbucket.io/) · [Scholar](https://scholar.google.com/citations?user=4GTciD8AAAAJ) |  |
-| **Elhadi Shakshuki** | Computer Science | Sentiment Analysis of Tweets, Social Media Data Mining, Question Answering Systems | elhadi.shakshuki@acadiau.ca ⚠️ |  |  |
+| **Elhadi Shakshuki** | Computer Science | Sentiment Analysis of Tweets, Social Media Data Mining, Question Answering Systems | elhadi.shakshuki@acadiau.ca ⚠️ | [Source](https://cs.acadiau.ca/faculty-staff.html) |  |
 | **Esteve Hassan** | Computer Science &amp; Engineering | AI and Internet of Things (IoT), Autonomous AI Agents for Natural Language Requests, Generative AI for Multilingual Audio/Text Descriptions | esteve.hassan@acadiau.ca | [Website](https://aarh.acadiau.ca/) | 🟢 |
 | **Daniel Lametti** | Psychology | Psycholinguistics, Language-based Human-AI Interactions, LLM Mimicry, Cognitive Psychology of Language | daniel.lametti@acadiau.ca | [Website](https://www.lamettilab.com/) | 🟢 |
 | **Sazia Mahfuz** | Computer Science | NLP and Text Mining for Medical Data, Lifelong Machine Learning, Streaming Internet of Things (IoT) Data | sazia.mahfuz@acadiau.ca | [Website](https://cs.acadiau.ca/SaziaMahfuz.html) · [Scholar](https://scholar.google.com/citations?user=bMxa1RAAAAAJ) |  |

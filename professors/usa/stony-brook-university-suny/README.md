@@ -25,7 +25,7 @@
 | **Ritwik Banerjee** | Department of Computer Science | Natural Language Processing, Computational Social Science, Information Integrity, Argumentation | rbanerjee@cs.stonybrook.edu | [Website](https://www.ritwikbanerjee.com/) | 🟢 |
 | **Paul Fodor** | Department of Computer Science | Artificial Intelligence, Natural Language Processing, Large Language Models, Neuro-symbolic AI | pfodor@cs.stonybrook.edu ⚠️ | [Website](https://www3.cs.stonybrook.edu/~pfodor/) · [Scholar](https://scholar.google.com/citations?user=84-hNncAAAAJ&hl=en) |  |
 | **Jiwon Yun** | Department of Linguistics | Computational Linguistics, Semantics, Prosody, Natural Language Processing | jiwon.yun@stonybrook.edu | [Website](https://linguistics.stonybrook.edu/jiwonyun/) |  |
-| **Akshat Dave** | Department of Computer Science | Computer Vision, Physics-aware AI (Integrating physical laws of light and geometry into computer vision models to accurately reconstruct 3D scenes, such as objects behind mirrors, useful for autonomous driving and imaging), Robot Perception | dave@cs.stonybrook.edu |  | 🟢 |
+| **Akshat Dave** | Department of Computer Science | Computer Vision, Physics-aware AI (Integrating physical laws of light and geometry into computer vision models to accurately reconstruct 3D scenes, such as objects behind mirrors, useful for autonomous driving and imaging), Robot Perception | dave@cs.stonybrook.edu | [Source](https://www.cewit.org/work_with_us/Faculty) | 🟢 |
 | **Steven Skiena** | Department of Computer Science | Large-scale Text Analytics, Sentiment Analysis, Data Science, Algorithms | skiena@cs.stonybrook.edu ⚠️ | [Website](https://www3.cs.stonybrook.edu/~skiena/) |  |
 
 ## Details

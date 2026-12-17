@@ -31,6 +31,7 @@ CITE_RE = re.compile(r"\s*\[(?:cite:\s*)?\d+(?:\s*,\s*\d+)*\]|\s*\[cite:[^\]]*\]
 RECOVERY_NOTE_RE = re.compile(r"\s*\|?\s*email recovered via deep research; verify(?: \(off-domain\))?(?:\s*—\s*\S+)?", re.I)
 TITLE_RE = re.compile(r"^(?:(?:emeritus|associate|assistant|adjunct)\s+)?(?:professor|prof\.?|dr\.?)\s+", re.I)
 URL_RE = re.compile(r"https?://[^\s<>\"'|]+")
+BARE_URL_RE = re.compile(r"^(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/[^\s<>\"'|]*)?(?=$|[\s;,(])", re.I)   # jda.mit.edu
 NOT_TAKING_RE = re.compile(
     r"no longer (?:taking|accepting)|not (?:currently |actively )?(?:taking|accepting|recruiting|looking)|no open(?:ings for)? phd"
     r"|not recruiting|no openings for phd|^no\s*[—-]|positions marked as filled", re.I)
@@ -45,7 +46,7 @@ def clean(value) -> str | None:
 
 def first_url(value) -> str | None:
     text = clean(value) or ""
-    if text.startswith("www."):
+    if BARE_URL_RE.match(text):
         text = "https://" + text
     match = URL_RE.search(text)
     url = match.group(0).rstrip(").,;]") if match else None

@@ -16,7 +16,7 @@
 | **Renata Dividino** | Computer Science | Knowledge Graphs, LLM Prompt Injection Attacks (Text-to-SQL), Social Media Algorithmic Bias | rdividino@brocku.ca | [Scholar](https://scholar.google.com/citations?user=78Z5hMkAAAAJ) · [DBLP/S2](https://dblp.org/pid/94/5619) |  |
 | **Beatrice Ombuki-Berman** | Computer Science | Evolutionary Computation, Optimization Strategies for LLMs and Transformers, Swarm Intelligence | bombuki@brocku.ca | [Website](https://www.cosc.brocku.ca/~bombuki/) | 🟢 |
 | **Robson De Grande** | Computer Science | Vehicular Edge Computing, LLM-based Cognitive Orchestration, NLP/BERT for Intrusion Detection | rdegrande@brocku.ca | [Scholar](https://scholar.google.com/citations?user=L7cdSB0AAAAJ) |  |
-| **William Marshall** | Mathematics and Statistics | Machine Consciousness, Evaluating LLM Sentience, Integrated Information Theory (IIT) | wmarshall@brocku.ca |  |  |
+| **William Marshall** | Mathematics and Statistics | Machine Consciousness, Evaluating LLM Sentience, Integrated Information Theory (IIT) | wmarshall@brocku.ca | [Source](https://brocku.ca/brock-news/2026/01/brock-led-team-explores-framework-for-researching-machine-consciousness/) |  |
 
 ## Details
 

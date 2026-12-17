@@ -6,7 +6,7 @@
 ![Professors: 3,375](https://img.shields.io/badge/Professors-3%2C375-2563eb?style=for-the-badge) ![Universities: 246](https://img.shields.io/badge/Universities-246-7c3aed?style=for-the-badge) ![Countries: 6](https://img.shields.io/badge/Countries-6-0891b2?style=for-the-badge) ![PhD signals: 1,039](https://img.shields.io/badge/PhD%20signals-1%2C039-16a34a?style=for-the-badge) ![Newest data: 2026-07-30](https://img.shields.io/badge/Newest%20data-2026--07--30-64748b?style=for-the-badge)
 <!-- AUTO:STATS:END -->
 
-Each professor has their research focus, university email, website, Google Scholar link, sample papers, funding, and any sign that they are taking PhD students. The sources are linked, so you can check everything yourself.
+Each entry gives the professor's research focus, university email and sample papers. Where they were found, it also has their website, Google Scholar link, lab, funding and any sign that they are taking PhD students. Most entries link their sources, so you can check them yourself.
 
 ## 🔎 Find a professor
 

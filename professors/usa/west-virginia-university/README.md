@@ -14,7 +14,7 @@
 | **Prashnna Gyawali** | Lane Department of Computer Science and Electrical Engineering | Generative AI, Multimodal AI, Trustworthy ML for Healthcare | prashnna.gyawali@mail.wvu.edu | [Website](https://pkgyawali.com/) | 🟢 |
 | **Donald A. Adjeroh** | Lane Department of Computer Science and Electrical Engineering | Deep learning for tabular data, Generative AI, Large Language Models in healthcare | Donald.Adjeroh@mail.wvu.edu | [Website](https://community.wvu.edu/~daadjeroh/projects/aihec/) · [Scholar](https://scholar.google.com/citations?user=WfzNXGIAAAAJ&hl=en) |  |
 | **Vito D'Orazio** | Department of Data Science; Joint appointment in Political Science | NLP for content analysis, LLMs for conflict forecasting, Militarized disputes | vito.dorazio@mail.wvu.edu | [Scholar](https://scholar.google.com/citations?user=0W2nS7MAAAAJ&hl=en) |  |
-| **Onat Gungor** | Lane Department of Computer Science and Electrical Engineering | Trustworthy AI for Cyber-Physical Systems (CPS), adversarial machine learning, robustness, safe AI systems, foundation models for robotic and embodied AI | ogungor@ucsd.edu ⚠️ |  | 🟢 |
+| **Onat Gungor** | Lane Department of Computer Science and Electrical Engineering | Trustworthy AI for Cyber-Physical Systems (CPS), adversarial machine learning, robustness, safe AI systems, foundation models for robotic and embodied AI | ogungor@ucsd.edu ⚠️ | [Source](https://www.applykite.com/positions/phd-opportunity-in-trustworthy-ai-for-cyber-physical-systems-at-west-virginia-university-fk8ob2obpy) | 🟢 |
 
 ## Details
 

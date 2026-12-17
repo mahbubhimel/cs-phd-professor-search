@@ -44,7 +44,7 @@
 | Ellen Riloff | [UArizona](../professors/usa/university-of-arizona/README.md) | Natural Language Processing (NLP), Information Extraction, Affective Text Analysis … | riloff@cs.arizona.edu |  |
 | Wenli Zhang | [ISU](../professors/usa/iowa-state-university/README.md) | Medical/Clinical NLP, LLMs for mental health detection, social media text analysis | wlzhang@iastate.edu |  |
 | James Hendler | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Semantic Web, AI, LLMs for Mental Health, Vision-Language Models, Agentic AI | hendler@cs.rpi.edu |  |
-| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see website |  |
+| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see links |  |
 | Sreyasee Das Bhattacharjee | [UB](../professors/usa/university-at-buffalo-suny/README.md) | Multimodal data analytics, Affective computing, Multimodal conversational emotion … | sreyasee@buffalo.edu | 🟢 |
 | Junsong Yuan | [UB](../professors/usa/university-at-buffalo-suny/README.md) | Computer vision, multimodal dialogue emotion analysis, video analytics, pattern … | jsyuan@buffalo.edu |  |
 | Johnathan Mell | [UCF](../professors/usa/university-of-central-florida/README.md) | Socially-aware &amp; virtual agents; automated negotiation; behavioral game theory; HCI … | johnathan.mell@ucf.edu |  |

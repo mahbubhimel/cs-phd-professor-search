@@ -22,7 +22,7 @@
 | **Kaiyuan Zhang ℹ️** | Department of Electrical and Computer Engineering | AI agent safety, LLM agents secure and private foundations | zhan4057@purdue.edu ⚠️ | [Website](https://kaiyuanzhang.com/) | 🟢 |
 | **Matthew Stone** | Department of Computer Science; Center for Cognitive Science | AI-powered Conversational Agents, Image-Text Coherence, Natural Language Generation, Chatbot Design | matthew.stone@rutgers.edu | [Website](https://matthewstone.ai/) · [Scholar](https://scholar.google.com/citations?user=3siz6_0AAAAJ&hl=en) · [DBLP/S2](https://www.semanticscholar.org/author/Matthew-Stone/144884556) |  |
 | **Patrick Shafto** | Department of Mathematics and Computer Science (Newark); Affiliate in Computer Science (New Brunswick) | Human-machine symbiosis, AI alignment, Mathematical foundations of learning agents, Cognitive Science | patrick.shafto@rutgers.edu ⚠️ | [Website](https://patrickshafto.com/) |  |
-| **Xing Zhou** | Department of Electrical and Computer Engineering | Large Language Models, Pre-trained Models (GPT, BERT), NLP | Xing.Zhou@rutgers.edu |  |  |
+| **Xing Zhou** | Department of Electrical and Computer Engineering | Large Language Models, Pre-trained Models (GPT, BERT), NLP | Xing.Zhou@rutgers.edu | [Source](https://ece.rutgers.edu/sites/default/files/2025-11/539-LLMs-Syllabus-Spring-2025-XZ.pdf) |  |
 | **Mengyu Li** | Department of Library and Information Science | Multimodal and cross-platform frameworks for analyzing digital communication, integrating Large Language Models | mengyu.li@rutgers.edu | [Website](https://sci.rutgers.edu/li-mengyu) |  |
 | **Badri Nath** | Department of Computer Science | Machine Learning, Natural Language Processing | badri@cs.rutgers.edu | [Website](https://www.cs.rutgers.edu/~badri/) |  |
 

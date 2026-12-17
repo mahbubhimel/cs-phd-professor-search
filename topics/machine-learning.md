@@ -347,7 +347,7 @@
 | Mohammad Mohammadi Amiri | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Large Language Models, Agentic AI, Federated Learning, Trustworthy and Safe AI … | mohamm11@rpi.edu | 🟢 |
 | Oshani Seneviratne | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Decentralized AI, LLM Representations for Tabular Classification, Federated Knowledge … | senevo@rpi.edu |  |
 | Chris Carothers | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | High-Performance Computing, Combining GNNs and LLMs for Simulation, Agentic Systems | chrisc@cs.rpi.edu |  |
-| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see website |  |
+| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see links |  |
 | Paulo Shakarian | [Syracuse](../professors/usa/syracuse-university/README.md) | Neurosymbolic AI (combining neural networks with rule-based symbolic reasoning), logic … | pashakar@syr.edu |  |
 | Junzhe Zhang | [Syracuse](../professors/usa/syracuse-university/README.md) | Causal inference theory, generative models, reinforcement learning, and fairness in … | jzhan403@syr.edu ⚠️ |  |
 | Joshua Introne | [Syracuse](../professors/usa/syracuse-university/README.md) | Collective intelligence, text mining, machine learning, and the socio-technical dynamics … | jeintron@syr.edu | 🟢 |

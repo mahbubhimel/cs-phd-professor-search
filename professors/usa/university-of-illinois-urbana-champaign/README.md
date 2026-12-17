@@ -39,7 +39,7 @@
 | **Jessie Chin** | School of Information Sciences | Cognitive Sciences, Conversational Agents, Human-AI Interaction, Health Communication | chin5@illinois.edu | [Website](https://jessiechinlab.ischool.illinois.edu/) |  |
 | **Ted Underwood** | School of Information Sciences; Department of English | Computational Literary Studies, Text Mining, Generative AI in the Humanities | tunder@illinois.edu ⚠️ | [Website](https://tedunderwood.com/) |  |
 | **Suma Bhat** | Department of Electrical and Computer Engineering; Computer Science (Affiliate) | Natural Language Processing (NLP), Human-AI Interaction, Conversational AI | spbhat2@illinois.edu | [Website](https://publish.illinois.edu/sumapbhat/) |  |
-| **Kevin C. Chang** | Department of Computer Science | Information Extraction, Web Search/Mining, Social Media Analytics | kcchang@illinois.edu ⚠️ |  |  |
+| **Kevin C. Chang** | Department of Computer Science | Information Extraction, Web Search/Mining, Social Media Analytics | kcchang@illinois.edu ⚠️ | [Source](https://dais.cs.illinois.edu/news/past-dais-seminars/) |  |
 
 ## Details
 

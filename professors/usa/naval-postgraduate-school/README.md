@@ -17,7 +17,7 @@
 | **Arijit Das** | Computer Science | Natural Language Processing, Large Language Models, Question Answering, Low-Resource Languages | adas@nps.edu | [Website](https://nps.edu/faculty-profiles/-/cv/adas) |  |
 | **Christian Darken** | Computer Science | Machine Learning, Reinforcement Learning, Cognitive Modeling, Natural Language Processing | cjdarken@nps.edu ⚠️ | [Scholar](https://www.researchgate.net/scientific-contributions/Christian-J-Darken-70544353) |  |
 | **Ralucca Gera** | Applied Mathematics | Network Science, NLP, Graph-Based LLM Integration, Educational AI | rgera@nps.edu | [Website](https://nps.edu/web/faculty-rgera) · [Scholar](https://scholar.google.com/citations?user=cSTAozIAAAAJ&hl=en) |  |
-| **Gurminder Singh** | Computer Science | Distributed Computing, Cyber Security, Artificial Intelligence, NLP in Intelligence | gsingh@nps.edu ⚠️ |  |  |
+| **Gurminder Singh** | Computer Science | Distributed Computing, Cyber Security, Artificial Intelligence, NLP in Intelligence | gsingh@nps.edu ⚠️ | [Source](https://nps.edu/web/cs/faculty) |  |
 | **Ying Zhao** | Information Sciences | Machine Learning, Lexical Link Analysis, Natural Language Processing, Cognitive Modeling | yzhao@nps.edu | [Website](https://faculty.nps.edu/yzhao/resume.htm) · [Scholar](https://scholar.google.com/citations?user=_gluXdYAAAAJ&hl=en) |  |
 | **Neil Rowe** | Computer Science | Applied Artificial Intelligence, Natural Language Processing for Deception Detection | ncrowe@nps.edu | [Website](https://faculty.nps.edu/ncrowe/index.html) |  |
 

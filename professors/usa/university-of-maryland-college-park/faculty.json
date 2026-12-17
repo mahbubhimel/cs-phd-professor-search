@@ -747,7 +747,9 @@
       "venue_tier": "A",
       "activity": "active",
       "notes": "RETAIN + FLAG Borderline: robotics manipulation, not explicitly language-conditioned; verify VLA/embodied-language activity manually | Email note: joining UMD (MIT CSAIL postdoc currently | email added manually; verify (off-domain)",
-      "sources": []
+      "sources": [
+        "https://talks.cs.umd.edu"
+      ]
     }
   ]
 }

@@ -15,7 +15,7 @@
 | **Nisha M. Pillai** | Department of Computer Science and Engineering | Natural Language Processing, Grounded Language Learning, Explainable AI, LLMs for Cybersecurity | pillai@cse.msstate.edu | [Website](https://npillai.com/) |  |
 | **Charan Gudla** | Department of Computer Science and Engineering | Agentic AI, Large Language Models for Cybersecurity, Intrusion Detection | gudla@cse.msstate.edu | [Website](https://charangudla.com/) · [Scholar](https://scholar.google.com/citations?user=w3RatekAAAAJ&hl=en) | 🟢 |
 | **Vini Chaudhary** | Department of Computer Science and Engineering | MLOps (Machine Learning Operations), LLMOps security, Federated Learning | vchaudhary@cse.msstate.edu | [Scholar](https://scholar.google.com/citations?user=LGVzsxkAAAAJ&hl=en) |  |
-| **Cindy L. Bethel** | Department of Computer Science and Engineering | Human-Robot Interaction, Affective Computing, Sentiment Analysis | CBethel@cse.msstate.edu |  |  |
+| **Cindy L. Bethel** | Department of Computer Science and Engineering | Human-Robot Interaction, Affective Computing, Sentiment Analysis | CBethel@cse.msstate.edu | [Source](https://www.cse.msstate.edu/people/faculty/cindy-bethel/) |  |
 | **Jonathan Barlow** | Data Science Program | Natural Language Processing, Ethics of Artificial Intelligence | barlow@datascience.msstate.edu ⚠️ | [Website](https://www.datascience.msstate.edu/directory/jhb11) |  |
 
 ## Details

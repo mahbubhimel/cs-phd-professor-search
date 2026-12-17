@@ -15,7 +15,7 @@
 | **Huaming Zhang** | Computer Science | LLM Agents, Automated Data Science, Graph LLM Representation, Semantic Data Management | huaming.zhang@uah.edu | [Website](https://www.uah.edu/science/faculty-staff/huaming-zhang) · [DBLP/S2](https://dblp.org/pid/87/3123) |  |
 | **Jingshu Chen** | Computer Science | Software Security, LLM-based Vulnerability Analysis, Code Generation AI, Formal Methods | jc1540@uah.edu | [Website](https://jingshuchen.github.io/) · [Scholar](https://scholar.google.com/citations?user=M28WTgUAAAAJ&hl=en) | 🟢 |
 | **Vineetha Menon** | Computer Science | Explainable AI, Big Data Analytics, LLM Embeddings for Information Retrieval, AI Ethics | vineetha.menon@uah.edu | [Website](https://www.uah.edu/science/faculty-staff/vineetha-menon) · [Scholar](https://scholar.google.com/citations?user=_EPnI74AAAAJ&hl=en) |  |
-| **Jeremy Davis** | Center for Cybersecurity Research and Education (CCRE) | Computer Vision, Natural Language Processing, Generative AI, Applied AI for Cybersecurity | jeremy.e.davis@uah.edu |  |  |
+| **Jeremy Davis** | Center for Cybersecurity Research and Education (CCRE) | Computer Vision, Natural Language Processing, Generative AI, Applied AI for Cybersecurity | jeremy.e.davis@uah.edu | [Source](https://www.uah.edu/ccre/faculty-staff) |  |
 | **Derek Koehl** | Psychology / Interdisciplinary Studies | Human-AI Teaming, Trust in LLMs, AI Psychometrics, Latent Psychological Constructs in LLM Embeddings | derek.koehl@uah.edu | [Website](https://www.uah.edu/ahs/departments/psychology/programs/graduate/graduate-students/derek-koehl) · [Scholar](https://scholar.google.com/citations?user=mEB4d34AAAAJ&hl=en) |  |
 
 ## Details

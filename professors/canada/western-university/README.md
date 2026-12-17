@@ -11,21 +11,21 @@
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
 | **Boyu Wang** | Department of Computer Science | Machine Learning theory, Foundation Models, Large Language Models (LLM), Chain-of-Thought (CoT) distillation, Vision-Language Models | bwang@csd.uwo.ca | [Website](https://sites.google.com/site/borriewang/) | 🟢 |
-| **Charles Ling** | Department of Computer Science | LLM reasoning, Chain-of-Thought (CoT) prompt tuning, Natural Language Processing, Machine Learning | charles.ling@uwo.ca |  |  |
+| **Charles Ling** | Department of Computer Science | LLM reasoning, Chain-of-Thought (CoT) prompt tuning, Natural Language Processing, Machine Learning | charles.ling@uwo.ca | [Source](https://www.csd.uwo.ca/people/faculty/index.html) |  |
 | **Yalda Mohsenzadeh** | Department of Computer Science | Vision-Language Models (VLM), NLP, Representational alignment between transformers and the brain | ymohsenz@uwo.ca | [Website](https://mohsenzadehlab.com/) | 🟢 |
 | **Agustinus Kristiadi** | Department of Computer Science | Uncertainty Quantification in LLMs and Foundation Models, Probabilistic Machine Learning | akristi@uwo.ca | [Scholar](https://scholar.google.com/citations?user=_1qe2mYAAAAJ&hl=en) |  |
 | **Atrisha Sarkar** | Department of Electrical and Computer Engineering | Human-centric multiagent systems, LLM-based generative agents, Behavioural Game Theory | asarka27@uwo.ca | [Website](https://atrisha.github.io/) | 🟢 |
-| **Mostafa Milani** | Department of Computer Science | LLMs for structured data, Tabular RAG (Retrieval-Augmented Generation) systems, SQL understanding in LLMs, Data Management | mostafa.milani@uwo.ca ⚠️ |  | 🟢 |
+| **Mostafa Milani** | Department of Computer Science | LLMs for structured data, Tabular RAG (Retrieval-Augmented Generation) systems, SQL understanding in LLMs, Data Management | mostafa.milani@uwo.ca ⚠️ | [Source](https://www.csd.uwo.ca/~rsirjani/) | 🟢 |
 | **Yimin Yang** | Department of Electrical and Computer Engineering | Vision-Language Models (VLMs), Large Language Models (LLMs), AI for medical imaging | yimin.yang@uwo.ca | [Website](https://www.yang-ailearn.org/) | 🟢 |
 | **Luke Stark** | Faculty of Information and Media Studies | LLM safety and fairness, AI ethics, Anthropomorphism of LLMs, Affective Computing | cstark23@uwo.ca | [Website](https://starkcontrast.co/) |  |
-| **Katarina Grolinger** | Department of Electrical and Computer Engineering | Clinical NLP, ClinicalBERT, Sentence-BERT, Machine Learning Applications | kgroling@uwo.ca |  |  |
+| **Katarina Grolinger** | Department of Electrical and Computer Engineering | Clinical NLP, ClinicalBERT, Sentence-BERT, Machine Learning Applications | kgroling@uwo.ca | [Source](https://www.eng.uwo.ca/electrical/faculty/grolinger_k/index.html) |  |
 | **Apurva Narayan** | Department of Computer Science; Department of Electrical and Computer Engineering | Safe and Trustworthy AI, LLM security, Software Engineering AI, Explainable AI | apurva.narayan@uwo.ca | [Website](https://a-narayan.github.io/) · [Scholar](https://scholar.google.com/citations?user=e5OCZ1cAAAAJ&hl=en) | 🟢 |
 | **Victoria Rubin** | Faculty of Information and Media Studies | Natural Language Processing (NLP), Deception detection, Information Retrieval, Fake News detection | vrubin@uwo.ca | [Website](http://victoriarubin.fims.uwo.ca/) |  |
-| **Anwar Haque** | Department of Computer Science | Cybersecurity, LLMs in SOC (Security Operations Center) workflow, IoT (Internet of Things) Security with Explainable AI and LLMs | ahaque32@uwo.ca ⚠️ |  |  |
-| **Angela Roberts** | Department of Computer Science; School of Communication Sciences and Disorders | Clinical NLP, Speech disfluency detection, Cognitive aging models, Multimodal AI | angela.roberts@uwo.ca |  |  |
-| **Daniel Lizotte** | Department of Computer Science | Medical Informatics, Explainable AI in CDSS (Clinical Decision Support Systems), NLP for public health | dlizotte@uwo.ca |  |  |
+| **Anwar Haque** | Department of Computer Science | Cybersecurity, LLMs in SOC (Security Operations Center) workflow, IoT (Internet of Things) Security with Explainable AI and LLMs | ahaque32@uwo.ca ⚠️ | [Source](https://www.csd.uwo.ca/) |  |
+| **Angela Roberts** | Department of Computer Science; School of Communication Sciences and Disorders | Clinical NLP, Speech disfluency detection, Cognitive aging models, Multimodal AI | angela.roberts@uwo.ca | [Source](https://www.uwo.ca/fhs/csd//about/faculty/roberts_a.html) |  |
+| **Daniel Lizotte** | Department of Computer Science | Medical Informatics, Explainable AI in CDSS (Clinical Decision Support Systems), NLP for public health | dlizotte@uwo.ca | [Source](https://www.csd.uwo.ca/misc/outlines/2023-Winter/CS4417-b-9117-b-9647-b.pdf) |  |
 | **Mark Daley** | Department of Computer Science | AI Diplomacy, Neural Networks, AI policy, Large Language Models applications | daley@csd.uwo.ca | [Website](https://daleylab.org/) | 🟢 |
-| **Robert E. Mercer ℹ️** | Department of Computer Science | Argumentation mining, NLP, Information Extraction | mercer@csd.uwo.ca |  |  |
+| **Robert E. Mercer ℹ️** | Department of Computer Science | Argumentation mining, NLP, Information Extraction | mercer@csd.uwo.ca | [Source](https://www.csd.uwo.ca/people/faculty/bios/mercer.html) |  |
 
 ## Details
 

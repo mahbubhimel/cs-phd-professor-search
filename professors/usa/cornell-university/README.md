@@ -13,13 +13,13 @@
 | **Tanya Goyal** | Computer Science | Natural Language Processing, LLM evaluation, factuality assessment, alignment strategies | tanyagoyal@cornell.edu | [Website](https://tagoyal.github.io/) | 🟢 |
 | **Yoav Artzi** | Computer Science; Cornell Tech | Natural language understanding and generation, interactive systems, LLM pre-training and post-training | yoav@cs.cornell.edu | [Website](https://yoavartzi.com/) | 🟢 |
 | **John Thickstun** | Computer Science | Generative models, machine learning, NLP, controlling LLMs, music technologies | jthickstun@cornell.edu | [Website](https://johnthickstun.com/) · [Scholar](https://scholar.google.com/citations?user=RkuzIZMAAAAJ&hl=en) |  |
-| **Cristian Danescu-Niculescu-Mizil** | Information Science | NLP, conversational behavior, social computing | cristian@cs.cornell.edu |  |  |
-| **Lillian Lee** | Computer Science | NLP, semantics, sentiment analysis, opinion mining | llee@cs.cornell.edu |  |  |
+| **Cristian Danescu-Niculescu-Mizil** | Information Science | NLP, conversational behavior, social computing | cristian@cs.cornell.edu | [Source](https://nlp.cornell.edu/people/) |  |
+| **Lillian Lee** | Computer Science | NLP, semantics, sentiment analysis, opinion mining | llee@cs.cornell.edu | [Source](https://nlp.cornell.edu/people/) |  |
 | **David Mimno** | Information Science | NLP, text mining, topic modeling, digital humanities | dm655@cornell.edu | [Website](https://mimno.infosci.cornell.edu/) · [Scholar](https://scholar.google.com/citations?user=uBFV6SUAAAAJ&hl=en) | 🟢 |
 | **Marten van Schijndel** | Linguistics; Cognitive Science | Computational psycholinguistics, incremental language processing, neural language models | mv443@cornell.edu | [Website](https://vansky.github.io/) · [Scholar](https://scholar.google.com/citations?user=AtmDLewAAAAJ&hl=en) |  |
-| **Christopher De Sa** | Computer Science | LLM quantization, model compression, memory-efficient finetuning | cmd353@cornell.edu ⚠️ |  |  |
+| **Christopher De Sa** | Computer Science | LLM quantization, model compression, memory-efficient finetuning | cmd353@cornell.edu ⚠️ | [Source](https://arxiv.org/html/2309.16119v2) |  |
 | **Claire Cardie** | Computer Science; Information Science | NLP, information extraction, summarization, argumentation | cardie@cs.cornell.edu | [Website](https://www.cs.cornell.edu/home/cardie/) · [DBLP/S2](https://dblp.org/pid/c/ClaireCardie) |  |
-| **Matthew Wilkens** | Information Science | Text mining, human-centered NLP, digital humanities | wilkens@cornell.edu |  |  |
+| **Matthew Wilkens** | Information Science | Text mining, human-centered NLP, digital humanities | wilkens@cornell.edu | [Source](https://infosci.cornell.edu/research/human-centered-natural-language-processing) |  |
 | **Volodymyr Kuleshov** | Computer Science; Cornell Tech | Generative models, probabilistic methods, diffusion-based language models | vk379@cornell.edu | [Website](https://www.cs.cornell.edu/~kuleshov/) · [Scholar](https://scholar.google.com/citations?user=RY_t8XAAAAAJ&hl=en) |  |
 | **Bharath Hariharan** | Computer Science | Vision-language models for satellite images, multimodal understanding | bharathh@cs.cornell.edu | [Website](http://home.bharathh.info/) · [Scholar](https://scholar.google.com/citations?user=TpglobcAAAAJ&hl=en) | 🟢 |
 | **Kuan Fang** | Computer Science | Robotics, Vision-Language-Action Models, LLMs for Robot Control | kuanfang@cornell.edu | [Website](https://kuanfang.github.io/) · [Scholar](https://scholar.google.com/citations?user=BZBkjNYAAAAJ&hl=en) | 🟢 |
@@ -28,8 +28,8 @@
 | **Aditya Vashistha** | Information Science | NLP fairness, LLM bias mitigation, globally equitable AI | adityav@cornell.edu | [Website](https://www.adityavashistha.com/) · [Scholar](https://scholar.google.com/citations?user=Ku5gTYQAAAAJ&hl=en) | 🟢 |
 | **Allison Koenecke** | Information Science; Cornell Tech | Algorithmic fairness, NLP fairness, disparities in automated speech recognition and LLMs | koenecke@cornell.edu ⚠️ | [Website](https://koenecke.infosci.cornell.edu/) · [Scholar](https://scholar.google.com/citations?user=gzHLTVwAAAAJ&hl=en) | 🟢 |
 | **Tapomayukh Bhattacharjee** | Computer Science | Assistive robotics, decision-making in physical robot caregiving using LLMs | tapomayukh@cornell.edu | [Website](https://emprise.cs.cornell.edu/) · [Scholar](https://scholar.google.com/citations?user=X1zsXTgAAAAJ&hl=en) |  |
-| **Thorsten Joachims** | Computer Science | Machine Learning, NLP | tj@cs.cornell.edu |  |  |
-| **Kilian Weinberger** | Computer Science | Machine Learning, Vision, NLP | kqw6@cornell.edu |  |  |
+| **Thorsten Joachims** | Computer Science | Machine Learning, NLP | tj@cs.cornell.edu | [Source](https://www.cs.cornell.edu/directory) |  |
+| **Kilian Weinberger** | Computer Science | Machine Learning, Vision, NLP | kqw6@cornell.edu | [Source](https://www.cs.cornell.edu/directory) |  |
 | **Qian Yang** | Information Science | Human-AI interaction, LLM applications | qianyang@cornell.edu | [Website](https://qianyang.co/) | 🟢 |
 
 ## Details

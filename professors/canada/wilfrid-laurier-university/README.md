@@ -12,8 +12,8 @@
 |---|---|---|---|---|:-:|
 | **Jiashu (Jessie) Zhao** | Department of Physics and Computer Science | Natural Language Processing, Large Language Models (LLM Enhanced Retrieval), Semantic Search, Information Retrieval | jzhao@wlu.ca | [DBLP/S2](https://dblp.org/pid/04/4871) |  |
 | **Abdul-Rahman Mawlood-Yunis** | Department of Computer Science and Physics | Natural Language Processing (NLP), Conversational AI (Chatbots), Retrieval-Augmented Generation (RAG) Systems, Text Mining | amawloodyunis@wlu.ca | [Scholar](https://scholar.google.com/citations?user=pokpmw0AAAAJ&hl=en) | 🟢 |
-| **Somayeh Fatahi** | Department of Physics and Computer Science | Applied AI and Large Language Models, Human-Computer Interaction, Conversational AI (ChatGPT), User Modeling | sfatahi@wlu.ca |  | 🟢 |
-| **Sukhjit Singh Sehra** | Department of Computer Science | Natural Language Processing, Large Language Models (LLMs), Federated LLMs, Code Bug Detection | ssehra@wlu.ca |  |  |
+| **Somayeh Fatahi** | Department of Physics and Computer Science | Applied AI and Large Language Models, Human-Computer Interaction, Conversational AI (ChatGPT), User Modeling | sfatahi@wlu.ca | [Source](https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/somayeh-fatahi/index.html) | 🟢 |
+| **Sukhjit Singh Sehra** | Department of Computer Science | Natural Language Processing, Large Language Models (LLMs), Federated LLMs, Code Bug Detection | ssehra@wlu.ca | [Source](https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/sukhjit-sehra/index.html) |  |
 | **Kaiyu Li** | Department of Physics and Computer Science | LLM-powered Data Acquisition, AI Agents, Data Governance for ML, AI for Database | kli@wlu.ca | [DBLP/S2](https://www.semanticscholar.org/author/Kaiyu-Li/2087802) | 🟢 |
 | **Md Asif Khan** | Department of Physics and Computer Science | Large Language Models, Software Testing AI, Code Quality, Cybersecurity | asikhan@wlu.ca | [Scholar](https://scholar.google.com/citations?user=QaBJnTAAAAAJ&hl=en) |  |
 | **Mustafa Daraghmeh** | Department of Physics and Computer Science | Large Language Models, Multi-agent Systems, Cloud Computing, Cybersecurity | mdaraghmeh@wlu.ca | [Scholar](https://scholar.google.com/citations?user=7GtI928AAAAJ&hl=en) |  |
@@ -21,7 +21,7 @@
 | **Yang Liu** | Department of Physics and Computer Science | Natural Language Processing, Text Mining, Deep Learning, Recommender Systems | yangliu@wlu.ca | [Scholar](https://scholar.google.com/citations?user=GQjohNEAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/51/3710-8) | 🟢 |
 | **Lei Gao** | Department of Physics and Computer Science | Multi-modal Representation Learning, Interpretable Machine Learning, Green Learning | legao@wlu.ca | [Scholar](https://scholar.google.com/citations?user=tI5FLy0AAAAJ&hl=en) | 🟢 |
 | **Dariush Ebrahimi** | Department of Physics and Computer Science | LLMs for Intelligent Transportation Systems (ITS), Federated LLMs, Internet of Things (IoT) | debrahimi@wlu.ca | [Website](http://debrahimi.ca) · [Scholar](https://scholar.google.com/citations?user=VE7ROkQAAAAJ&hl=en) |  |
-| **Emad Mohammed** | Department of Physics and Computer Science | Medical NLP, Big Data Analytics, Biomedical/Clinical Machine Learning | emohammed@wlu.ca |  | 🟢 |
+| **Emad Mohammed** | Department of Physics and Computer Science | Medical NLP, Big Data Analytics, Biomedical/Clinical Machine Learning | emohammed@wlu.ca | [Source](https://wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/emad-mohammed/index.html) | 🟢 |
 
 ## Details
 

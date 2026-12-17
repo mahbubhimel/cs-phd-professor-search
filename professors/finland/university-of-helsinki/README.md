@@ -23,7 +23,7 @@
 | **Michael Mathioudakis** | Department of Computer Science | Algorithmic Data Science, Social Media Discourse, Text Analytics, Network Analysis | michael.mathioudakis@helsinki.fi | [Website](http://michalis.co) · [DBLP/S2](https://openreview.net/profile?id=~Michael_Mathioudakis1) |  |
 | **Kimmo Koskenniemi ℹ️** | Department of Modern Languages; Department of Digital Humanities | Computational Linguistics, Morphology, Rule-Based Language Technology, Two-level Morphology | kimmo.koskenniemi@helsinki.fi | [Website](https://github.com/koskenni) |  |
 | **Eero Hyvönen ℹ️** | Department of Computer Science; Aalto University | Semantic Web, Digital Humanities, Knowledge Graphs, Semantic Computing | eero.hyvonen@helsinki.fi | [Website](https://seco.cs.aalto.fi/u/eahyvone/) |  |
-| **Krista Lagus** | Faculty of Social Sciences; Center for Social Data Science | Digital Social Science, Unsupervised Morphological Analysis, Text Mining | krista.lagus@helsinki.fi ⚠️ |  |  |
+| **Krista Lagus** | Faculty of Social Sciences; Center for Social Data Science | Digital Social Science, Unsupervised Morphological Analysis, Text Mining | krista.lagus@helsinki.fi ⚠️ | [Source](https://peerj.com/KristaLagus/) |  |
 
 ## Details
 

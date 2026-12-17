@@ -27,9 +27,9 @@
 | **Noémie Elhadad** | Biomedical Informatics; Computer Science | Medical NLP, EHR (Electronic Health Record—a digital version of a patient's medical history) Analysis, LLM Summarization in Clinical Contexts | noemie.elhadad@columbia.edu ⚠️ | [Website](https://www.dbmi.columbia.edu/profile/noemie-elhadad/) |  |
 | **Kostis Kaffes** | Computer Science | LLM Agents, Systems for ML, Cloud Infrastructure | kkaffes@cs.columbia.edu | [Website](https://www.cs.columbia.edu/~kkaffes/) · [Scholar](https://scholar.google.com/citations?user=swf47vcAAAAJ) |  |
 | **Lydia Chilton** | Computer Science | HCI (Human-Computer Interaction—a multidisciplinary field focusing on the design of computer technology and the interaction between humans and software), AI+Design, Generative AI, LLM Agents for Content Creation | lc3251@columbia.edu | [Website](https://www.cs.columbia.edu/~chilton/chilton.html) |  |
-| **Augustin Chaintreau** | Computer Science | Fairness, Social Networks, LLM Bias and Recommendation Fairness | augustin@cs.columbia.edu |  |  |
+| **Augustin Chaintreau** | Computer Science | Fairness, Social Networks, LLM Bias and Recommendation Fairness | augustin@cs.columbia.edu | [Source](https://www.cs.columbia.edu/people/faculty/) |  |
 | **Daniel Bauer** | Computer Science | NLP, Computational Semantics, Multimodal Language Understanding | bauer@cs.columbia.edu | [Website](http://www.cs.columbia.edu/~bauer/) · [Scholar](https://scholar.google.com/citations?user=vHd2qAkAAAAJ) |  |
-| **Jeannette M. Wing** | Computer Science | Trustworthy AI, LLM-based Generative AI for Education | wing@columbia.edu ⚠️ |  |  |
+| **Jeannette M. Wing** | Computer Science | Trustworthy AI, LLM-based Generative AI for Education | wing@columbia.edu ⚠️ | [Source](https://www.cs.columbia.edu/people/faculty/) |  |
 | **Nakul Verma** | Computer Science | Machine Learning, Representation Learning for NLP | verma@cs.columbia.edu ⚠️ | [DBLP/S2](https://aclanthology.org/people/nakul-verma/) |  |
 
 ## Details

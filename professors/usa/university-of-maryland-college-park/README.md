@@ -40,7 +40,7 @@
 | **Ming Lin** | CS (primary, Department Chair) + UMIACS | VR/computer graphics \| physically-based simulation \| multimodal interaction \| robotics \| data-driven modeling | lin@umd.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=ugFNit4AAAAJ) |  |
 | **Hanan Samet** | CS (primary) + UMIACS | information retrieval \| GIS \| spatial data structures \| databases | hjs@cs.umd.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=ATOfqHEAAAAJ) |  |
 | **Ritwik Gupta** | CS (primary) | computer vision for chaotic environments \| multi-agent reasoning \| AI governance/policy (dual-use AI) | ritwikg@umd.edu ⚠️ |  | 🟢 |
-| **Hao-Shu (Haoshu) Fang** | CS (primary, joining) | robotic manipulation \| robot learning \| vision-tactile learning \| dexterous manipulation \| data-centric hardware | see website | [Scholar](https://scholar.google.com/citations?user=OT16tRAAAAAJ) | 🟢 |
+| **Hao-Shu (Haoshu) Fang** | CS (primary, joining) | robotic manipulation \| robot learning \| vision-tactile learning \| dexterous manipulation \| data-centric hardware | see links | [Scholar](https://scholar.google.com/citations?user=OT16tRAAAAAJ) | 🟢 |
 
 ## Details
 
@@ -447,6 +447,7 @@ Click a name for publications, funding, lab, notes and sources.
   - DEXOP (RSS 2025 best paper workshop)
   - EyeSight
   - robotic manipulation (ICRA/CVPR/CoRL)
+- **Sources:** [1](https://talks.cs.umd.edu)
 
 </details>
 

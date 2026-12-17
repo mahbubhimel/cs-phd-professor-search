@@ -24,7 +24,7 @@
 | **Alexander Kotov** | Department of Computer Science | Information retrieval, natural language processing, health informatics, automated motivational interviewing | kotov@wayne.edu | [Website](https://rusillini.github.io/) · [Scholar](https://scholar.google.com/citations?user=83gsCFsAAAAJ&hl=en) | 🟢 |
 | **Shiyong Lu** | Department of Computer Science | Big data workflows, large language model agents, LLM fine-tuning for medical imaging reports | shiyong@wayne.edu | [Website](https://shiyong.eng.wayne.edu/literature.html) |  |
 | **Mohammed Alawad** | Department of Electrical and Computer Engineering | Applied AI, Natural Language Processing, privacy-preserving NLP, multimodal vision-language models | alawad@wayne.edu | [Website](https://alawad.eng.wayne.edu/Research/index.html) · [Scholar](https://scholar.google.com/citations?user=HaBb6TEAAAAJ&hl=en) |  |
-| **Jing Hua** | Department of Computer Science | Vision-language models, cross-dimensional visual editing with LLMs, multimodal reasoning | jinghua@wayne.edu ⚠️ |  |  |
+| **Jing Hua** | Department of Computer Science | Vision-language models, cross-dimensional visual editing with LLMs, multimodal reasoning | jinghua@wayne.edu ⚠️ | [Source](https://engineering.wayne.edu/computer-science/faculty) |  |
 
 ## Details
 

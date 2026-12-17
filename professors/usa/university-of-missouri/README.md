@@ -12,7 +12,7 @@
 |---|---|---|---|---|:-:|
 | **Praveen Rao** | Electrical Engineering and Computer Science | Large Language Models, NLP, SLM Pretraining, Health Informatics | praveen.rao@missouri.edu | [Website](https://sites.google.com/view/raopraveen) · [Scholar](https://scholar.google.com/citations?user=o_yiGqwAAAAJ) | 🟢 |
 | **Yi Shang** | Electrical Engineering and Computer Science | NLP, LLM-based Chatbots, AI Agents, Prompt Engineering | shangy@missouri.edu | [Website](https://engineering.missouri.edu/faculty/yi-shang/) · [Scholar](https://scholar.google.com/citations?user=o-xM3oMAAAAJ) | 🟢 |
-| **Guilherme N. DeSouza** | Electrical Engineering and Computer Science | Vision-Language Models (VLM), Embodied AI with Language, Multimodal Learning | desouzag@missouri.edu |  |  |
+| **Guilherme N. DeSouza** | Electrical Engineering and Computer Science | Vision-Language Models (VLM), Embodied AI with Language, Multimodal Learning | desouzag@missouri.edu | [Source](https://arxiv.org/pdf/2602.00110) |  |
 | **Jianlin Cheng** | Electrical Engineering and Computer Science | Protein Language Models, Deep Transformers, Bioinformatics ML | chengji@missouri.edu | [Website](http://calla.rnet.missouri.edu/cheng/) · [Scholar](https://scholar.google.com/citations?user=t9MY6lwAAAAJ) | 🟢 |
 | **Dong Xu** | Electrical Engineering and Computer Science | Biomedical Text Mining, BioNLP, Large Language Models as Knowledge Graphs | xudong@missouri.edu | [Website](https://www.researchgate.net/lab/Digital-biology-laboratory-Dong-Xu) · [Scholar](https://scholar.google.com/citations?user=xJeTtCoAAAAJ) | 🟢 |
 | **Jordan Malof** | Electrical Engineering and Computer Science | Agentic LLM Frameworks, Vision Transformers, Deep Learning for Earth Systems | jmdrp@missouri.edu | [Website](https://engineering.missouri.edu/faculty/jordan-malof/) · [Scholar](https://www.researchgate.net/profile/Jordan-Malof) |  |
@@ -21,8 +21,8 @@
 | **Derek T. Anderson** | Electrical Engineering and Computer Science | LLMs for Synthetic Data Generation, Explainable AI, Computer Vision | andersondt@missouri.edu | [Website](https://engineering.missouri.edu/faculty/derek-t-anderson/) · [Scholar](https://scholar.google.com/citations?user=wuT7X9QAAAAJ) | 🟢 |
 | **Chau Tong** | School of Journalism; joint MU Institute for Data Science &amp; Informatics | Computational Social Science, NLP, Online Misinformation, Social Media Discourse | ctong@missouri.edu | [Website](https://chautong.github.io/) · [Scholar](https://scholar.google.com/citations?user=-oDmvvQAAAAJ) | 🟢 |
 | **Sounak Chakraborty** | Statistics and Data Science | Generative AI, Bayesian Machine Learning, Spatial-Temporal Statistics | chakrabortys@missouri.edu | [Website](https://chakrabortys.mufaculty.umsystem.edu/) |  |
-| **Kristofferson Culmer** | Electrical Engineering and Computer Science | Topic Modeling, Twitter Data, LDA2Vec, Natural Language Processing | culmerk@missouri.edu |  |  |
-| **Yunxin Zhao** | Electrical Engineering and Computer Science | Recurrent Neural Language Models, NLP, Acoustic Modeling | zhaoy@missouri.edu |  |  |
+| **Kristofferson Culmer** | Electrical Engineering and Computer Science | Topic Modeling, Twitter Data, LDA2Vec, Natural Language Processing | culmerk@missouri.edu | [Source](https://wseas.com/journals/isa/2021/a265109-009%282021%29.pdf) |  |
+| **Yunxin Zhao** | Electrical Engineering and Computer Science | Recurrent Neural Language Models, NLP, Acoustic Modeling | zhaoy@missouri.edu | [Source](https://ojs.aaai.org/index.php/AAAI/article/view/12000) |  |
 
 ## Details
 

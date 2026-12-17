@@ -32,8 +32,8 @@
 | **Wu Lin** | Computer Science (Institute of Artificial Intelligence) | Numerical optimization; probabilistic inference; theoretical foundations of AI (optimizers, Bayesian deep learning) | Wu.Lin@ucf.edu ⚠️ |  |  |
 | **Wei Zhang** | Computer Science (Genomics &amp; Bioinformatics Cluster) | Computational biology/bioinformatics ML; multi-omics integration; cancer transcriptomics; some language-model use (drug-target) | wzhang.cs@ucf.edu ⚠️ |  | 🟢 |
 | **Hassan Foroosh** | Computer Science (CAE Link Professor; joint Electrical &amp; Computer Engineering) | Computer vision; signal/image/video processing; deep learning (geometric DL, action recognition) | hassan.foroosh@ucf.edu ⚠️ |  |  |
-| **Niels Da Vitoria Lobo** | Computer Science | Classical computer vision (face/age analysis, applications); image processing | niels.davitorialobo@ucf.edu |  |  |
-| **David Mohaisen** | Computer Science (Cyber Security &amp; Privacy Cluster) | Security &amp; privacy (malware, phishing, network security) with ML/NLP applied to security data | david.mohaisen@ucf.edu |  |  |
+| **Niels Da Vitoria Lobo** | Computer Science | Classical computer vision (face/age analysis, applications); image processing | niels.davitorialobo@ucf.edu | [Source](https://cs.ucf.edu) |  |
+| **David Mohaisen** | Computer Science (Cyber Security &amp; Privacy Cluster) | Security &amp; privacy (malware, phishing, network security) with ML/NLP applied to security data | david.mohaisen@ucf.edu | [Source](https://cs.ucf.edu) |  |
 | **Ali Siahkoohi** | Computer Science (Institute of Artificial Intelligence) | Scalable methods for uncertainty quantification in AI; generative models (diffusion / normalizing flows) for scientific inverse problems; AI reliability | alisk@ucf.edu ⚠️ |  |  |
 
 ## Details
@@ -290,6 +290,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Sample publications:**
   - Not individually verified here - largely classical CV
   - see Google Scholar
+- **Sources:** [1](https://cs.ucf.edu)
 
 </details>
 
@@ -299,6 +300,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Notes:** FLAG (borderline, applied): NLP/ML used for security (e.g., privacy-policy analysis, malware) rather than NLP/LLM as the research object - verify fit.
 - **Sample publications:**
   - Not individually verified here - see Google Scholar
+- **Sources:** [1](https://cs.ucf.edu)
 
 </details>
 

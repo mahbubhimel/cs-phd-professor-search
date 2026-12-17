@@ -13,7 +13,7 @@
 | **Sajal Saha** | Department of Computer Science | Cybersecurity, Internet Traffic Forecasting, Federated Learning, LLM integration for cybersecurity, Explainable AI | sajal.saha@unbc.ca | [Website](http://inform-lab.click/) · [Scholar](https://scholar.google.com/citations?user=zqmdiOUAAAAJ&hl=en) | 🟢 |
 | **Fan Jiang** | Department of Computer Science | Sentiment Analysis, Natural Language Processing, Multimodal Sentiment Analysis, Big Data, Machine Learning | fan.jiang@unbc.ca | [Website](https://terryjiang.weebly.com/) · [Scholar](https://scholar.google.com/citations?user=gyzxuX4AAAAJ&hl=en) | 🟢 |
 | **Shruti Chandra** | Department of Computer Science | Social Robotics, Human-Robot Interaction (HRI), Conversational AI, Implicit Biases in NLP | shruti.chandra@unbc.ca | [Website](https://shrutichandra.me/) · [Scholar](https://scholar.google.com/citations?user=0OKRTWAAAAAJ&hl=en) | 🟢 |
-| **Ben Kei Daniel** | Centre for Teaching, Learning, and Technology; Joint with Department of Computer Science | AI in Education, Generative AI in Higher Education, Educational Technology, Natural Language Processing | ben.daniel@unbc.ca |  |  |
+| **Ben Kei Daniel** | Centre for Teaching, Learning, and Technology; Joint with Department of Computer Science | AI in Education, Generative AI in Higher Education, Educational Technology, Natural Language Processing | ben.daniel@unbc.ca | [Source](https://www.unbc.ca/people/daniel-dr-ben) |  |
 | **Liang Chen** | Department of Computer Science | Artificial Intelligence, Data Mining, Intelligent Language Tutoring Systems, Sentiment Analysis | liang.chen@unbc.ca | [Website](http://web.unbc.ca/~chenl) · [Scholar](https://scholar.google.com/citations?user=EFdmzyYAAAAJ&hl=en) | 🟢 |
 
 ## Details

@@ -153,7 +153,7 @@
 | V.G. Vinod Vydiswaran | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Medical &amp; Clinical NLP, information extraction, large language models for healthcare … | vgvinodv@umich.edu |  |
 | Simran Arora ℹ️ | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Large Language Model (LLM) efficiency, long-context representations, systems for Machine … | simran@cs.stanford.edu ⚠️ | 🟢 |
 | Anima Anandkumar | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Large Language Model (LLM) agents, secure and trustworthy LLMs, foundation models, AI for … | anima@caltech.edu |  |
-| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see website |  |
+| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see links |  |
 | Yisong Yue | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Large Language Model (LLM) benchmarking, agentic optimization on codebases, vision-action … | yyue@caltech.edu |  |
 | Adam Wierman | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Large Language Model (LLM)-based multi-agent systems scaling, offline energy-optimal LLM … | adamw@caltech.edu | 🟢 |
 | Georgia Gkioxari | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Vision-Language Models (VLM), visual representation learning, Large Language Model (LLM) … | georgia@caltech.edu ⚠️ |  |
@@ -248,7 +248,7 @@
 | Hamed Hassani | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Machine Learning, LLM Robustness, Jailbreaking Attacks, AI Safety | hassani@seas.upenn.edu |  |
 | Michael Kearns | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Ethical Algorithms, LLM Fairness, Machine Unlearning, Algorithmic Game Theory | mkearns@cis.upenn.edu ⚠️ |  |
 | Pratik Chaudhari | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Deep Learning Theory, LLM-based Web Agents, Visual Perception in Robotics | pratikac@seas.upenn.edu |  |
-| Ryan Baker ℹ️ | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Educational Data Mining, Learning Analytics, Large Language Models in Education | see website |  |
+| Ryan Baker ℹ️ | [Penn](../professors/usa/university-of-pennsylvania/README.md) | Educational Data Mining, Learning Analytics, Large Language Models in Education | see links |  |
 | Yilun Du | [Harvard](../professors/usa/harvard-university/README.md) | Generative AI, Embodied Agents, Vision-Language-Action Models, LLM Agents | ydu@seas.harvard.edu | 🟢 |
 | Kianté Brantley | [Harvard](../professors/usa/harvard-university/README.md) | RLHF (Reinforcement Learning from Human Feedback), LLM post-training, Reinforcement … | kdbrantley@g.harvard.edu | 🟢 |
 | Sham Kakade | [Harvard](../professors/usa/harvard-university/README.md) | LLM pretraining scaling laws, Generative AI, Mathematical foundations of Deep Learning | sham@seas.harvard.edu |  |
@@ -1739,7 +1739,7 @@
 | Suzanne Stevenson | [UofT](../professors/canada/university-of-toronto/README.md) | Computational linguistics, cognitive modeling of language learning, word … | suzanne@cs.toronto.edu |  |
 | Shohini Bhattasali | [UofT](../professors/canada/university-of-toronto/README.md) | Computational neurolinguistics, computational social science, LLMs for minimizing bias … | shohini.bhattasali@utoronto.ca |  |
 | Anastasia Kuzminykh | [UofT](../professors/canada/university-of-toronto/README.md) | Human-AI Communication, Conversational AI, LLMs, AI Agent Design, Explainable AI, HCI … | anastasia.kuzminykh@utoronto.ca ⚠️ | 🟢 |
-| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see website |  |
+| Ekaterina Kochmar | [UVic](../professors/canada/university-of-victoria/README.md) | Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring … | see links |  |
 | Shengyao Lu | [UVic](../professors/canada/university-of-victoria/README.md) | Explainable AI (XAI), Graph Neural Networks (GNNs), Large Language Models (LLMs) toward … | shengyaolu@uvic.ca |  |
 | Neil Ernst | [UVic](../professors/canada/university-of-victoria/README.md) | Code Generation &amp; Software Engineering AI, LLMs for SE, LLM-assisted code reviews … | nernst@uvic.ca | 🟢 |
 | Alex Thomo ℹ️ | [UVic](../professors/canada/university-of-victoria/README.md) | Large Language Models and NLP, Retrieval-Augmented Generation (RAG) Pipelines … | thomo@uvic.ca |  |

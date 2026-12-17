@@ -22,7 +22,7 @@
 | **Aws Albarghouthi** | Computer Sciences | Program Synthesis, LLMs, Neural Architecture | aws@cs.wisc.edu ⚠️ | [DBLP/S2](https://dblp.org/pid/90/8295) |  |
 | **Misha Khodak** | Computer Sciences | Meta-learning, AI for Scientific Computing, NLP | khodak@wisc.edu | [Website](https://pages.cs.wisc.edu/~khodak/) |  |
 | **Somesh Jha** | Computer Sciences | Trustworthy ML, LLM Security, Prompt Injections, Formal Methods | jha@cs.wisc.edu | [Scholar](https://scholar.google.com/citations?user=asC9xlsAAAAJ&hl=en) |  |
-| **Yin Li** | Computer Sciences | Vision-Language Models, Visual Grounding, Video Understanding | yin.li@wisc.edu ⚠️ |  |  |
+| **Yin Li** | Computer Sciences | Vision-Language Models, Visual Grounding, Video Understanding | yin.li@wisc.edu ⚠️ | [Source](https://huggingface.co/papers/2606.05758) |  |
 | **Bilge Mutlu** | Computer Sciences, Psychology, Industrial Engineering | Human-Robot Interaction (HRI), Social Robots, LLM-based interfaces | bilge@cs.wisc.edu | [Website](https://bmutlu.github.io/) · [Scholar](https://scholar.google.ca/citations?user=VGr54BoAAAAJ&hl=vi) |  |
 | **Mike Hagenow** | Computer Sciences | Robotics, HRI (Human-Robot Interaction), LLM-powered Human-Robot Interaction | mhagenow@wisc.edu | [Scholar](https://scholar.google.com/citations?user=1VSKpsIAAAAJ&hl=en) |  |
 | **Josiah Hanna** | Computer Sciences | Reinforcement Learning, Robotics, LLM grounding | jphanna@cs.wisc.edu ⚠️ | [Website](https://pages.cs.wisc.edu/~jphanna/) |  |

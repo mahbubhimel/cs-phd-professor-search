@@ -23,7 +23,7 @@
 | **Michael C. Hughes** | Department of Computer Science | Probabilistic Machine Learning, Medical Image Analysis, NLP for Education, LLM Encoders | michael.hughes@tufts.edu | [Website](https://www.michaelchughes.com/) · [Scholar](https://scholar.google.com/citations?user=ugSmcnoAAAAJ&hl=en) | 🟢 |
 | **Lenore Cowen** | Department of Computer Science | Computational Biology, Protein Language Models (PLMs) for Drug-Target Interaction (DTI), Metadata Languages | lenore.cowen@tufts.edu | [Website](https://www.researchgate.net/profile/Lenore-Cowen) |  |
 | **Bert Huang** | Department of Computer Science | Machine Learning, Weak Supervision, Algorithmic Fairness, Social Media Analysis, NLP | bert@cs.tufts.edu | [Website](https://berthuang.com/) |  |
-| **J.P. de Ruiter** | Department of Computer Science, Department of Psychology (Joint) | Cognitive Foundations of Human Communication, Conversational Dynamics, LLM Interaction Evaluation | jp.deruiter@tufts.edu ⚠️ |  |  |
+| **J.P. de Ruiter** | Department of Computer Science, Department of Psychology (Joint) | Cognitive Foundations of Human Communication, Conversational Dynamics, LLM Interaction Evaluation | jp.deruiter@tufts.edu ⚠️ | [Source](https://engineering.tufts.edu/cs/people/faculty) |  |
 | **Bonan Min** | Department of Computer Science | NLP, Information Extraction, Large Pre-Trained Language Models | bonan.min@tufts.edu | [Website](https://bnmin.github.io/) · [DBLP/S2](https://dblp.org/pid/69/5238) |  |
 
 ## Details

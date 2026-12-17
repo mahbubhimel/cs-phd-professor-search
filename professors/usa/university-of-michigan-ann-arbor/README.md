@@ -29,7 +29,7 @@
 | **Sabina Tomkins** | School of Information | Computational social science, NLP, AI for social impact, causal inference, cyberbullying detection | stomkins@umich.edu | [Website](https://politechlab.org/) · [Scholar](https://scholar.google.com/citations?user=uD9j-RIAAAAJ) |  |
 | **Emily Mower Provost** | Computer Science and Engineering | Affective Computing, multimodal interfaces, emotion recognition, speech and video processing for mental health | emilykmp@umich.edu ⚠️ | [Website](https://emp.engin.umich.edu/) |  |
 | **Richard Lewis** | Psychology; Linguistics | Computational psycholinguistics, sentence processing architecture, cognitive modeling, language comprehension | rickl@umich.edu | [Website](http://www-personal.umich.edu/~rickl/) |  |
-| **Steven Abney** | Linguistics | Computational linguistics, Natural Language Processing | abney@umich.edu ⚠️ |  |  |
+| **Steven Abney** | Linguistics | Computational linguistics, Natural Language Processing | abney@umich.edu ⚠️ | [Source](https://midas.umich.edu/metholodogy/natural-language-processing/) |  |
 
 ## Details
 

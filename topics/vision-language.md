@@ -61,7 +61,7 @@
 | Justin Johnson | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Vision-Language Models, Generative AI, image generation, 3D reasoning, visual reasoning | justincj@umich.edu |  |
 | Stella Yu ℹ️ | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Vision-Language Models, unsupervised representation learning, sound-vision integration … | stellayu@umich.edu |  |
 | Emily Mower Provost | [UMich](../professors/usa/university-of-michigan-ann-arbor/README.md) | Affective Computing, multimodal interfaces, emotion recognition, speech and video … | emilykmp@umich.edu ⚠️ |  |
-| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see website |  |
+| Kewen Wu | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Multimodal language models, video-language models, text-to-visual generation | see links |  |
 | Georgia Gkioxari | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Vision-Language Models (VLM), visual representation learning, Large Language Model (LLM) … | georgia@caltech.edu ⚠️ |  |
 | Pietro Perona | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Vision-Language Models (VLM), bias and social perception in VLMs, linear mechanisms for … | perona@caltech.edu ⚠️ |  |
 | Soon-Jo Chung | [Caltech](../professors/usa/california-institute-of-technology/README.md) | Vision-Language-Action (VLA) models, Large Language Model (LLM)-based drone control … | sjchung@caltech.edu ⚠️ |  |
@@ -264,7 +264,7 @@
 | Fuxin Li | [OSU](../professors/usa/oregon-state-university/README.md) | Computer Vision, Explainable Deep Learning, Analyzing Vision-Language Models (VLMs) | fuxin.li@oregonstate.edu | 🟢 |
 | James Hendler | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Semantic Web, AI, LLMs for Mental Health, Vision-Language Models, Agentic AI | hendler@cs.rpi.edu |  |
 | Richard J. Radke | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Interaction, 3D Segmentation | rjradke@ecse.rpi.edu |  |
-| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see website |  |
+| Qiang Ji | [RPI](../professors/usa/rensselaer-polytechnic-institute/README.md) | Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic … | see links |  |
 | Reza Zafarani | [Syracuse](../professors/usa/syracuse-university/README.md) | Fake news detection, multimodal hate speech analysis, and the cognitive psychology of … | reza@data.syr.edu |  |
 | Mingchen Gao | [UB](../professors/usa/university-at-buffalo-suny/README.md) | Medical Imaging Informatics, Multimodal Large Language Models (LLMs) in clinical decision … | mgao8@buffalo.edu | 🟢 |
 | Sreyasee Das Bhattacharjee | [UB](../professors/usa/university-at-buffalo-suny/README.md) | Multimodal data analytics, Affective computing, Multimodal conversational emotion … | sreyasee@buffalo.edu | 🟢 |

@@ -14,13 +14,13 @@
 | **Kaicheng Yang** | School of Computing | Generative AI systems, Large language models (LLMs), Social media analytics, Algorithmic auditing | yangkc@binghamton.edu | [Website](https://www.kaichengyang.me/) | 🟢 |
 | **Patrick H. Chen** | School of Computing | Natural language processing, Machine learning, NLP model compression | patrickchen@binghamton.edu | [Website](https://patrick-h-chen.github.io/index.html) | 🟢 |
 | **Zhen Xie** | School of Computing | High-Performance Computing (HPC), ML systems, LLM algorithms on AI accelerators | zxie3@binghamton.edu | [Website](http://zhen-xie.com/) · [Scholar](https://scholar.google.com/citations?user=mNFk7TgAAAAJ&hl=en) |  |
-| **Zhongfei (Mark) Zhang** | School of Computing | LLM compression, multimodal data learning, computer vision | zzhang@binghamton.edu |  |  |
+| **Zhongfei (Mark) Zhang** | School of Computing | LLM compression, multimodal data learning, computer vision | zzhang@binghamton.edu | [Source](https://www.binghamton.edu/computer-science/research/nlp.html) |  |
 | **Shiqi Zhang** | School of Computing | Vision-Language Models (VLM) for robotics, open-world planning, prompt engineering | zhangs@binghamton.edu | [Website](https://www.cs.utexas.edu/~szhang/) |  |
 | **Guanhua Yan** | School of Computing | Cybersecurity, LLM security, AI-assisted threat hunting | ghyan@binghamton.edu | [Website](http://www.cs.binghamton.edu/~ghyan/) · [Scholar](https://scholar.google.com/citations?user=6rPWxsgAAAAJ&hl=en) |  |
 | **Ping Yang** | School of Computing | Information and systems security, LLM-Assisted Threat Hunting | pyang@binghamton.edu | [Scholar](https://scholar.google.com/citations?user=zQbGzEQAAAAJ&hl=en) |  |
-| **Nancy L. Guo** | School of Computing | Medical NLP, AI for precision medicine, LLMs for clinical case reports, biomedical informatics | nguo1@binghamton.edu |  |  |
-| **Weiying Dai** | School of Computing | Medical imaging, LLM and deep learning on Functional Magnetic Resonance Imaging (fMRI) image registration and reconstruction | wdai@binghamton.edu |  |  |
-| **Anurag S Andhare** | School of Computing | Large language models (training and inference), Deep learning systems, Machine learning systems | aandhar2@binghamton.edu |  |  |
+| **Nancy L. Guo** | School of Computing | Medical NLP, AI for precision medicine, LLMs for clinical case reports, biomedical informatics | nguo1@binghamton.edu | [Source](https://www.binghamton.edu/computer-science/people/profile.html?id=nguo1) |  |
+| **Weiying Dai** | School of Computing | Medical imaging, LLM and deep learning on Functional Magnetic Resonance Imaging (fMRI) image registration and reconstruction | wdai@binghamton.edu | [Source](https://www.binghamton.edu/computer-science/people/profile.html?id=wdai) |  |
+| **Anurag S Andhare** | School of Computing | Large language models (training and inference), Deep learning systems, Machine learning systems | aandhar2@binghamton.edu | [Source](https://www.binghamton.edu/computer-science/people/profile.html?id=aandhar2) |  |
 | **Jeremy Blackburn** | School of Computing | Social media analytics, weaponized information, hate speech, fringe web communities | jblackbu@binghamton.edu | [Website](https://mrjimmyblack.com/jeremy.html) |  |
 | **Lijun Yin** | School of Computing | Affective computing, facial behavior analysis, 3D/4D facial modeling, deepfake detection | lyin@binghamton.edu | [Scholar](https://scholar.google.com/citations?user=PYV9NvYAAAAJ&hl=en) |  |
 

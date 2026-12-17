@@ -23,7 +23,7 @@
 | **Johan Bollen** | Informatics; Cognitive Science | Computational social science, LLM-generated text detection in academic writing, social media analytics | jbollen@iu.edu | [Website](https://homes.luddy.indiana.edu/jbollen/) |  |
 | **Haewoon Kwak** | Informatics | Network science, machine learning, computational social science, LLMs for revealing social hierarchical bias | hwkwak@iu.edu ⚠️ | [Website](https://haewoon.github.io/) · [Scholar](https://scholar.google.ca/citations?user=dcjrz5MAAAAJ) |  |
 | **Allen Riddell** | Information and Library Science; joint appointment in Computational Linguistics | NLP, text mining, language models in literary studies | riddella@iu.edu | [Website](https://www.ariddell.org) · [Scholar](https://scholar.google.com/citations?user=zDIvI1UAAAAJ) |  |
-| **Jacob Foster** | Informatics; Cognitive Science | Cognitive AI, NLP, social production of collective intelligence, cultural evolution with ML/NLP | jacobf@iu.edu ⚠️ |  |  |
+| **Jacob Foster** | Informatics; Cognitive Science | Cognitive AI, NLP, social production of collective intelligence, cultural evolution with ML/NLP | jacobf@iu.edu ⚠️ | [Source](https://luddy.iu.edu/people/foster-jacob.html) |  |
 
 ## Details
 

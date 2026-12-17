@@ -17,10 +17,10 @@
 | **Chris Brogly** | Faculty of Computer Science and Technology | Natural Language Processing (NLP), Machine Learning, Internet Content, Health Information | christopher.brogly@algomau.ca | [Website](https://github.com/brogly) · [Scholar](https://scholar.google.com/citations?user=UfTy76oAAAAJ&hl=en) |  |
 | **Syed Muhammad Danish** | Faculty of Computer Science and Technology | Large Language Models (LLMs) for Code Generation, Sustainable AI, Blockchain | syed.danish@algomau.ca | [Website](https://github.com/syedmuhamaddanish) · [Scholar](https://scholar.google.com/citations?user=OAiYfI8AAAAJ&hl=en) · [DBLP/S2](https://conf.researchr.org/profile/cisose-2025/syedmuhammaddanish) |  |
 | **Mahreen Nasir** | Faculty of Computer Science and Technology | Generative AI, Large Language Models (LLMs), NLP, Recommendation Systems | mahreen.nasir@algomau.ca | [Scholar](https://scholar.google.com/citations?user=AnoFJ1oAAAAJ&hl=en) | 🟢 |
-| **Muhammad Azam** | Faculty of Computer Science and Technology | Natural Language Processing, Generative AI, Speech Recognition, Computer Vision | muhammad.azam@algomau.ca |  |  |
-| **Miguel Garcia-Ruiz** | Faculty of Computer Science and Technology | Human-Computer Interaction (HCI), NLP Models for Accessibility, ChatGPT in Education | miguel.garcia@algomau.ca |  |  |
+| **Muhammad Azam** | Faculty of Computer Science and Technology | Natural Language Processing, Generative AI, Speech Recognition, Computer Vision | muhammad.azam@algomau.ca | [Source](https://algomau.ca/academics/programs/computer-science/) |  |
+| **Miguel Garcia-Ruiz** | Faculty of Computer Science and Technology | Human-Computer Interaction (HCI), NLP Models for Accessibility, ChatGPT in Education | miguel.garcia@algomau.ca | [Source](https://algomau.ca/academics/faculty-computer-science-technology/) |  |
 | **Ajmery Sultana** | Faculty of Computer Science and Technology | AI in Education/Wellness, NLP Applications, Secure AI | ajmery.sultana@algomau.ca | [Website](https://ajmerysultana.wordpress.com/) |  |
-| **Anthony Nguyen** | Faculty of Computer Science and Technology | Vision-Language Models (VLM), GUI Grounding, Iterative Narrowing | anguyen@algomau.ca |  |  |
+| **Anthony Nguyen** | Faculty of Computer Science and Technology | Vision-Language Models (VLM), GUI Grounding, Iterative Narrowing | anguyen@algomau.ca | [Source](https://arxiv.org/html/2411.13591v7) |  |
 
 ## Details
 

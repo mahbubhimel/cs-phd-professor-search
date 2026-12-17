@@ -14,10 +14,10 @@
 | **Jundong Liu** | School of Electrical Engineering and Computer Science (EECS) | Generative AI, Human Language and Speech, Computer Vision, Medical Image Analysis, Neuromorphic Computing | liuj1@ohio.edu | [Website](http://media.cs.ohio.edu/) |  |
 | **Zhewei Wang ℹ️** | School of Electrical Engineering and Computer Science (EECS) | Natural Language Processing, Deep Learning, Medical Image Analysis, Graph Networks for Document Analysis | wangz1@ohio.edu | [Website](https://github.com/ZheweiMedia) |  |
 | **Trevor Bihl ℹ️** | School of Electrical Engineering and Computer Science (EECS) | LLM Analogical Reasoning, Autonomous Systems, Artificial Intelligence, Machine Learning | bihlt@ohio.edu ⚠️ | [Website](https://www.trevorbihl.com/) · [Scholar](https://scholar.google.com/citations?user=zPYDKFoAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/120/6483) |  |
-| **Chad Mourning** | School of Electrical Engineering and Computer Science (EECS) | Machine Learning for Meteorology, Aviation Safety, NLP for NOTAMs (Notice to Air Missions) Extraction, Generative AI for Aviation Software | mourning@ohio.edu |  |  |
+| **Chad Mourning** | School of Electrical Engineering and Computer Science (EECS) | Machine Learning for Meteorology, Aviation Safety, NLP for NOTAMs (Notice to Air Missions) Extraction, Generative AI for Aviation Software | mourning@ohio.edu | [Source](https://www.ohio.edu/engineering/about/people/mourning) |  |
 | **Ahmed Tanvir Mahdad** | School of Electrical Engineering and Computer Science (EECS) | Security and Privacy, Speech Privacy, Smart Device Security, AR/VR Authentication | mahdad@ohio.edu | [Website](https://tanvirmahdad.github.io/) · [Scholar](https://scholar.google.com/citations?user=kzSQsk4AAAAJ&hl=en) | 🟢 |
-| **Chang Liu** | School of Electrical Engineering and Computer Science (EECS) | Software Engineering, Generative AI for Game-Based Agents, 3D Immersive Learning Apps | liuc@ohio.edu |  |  |
-| **Jim Goble** | School of Electrical Engineering and Computer Science (EECS) | Human Face Recognition, Bioinformatics, LLM Reasoning Analysis | goble@ohio.edu |  |  |
+| **Chang Liu** | School of Electrical Engineering and Computer Science (EECS) | Software Engineering, Generative AI for Game-Based Agents, 3D Immersive Learning Apps | liuc@ohio.edu | [Source](https://www.ohio.edu/engineering/about/people/liuc) |  |
+| **Jim Goble** | School of Electrical Engineering and Computer Science (EECS) | Human Face Recognition, Bioinformatics, LLM Reasoning Analysis | goble@ohio.edu | [Source](https://www.ohio.edu/engineering/about/people/goble) |  |
 
 ## Details
 

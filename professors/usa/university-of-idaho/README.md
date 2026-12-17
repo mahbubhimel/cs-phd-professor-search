@@ -18,8 +18,8 @@
 | **Aleksandar Vakanski** | Department of Nuclear Engineering and Industrial Management; Affiliate Faculty in Computer Science | Machine Learning, Vision-Language Models, Computer Vision, Robotics | vakanski@uidaho.edu | [Website](https://github.com/avakanski) · [Scholar](https://scholar.google.com/citations?user=N6z9evUAAAAJ) |  |
 | **Zain Ul Abideen** | Department of Electrical and Computer Engineering | Hardware Security, ML/AI-assisted Chip Design, Post-quantum Cryptography, NLP Applications | zabideen@uidaho.edu | [Website](https://zainulabideen-portfolio.netlify.app/) · [Scholar](https://scholar.google.com/citations?user=jEDkpaUAAAAJ) |  |
 | **Hasan Jamil** | Department of Computer Science | Databases, Knowledge Representation, Conversational AI, Large Language Models | jamil@uidaho.edu | [Website](https://sites.google.com/view/hasans-home-page/home) · [Scholar](https://scholar.google.com/citations?user=3x4_nY4AAAAJ) |  |
-| **Bhaskar Rimal** | Department of Computer Science | IoT (Internet of Things) Security, Cyber-Physical Systems Security, NLP Sentiment Analysis | brimal@uidaho.edu |  |  |
-| **Terry Soule** | Department of Computer Science | Evolutionary Computation, Machine Learning, Connectionist NLP | tsoule@uidaho.edu |  |  |
+| **Bhaskar Rimal** | Department of Computer Science | IoT (Internet of Things) Security, Cyber-Physical Systems Security, NLP Sentiment Analysis | brimal@uidaho.edu | [Source](https://www.uidaho.edu/people/brimal) |  |
+| **Terry Soule** | Department of Computer Science | Evolutionary Computation, Machine Learning, Connectionist NLP | tsoule@uidaho.edu | [Source](https://www.uidaho.edu/people/tsoule) |  |
 
 ## Details
 

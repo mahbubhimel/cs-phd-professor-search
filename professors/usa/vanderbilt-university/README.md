@@ -24,7 +24,7 @@
 | **Zhijun Yin** | Biomedical Informatics (Joint Appointments in Computer Science, Electrical and Computer Engineering) | Applied clinical NLP, patient portal messages, social media text mining, health equity in AI | zhijun.yin.1@vumc.org ⚠️ | [Scholar](https://scholar.google.com/citations?user=6-3JvK8AAAAJ&hl=en) |  |
 | **Gautam Biswas** | Computer Science (Joint Appointments in Electrical and Computer Engineering, Teaching and Learning) | Intelligent Learning Environments for STEM + CS Education, Reinforcement Learning, Learner Behavior Modeling | gautam.biswas@vanderbilt.edu | [Website](https://my.vanderbilt.edu/gautambiswas/) |  |
 | **Abhishek Dubey** | Computer Science (Joint Appointment in Electrical and Computer Engineering) | AI decision making for cyber-physical systems, resilient design, online edge computing, non-stationarity | abhishek.dubey@vanderbilt.edu | [Website](https://scopelab.ai/) |  |
-| **Thomas Lasko** | Biomedical Informatics (Joint Appointment in Computer Science) | Machine learning on EMRs, contextual deep regression network for volume estimation | tom.lasko@vanderbilt.edu ⚠️ |  |  |
+| **Thomas Lasko** | Biomedical Informatics (Joint Appointment in Computer Science) | Machine learning on EMRs, contextual deep regression network for volume estimation | tom.lasko@vanderbilt.edu ⚠️ | [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8796819/) |  |
 | **Kevin Leach ℹ️** | Computer Science | Software security, AI robustness, software engineering, document classification | kevin.leach@vanderbilt.edu | [Website](https://kjl.name/) | 🔴 |
 
 ## Details

@@ -12,7 +12,7 @@
 |---|---|---|---|---|:-:|
 | **Hyeju Jang** | Department of Computer Science | Natural Language Processing, Computational Linguistics, Clinical Applications of LLMs | hyejuj@iu.edu | [Website](https://hyejuj.github.io/) · [Scholar](https://scholar.google.com/citations?user=U7x7R6YAAAAJ) |  |
 | **Sunandan Chakraborty** | Department of Data Science / Human-Centered Computing | Natural Language Processing, LLM-Agent Systems, Knowledge Graphs, AI for Conservation | suchak@iu.edu | [Website](https://sunchak.pages.iu.edu/) · [DBLP/S2](https://www.semanticscholar.org/author/Sunandan-Chakraborty/2005927) |  |
-| **Ming Jiang** | Department of Data Science / Human-Centered Computing | Trustworthy NLP, Vision-and-Language Navigation (VLN), Scientific Information Extraction (SciIE) | mj200@iu.edu |  |  |
+| **Ming Jiang** | Department of Data Science / Human-Centered Computing | Trustworthy NLP, Vision-and-Language Navigation (VLN), Scientific Information Extraction (SciIE) | mj200@iu.edu | [Source](https://luddy.indianapolis.iu.edu/people/ming-jiang.html) |  |
 | **Lu Zhang** | Department of Computer Science | Medical AI, Brain Foundation Models, Multimodal Learning in Biomedicine | lz50@iu.edu | [Website](https://qidianzl.github.io/) · [Scholar](https://scholar.google.com/citations?user=XNbe_O4AAAAJ) | 🟢 |
 | **Yuchen Liang ℹ️** | Department of Computer Science | Generative Models, Discrete Diffusion Models, Safe and Trustworthy Gen AI | yucliang@iu.edu | [Website](https://yuchenliang1.github.io/) | 🟢 |
 | **Mohammad Al Hasan** | Department of Computer Science | NLP algorithms for text/relation embeddings, Knowledge Graphs, Data Mining | alhasan@iu.edu | [Scholar](https://scholar.google.com/citations?user=fsCnri8AAAAJ) |  |

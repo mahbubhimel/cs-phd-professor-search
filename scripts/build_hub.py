@@ -51,12 +51,15 @@ def link(label: str, url: str | None) -> str:
 
 
 def links(p: dict) -> str:
-    return " · ".join(filter(None, (link("Website", p["website"]), link("Scholar", p["google_scholar"]), link("DBLP/S2", p["dblp_or_semantic_scholar"]))))
+    found = [link("Website", p["website"]), link("Scholar", p["google_scholar"]), link("DBLP/S2", p["dblp_or_semantic_scholar"])]
+    if not any(found) and p["sources"]:
+        found = [link("Source", p["sources"][0])]
+    return " · ".join(filter(None, found))
 
 
 def email_cell(p: dict) -> str:
     if not p["email"]:
-        return "see website"
+        return "see links"
     return p["email"] + (" ⚠️" if p["email_status"] == "double-check" else "")
 
 
@@ -134,9 +137,9 @@ def country_page(country: str, unis: list[dict]) -> str:
 def write_csv(path, rows: list[tuple[str, dict, dict]]) -> None:
     with path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["university", "professor", "department", "research_focus", "email", "email_status", "phd_openings", "website"])
+        w.writerow(["university", "professor", "department", "research_focus", "email", "email_status", "phd_openings", "link"])
         for _, u, p in rows:
-            w.writerow([u["university"], p["name"], p["department"], p["research_focus"], p["email"], p["email_status"], p["phd_openings"], p["website"] or p["google_scholar"]])
+            w.writerow([u["university"], p["name"], p["department"], p["research_focus"], p["email"], p["email_status"], p["phd_openings"], p["website"] or p["google_scholar"] or (p["sources"] or [None])[0]])
 
 
 def rank_tiers(unis: list[dict], size: int = 50) -> list[tuple[str, list[dict]]]:
@@ -263,6 +266,7 @@ def main() -> int:
         {k: v for k, v in {
             "n": p["name"], "u": position[c, u["slug"]], "d": p["department"], "r": p["research_focus"], "e": p["email"],
             "x": p["email_status"] == "double-check", "w": p["website"], "g": p["google_scholar"], "b": p["dblp_or_semantic_scholar"],
+            "s": None if p["website"] or p["google_scholar"] or p["dblp_or_semantic_scholar"] else next(iter(p["sources"]), None),
             "o": {"signal": 1, "not-taking": -1}.get(p["phd_openings"]), "on": p["phd_openings_note"], "h": needs_heads_up(p), "nt": p["notes"], "t": tags,
         }.items() if v or k == "u"}  # "u" is an index, and 0 is a valid one
         for (c, u, p), tags in tagged

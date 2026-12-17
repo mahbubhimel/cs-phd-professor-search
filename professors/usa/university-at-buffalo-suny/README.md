@@ -31,7 +31,7 @@
 | **Rui P. Chaves** | Department of Linguistics | NLP, RNN Language Models, Computational Linguistics, syntax-semantics interface | rchaves@buffalo.edu | [Website](https://www.acsu.buffalo.edu/~rchaves/) |  |
 | **Jean-Pierre Koenig** | Department of Linguistics | NLP, semantics, psycholinguistics, sentence processing | jpkoenig@buffalo.edu | [Website](https://arts-sciences.buffalo.edu/linguistics/faculty/jean-pierre-koenig.html) |  |
 | **Yingjie Hu** | Department of Geography; Department of Computer Science and Engineering | GeoAI, ChatGPT/LLMs for disaster response, spatial data science | yhu42@buffalo.edu | [Website](https://www.acsu.buffalo.edu/~yhu42/) · [Scholar](https://scholar.google.com/citations?user=whpnkiQAAAAJ) |  |
-| **Kelin Luo** | Department of Computer Science and Engineering | LLM-Enhanced Proof Assistant for Algorithms, Reinforcement Learning | kelinluo@buffalo.edu |  |  |
+| **Kelin Luo** | Department of Computer Science and Engineering | LLM-Enhanced Proof Assistant for Algorithms, Reinforcement Learning | kelinluo@buffalo.edu | [Source](https://www.buffalo.edu/ubnow/briefs/2024/11/ai-in-classroom-seed-funding.html) |  |
 
 ## Details
 

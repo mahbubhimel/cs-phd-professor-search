@@ -18,10 +18,10 @@
 | **Faryaneh Poursardar** | Virginia Modeling, Analysis, and Simulation Center (VMASC) / Department of Computer Science | Social Computing, Natural Language Processing, Countering Deceptive Information on Online Social Platforms. | fpoursar@odu.edu | [Website](https://faryaneh.github.io/) · [Scholar](https://scholar.google.com/citations?user=QjHw7ugAAAAJ&hl=en) |  |
 | **Sampath Jayarathna** | Department of Computer Science | Neuro-Information Retrieval, Eye-Tracking, Data Science, Human-Computer Interaction. | sampath@cs.odu.edu | [Website](https://www.cs.odu.edu/~sampath/) |  |
 | **Daniel Takabi** | School of Cybersecurity / Department of Computer Science (Joint) | Trustworthy AI, Large Language Model Security, Model Context Protocol Security, Privacy Enhancing Technologies. | takabi@odu.edu | [Scholar](https://scholar.google.com/citations?user=8OTNELUAAAAJ) | 🟢 |
-| **Yaohang Li** | Department of Computer Science | Computational Biology, Medical NLP, Large Language Models for Clinical Note Generation, Bioinformatics Foundation Models. | yaohang@cs.odu.edu |  |  |
+| **Yaohang Li** | Department of Computer Science | Computational Biology, Medical NLP, Large Language Models for Clinical Note Generation, Bioinformatics Foundation Models. | yaohang@cs.odu.edu | [Source](https://www.odu.edu/computer-science/directory) |  |
 | **Rui Ning** | Department of Computer Science / School of Cybersecurity (Joint) | Agentic AI Security, LLM-Powered Intrusion Detection, Industrial Control Systems (ICS) Security, Deep Reinforcement Learning. | rning@odu.edu | [Scholar](https://scholar.google.com/citations?user=D01-Wn4AAAAJ) |  |
-| **Hind Aldabagh** | School of Cybersecurity | Network Security ML, GenAI, Large Language Models for Financial Sentiment Analysis and Time-Series Forecasting. | haldabag@odu.edu |  |  |
-| **Bikash Chandra Singh** | School of Cybersecurity / School of Data Science (Joint) | Privacy ML, LLM-Augmented Deep Reinforcement Learning, Blockchain Systems. | bsingh@odu.edu |  |  |
+| **Hind Aldabagh** | School of Cybersecurity | Network Security ML, GenAI, Large Language Models for Financial Sentiment Analysis and Time-Series Forecasting. | haldabag@odu.edu | [Source](https://www.odu.edu/interdisciplinary-schools/faculty-expertise) |  |
+| **Bikash Chandra Singh** | School of Cybersecurity / School of Data Science (Joint) | Privacy ML, LLM-Augmented Deep Reinforcement Learning, Blockchain Systems. | bsingh@odu.edu | [Source](https://www.odu.edu/interdisciplinary-schools/faculty-expertise) |  |
 
 ## Details
 

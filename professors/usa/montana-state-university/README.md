@@ -19,8 +19,8 @@
 | **Bradley Whitaker** | Department of Electrical and Computer Engineering | Machine learning, AI applications, LLMs for mitigating bias in SMS spam | bradley.whitaker1@montana.edu | [Scholar](https://www.researchgate.net/profile/Bradley-Whitaker) |  |
 | **John Sheppard** | Gianforte School of Computing | Probabilistic graphical models, machine learning, explainable AI, ethical AI, fault diagnostics | john.sheppard@montana.edu | [Website](https://www.cs.montana.edu/sheppard/) · [Scholar](https://scholar.google.com/citations?user=gkIyoEQAAAAJ&hl=en) · [DBLP/S2](https://dblp.org/pid/07/4422) |  |
 | **Neda Nazemi** | Gianforte School of Computing | Data mining, machine learning, deep neural networks, AI adoption in education (LLM intersections) | neda.nazemi@montana.edu ⚠️ | [Scholar](https://scholar.google.com/citations?user=V1gGggUAAAAJ&hl=en) | 🟢 |
-| **Jason Clark** | Montana State University Library | Research Informatics, Fairness Audit of Open Large Language Models, LLMs in library reference services | jaclark@montana.edu |  |  |
-| **Iliana Castillon** | Gianforte School of Computing | Affective Computing, Machine Learning, Data Science | iliana.castillon@montana.edu |  |  |
+| **Jason Clark** | Montana State University Library | Research Informatics, Fairness Audit of Open Large Language Models, LLMs in library reference services | jaclark@montana.edu | [Source](https://arxiv.org/html/2602.18935v1) |  |
+| **Iliana Castillon** | Gianforte School of Computing | Affective Computing, Machine Learning, Data Science | iliana.castillon@montana.edu | [Source](https://www.cs.montana.edu/directory/2538523/iliana-castillon) |  |
 
 ## Details
 

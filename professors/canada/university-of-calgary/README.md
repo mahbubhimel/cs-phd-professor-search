@@ -13,7 +13,7 @@
 | **Samira Ebrahimi Kahou** | Department of Electrical and Software Engineering | Vision-Language Models (VLM) &amp; Multimodal Learning, LLM Safety &amp; Interpretability, Reinforcement Learning | samira.ebrahimikahou@ucalgary.ca | [Website](https://saebrahimi.github.io/) · [Scholar](https://scholar.google.com/citations?user=F99FuaAAAAAJ) | 🟢 |
 | **Yani Ioannou** | Department of Electrical and Software Engineering | Efficient Inference with Large Language Models, Sparse Neural Network Training, Computer Vision | yani.ioannou@ucalgary.ca | [Website](https://yani.ai/) · [DBLP/S2](https://dblp.org/pid/119/5087) | 🟢 |
 | **Steve Drew** | Department of Electrical and Software Engineering | LLM-based Autonomous Agents &amp; Planning, Multi-Agent Simulation, Federated Learning | steve.drew@ucalgary.ca ⚠️ | [Website](https://denoslab.com/) | 🟢 |
-| **Richard Zhao** | Department of Computer Science | Generative AI, LLM Integration in Procedural Content Generation (PCG), AI in Serious Games | richard.zhao1@ucalgary.ca |  |  |
+| **Richard Zhao** | Department of Computer Science | Generative AI, LLM Integration in Procedural Content Generation (PCG), AI in Serious Games | richard.zhao1@ucalgary.ca | [Source](https://ojs.aaai.org/index.php/AIIDE/article/view/31877/34044) |  |
 | **Jonathan Hudson** | Department of Computer Science | Conversational AI &amp; Dialogue Systems, LLM-based Agents, Generative AI in Education, RAG | jwhudson@ucalgary.ca ⚠️ | [Website](https://cspages.ucalgary.ca/~jwhudson/research.php) |  |
 | **Ehud Sharlin** | Department of Computer Science | Robotics &amp; Embodied AI with Language, Human-Robot Interaction, LLM-driven eHMIs for Autonomous Vehicles | ehud@ucalgary.ca ⚠️ | [Website](https://thecdm.ca/people/faculty/ehud-sharlin) · [Scholar](https://scholar.google.com/citations?user=eAFxlZIAAAAJ) |  |
 | **Mahmoud Alfadel** | Department of Computer Science | Code Generation &amp; Software Engineering AI, Automated Vulnerability Repair with LLMs, Bug Localization | mahmoud.alfadel@ucalgary.ca | [Website](https://rebels.cs.uwaterloo.ca/member/mahmoud.html) · [Scholar](https://scholar.google.com/citations?user=KkmbVn4AAAAJ) |  |
@@ -23,12 +23,12 @@
 | **Katie Ovens** | Department of Computer Science | Document Understanding &amp; OCR, Medical Imaging, Data Science | katie.ovens@ucalgary.ca | [Website](https://klovens.github.io/) |  |
 | **Novarun Deb** | Department of Electrical and Software Engineering | LLM Safety, Fairness &amp; Interpretability, Generative AI Sustainability, Green AI | novarun.deb@ucalgary.ca | [Website](https://profiles.ucalgary.ca/sites/default/files/2024-08/CV_Novarun.pdf) · [Scholar](https://scholar.google.com/citations?user=VwkAoigAAAAJ) · [DBLP/S2](https://dblp.org/pid/21/10044) | 🟢 |
 | **Aditya Shekhar Nittala** | Department of Computer Science | LLM-based Autonomous Agents &amp; Planning, Human-Computer Interaction | anittala@ucalgary.ca ⚠️ | [Website](https://ilab.ucalgary.ca/labs/data-experience/) · [Scholar](https://scholar.google.com/citations?user=pDSbjBsAAAAJ) |  |
-| **Henry Leung** | Department of Electrical and Software Engineering | LLM Safety, Fairness &amp; Interpretability, Clinical Summarization | leungh@ucalgary.ca |  |  |
+| **Henry Leung** | Department of Electrical and Software Engineering | LLM Safety, Fairness &amp; Interpretability, Clinical Summarization | leungh@ucalgary.ca | [Source](https://schulich.ucalgary.ca/research/research-themes/hyperconnected-world-and-our-digital-future/intelligent-systems-and-devices) |  |
 | **Usman Alim** | Department of Computer Science | Affective Computing &amp; Sentiment Analysis, Multimodal Learning | ualim@ucalgary.ca | [Scholar](https://scholar.google.com/citations?user=gziajGcAAAAJ) |  |
 | **Mea Wang** | Department of Computer Science | Affective Computing &amp; Sentiment Analysis, Multimodal Learning | meawang@ucalgary.ca | [Website](https://networks.cpsc.ucalgary.ca/mea/) · [DBLP/S2](https://dblp.org/pid/96/6774) |  |
-| **Joel Reardon** | Department of Computer Science | LLM Safety, App Privacy, Malicious Package Detection | joel.reardon@ucalgary.ca |  |  |
+| **Joel Reardon** | Department of Computer Science | LLM Safety, App Privacy, Malicious Package Detection | joel.reardon@ucalgary.ca | [Source](https://ldklab.github.io/assets/docs/cv.pdf) |  |
 | **Guenther Ruhe** | Department of Electrical and Software Engineering | Software Engineering AI, Dependency Analysis | ruhe@ucalgary.ca ⚠️ | [Scholar](https://scholar.google.com/citations?user=pf18racAAAAJ) |  |
-| **Reda Elhajj** | Department of Computer Science | Natural Language Processing (NLP), Sentiment Analysis, Text Mining | alhajj@ucalgary.ca |  |  |
+| **Reda Elhajj** | Department of Computer Science | Natural Language Processing (NLP), Sentiment Analysis, Text Mining | alhajj@ucalgary.ca | [Source](https://profiles.ucalgary.ca/reda-elhajj) |  |
 
 ## Details
 

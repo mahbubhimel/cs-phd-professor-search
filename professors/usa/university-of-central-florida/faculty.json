@@ -545,7 +545,9 @@
       "venue_tier": "B/C",
       "activity": "earlier work",
       "notes": "FLAG (Legacy/borderline): classical CV; recent NLP/LLM/VLM activity not confirmed - verify manually.",
-      "sources": []
+      "sources": [
+        "https://cs.ucf.edu"
+      ]
     },
     {
       "name": "David Mohaisen",
@@ -567,7 +569,9 @@
       "venue_tier": "A/B",
       "activity": "active",
       "notes": "FLAG (borderline, applied): NLP/ML used for security (e.g., privacy-policy analysis, malware) rather than NLP/LLM as the research object - verify fit.",
-      "sources": []
+      "sources": [
+        "https://cs.ucf.edu"
+      ]
     },
     {
       "name": "Ali Siahkoohi",

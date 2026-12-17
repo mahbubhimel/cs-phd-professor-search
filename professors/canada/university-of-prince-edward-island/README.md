@@ -11,9 +11,9 @@
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
 | **Paul Sheridan** | School of Mathematical and Computational Sciences | Language AI, Knowledge Representation, Large Language Models (LLM), Computational Text Analysis | pasheridan@upei.ca | [Website](https://paul-sheridan.github.io/) · [Scholar](https://scholar.google.com/citations?user=n4TnvgsAAAAJ&hl=en) |  |
-| **Kristina Kupferschmidt** | School of Mathematical and Computational Sciences | Human-Centered AI, Clinical Natural Language Processing (NLP), Large Language Models (LLM) in Healthcare, LLM Interpretability | kkupferschmidt@upei.ca |  |  |
-| **Christopher Power** | School of Mathematical and Computational Sciences | Human-Computer Interaction (HCI), Web Accessibility, Natural Language Processing (NLP) intersections (Toxic/Inclusive Language Detection) | cdspower@upei.ca |  | 🟢 |
-| **Pouya Faroughi** | School of Mathematical and Computational Sciences | Predictive Analytics, Statistical Modeling, Natural Language Processing (NLP) Intersections (Heaps' Law and Generative AI) | pfaroughi@upei.ca |  | 🟢 |
+| **Kristina Kupferschmidt** | School of Mathematical and Computational Sciences | Human-Centered AI, Clinical Natural Language Processing (NLP), Large Language Models (LLM) in Healthcare, LLM Interpretability | kkupferschmidt@upei.ca | [Source](https://www.upei.ca/directory/faculty/11988) |  |
+| **Christopher Power** | School of Mathematical and Computational Sciences | Human-Computer Interaction (HCI), Web Accessibility, Natural Language Processing (NLP) intersections (Toxic/Inclusive Language Detection) | cdspower@upei.ca | [Source](https://islandscholar.ca/people/cdspower) | 🟢 |
+| **Pouya Faroughi** | School of Mathematical and Computational Sciences | Predictive Analytics, Statistical Modeling, Natural Language Processing (NLP) Intersections (Heaps' Law and Generative AI) | pfaroughi@upei.ca | [Source](https://www.upei.ca/directory/department/11905) | 🟢 |
 | **David LeBlanc** | School of Mathematical and Computational Sciences | Computational Linguistics, Natural Language Processing (NLP), First Language Acquisition | dcleblanc@upei.ca | [Website](http://www.csit.upei.ca/~dleblanc/) |  |
 
 ## Details

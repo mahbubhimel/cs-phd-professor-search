@@ -24,9 +24,9 @@
 | **Yu-Ru Lin** | Department of Informatics and Networked Systems | Computational Social Science, Text Mining, Political Networks, Social Media | yurulin@pitt.edu | [Website](https://yurulin.com/) · [Scholar](https://scholar.google.com/citations?user=9EeqDSEAAAAJ) |  |
 | **Ahmad P. Tafti** | Department of Health Information Management; Intelligent Systems Program | Health Informatics, Explainable AI, Medical Image Analysis, NLP for clinical texts | tafti.ahmad@pitt.edu | [Website](https://aptafti.github.io/) |  |
 | **Na-Rae Han** | Department of Linguistics | Computational Linguistics, Corpus Linguistics, NLP for Educational Assessment | naraehan@pitt.edu | [Website](https://sites.pitt.edu/~naraehan/) |  |
-| **Erin Walker** | Department of Computer Science | Artificial Intelligence, Human-Computer Interaction, Natural Language Processing | eawalker@pitt.edu |  |  |
-| **Nils Murrugarra-Llerena** | Department of Computer Science | Natural Language Processing | nem177@pitt.edu |  |  |
-| **Kevin Ashley** | School of Law; Department of Computer Science; Intelligent Systems Program | AI and Law, Computer Modeling of Legal Reasoning | ashley@pitt.edu |  |  |
+| **Erin Walker** | Department of Computer Science | Artificial Intelligence, Human-Computer Interaction, Natural Language Processing | eawalker@pitt.edu | [Source](https://www.cs.pitt.edu/people/full-time-faculty/erin-walker) |  |
+| **Nils Murrugarra-Llerena** | Department of Computer Science | Natural Language Processing | nem177@pitt.edu | [Source](https://www.cs.pitt.edu/research/areas/natural-language-processing) |  |
+| **Kevin Ashley** | School of Law; Department of Computer Science; Intelligent Systems Program | AI and Law, Computer Modeling of Legal Reasoning | ashley@pitt.edu | [Source](https://www.sci.pitt.edu/people/kevin-ashley) |  |
 | **Alan Juffs ℹ️** | Department of Linguistics | Second Language Acquisition, Corpus Linguistics | juffs@pitt.edu | [Website](https://ajuffs.github.io/) · [Scholar](https://scholar.google.nl/citations?user=BD2eE3YAAAAJ) |  |
 
 ## Details

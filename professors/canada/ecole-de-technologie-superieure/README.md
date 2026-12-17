@@ -10,7 +10,7 @@
 
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
-| **Samira Ebrahimi Kahou** | Department of Software and IT Engineering | Natural Language Processing (NLP), Large Language Models (LLM), Reinforcement Learning, AI Interpretability, Concept Bottleneck Models | Samira.Ebrahimi-Kahou@etsmtl.ca |  |  |
+| **Samira Ebrahimi Kahou** | Department of Software and IT Engineering | Natural Language Processing (NLP), Large Language Models (LLM), Reinforcement Learning, AI Interpretability, Concept Bottleneck Models | Samira.Ebrahimi-Kahou@etsmtl.ca | [Source](https://www.etsmtl.ca/etudier-a-lets/corps-professoral/sebrahimi-kahou) |  |
 | **Ulrich Aïvodji** | Department of Software and IT Engineering | Trustworthy AI, LLM/Foundation Model Fairness, Privacy, In-Context Learning (ICL) | ulrich.aivodji@etsmtl.ca | [Website](https://aivodji.github.io/) |  |
 | **Mohammed Sayagh** | Department of Software and IT Engineering | Agentic-AI for DevOps, LLM-based Systems, Software Engineering AI | Mohammed.Sayagh@etsmtl.ca | [Website](https://msayagh.github.io/) · [Scholar](https://scholar.google.com/citations?user=c2P4vhIAAAAJ) | 🟢 |
 | **Manel Abdellatif** | Department of Software and IT Engineering | Trustworthy AI, Software Engineering AI, Machine Learning | manel.abdellatif@etsmtl.ca | [Scholar](https://scholar.google.com/citations?user=Ig-GtTMAAAAJ) |  |
@@ -18,16 +18,16 @@
 | **Marco Pedersoli** | Department of Systems Engineering | Efficient Deep Learning, Multimodal Vision, Weakly Supervised Learning | Marco.Pedersoli@etsmtl.ca | [Website](http://profs.etsmtl.ca/mpedersoli/) · [Scholar](https://scholar.google.com/citations?user=aVfyPAoAAAAJ) |  |
 | **Jose Dolz** | Department of Software and IT Engineering | Medical Image Segmentation, Weakly Supervised Learning, Multimodal Learning | Jose.Dolz@etsmtl.ca | [Scholar](https://scholar.google.com/citations?user=yHQIFFMAAAAJ) |  |
 | **Sylvain Bouix** | Department of Software and IT Engineering | Neuroinformatics, Multimodal Data, Deep Learning for Medical Imaging | sylvain.bouix@etsmtl.ca | [Website](https://pnl.bwh.harvard.edu/index.php/sylvain-bouix-ph-d/) · [Scholar](https://scholar.google.com/citations?user=W9SGf20AAAAJ) |  |
-| **Rita Noumeir** | Department of Electrical Engineering | Medical Decision Support Systems, Medical NLP, Radiology Report Systems, AI in Healthcare | rita.noumeir@etsmtl.ca |  |  |
+| **Rita Noumeir** | Department of Electrical Engineering | Medical Decision Support Systems, Medical NLP, Radiology Report Systems, AI in Healthcare | rita.noumeir@etsmtl.ca | [Source](https://www.etsmtl.ca/etudier-a-lets/corps-professoral/rnoumeir) |  |
 | **Alessandro Lameiras Koerich** | Department of Software and IT Engineering | Affective Computing, Multimodal Machine Learning, Adversarial Audio/Vision | alessandro.lameiras-koerich@etsmtl.ca | [Scholar](https://scholar.google.com/citations?user=kaUy9GEAAAAJ) |  |
 | **Pierre-André Ménard** | Department of Software and IT Engineering | NLP, LLM, Generative AI, Clinical Discourse Analysis | pierre-andre.menard@etsmtl.ca ⚠️ | [Scholar](https://scholar.google.com/citations?user=8Z7MD7cAAAAJ) |  |
 | **Matthew Toews** | Department of Systems Engineering | Medical Image Analysis, Computer Vision, AI feature modeling | matthew.toews@etsmtl.ca | [Scholar](https://scholar.google.com/citations?user=CebI4YoAAAAJ) |  |
 | **Hervé Lombaert** | Department of Software and IT Engineering | Medical Image Analysis, Shape Analysis, Graph Convolutional Networks | herve.lombaert@etsmtl.ca | [Website](https://profs.etsmtl.ca/hlombaert) · [Scholar](https://scholar.google.com/citations?user=KQbyRzIAAAAJ) |  |
 | **Pablo Piantanida** | Department of Systems Engineering | NLP, Machine Learning, Safe AI, Information Theory, Multimodal Systems | pablo.piantanida@cnrs.fr ⚠️ | [Website](https://sites.google.com/mila.quebec/pablo-piantanida/home) · [Scholar](https://scholar.google.com/citations?user=QyBEFv0AAAAJ) | 🟢 |
 | **Sylvie Ratté** | Department of Software and IT Engineering | NLP, Medical NLP, LLM Adapters, Alzheimer's Detection, Aphasia Speech | sylvie.ratte@etsmtl.ca | [Scholar](https://scholar.google.com/citations?user=LQW4_ZoAAAAJ) |  |
-| **Aris Leivadeas** | Department of Software and IT Engineering | LLMs for Code Generation, NLP for Intent Expression, Networking AI | aris.leivadeas@etsmtl.ca |  |  |
-| **Christian Desrosiers** | Department of Software and IT Engineering | NLP, Language Models, Point Cloud Vision, Medical Image Transport | christian.desrosiers@etsmtl.ca ⚠️ |  |  |
-| **Alain April** | Department of Software and IT Engineering | Clinical NLP, Electronic Health Records, Text Mining | alain.april@etsmtl.ca ⚠️ |  |  |
+| **Aris Leivadeas** | Department of Software and IT Engineering | LLMs for Code Generation, NLP for Intent Expression, Networking AI | aris.leivadeas@etsmtl.ca | [Source](https://www.etsmtl.ca/etudier-a-lets/corps-professoral/aleivadeas) |  |
+| **Christian Desrosiers** | Department of Software and IT Engineering | NLP, Language Models, Point Cloud Vision, Medical Image Transport | christian.desrosiers@etsmtl.ca ⚠️ | [Source](https://arxiv.org/html/2503.04953v2) |  |
+| **Alain April** | Department of Software and IT Engineering | Clinical NLP, Electronic Health Records, Text Mining | alain.april@etsmtl.ca ⚠️ | [Source](https://www.researchgate.net/scientific-contributions/Alain-April-2272825396) |  |
 | **Rafael Menelau Oliveira e Cruz** | Department of Software and IT Engineering | NLP, Multiple Classifiers Systems, Meta-learning | Rafael.Menelau-Cruz@etsmtl.ca ⚠️ | [Website](https://menelau.github.io/) | 🟢 |
 
 ## Details

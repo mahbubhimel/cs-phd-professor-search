@@ -19,11 +19,11 @@
 | **Haiwei Dong ℹ️** | School of Electrical Engineering and Computer Science | LLM Inference Optimization, LLM-based Code Infilling, Software Vulnerability Detection, Multi-Agent RL | hdong@uottawa.ca | [Website](http://haiwei-dong.wikidot.com/) |  |
 | **Dingke Tang** | Faculty of Science (Department of Statistics / Data Science) | Large Language Models, Causal Inference, Robust Statistics | dtang@uottawa.ca ⚠️ | [DBLP/S2](https://www.semanticscholar.org/author/Dingke-Tang/1838697015) |  |
 | **Arya Rahgozar ℹ️** | School of Electrical Engineering and Computer Science | Medical NLP, Conversational Recommender Systems, Semantic Text Classification, Ontology Learning | arahgoza@uOttawa.ca | [Scholar](https://scholar.google.com/citations?user=OVm43SEAAAAJ&hl=en) |  |
-| **Abdulmotaleb El Saddik** | School of Electrical Engineering and Computer Science | Vision-Language Models in Remote Sensing, Multimedia Computing, Digital Twins | elsaddik@uOttawa.ca |  |  |
-| **Robert Laganiere** | School of Electrical Engineering and Computer Science | Computer Vision, Multimodal Object Detection, Attention-based Architectures | laganier@uOttawa.ca |  |  |
+| **Abdulmotaleb El Saddik** | School of Electrical Engineering and Computer Science | Vision-Language Models in Remote Sensing, Multimedia Computing, Digital Twins | elsaddik@uOttawa.ca | [Source](https://web5.uottawa.ca/www2/mcs-smc/media/experts-search-26-428.html) |  |
+| **Robert Laganiere** | School of Electrical Engineering and Computer Science | Computer Vision, Multimodal Object Detection, Attention-based Architectures | laganier@uOttawa.ca | [Source](https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/robert-laganiere) |  |
 | **Colin Bellinger** | School of Electrical Engineering and Computer Science | Reinforcement Learning, Robotics, Embodied AI, Sim2Real (Simulation-to-Reality) | colin.bellinger@uottawa.ca | [Website](https://cbellinger27.github.io/) | 🟢 |
-| **Amir H. Razavi ℹ️** | School of Electrical Engineering and Computer Science | Applied NLP, Cybersecurity, Cyber Threat Intelligence, Text Classification | arazavi2@uOttawa.ca |  |  |
-| **Marie-Josée Hamel** | Official Languages and Bilingualism Institute (OLBI) / Department of Linguistics | Computer Assisted Language Learning (CALL), NLP in CALL, Language Technologies | marie-josee.hamel@uOttawa.ca |  |  |
+| **Amir H. Razavi ℹ️** | School of Electrical Engineering and Computer Science | Applied NLP, Cybersecurity, Cyber Threat Intelligence, Text Classification | arazavi2@uOttawa.ca | [Source](https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/amir-razavi) |  |
+| **Marie-Josée Hamel** | Official Languages and Bilingualism Institute (OLBI) / Department of Linguistics | Computer Assisted Language Learning (CALL), NLP in CALL, Language Technologies | marie-josee.hamel@uOttawa.ca | [Source](https://www.uottawa.ca/about-us/official-languages-bilingualism-institute/professors/marie-josee-hamel) |  |
 
 ## Details
 

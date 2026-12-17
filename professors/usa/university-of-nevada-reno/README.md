@@ -18,7 +18,7 @@
 | **Michael Wilson** | Department of English (Computational Linguistics) | Computational linguistics, Syntax-semantics interface, linguistic generalization in Large Language Models | mwilson3@unr.edu | [Website](https://sites.udel.edu/michaelwilson/) · [Scholar](https://scholar.google.com.gt/citations?user=DwaGjigAAAAJ) |  |
 | **Rui Hu** | Computer Science &amp; Engineering | Federated Learning, Foundation Models (FMs), LoRA fine-tuning, Security and Privacy | ruihu@unr.edu | [Scholar](https://scholar.google.com/citations?user=3o5dRvsAAAAJ) |  |
 | **Emily Hand** | Computer Science &amp; Engineering | Vibe coding, AI-assisted software development, Human-AI collaboration, LLM code generation | emhand@unr.edu | [Website](https://www.cse.unr.edu/~ehand/) |  |
-| **Sergiu Dascalu** | Computer Science &amp; Engineering | Software Engineering, AI-assisted tooling, Vibe coding | dascalus@cse.unr.edu |  |  |
+| **Sergiu Dascalu** | Computer Science &amp; Engineering | Software Engineering, AI-assisted tooling, Vibe coding | dascalus@cse.unr.edu | [Source](https://www.unr.edu/cse/people/sergiu-dascalu) |  |
 | **David Feil-Seifer** | Computer Science &amp; Engineering | Socially Assistive Robotics, Human-Robot Interaction, AI in Education | dfseifer@unr.edu | [Website](https://www.cse.unr.edu/~dave/) · [Scholar](https://scholar.google.com/citations?user=m1VxcKcAAAAJ) |  |
 
 ## Details

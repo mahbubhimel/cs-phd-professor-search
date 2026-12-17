@@ -12,7 +12,7 @@
 |---|---|---|---|---|:-:|
 | **Mariam El Mezouar** | Department of Mathematics and Computer Science | Natural Language Processing, Empirical Software Engineering, Large Language Models, LLM-based Named Entity Recognition, LLM-RL Integration | mariam.el-mezouar@rmc.ca ⚠️ | [Website](https://2026.aiwareconf.org/profile/mariamelmezouar) · [Scholar](https://scholar.google.com/citations?user=1fZifg0AAAAJ&hl=en) |  |
 | **Abdellah Chehri** | Department of Mathematics and Computer Science | Applied NLP, Intent Detection, Conversational Agents, Transformers, Public Safety AI | abdellah.chehri@rmc-cmr.ca | [Website](https://www.chehri.com/) · [DBLP/S2](https://dblp.org/pid/09/955) |  |
-| **François Rivest ℹ️** | Department of Mathematics and Computer Science | Reinforcement Learning, Autonomous Cyber Operations, LLM-RL Integration | Francois.Rivest@rmc-cmr.ca |  |  |
+| **François Rivest ℹ️** | Department of Mathematics and Computer Science | Reinforcement Learning, Autonomous Cyber Operations, LLM-RL Integration | Francois.Rivest@rmc-cmr.ca | [Source](https://www.rmc-cmr.ca/en/mathematics-and-computer-science/dr-francois-rivest) |  |
 
 ## Details
 

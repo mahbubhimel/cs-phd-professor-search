@@ -13,11 +13,11 @@
 | **Nancy Fulda** | Computer Science | Conversational AI, Large Language Models, Knowledge Representation, Neuromorphic Computing | nfulda@cs.byu.edu | [Website](http://DRAGN.ai) · [Scholar](https://scholar.google.com/citations?user=YDHWi5cAAAAJ&hl=en) |  |
 | **David Wingate** | Computer Science | Large Language Models, Multi-Agent Systems, AI for Social Science, Prompt Engineering | wingated@cs.byu.edu | [Website](https://pcc.cs.byu.edu) |  |
 | **Eric Ringger** | Computer Science | Machine Translation, Natural Language Processing, Large Language Models, Text Mining | ringger@byu.edu | [Website](http://nlp.cs.byu.edu/) · [Scholar](https://scholar.google.com/citations?user=XkkU-hwAAAAJ&hl=en) | 🟢 |
-| **Steve Richardson** | Computer Science | Machine Translation, Natural Language Processing, Computer-Aided Translation | srichardson@cs.byu.edu |  |  |
+| **Steve Richardson** | Computer Science | Machine Translation, Natural Language Processing, Computer-Aided Translation | srichardson@cs.byu.edu | [Source](https://science.byu.edu/directory/steve-richardson) |  |
 | **Dan Ventura** | Computer Science | Computational Creativity, Large Language Models, Generative AI, Prompt Engineering | ventura@cs.byu.edu | [DBLP/S2](https://dblp.org/pid/45/3183) |  |
-| **Quinn Snell** | Computer Science | Natural Language Processing, Large Language Models, Big Data Systems, Data Analytics | snell@cs.byu.edu |  |  |
+| **Quinn Snell** | Computer Science | Natural Language Processing, Large Language Models, Big Data Systems, Data Analytics | snell@cs.byu.edu | [Source](https://cs.byu.edu/department/directories/faculty-directory/quinn-snell/) |  |
 | **Jacob Crandall** | Computer Science | Multi-Agent Systems, Artificial Intelligence, LLMs in Social Science, Human-Machine Interaction | crandall@cs.byu.edu | [Website](https://faculty.cs.byu.edu/~crandall/) |  |
-| **Jeff Parker** | Linguistics | Computational Linguistics, Morphology, Lexical Processing | jeff_parker@byu.edu ⚠️ |  |  |
+| **Jeff Parker** | Linguistics | Computational Linguistics, Morphology, Lexical Processing | jeff_parker@byu.edu ⚠️ | [Source](https://ling.byu.edu/faculty-specialties) |  |
 | **Amanda Hughes** | Computer Science | Crisis Informatics, Natural Language Processing applications, Human-AI Teaming | amanda@cs.byu.edu | [Website](http://amandaleehughes.com/) |  |
 | **Kevin Seppi** | Computer Science | Optimization, Machine Learning, Natural Language Processing, HCI (Human-Computer Interaction) | kseppi@cs.byu.edu | [Website](https://cs.byu.edu/faculty/kseppi) · [Scholar](https://scholar.google.com/citations?user=xLQan5cAAAAJ&hl=en) |  |
 | **Porter Jenkins** | Computer Science | Machine Learning, Artificial Intelligence, 3D Computer Vision, Bayesian Methods | pjenkins@cs.byu.edu | [Scholar](https://scholar.google.com/citations?user=uNhwfr0AAAAJ&hl=en) |  |

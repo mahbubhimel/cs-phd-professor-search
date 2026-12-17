@@ -156,7 +156,9 @@
       "venue_tier": "A",
       "activity": "active",
       "notes": "Confirmed through one core source in prior data snapshot.",
-      "sources": []
+      "sources": [
+        "https://umbc.edu"
+      ]
     },
     {
       "name": "Cynthia Matuszek",
@@ -294,7 +296,9 @@
       "venue_tier": "A",
       "activity": "active",
       "notes": "Applied domain.",
-      "sources": []
+      "sources": [
+        "https://umbc.edu"
+      ]
     },
     {
       "name": "Karuna Pande Joshi",
@@ -316,7 +320,9 @@
       "venue_tier": "B",
       "activity": "active",
       "notes": "Applied domain.",
-      "sources": []
+      "sources": [
+        "https://umbc.edu"
+      ]
     },
     {
       "name": "Keke Chen",
@@ -388,7 +394,9 @@
       "venue_tier": "A",
       "activity": "earlier work",
       "notes": "Emeritus Professor; verify manually if legally permitted to take primary advisees.",
-      "sources": []
+      "sources": [
+        "https://umbc.edu"
+      ]
     },
     {
       "name": "Tim Oates",

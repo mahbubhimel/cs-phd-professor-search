@@ -14,7 +14,7 @@
 | **John Anvik** | Department of Mathematics &amp; Computer Science | Software Engineering AI, Bug report summarization, Recommendation systems using NLP/ML | john.anvik@uleth.ca | [Website](https://github.com/SibylLab) · [Scholar](https://scholar.google.ca/citations?user=cvZuNgoAAAAJ) | 🟢 |
 | **Sidney Shapiro** | Dhillon School of Business; Joint appointment in Department of Computer Science | Generative AI applications, AI adoption, data analytics, AI Story Idea Generation | sidney.shapiro@uleth.ca | [Website](http://www.sidneyshapiro.com) |  |
 | **Inge Genee ℹ️** | Department of Modern Languages and Linguistics; Department of Indigenous Studies | Documentary Linguistics, Language Revitalization, Blackfoot Language Documentation, Computational Linguistic Tools | inge.genee@uleth.ca | [Website](https://www.blackfoot.atlas-ling.ca) | 🔴 |
-| **Jackie Rice** | Department of Mathematics &amp; Computer Science | Sociolinguistics applied to programming languages, machine learning for code analysis, software quality | j.rice@uleth.ca |  |  |
+| **Jackie Rice** | Department of Mathematics &amp; Computer Science | Sociolinguistics applied to programming languages, machine learning for code analysis, software quality | j.rice@uleth.ca | [Source](https://www.ulethbridge.ca/future-student/graduate-studies/rice-jackie) |  |
 
 ## Details
 

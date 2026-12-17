@@ -14,18 +14,18 @@
 | **Evan Lucas** | Computer Science | Natural Language Processing, Large Language Model Memorization and Watermarking, Educational Chatbots | eglucas@mtu.edu | [Scholar](https://scholar.google.com/citations?user=6CwYqO0AAAAJ) |  |
 | **Jianhui Yue** | Computer Science | Computer Architecture and System Optimizations for Machine Learning, LLM Inference Accelerators | jyue@mtu.edu | [Website](https://pages.mtu.edu/~jyue/) · [Scholar](https://scholar.google.com/citations?user=NaDu7DcAAAAJ) |  |
 | **Keith Vertanen** | Computer Science | Speech and Language Processing, Intelligent Interactive Systems, Text Entry, NLP | vertanen@mtu.edu | [Website](https://www.keithv.com/) · [Scholar](https://scholar.google.com/citations?user=ItRAq1sAAAAJ) |  |
-| **Zhenlin Wang** | Computer Science | Computer Architecture, Cloud Computing, Distributed Dynamic Fine-Tuning for Foundation Models | zlwang@mtu.edu |  |  |
+| **Zhenlin Wang** | Computer Science | Computer Architecture, Cloud Computing, Distributed Dynamic Fine-Tuning for Foundation Models | zlwang@mtu.edu | [Source](https://www.mtu.edu/cs/department/people/faculty/zlwang/) |  |
 | **Neerav Kaushal** | Applied Computing | AI/ML-based Drug Discovery, Chemical Language Modeling, Molecular Generation | kaushal@mtu.edu | [Website](https://www.kaushallab.mtu.edu/) · [Scholar](https://scholar.google.com/citations?user=D7j_IgsAAAAJ) | 🟢 |
 | **Weihua Zhou ℹ️** | Applied Computing; Joint appointments: Biomedical Engineering, Computer Science, Electrical and Computer Engineering, Mathematical Sciences | Medical Imaging and Informatics, LLM-based agentic systems, AI in Nuclear Cardiology, Deep Learning | whzhou@mtu.edu | [Website](https://pages.mtu.edu/~whzhou/) · [Scholar](https://scholar.google.com/citations?user=m2lVp1AAAAAJ) | 🔴 |
 | **Laura E. Brown** | Computer Science | Generative AI in Programming Education, LLM Code Explanation, Artificial Intelligence | lebrown@mtu.edu | [Website](https://pages.mtu.edu/~lebrown/index.html) · [Scholar](https://scholar.google.com/citations?user=fi756TwAAAAJ) |  |
 | **Bo Chen** | Computer Science | Cybersecurity, LLM-empowered Cyber-Physical Systems, AI Security | bchen@mtu.edu ⚠️ | [Website](https://pages.mtu.edu/~bchen/) |  |
 | **Timothy C. Havens** | Computer Science | Machine Learning, Pattern Recognition, Transformers, NLP | thavens@mtu.edu | [Website](http://www.timhavens.com/) · [Scholar](https://scholar.google.com/citations?user=JHGQqLcAAAAJ) | 🟢 |
-| **Leo C. Ureel II** | Computer Science | Intelligent Learning Environments, Conversational AI, Socratic Dialogue Systems, LLMs in Programming Education | ureel@mtu.edu ⚠️ |  |  |
-| **Dukka B KC ℹ️** | Computer Science | Bioinformatics, Protein Language Models, Data Science | dbkc@mtu.edu |  |  |
+| **Leo C. Ureel II** | Computer Science | Intelligent Learning Environments, Conversational AI, Socratic Dialogue Systems, LLMs in Programming Education | ureel@mtu.edu ⚠️ | [Source](https://cserg.cs.mtu.edu/projects.html) |  |
+| **Dukka B KC ℹ️** | Computer Science | Bioinformatics, Protein Language Models, Data Science | dbkc@mtu.edu | [Source](https://www.mtu.edu/icc/centers/ai/faculty/) |  |
 | **Vinh Nguyen** | Mechanical and Aerospace Engineering; Joint appointment: MTU Center for AI (Director) | Vision-Language Models, Industrial Automation, Multimodal Learning, Label Sanitization | vinhn@mtu.edu | [Website](https://sites.google.com/mtu.edu/vinh-nguyen) |  |
 | **Jungyun Bae** | Mechanical and Aerospace Engineering; Joint appointment: Applied Computing | Multi-robot Task Allocation, Path Planning, LLM-Based Heuristics via Prompt Engineering | bae@mtu.edu | [Website](https://sites.google.com/mtu.edu/irosol/home) · [Scholar](https://scholar.google.com/citations?user=s7-TjaIAAAAJ) |  |
 | **Sujan Kumar Roy** | Computer Science | Applications of AI, ML, DL, and Data Science in Cybersecurity, Medical Image Analysis, Healthcare Systems, and Speech Enhancement | sroy5@mtu.edu | [Scholar](https://scholar.google.com/citations?user=SLYKd2UAAAAJ) |  |
-| **Charles Wallace** | Computer Science | Natural Language Computing, LLM Execution, Human-Computer Interaction | wallace@mtu.edu |  |  |
+| **Charles Wallace** | Computer Science | Natural Language Computing, LLM Execution, Human-Computer Interaction | wallace@mtu.edu | [Source](https://www.mtu.edu/cs/department/people/) |  |
 
 ## Details
 

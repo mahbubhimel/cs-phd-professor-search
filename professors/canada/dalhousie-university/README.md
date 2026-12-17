@@ -16,8 +16,8 @@
 | **Rita Orji** | Faculty of Computer Science | Conversational AI, mental and sexual health chatbots, NLP for sentiment analysis, HCI, persuasive technology | rita.orji@dal.ca | [Website](https://web.cs.dal.ca/~orji/) · [Scholar](https://scholar.google.com/citations?user=-1cHtBQAAAAJ) · [DBLP/S2](https://dblp.org/pid/116/7161) | 🟢 |
 | **Ga Wu** | Faculty of Computer Science | LLM-powered multimodal information retrieval, recommender systems, RAG, AI safety, and data-centric prediction explanation | ga.wu@dal.ca | [DBLP/S2](https://dblp.org/pid/204/8129) |  |
 | **Tushar Sharma** | Faculty of Computer Science | Machine Learning for Software Engineering (ML4SE), code language models, attention-based neural networks for source code | tushar@dal.ca | [DBLP/S2](https://dblp.org/pid/137/6268) | 🟢 |
-| **Nur Zincir-Heywood** | Faculty of Computer Science | Cybersecurity, autonomous cyber operations, NLP/LLMs for user identification and insider threat detection | zincir@cs.dal.ca |  |  |
-| **Vlado Keselj** | Faculty of Computer Science | Classical NLP, text mining, n-gram analysis, authorship attribution | vlado@cs.dal.ca |  | 🟢 |
+| **Nur Zincir-Heywood** | Faculty of Computer Science | Cybersecurity, autonomous cyber operations, NLP/LLMs for user identification and insider threat detection | zincir@cs.dal.ca | [Source](https://web.cs.dal.ca/~zincir/) |  |
+| **Vlado Keselj** | Faculty of Computer Science | Classical NLP, text mining, n-gram analysis, authorship attribution | vlado@cs.dal.ca | [Source](https://web.cs.dal.ca/~vlado/) | 🟢 |
 | **Stan Matwin** | Faculty of Computer Science | Information extraction, classical text classification, machine learning | stan@cs.dal.ca | [DBLP/S2](https://dblp.org/pid/m/StanMatwin) |  |
 | **Evangelos Milios ℹ️** | Faculty of Computer Science | Visual text analytics, text mining, evaluation of Vision-Language Models (VLMs) | eem@dal.ca | [DBLP/S2](https://dblp.org/pid/m/EvangelosEMilios) | 🔴 |
 

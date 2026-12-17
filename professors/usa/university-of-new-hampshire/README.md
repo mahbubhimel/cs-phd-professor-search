@@ -21,7 +21,7 @@
 | **Dongpeng Xu** | Computer Science | Software Security, Malware Analysis, Code Deobfuscation via LLMs | Dongpeng.Xu@unh.edu | [Website](https://www.cs.unh.edu/~dxu/) |  |
 | **Andrew Kun** | Electrical and Computer Engineering | Human-Computer Interaction, In-Vehicle Interfaces, LLM-Assisted Group Ideation | Andrew.Kun@unh.edu | [Website](https://www.andrewkun.com/) |  |
 | **Qiaoyan Yu** | Electrical and Computer Engineering | Hardware Security, Virtualization Obfuscation Analysis via LLMs, Hardware Debugging | Qiaoyan.Yu@unh.edu | [Website](https://sites.usnh.edu/qyu/) | 🟢 |
-| **Arezoo Hasankhani** | Electrical and Computer Engineering | Power Systems, Smart Grids, LLM-based Grid Control, Predictive Diagnostics via NLP | Arezoo.Hasankhani@unh.edu |  |  |
+| **Arezoo Hasankhani** | Electrical and Computer Engineering | Power Systems, Smart Grids, LLM-based Grid Control, Predictive Diagnostics via NLP | Arezoo.Hasankhani@unh.edu | [Source](https://ceps.unh.edu/person/arezoo-hasankhani) |  |
 
 ## Details
 

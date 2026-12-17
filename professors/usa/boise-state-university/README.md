@@ -18,8 +18,8 @@
 | **Edoardo Serra** | Department of Computer Science; Pacific Northwest National Laboratory (Joint) | LLMs, RAG (Retrieval-Augmented Generation) Systems, Generative AI Robustness, Graph Representation Learning, Applied AI for Cybersecurity | edoardoserra@boisestate.edu | [Website](https://sites.google.com/site/serraedoardo/edoardo-serra-home-page) |  |
 | **Hoda Mehrpouyan** | Department of Computer Science | CPS (Cyber-Physical Systems) Security, NLP for Privacy Risks, Requirement Analysis | hodamehrpouyan@boisestate.edu | [Scholar](https://scholar.google.com/citations?user=c4xMhHEAAAAJ) | 🟢 |
 | **Bogdan Dit** | Department of Computer Science | Software Engineering AI, Source Code Topic Modeling (LDA - Latent Dirichlet Allocation), Traceability Link Recovery via NLP | bogdandit@boisestate.edu | [Scholar](https://scholar.google.com/citations?user=txY2NHUAAAAJ) |  |
-| **Amit Jain** | Department of Computer Science | Election Cybersecurity, Approximate String Matching, Text Retrieval | ajain@boisestate.edu |  |  |
-| **Elena Sherman** | Department of Computer Science | Software Engineering, Source Code Textual Content Analysis using NLP | elenasherman@boisestate.edu |  |  |
+| **Amit Jain** | Department of Computer Science | Election Cybersecurity, Approximate String Matching, Text Retrieval | ajain@boisestate.edu | [Source](https://www.boisestate.edu/coen-cs/people/faculty/) |  |
+| **Elena Sherman** | Department of Computer Science | Software Engineering, Source Code Textual Content Analysis using NLP | elenasherman@boisestate.edu | [Source](https://www.boisestate.edu/coen-cs/people/faculty/) |  |
 
 ## Details
 

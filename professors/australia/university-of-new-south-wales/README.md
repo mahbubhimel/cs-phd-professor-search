@@ -27,9 +27,9 @@
 | **Alan Blair** | School of Computer Science and Engineering | Language processing, Visual Question Answering, Deep Learning, Co-evolutionary learning | blair@cse.unsw.edu.au | [Website](https://cgi.cse.unsw.edu.au/~blair/pub/research.html) |  |
 | **Rohitash Chandra** | School of Mathematics and Statistics | Bayesian deep learning, LLMs, NLP, digital humanities, evaluation of LLMs for machine translation and mathematical problem solving | rohitash.chandra@unsw.edu.au ⚠️ | [Website](https://rohitash-chandra.github.io/) | 🟢 |
 | **Fethi Rabhi** | School of Computer Science and Engineering | Prompt engineering, LLM analytics pipelines, LLM-assisted capability modelling | f.rabhi@unsw.edu.au | [DBLP/S2](https://dblp.org/pid/63/1104) |  |
-| **Michael Thielscher** | School of Computer Science and Engineering | Knowledge Representation, Agentic AI with LLM, Autoformalizing game-theoretic scenarios using LLMs | m.thielscher@unsw.edu.au ⚠️ |  |  |
+| **Michael Thielscher** | School of Computer Science and Engineering | Knowledge Representation, Agentic AI with LLM, Autoformalizing game-theoretic scenarios using LLMs | m.thielscher@unsw.edu.au ⚠️ | [Source](https://www.unsw.edu.au/staff/michael-thielscher) |  |
 | **Stephen Doherty** | School of Humanities and Languages | Computational linguistics, Natural language processing techniques for psychological analysis, Misinformation detection | s.doherty@unsw.edu.au | [Website](https://www.researchgate.net/lab/Language-Processing-Lab-HAL-LAPL-UNSW-Stephen-Doherty) |  |
-| **Wayne Wobcke** | School of Computer Science and Engineering | Explainable NLP, NLP for recommender systems, Bias in legal language using LLMs, Computational argumentation | w.wobcke@unsw.edu.au |  |  |
+| **Wayne Wobcke** | School of Computer Science and Engineering | Explainable NLP, NLP for recommender systems, Bias in legal language using LLMs, Computational argumentation | w.wobcke@unsw.edu.au | [Source](https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2025.1573072/full) |  |
 
 ## Details
 

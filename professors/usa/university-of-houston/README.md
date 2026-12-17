@@ -24,7 +24,7 @@
 | **Zhu Han** | Electrical &amp; Computer Engineering; Computer Science | LLM Agents for Edge Intelligence, Vision-Language Models for Communications, Embodied Intelligent Driving with LMMs | zhan2@uh.edu | [Website](http://www2.egr.uh.edu/~zhan2/index_files/cv.pdf) |  |
 | **Miao Pan** | Electrical &amp; Computer Engineering | Efficient LLM Fine-Tuning over Heterogeneous Mobile Devices, LLM Watermarking | mpan2@uh.edu ⚠️ | [Website](http://www2.egr.uh.edu/~mpan2/) |  |
 | **Guoning Chen** | Computer Science | Visualization, LLMs for city generation and land-use plans | gchen16@uh.edu | [Website](https://www2.cs.uh.edu/~chengu/) |  |
-| **Ioannis Pavlidis** | Computer Science | Affective computing, Synthetic data generation with LLMs for human behavior studies | ipavlidis@uh.edu |  |  |
+| **Ioannis Pavlidis** | Computer Science | Affective computing, Synthetic data generation with LLMs for human behavior studies | ipavlidis@uh.edu | [Source](https://www.uh.edu/nsm/computer-science/people/faculty/) |  |
 
 ## Details
 

@@ -11,11 +11,11 @@
 | Professor | Department | Research focus | Email | Links | PhD |
 |---|---|---|---|---|:-:|
 | **Munima Jahan** | Department of Engineering / Computing Science | Natural Language Processing (NLP), Large Language Models (LLMs) for software engineering, requirements verification, automated traceability linking. | mjahan@tru.ca | [Scholar](https://scholar.google.com/citations?user=jexnBZ4AAAAJ&hl=en) · [DBLP/S2](https://www.semanticscholar.org/author/Munima-Jahan/144671404) |  |
-| **Piper Jackson** | Department of Computing Science | Multi-agent LLM systems in healthcare, natural language processing for social media analysis, explainable AI, computational social science. | pjackson@tru.ca |  | 🟢 |
+| **Piper Jackson** | Department of Computing Science | Multi-agent LLM systems in healthcare, natural language processing for social media analysis, explainable AI, computational social science. | pjackson@tru.ca | [Source](https://kamino.tru.ca/experts/home/main/bio.php?id=pjackson) | 🟢 |
 | **Quan Nguyen** | Department of Computing Science | Education Technology &amp; LLMs, generative AI in CS education, AI tutors, LLM-assisted curriculum mapping. | lnguyen@tru.ca | [Website](https://quannguyen.rbind.io/) |  |
 | **Zeinab Teimoori** | Department of Engineering / Computing Science | Applied AI, Generative AI, Large Language Models (LLMs), Smart Cities, Electric Vehicle infrastructure optimization. | zteimoori@tru.ca | [Website](https://getai-lab.github.io/) |  |
 | **Ghazanfar Latif** | Department of Computing Science | Generative AI, Large Language Models (LLMs), Medical Imaging, Computer Vision, Deep Learning. | glatif@tru.ca | [Website](https://www.glatif.com/) · [Scholar](https://scholar.google.com/citations?hl=en&user=8VcBXHAAAAAJ) |  |
-| **Ajay Dhruv** | Department of Computing Science | Generative AI, fine-tuning large language models, statistical machine learning, computer vision. | adhruv@tru.ca |  |  |
+| **Ajay Dhruv** | Department of Computing Science | Generative AI, fine-tuning large language models, statistical machine learning, computer vision. | adhruv@tru.ca | [Source](https://kamino.tru.ca/experts/home/main/bio.php?id=adhruv) |  |
 
 ## Details
 

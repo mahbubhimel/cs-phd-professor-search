@@ -18,13 +18,13 @@
 | **Samira Shaikh** | Department of Computer Science; Joint with Cognitive Science and School of Data Science | Natural Language Processing, Computational Sociolinguistics, Conversational AI | samirashaikh@charlotte.edu | [Scholar](https://scholar.google.com/citations?user=IM-64IoAAAAJ&hl=en) |  |
 | **Xiang Zhang** | Department of Computer Science | Medical Time Series, Foundation Models, Multi-modal Learning, Graph Neural Networks | xiang.zhang@charlotte.edu | [Website](https://xiangzhang.info/) · [Scholar](https://scholar.google.com/citations?user=YcwH0ioAAAAJ&hl=ja) |  |
 | **Dongsong Zhang** | Business Information Systems &amp; Operations Management; Joint with Department of Computer Science and School of Data Science | Social Computing, Mental Health NLP, Social Media Analytics | dzhang15@charlotte.edu | [Website](https://belkcollege.charlotte.edu/directory/dongsong-zhang/) |  |
-| **Lina Zhou** | Business Information Systems &amp; Operations Management; Joint with School of Data Science | Chatbots and Mental Health, Generative AI Safety, Fake Review Detection | lzhou8@charlotte.edu |  |  |
+| **Lina Zhou** | Business Information Systems &amp; Operations Management; Joint with School of Data Science | Chatbots and Mental Health, Generative AI Safety, Fake Review Detection | lzhou8@charlotte.edu | [Source](https://www.researchgate.net/scientific-contributions/Lina-Zhou-2184558878) |  |
 | **Benjamin J. Radford** | Political Science and Public Administration; Joint with School of Data Science | NLP, Anomaly Detection, Cyber Vulnerability via LLMs, Political Event Coding | bradfor7@uncc.edu ⚠️ | [Website](https://pages.charlotte.edu/bradfor7/) |  |
-| **Bill Chu** | Software and Information Systems | Software Vulnerability Detection, Cybersecurity, Large Language Models | billchu@charlotte.edu ⚠️ |  |  |
+| **Bill Chu** | Software and Information Systems | Software Vulnerability Detection, Cybersecurity, Large Language Models | billchu@charlotte.edu ⚠️ | [Source](https://cyberdna.charlotte.edu/faculty-members/) |  |
 | **Minwoo Jake Lee** | Department of Computer Science | Reinforcement Learning, Human-AI Interactions | minwoo.lee@charlotte.edu | [Website](https://webpages.charlotte.edu/mlee173) | 🟢 |
 | **Razvan Bunescu** | Department of Computer Science | Natural Language Processing, Machine Learning, Biomedical Informatics | rbunescu@charlotte.edu | [Website](https://webpages.charlotte.edu/rbunescu/) · [Scholar](https://scholar.google.com/citations?user=fi4HWW8AAAAJ&hl=en) |  |
-| **Min Shin** | Department of Computer Science | Human Language Processing, Natural Language Processing | mcshin@charlotte.edu ⚠️ |  |  |
-| **Mohammad Atif** | Department of Computer Science | Natural Language Processing, Computational Linguistics | amoham19@charlotte.edu ⚠️ |  |  |
+| **Min Shin** | Department of Computer Science | Human Language Processing, Natural Language Processing | mcshin@charlotte.edu ⚠️ | [Source](https://cci.charlotte.edu/departments/computer-science-cs/cs-research/) |  |
+| **Mohammad Atif** | Department of Computer Science | Natural Language Processing, Computational Linguistics | amoham19@charlotte.edu ⚠️ | [Source](https://cci.charlotte.edu/departments/computer-science-cs/cs-research/) |  |
 
 ## Details
 

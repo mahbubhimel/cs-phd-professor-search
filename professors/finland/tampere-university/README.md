@@ -21,10 +21,10 @@
 | **Markku Turunen** | Computing Sciences / Interactive Technology | Spoken dialogue systems, Human-Computer Interaction, Pervasive interaction, Multimodal interaction | markku.turunen@tuni.fi | [Website](https://www.markkuturunen.fi/) · [Scholar](https://scholar.google.fi/citations?user=i8m5Nh8AAAAJ) | 🟢 |
 | **Konstantinos (Kostas) Stefanidis** | Computing Sciences | Fairness-aware AI, Recommender Systems, Data Integration, Information Retrieval | konstantinos.stefanidis@tuni.fi | [Website](https://homepages.tuni.fi/konstantinos.stefanidis/) · [DBLP/S2](https://dblp.org/pid/76/3486) | 🟢 |
 | **Frank Emmert-Streib** | Faculty of Medicine and Health Technology | Text mining electronic health records, clinical NLP, predictive modeling, digital twins | frank.emmert-streib@tuni.fi | [Website](http://www.bio-complexity.com/) · [DBLP/S2](https://dblp.org/pid/99/3214) | 🟢 |
-| **Juho Hamari** | Computing Sciences | Gamification, AI-assisted learning, LLMs in education, Context-aware companion robots | juho.hamari@tuni.fi |  |  |
+| **Juho Hamari** | Computing Sciences | Gamification, AI-assisted learning, LLMs in education, Context-aware companion robots | juho.hamari@tuni.fi | [Source](https://researchportal.tuni.fi/en/persons/juho-hamari/) |  |
 | **Jaakko Peltonen** | Computing Sciences | Text Mining, Exploratory Search, Machine Learning, Narrative recognition | jaakko.peltonen@tuni.fi | [Website](https://homepages.tuni.fi/jaakko.peltonen/) · [Scholar](https://scholar.google.com/citations?user=WFYU6DkAAAAJ) | 🟢 |
-| **Mark van Gils** | Faculty of Medicine and Health Technology | Decision support for health, Trustworthy AI, Clinical NLP for unstructured notes | mark.vangils@vtt.fi ⚠️ |  |  |
-| **Mary Nurminen** | Faculty of Information Technology and Communication Sciences / Language Studies | Machine Translation, LLMs in digital communication, AI translation literacy | mary.nurminen@tuni.fi ⚠️ |  |  |
+| **Mark van Gils** | Faculty of Medicine and Health Technology | Decision support for health, Trustworthy AI, Clinical NLP for unstructured notes | mark.vangils@vtt.fi ⚠️ | [Source](https://researchportal.tuni.fi/en/persons/mark-van-gils/) |  |
+| **Mary Nurminen** | Faculty of Information Technology and Communication Sciences / Language Studies | Machine Translation, LLMs in digital communication, AI translation literacy | mary.nurminen@tuni.fi ⚠️ | [Source](https://www.tuni.fi/en/tau/news-and-events/ai-translation-requires-ai-literacy-mary-nurminen-shares-her-tips-ai-assisted) |  |
 
 ## Details
 

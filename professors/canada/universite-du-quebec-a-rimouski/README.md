@@ -15,7 +15,7 @@
 | **Yacine Yaddaden** | Département de mathématiques, informatique et génie | Fine-Tuned Language Models, Vision-Language Models, Deep Learning, Defect Detection, Medical Machine Learning | yacine_yaddaden@uqar.ca | [Website](https://linktr.ee/yacineyaddaden) · [Scholar](https://scholar.google.com/citations?user=V695LBgAAAAJ&hl=fr) |  |
 | **Mohamed Tarik Moutacalli** | Département de mathématiques, informatique et génie | Neural Text Classification, Transformers (FinBERT, DistilBERT), Deep Learning, Data Mining | mohamedtarik_moutacalli@uqar.ca | [DBLP/S2](https://www.semanticscholar.org/paper/Neural-Text-Classification-for-Digital-in-the-Correa-Correa/a3eeaf3aac4b4b658c57b35ef0669b248725683e) |  |
 | **Ismail Khriss** | Département de mathématiques, informatique et génie | Conversational Agents, Deep Learning for NLP, Model-Driven Engineering | ismail_khriss@uqar.ca ⚠️ | [Scholar](https://scholar.google.com/citations?user=1gIkTbsAAAAJ&hl=en) |  |
-| **Mohammed Bahoura** | Département de mathématiques, informatique et génie | Speech Emotion Recognition, Affective Computing, Audio Classification | mohammed_bahoura@uqar.ca ⚠️ |  |  |
+| **Mohammed Bahoura** | Département de mathématiques, informatique et génie | Speech Emotion Recognition, Affective Computing, Audio Classification | mohammed_bahoura@uqar.ca ⚠️ | [Source](https://www.researchgate.net/publication/383741412_Speech_Emotion_Recognition_in_Native_and_Nonnative_Languages) |  |
 
 ## Details
 

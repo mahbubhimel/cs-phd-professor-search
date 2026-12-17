@@ -20,11 +20,11 @@
 | **Jie Yang** | Medicine / Computer Science (Affiliate) | Medical &amp; Clinical NLP, Biomedical LLMs, EHR (Electronic Health Records) Analysis | jyang66@bwh.harvard.edu | [Website](https://ylab.top/) | 🟢 |
 | **Fernanda Viégas** | Computer Science | AI Interpretability, Human/AI Interaction, Visualizing LLMs | fernanda@seas.harvard.edu | [Website](http://www.fernandaviegas.com/) |  |
 | **Martin Wattenberg** | Computer Science | AI Interpretability, Machine Learning Visualization, NLP Visualization | wattenberg@seas.harvard.edu ⚠️ | [Website](https://www.bewitched.com/) |  |
-| **Milind Tambe** | Computer Science | LLM-powered agents, AI for Social Good, Multi-agent LLM reasoning | tambe@seas.harvard.edu ⚠️ |  |  |
-| **Cynthia Dwork** | Computer Science | Algorithmic Fairness, Differential Privacy, LLM Evaluation | dwork@seas.harvard.edu |  |  |
+| **Milind Tambe** | Computer Science | LLM-powered agents, AI for Social Good, Multi-agent LLM reasoning | tambe@seas.harvard.edu ⚠️ | [Source](https://sites.google.com/view/prima-2024/program/keynote-speakers) |  |
+| **Cynthia Dwork** | Computer Science | Algorithmic Fairness, Differential Privacy, LLM Evaluation | dwork@seas.harvard.edu | [Source](https://srinstitute.utoronto.ca/events-archive/seminar-2024-cynthia-dwork) |  |
 | **Jonathan Frankle** | Computer Science | Neural Network Pruning, Efficient LLM Training | jfrankle@seas.harvard.edu | [Website](http://www.jfrankle.com/) |  |
 | **Kathryn Davidson** | Linguistics | NLP, LLM Pragmatics, Semantics | kathryndavidson@fas.harvard.edu | [Website](https://kathryndavidson.scholars.harvard.edu/) |  |
-| **Michael Albergo** | Applied Mathematics | Generative AI, Flow and Diffusion Models | malbergo@fas.harvard.edu |  |  |
+| **Michael Albergo** | Applied Mathematics | Generative AI, Flow and Diffusion Models | malbergo@fas.harvard.edu | [Source](https://kempnerinstitute.harvard.edu/people/our-people/michael-albergo/) |  |
 | **Marinka Zitnik** | Biomedical Informatics / Kempner Institute (Joint) | Multimodal Knowledge Graph Networks, Pretrained Language Models, Biomedical AI | marinka@hms.harvard.edu ⚠️ | [Website](https://zitniklab.hms.harvard.edu/) |  |
 | **Elena Leah Glassman** | Computer Science | HCI (Human-Computer Interaction), LLMs for Code and Writing, AI Memory | glassman@seas.harvard.edu ⚠️ | [Website](https://people.csail.mit.edu/elg/) |  |
 | **Finale Doshi-Velez** | Computer Science | AI Interpretability, Human+AI Interaction, Medical AI | finale@seas.harvard.edu ⚠️ | [Website](https://finale.seas.harvard.edu/) |  |

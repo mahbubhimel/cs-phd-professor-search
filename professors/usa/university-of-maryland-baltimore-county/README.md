@@ -15,17 +15,17 @@
 | **Tejas Gokhale** | Computer Science and Electrical Engineering | Vision-Language Models, Multimodal Reasoning | gokhale@umbc.edu | [Website](https://www.tejasgokhale.com/) · [Scholar](https://scholar.google.com/citations?user=_ILTlEwAAAAJ&hl=en) |  |
 | **Manas Gaur** | Computer Science and Electrical Engineering | Knowledge Graphs, Conversational AI, Neurosymbolic AI | manas@umbc.edu | [Website](https://manasgaur.github.io/) · [Scholar](https://scholar.google.com/citations?user=VJ8ZdCEAAAAJ&hl=en) | 🟢 |
 | **James Foulds** | Information Systems | AI Fairness, NLP, Socially Conscious ML | jfoulds@umbc.edu | [Website](https://jfoulds.informationsystems.umbc.edu/) · [Scholar](https://scholar.google.com/citations?user=j-kLU-4AAAAJ&hl=en) |  |
-| **Francis Ferraro** | Computer Science and Electrical Engineering | Semantics, Unsupervised Learning, NLP | ferraro@umbc.edu |  |  |
+| **Francis Ferraro** | Computer Science and Electrical Engineering | Semantics, Unsupervised Learning, NLP | ferraro@umbc.edu | [Source](https://umbc.edu) |  |
 | **Cynthia Matuszek** | Computer Science and Electrical Engineering | Grounded Language Acquisition, Robotics | cmat@umbc.edu | [Website](https://www.csee.umbc.edu/~cmat/) |  |
 | **Md Osman Gani** | Information Systems | Healthcare NLP, Causal AI, LLMs | mogani@umbc.edu | [Website](https://osmanii.github.io/) · [Scholar](https://scholar.google.com/citations?user=_FmDHygAAAAJ&hl=en) | 🟢 |
 | **Tarannum Shaila Zaman** | Information Systems | Software Engineering AI, GenAI | zamant@umbc.edu | [Website](https://tarannumzaman.github.io/) | 🟢 |
 | **Khaled Solaiman** | Computer Science and Electrical Engineering | Explainable Bias Detection, Multimodal Reasoning | ksolaima@umbc.edu ⚠️ | [Website](https://ksolaiman.github.io/) · [Scholar](https://scholar.google.com/citations?user=4doGNBIAAAAJ&hl=en) |  |
-| **Lujie (Karen) Chen** | Information Systems | Educational Technology, GenAI, Multimodal Learning | lujiec@umbc.edu |  |  |
-| **Anupam Joshi** | Computer Science and Electrical Engineering | Cybersecurity, Healthcare NLP | joshi@umbc.edu |  |  |
-| **Karuna Pande Joshi** | Information Systems | Cloud Compliance, Knowledge Extraction | karuna.joshi@umbc.edu |  |  |
+| **Lujie (Karen) Chen** | Information Systems | Educational Technology, GenAI, Multimodal Learning | lujiec@umbc.edu | [Source](https://my3.my.umbc.edu/groups/insights/posts/125477) |  |
+| **Anupam Joshi** | Computer Science and Electrical Engineering | Cybersecurity, Healthcare NLP | joshi@umbc.edu | [Source](https://umbc.edu) |  |
+| **Karuna Pande Joshi** | Information Systems | Cloud Compliance, Knowledge Extraction | karuna.joshi@umbc.edu | [Source](https://umbc.edu) |  |
 | **Keke Chen** | Computer Science and Electrical Engineering | Privacy and Security of AI | kekechen@umbc.edu | [Website](https://www.csee.umbc.edu/people/tenure-track-faculty/keke-chen/) | 🟢 |
 | **Vandana Janeja** | Information Systems | Data Science, Climate Analytics, NLP Landscape | vjaneja@umbc.edu | [Website](http://userpages.umbc.edu/~vjaneja/) |  |
-| **Tim Finin ℹ️** | Computer Science and Electrical Engineering | Semantic Web, NLP | finin@umbc.edu ⚠️ |  |  |
+| **Tim Finin ℹ️** | Computer Science and Electrical Engineering | Semantic Web, NLP | finin@umbc.edu ⚠️ | [Source](https://umbc.edu) |  |
 | **Tim Oates** | Computer Science and Electrical Engineering | Machine Learning, Grounded Language, Robotics | oates@cs.umbc.edu | [Website](https://coral-lab.umbc.edu/oates/) |  |
 
 ## Details
@@ -96,6 +96,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Notes:** Confirmed through one core source in prior data snapshot.
 - **Sample publications:**
   - Bridging the Gap: Using Deep Acoustic Representations to Learn Grounded Language from Percepts and Raw Speech (2022, AAAI)
+- **Sources:** [1](https://umbc.edu)
 
 </details>
 
@@ -154,6 +155,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Notes:** Applied domain.
 - **Sample publications:**
   - General-Purpose Large Language Models Versus a Domain-Specific Natural Language Processing Tool for Label Extraction From Chest Radiograph Reports (2024, Radiology)
+- **Sources:** [1](https://umbc.edu)
 
 </details>
 
@@ -163,6 +165,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Notes:** Applied domain.
 - **Sample publications:**
   - LLM integration for IoT regulatory compliance (2025, Unverified Venue)
+- **Sources:** [1](https://umbc.edu)
 
 </details>
 
@@ -195,6 +198,7 @@ Click a name for publications, funding, lab, notes and sources.
 - **Sample publications:**
   - Reasoning on graphs: Faithful and interpretable large language model reasoning (2024, Unverified Venue)
 - **Email found on:** [source page](https://www.csee.umbc.edu/~finin)
+- **Sources:** [1](https://umbc.edu)
 
 </details>
 
