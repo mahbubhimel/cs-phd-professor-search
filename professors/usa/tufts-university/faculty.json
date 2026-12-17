@@ -1,0 +1,410 @@
+{
+  "university": "Tufts University",
+  "short_name": "Tufts",
+  "country": "United States",
+  "domain": "tufts.edu",
+  "us_news_cs_rank": 61,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Matthias Scheutz",
+      "department": "Department of Computer Science, Department of Mechanical Engineering (Joint)",
+      "research_focus": "Human-Robot Interaction (HRI), Natural Language Understanding (NLU), LLM Safety and Guardrails, Cognitive Modeling",
+      "email": "matthias.scheutz@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hrilab.tufts.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Robot Interaction Laboratory — Director; IntelliProof — LLM for argumentative essays",
+      "funding": "Defense Advanced Research Projects Agency (DARPA) TA1 (Novelty-aware cognitive robotic architecture)",
+      "sample_publications": [
+        "Noise Injection Systemically Degrades Large Language Model Safety Guardrails (2025, Preprint)",
+        "Novelty Adaptation Through Hybrid Large Language Model (LLM)-Symbolic Planning and LLM-guided Reinforcement Learning (2026, Preprint)",
+        "IntelliProof, an interactive system for analyzing argumentative essays through LLMs (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.researchgate.net/profile/Matthias-Scheutz"
+      ]
+    },
+    {
+      "name": "Yingjie Lao",
+      "department": "Department of Electrical and Computer Engineering, Department of Computer Science (Joint)",
+      "research_focus": "AI Security, LLM Quantization and Compression, Edge Deployment, LLM Fairness, Vision-Language Model (VLM) Prompt Injection Defense",
+      "email": "yingjie.lao@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://laogroup.ece.tufts.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/135/9289",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I'm always looking for motivated students/postdocs interested in AI, security, and/or hardware\"",
+      "lab_or_projects": "Cybersecurity and Knowledge Computing Lab — Director",
+      "funding": "NSF — Towards Secure and Trustworthy Tree Models; United States Department of Transportation (USDOT) — TraCR",
+      "sample_publications": [
+        "DebiasRAG: A Tuning-Free Path to Fair Generation in Large Language Models through Retrieval-Augmented Generation (2026, Preprint)",
+        "VisInject: Disruption != Injection -- A Dual-Dimension Evaluation of Universal Adversarial Attacks on Vision-Language Models (2026, arXiv)",
+        "Teacher-Guided Rank Sensitivity (TGRS): A novel LLM compression framework (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/ece/people/faculty/yingjie-lao",
+        "https://laogroup.ece.tufts.edu/"
+      ]
+    },
+    {
+      "name": "Liping Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative Models, Graph Neural Networks (GNNs), LLM Confidence Calibration, Protein Sequence Optimization via LLMs",
+      "email": "liping.liu@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.tufts.edu/~liulp/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/47/5615-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DARPA TA1 — Co-PI on Novelty-aware cognitive robotic architecture",
+      "sample_publications": [
+        "Large Language Model is Secretly a Protein Sequence Optimizer (2025, CoRR)",
+        "Reliable confidence estimation is essential for enhancing the trustworthiness of large language models (2024, arXiv)",
+        "Evaluation of search-enabled pretrained Large Language Models on retrieval tasks for the PubChem Database (2025, Bioinformatics Advances)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.eecs.tufts.edu/~liulp/"
+      ]
+    },
+    {
+      "name": "Guannan Wei",
+      "department": "Department of Computer Science",
+      "research_focus": "Programming Languages, LLMs for Code Generation, Hallucination-Resilient LLM-Driven Static Analysis",
+      "email": "guannan.wei@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://continuation.passing.style/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Meaning-Typed Programming (MTP) for AI integration",
+      "funding": null,
+      "sample_publications": [
+        "Hallucination-Resilient LLM-Driven Sound and Tunable Static Analysis (2025, LMPL @ SPLASH/ICFP)",
+        "Programming Large Language Models with Algebraic Effect Handlers and the Selection Monad (2025, LMPL)",
+        "MTP: A Meaning-Typed Language Abstraction for AI-Integrated Programming (2025, OOPSLA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://continuation.passing.style/"
+      ]
+    },
+    {
+      "name": "Reuth Mirsky",
+      "department": "Department of Computer Science",
+      "research_focus": "Multi-Agent Systems, Theory of Mind for AI, Intelligent Disobedience, VLM/LLMs for Scene Understanding",
+      "email": "reuth.mirsky@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/dekelreuth/",
+      "google_scholar": "https://scholar.google.com/citations?user=5SBQMQ0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Goal Optimization using Learning and Decision-making (GOLD) lab — Non-visible Object Allocation Model (NOAM)",
+      "funding": null,
+      "sample_publications": [
+        "Break Out the Silverware -- Semantic Understanding of Stored Household Items (2026, Preprint)",
+        "Evaluating large language model (LLM)-based algorithms using existing ToM tests (2025, arXiv)",
+        "Value of Communication in Ad Hoc Teamwork (2020, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty/reuth-mirsky",
+        "https://scholar.google.com/citations?user=5SBQMQ0AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Elaine Short",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Robot Interaction, Assistive Robotics, Robot Foundation Models (RFMs), Vision-Language-Action (VLA) models",
+      "email": "elaine.short@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hrilab.tufts.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Assistive Agent Behavior and Learning (AABL) Lab",
+      "funding": null,
+      "sample_publications": [
+        "A User-Centered Analysis of Trust and Information Needs in Robot Foundation Models (2026, arXiv)",
+        "Head-to-head comparison of fine-tuned Vision-Language-Action models and a neuro-symbolic architecture (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://arxiv.org/html/2602.03920v2"
+      ]
+    },
+    {
+      "name": "Jivko Sinapov",
+      "department": "Department of Computer Science",
+      "research_focus": "Cognitive Robotics, LLM-guided Reinforcement Learning, Human-Robot Interaction, Grounded NLP",
+      "email": "jivko.sinapov@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.tufts.edu/~jsinapov/",
+      "google_scholar": "https://scholar.google.com/citations?user=-mHoWKEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimodal Learning, Interaction, and Perception Lab",
+      "funding": "DARPA TA1 — Co-PI on Novelty-aware cognitive robotic architecture; NSF National Robotics Initiative (NRI)",
+      "sample_publications": [
+        "Novelty Adaptation Through Hybrid Large Language Model (LLM)-Symbolic Planning and LLM-guided Reinforcement Learning (2026, arXiv)",
+        "Improving Grounded Natural Language Understanding through Human-Robot Dialog (2019, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty/jivko-sinapov",
+        "https://www.eecs.tufts.edu/~jsinapov/"
+      ]
+    },
+    {
+      "name": "Fahad Dogar",
+      "department": "Department of Computer Science",
+      "research_focus": "Systems and Networks for AI, AI Accessibility, Conversational AI, LLM proxies",
+      "email": "fahad.dogar@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.tufts.edu/~fahad/",
+      "google_scholar": "https://scholar.google.com/citations?user=gx-K1jYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Slack-aware LLM Proxy deployment; TwIPS and NeuroBridge accessible AI",
+      "funding": "NSF CNS-2106797 — Slack-Aware Networking",
+      "sample_publications": [
+        "NeuroBridge: Using Generative AI to Bridge Cross-neurotype Communication Differences (2025, ACM ASSETS)",
+        "TwIPS: A Large Language Model Powered Texting Application to Simplify Conversational Nuances for Autistic Users (2024, ACM ASSETS)",
+        "uLLM: A Unified API for Simplifying LLM Use in the Classroom (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.eecs.tufts.edu/~fahad/"
+      ]
+    },
+    {
+      "name": "Shuchin Aeron",
+      "department": "Department of Electrical and Computer Engineering, Department of Computer Science (Joint)",
+      "research_focus": "LLMs for Learning Sciences, Discourse Annotation, NLP for Education",
+      "email": "shuchin.aeron@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shuchin.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM for Learning Sciences (Education, Student Outcomes)",
+      "funding": "NSF IAIFI — Senior Investigator; NSF Faculty Early Career Development Program (CAREER)",
+      "sample_publications": [
+        "From Words to Wisdom: Discourse Annotation and Baseline Models for Student Dialogue Understanding (2025, arXiv)",
+        "Automatic Coding of Students' Writing via Contrastive Learning (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://shuchin.github.io/",
+        "https://arxiv.org/abs/2511.20547"
+      ]
+    },
+    {
+      "name": "Soha Hassoun",
+      "department": "Department of Computer Science, Chemical & Biological Engineering (Joint), Electrical & Computer Engineering (Joint)",
+      "research_focus": "Bioinformatics, LLMs for Database Retrieval, LLM for Protein Sequence Optimization, Knowledge Graph Navigation",
+      "email": "soha@cs.tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.tufts.edu/~soha/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hassoun Lab — MetaboT LLM framework, GIF spectra simulation",
+      "funding": null,
+      "sample_publications": [
+        "Evaluation of search-enabled pretrained Large Language Models on retrieval tasks for the PubChem database (2025, Bioinformatics Advances)",
+        "General Intelligence-based Fragmentation (GIF): A Framework for Peak-Labeled Spectra Simulation (2025, arXiv)",
+        "Large Language Model is Secretly a Protein Sequence Optimizer (2025, OpenReview)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.cs.tufts.edu/~soha/"
+      ]
+    },
+    {
+      "name": "Michael C. Hughes",
+      "department": "Department of Computer Science",
+      "research_focus": "Probabilistic Machine Learning, Medical Image Analysis, NLP for Education, LLM Encoders",
+      "email": "michael.hughes@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.michaelchughes.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ugSmcnoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for Fall 2025 entry (check cycle status for Fall 2027)",
+      "lab_or_projects": "Tufts ML Research Group",
+      "funding": "NSF — Understanding Dynamics of Uncertainty in STEM Education",
+      "sample_publications": [
+        "From Words to Wisdom: Discourse Annotation and Baseline Models for Student Dialogue Understanding (2025, arXiv)",
+        "A Probabilistic Method to Predict Classifier Accuracy on Larger Datasets given Small Pilot Data (2025)",
+        "Semi-Supervised Prediction-Constrained Topic Models (2018, AISTATS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.michaelchughes.com/"
+      ]
+    },
+    {
+      "name": "Lenore Cowen",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational Biology, Protein Language Models (PLMs) for Drug-Target Interaction (DTI), Metadata Languages",
+      "email": "lenore.cowen@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/profile/Lenore-Cowen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Tufts Center for Transdisciplinary Research in Principles Of Data Science (T-TRIPODS)",
+      "funding": "NSF Transdisciplinary Research In Principles Of Data Science (T-TRIPODS)",
+      "sample_publications": [
+        "Adapting protein language models for rapid DTI prediction (2022, bioRxiv)",
+        "D-SCRIPT: structurally-motivated deep learning method built from recent advances in neural language modeling (2021, Cell Systems)",
+        "MEDFORD in a Box: Improvements and Future Directions for a Metadata Description Language (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://www.researchgate.net/profile/Lenore-Cowen"
+      ]
+    },
+    {
+      "name": "Bert Huang",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Weak Supervision, Algorithmic Fairness, Social Media Analysis, NLP",
+      "email": "bert@cs.tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://berthuang.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning Laboratory",
+      "funding": "DARPA SAIL-ON; NSF",
+      "sample_publications": [
+        "Constrained Label Learning for Weakly Supervised Learning (2021, UAI)",
+        "Cyberbullying Identification Using Participant-Vocabulary Consistency (2016, ICML Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — strong ML background with legacy NLP publications; teaches ML with limited annotation.",
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://berthuang.com/"
+      ]
+    },
+    {
+      "name": "J.P. de Ruiter",
+      "department": "Department of Computer Science, Department of Psychology (Joint)",
+      "research_focus": "Cognitive Foundations of Human Communication, Conversational Dynamics, LLM Interaction Evaluation",
+      "email": "jp.deruiter@tufts.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://as.tufts.edu/psychology/people/faculty/jp-de-ruiter",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models ('AI') are everywhere now... we found that while... (2025, LingCologne)",
+        "Personality differences drive conversational dynamics: A high-dimensional NLP approach (2024, SICon)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; investigates interaction dynamics leveraging and critiquing LLMs.",
+      "sources": [
+        "https://engineering.tufts.edu/cs/people/faculty",
+        "https://lingcologne.uni-koeln.de/sites/LingCologne/LingCologne2025/Book-of-Abstracts/LingCologne2025_BoA_04-16-25.pdf"
+      ]
+    },
+    {
+      "name": "Bonan Min",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Information Extraction, Large Pre-Trained Language Models",
+      "email": "bonan.min@tufts.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bnmin.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/5238",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Intelligence Advanced Research Projects Activity (IARPA) HIATUS; DARPA",
+      "sample_publications": [
+        "Recent Advances in Natural Language Processing via Large Pre-Trained Language Models: A Survey (2023, ACM Computing Surveys)",
+        "Generating Labeled Data for Relation Extraction: A Meta Learning Approach with Joint GPT-2 Training (2023, Findings of ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Primary affiliation is Raytheon BBN Technologies, but listed as Instructor for CS NLP at Tufts. Activity at Tufts may be periodic. | email added manually; verify",
+      "sources": [
+        "https://bnmin.github.io/",
+        "https://dblp.org/pid/69/5238"
+      ]
+    }
+  ]
+}

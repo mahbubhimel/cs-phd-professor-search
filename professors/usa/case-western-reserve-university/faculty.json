@@ -1,0 +1,333 @@
+{
+  "university": "Case Western Reserve University",
+  "short_name": "CWRU",
+  "country": "United States",
+  "domain": "case.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Xiaotian Han",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Efficient LLMs, LLM Agents, AI4Science, Position Embedding, Alignment, Protein Language Models",
+      "email": "xhan@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ahxt.github.io",
+      "google_scholar": "https://scholar.google.com/citations?user=5fHHi24AAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Xiaotian-Han/50017230",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking multiple self-motivated Ph.D. students (recent call on homepage)",
+      "lab_or_projects": "Machine Learning Research group — Efficient LLM, LLM Agents, AI4Sci",
+      "funding": null,
+      "sample_publications": [
+        "More for Keys, Less for Values: Adaptive Key-Value (KV) Cache Quantization (2025, CoRR)",
+        "Longer Context, Deeper Thinking: Uncovering the Role of Long-Context Ability in Reasoning (2025, NeurIPS)",
+        "Speculative Thinking: Enhancing Small-Model Reasoning with Large Model Guidance at Inference Time (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core LLM research (efficiency, reasoning, agents).",
+      "sources": [
+        "https://engineering.case.edu/about/school-directory/xiaotian-han",
+        "https://case.edu/engineering/about/faculty-and-staff-directory/xiaotian-han",
+        "https://openreview.net/profile?id=~Xiaotian_Han1"
+      ]
+    },
+    {
+      "name": "Yu Yin",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Vision-Language Models (VLM), Spatial Intelligence in VLMs, Multimodal Foundation Models, Large Language Model Compression",
+      "email": "yu.yin@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yin-yu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/83/4081-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SMILE Lab (former) / CWRU ML projects on 3D scene editing and Spatial VLMs",
+      "funding": "Breaking Boundaries Seed Grant ($15K) at CWRU",
+      "sample_publications": [
+        "Spatial Intelligence in Vision-Language Models: A Comprehensive Survey (2026, arXiv)",
+        "When 'YES' Meets 'BUT': Can Large Models Comprehend Contradictory Humor Through Comparative Reasoning? (2026, IEEE TPAMI)",
+        "ResSVD: Residual Compensated Singular Value Decomposition (SVD) for Large Language Model Compression (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on VLMs and multimodal spatial reasoning.",
+      "sources": [
+        "https://yin-yu.github.io/",
+        "https://engineering.case.edu/computer-and-data-sciences/faculty-and-staff",
+        "https://arxiv.org/publication/401542562_Spatial_Intelligence_in_Vision-Language_Models_A_Comprehensive_Survey"
+      ]
+    },
+    {
+      "name": "Sumon Biswas",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Safe Large Language Models, Reasoning LLMs, Code LLMs, Algorithmic Fairness, ML Systems Verification",
+      "email": "sumon.biswas@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sumonbis.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Sumon_Biswas1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — seeking multiple self-motivated students (BS, MS and PhD) to join research group",
+      "lab_or_projects": "AISC2 cluster (five HGX H200 servers) for LLM reasoning and safety",
+      "funding": null,
+      "sample_publications": [
+        "The Refusal-Compliance Tradeoff: A Large-Scale Safety Behavior Audit of Large Language Models (2026, arXiv)",
+        "Plan Then Action: High-Level Planning Guidance Reinforcement Learning for LLM Reasoning (2026, ICML)",
+        "AlgoForge: Specializing Code Generation Agents through Collaborative Reinforcement Learning (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email also listed as sumon@case.edu. Lab heavily focused on LLM safety and coding agents.",
+      "sources": [
+        "https://case.edu/engineering/about/faculty-and-staff-directory/sumon-biswas",
+        "https://sumonbis.github.io/",
+        "https://arxiv.org/html/2605.05427v2"
+      ]
+    },
+    {
+      "name": "Jing Ma",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Trustworthy AI, Large Language Models, Causal Machine Learning, Graph Foundation Models, AI for Health",
+      "email": "jing.ma5@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VLElvX8AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/96/6129-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Causal machine learning and trustworthy AI initiatives",
+      "funding": null,
+      "sample_publications": [
+        "Causal3D: a comprehensive benchmark for causal learning from visual data (2026, ICLR submission)",
+        "A Survey on Large Language Models for Critical Societal Domains: Finance, Healthcare, and Law (2024)",
+        "A Look into Causal Effects under Entangled Treatment in Graphs (2023, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on causal alignment and graph-based foundation models.",
+      "sources": [
+        "https://case.edu/engineering/about/faculty-and-staff-directory/jing-ma",
+        "https://openreview.net/profile?id=~Jing_Ma2",
+        "https://dblp.org/pid/96/6129-2"
+      ]
+    },
+    {
+      "name": "Gourav Datta",
+      "department": "Department of Electrical, Computer, and Systems Engineering",
+      "research_focus": "Efficient Multi-Modal Foundation Models, LLM Reasoning Verification, Embedded Machine Learning, In-Sensor Computing",
+      "email": "gourav.datta@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://godatta.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Efficient Multi-Modal Foundation Models / Edge-based LLM Inference",
+      "funding": null,
+      "sample_publications": [
+        "VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning (2026, Arxiv)",
+        "ENTROLLM: Entropy Encoded Weight Compression for Efficient Large Language Model Inference on Edge Devices (2026, ICASSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily on optimizing VLMs and LLMs for edge computing and verifying LLM reasoning.",
+      "sources": [
+        "https://engineering.case.edu/simplified-person-type/primary-faculty",
+        "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16366",
+        "https://arxiv.org/pdf/2602.24111"
+      ]
+    },
+    {
+      "name": "An Wang",
+      "department": "Department of Electrical Engineering & Computer Science; Department of Computer and Data Sciences",
+      "research_focus": "LLM Security, Jailbreak Prompt Generation, LLM Safety Alignment, Systems and Network Security",
+      "email": "an.wang@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.case.edu/anwang",
+      "google_scholar": "https://scholar.google.fr/citations?user=oiuMtQ4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/32/6122",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM safety-preserved fine tuning and vulnerability auditing",
+      "funding": null,
+      "sample_publications": [
+        "PAIR: Graph-based Jailbreak Prompts Generation for Large Language Models (2025, Arxiv)",
+        "Safety-Preserved Fine-Tuning for Large Language Models (2026, Arxiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email confirmed as an.wang@case.edu via papers, though axw474@case.edu is also used. Rapidly pivoting to LLM security, driven by the critical shift toward edge deployment of Small Language Models (SLMs) and their vulnerabilities to structured semantic jailbreaks and transformations, as evidenced by his recent PAIR framework development and SLM safety alignment research.",
+      "sources": [
+        "https://engineering.case.edu/anwang",
+        "https://arxiv.org/pdf/2504.13052",
+        "https://arxiv.org/html/2603.07445v2"
+      ]
+    },
+    {
+      "name": "Yinghui Wu",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Graph Neural Networks + NLP, Knowledge Extraction, Data Management",
+      "email": "yinghui.wu2@case.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://case.edu/engineering/about/faculty-and-staff-directory/yinghui-wu",
+      "website": "https://www.pnnl.gov/people/yinghui-wu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/32/6122",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CWRU database group — knowledge extraction and exploration in big data",
+      "funding": "NSF SaTC: CORE: Small ($499,979, 'Scalable Cyber Attack Investigation using Declarative Queries and Interrogative Analysis'); NSF Convergence Accelerator Phase I ($15,000, 'Credible Open Knowledge Network'); Google ExploreCSR Grant ($999,870, 'Broadening Participation of Undergraduate Women in Computing'); NCWIT Academic Alliance Seed Fund ($26,000); NSF Award #2053588 ($396,200); NSF Award #2346261 ($250,000); NSF Award #2429257 ($473,305). Supported by PNNL and USDA.",
+      "sample_publications": [
+        "Assessing LLMs for Serendipity Discovery in Knowledge Graphs: A Case for Drug Repurposing (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint position as staff scientist at PNNL. Applying LLMs to Knowledge Graphs.",
+      "sources": [
+        "https://engineering.case.edu/computer-and-data-sciences/faculty-and-staff",
+        "https://dblp.org/pid/32/6122"
+      ]
+    },
+    {
+      "name": "Shuo Li",
+      "department": "Department of Biomedical Engineering; Department of Computer and Data Sciences (Joint)",
+      "research_focus": "Medical Vision-Language Models (VLM), Image-centered AI Systems, Multimodal Medical Image Segmentation",
+      "email": "shuo.li11@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://case.edu/bme/people/primary-faculty/shuo-li",
+      "google_scholar": "https://scholar.google.com/citations?user=6WNtJa0AAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Shuo-Li-42",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We are hiring multiple postdoc fellows in AI-in-imaging",
+      "lab_or_projects": "Center for Computational Imaging and Personalized Diagnostics (CCIPD), Center for AI Enabling Discovery in Disease Biology (AID2B)",
+      "funding": "NSF Smart Health and Biomedical Research Grant ($1.1 million, 'AI alternative that generates virtual contrast-enhanced images without chemical agents').",
+      "sample_publications": [
+        "Electroencephalogram (EEG)-VLM: A Hierarchical Vision-Language Model with Multi-Level Feature Alignment and Visually Enhanced Language-Guided Reasoning for EEG Image-Based Sleep Stage Prediction (2025, Arxiv)",
+        "DuSSS: Dual Semantic Similarity-Supervised Vision-Language Model for Semi-Supervised Medical Image Segmentation (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Heavy recent VLM usage in medical imaging tasks. Director of CCIPD and co-director of AID2B.",
+      "sources": [
+        "https://case.edu/bme/people/primary-faculty/shuo-li",
+        "https://scholar.google.com/citations?user=6WNtJa0AAAAJ",
+        "https://engineering.case.edu/computer-and-data-sciences/faculty-and-staff"
+      ]
+    },
+    {
+      "name": "Satya S. Sahoo",
+      "department": "Department of Population & Quantitative Health Sciences; Department of Computer and Systems Engineering (Joint)",
+      "research_focus": "Medical NLP, Biomedical LLMs, Ontology-driven Deep Learning, Prompt Engineering for Clinical Data",
+      "email": "satya.sahoo@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://case.edu/medicine/pqhs/about/people/primary-faculty/satya-sahoo-phd",
+      "google_scholar": "https://scholar.google.es/citations?user=Lmj2JBUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We welcome interest from current CWRU undergraduate and graduate students who are interested in working at the intersection of biomedical research and computer science. Director of the Biomedical & Health Informatics PhD Program.",
+      "lab_or_projects": "Sahoo Lab / Biomedical & Health Informatics Program",
+      "funding": "National Artificial Intelligence Research Resource (NAIRR) Pilot — 'develop innovative, resource-efficient fine-tuning frameworks for biomedical Large Language Models (LLMs)'. CURE Epilepsy Award; Dravet Syndrome Foundation (DSF) Award for AI-based analysis.",
+      "sample_publications": [
+        "Ontology accelerates few-shot learning capability of large language model: A study in extraction of drug efficacy in a rare pediatric epilepsy (2025, Int J Med Inform)",
+        "Large language models for biomedicine: foundations, opportunities, challenges, and best practices (2024, JAMIA)",
+        "Explainable artificial intelligence (XAI) in the era of large language models: applying an XAI framework in pediatric ophthalmology diagnosis using the Gemini model (2025, AMIA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Highly active in applied LLMs (biomedicine).",
+      "sources": [
+        "https://case.edu/medicine/pqhs/about/people/primary-faculty/satya-sahoo-phd",
+        "https://bmhinformatics.case.edu/",
+        "https://www.medrxiv.org/content/10.1101/2024.05.03.24306688v2"
+      ]
+    },
+    {
+      "name": "Vipin Chaudhary",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "High Performance Computing, AI, Systems for Generative AI and Retrieval-Augmented Generation (RAG)",
+      "email": "vipin.chaudhary@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://case.edu/engineering/about/faculty-and-staff-directory/vipin-chaudhary",
+      "google_scholar": "https://scholar.google.com/citations?user=WFdYhxMAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/c/VipinChaudhary",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "High Performance Computing and AI lab",
+      "funding": "Over $80M in external research funding, specifically including: NSF Grant ($5.1 million, 'Optimize the use of artificial intelligence (AI) and machine learning by making trained experts available'); NSF Grant ($20 million, 'AI Institute for Intelligent Cyberinfrastructure with Computational Learning in the Environment (ICICLE)'); NSF Smart Health Grant ($1.1 million, 'AI alternative that generates virtual contrast-enhanced images without chemical agents').",
+      "sample_publications": [
+        "Privacy Policy Enforcement Guardrails for Data-Sensitive Retrieval-Augmented Generation (2026, CoRR)",
+        "Reliability-Gated Source Anchoring for Continual Test-Time Adaptation (2026, CoRR)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily High Performance Computing (HPC), but recently co-authoring papers on Retrieval-Augmented Generation (RAG)/LLM pipelines with other faculty.",
+      "sources": [
+        "https://case.edu/engineering/about/faculty-and-staff-directory/vipin-chaudhary",
+        "https://dblp.org/pid/c/VipinChaudhary"
+      ]
+    },
+    {
+      "name": "Erman Ayday",
+      "department": "Department of Computer and Data Sciences",
+      "research_focus": "Security and Privacy, Privacy in Retrieval-Augmented Generation (RAG)/LLM Systems",
+      "email": "erman.ayday@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Privacy Policy Enforcement Guardrails for Data-Sensitive Retrieval-Augmented Generation (RAG) (2026, CoRR)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily works on security/privacy, with recent intersection into RAG systems.",
+      "sources": [
+        "https://engineering.case.edu/computer-and-data-sciences/faculty-and-staff",
+        "https://dblp.org/pid/c/VipinChaudhary"
+      ]
+    },
+    {
+      "name": "Soumya Ray",
+      "department": "Department of Computer and Data Sciences; Department of Electrical Engineering and Computer Science",
+      "research_focus": "Artificial Intelligence, Machine Learning, Statistical Natural Language Processing",
+      "email": "soumya.ray@case.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://engr.case.edu/ray_soumya/",
+      "google_scholar": "https://scholar.google.com/citations?user=T3Wxu_AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SEPIA (Strategy Engine for Programming Intelligent Agents)",
+      "funding": null,
+      "sample_publications": [
+        "An Analysis of Boosted Linear Classifiers on Noisy Data with Applications to Multiple-Instance Learning (2017, ICDM)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Teaches graduate Statistical NLP (EECS 497) but lacks recent core NLP/LLM publications.",
+      "sources": [
+        "https://case.edu/engineering/about/faculty-and-staff-directory/soumya-ray",
+        "http://engr.case.edu/ray_soumya/"
+      ]
+    }
+  ]
+}

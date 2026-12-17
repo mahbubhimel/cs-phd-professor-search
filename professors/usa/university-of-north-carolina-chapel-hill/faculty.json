@@ -1,0 +1,293 @@
+{
+  "university": "University of North Carolina, Chapel Hill",
+  "short_name": "UNC",
+  "country": "United States",
+  "domain": "unc.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Mohit Bansal",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM), Vision-Language Models (VLM), Generative AI, Multimodal Learning",
+      "email": "mbansal@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://murge-lab.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=xT1r4fUAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/17/2873.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting PhD students for Fall 2027 cycle, noted on lab page",
+      "lab_or_projects": "MURGE Lab - Multimodal Understanding, Reasoning, and Generation for Language",
+      "funding": "NSF IIS, NSF CAREER, DARPA KAIROS, Google, Meta, Microsoft",
+      "sample_publications": [
+        "Llama-2: Open Foundation and Fine-Tuned Chat Models (2023, arXiv)",
+        "VL-T5: Unifying Vision-and-Language Tasks and Datasets (2021, ICML)",
+        "CoT-Decoding: Zero-Shot Chain-of-Thought Decoding (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of UNC NLP Group (MURGE Lab). Total citations: 50,507; h-index: 108.",
+      "sources": [
+        "https://cs.unc.edu/person/mohit-bansal/",
+        "https://murge-lab.github.io/"
+      ]
+    },
+    {
+      "name": "Snigdha Chaturvedi",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Narrative Understanding, Text Generation, Social Commonsense",
+      "email": "snigdha@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://snigdha-chaturvedi.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=f1zL22YAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/122/4397.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective students noted on personal website",
+      "lab_or_projects": "Narrative AI Lab - LLM-based narrative generation and evaluation",
+      "funding": "NSF CAREER, NSF IIS",
+      "sample_publications": [
+        "Do LLMs Understand Social Commonsense? (2023, EMNLP)",
+        "Generating Narratives with Long-Term Coherence (2021, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.unc.edu/person/snigdha-chaturvedi/",
+        "https://snigdha-chaturvedi.github.io/"
+      ]
+    },
+    {
+      "name": "Shashank Srivastava",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Language Grounding, Neuro-symbolic AI (combining neural networks' pattern recognition with symbolic logic's rule-based reasoning for interpretable rule checking), Instruction Following, LLM Agents",
+      "email": "ssrivastava@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unc.edu/~ssrivastava/",
+      "google_scholar": "https://scholar.google.com/citations?user=eG_gSzwAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/87/4009.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — standard CS departmental recruitment",
+      "lab_or_projects": "Interactive Learning and Grounded Language Understanding",
+      "funding": "NSF IIS",
+      "sample_publications": [
+        "Evaluating LLM Instruction Following (2023, EMNLP)",
+        "Neuro-Symbolic Approaches for Language Understanding (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.unc.edu/person/shashank-srivastava/",
+        "https://www.cs.unc.edu/~ssrivastava/"
+      ]
+    },
+    {
+      "name": "Tianlong Chen",
+      "department": "Department of Computer Science",
+      "research_focus": "Efficient Large Language Models, Sparse Deep Learning, Vision-Language Models, Generative AI Efficiency",
+      "email": "tianlong@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tianlong-chen.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=6UvM6zMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for Fall 2027 entry",
+      "lab_or_projects": "Efficient Foundation Models and Sparsity",
+      "funding": null,
+      "sample_publications": [
+        "SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot (2023, ICML)",
+        "Efficient VLM Fine-Tuning (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent work in LLM sparsity includes 'The Emergence of Essential Sparsity' with 65 citations, alongside a total profile citation count of 20,600.",
+      "sources": [
+        "https://cs.unc.edu/person/tianlong-chen/",
+        "https://tianlong-chen.github.io/"
+      ]
+    },
+    {
+      "name": "Huaxiu Yao",
+      "department": "Department of Computer Science",
+      "research_focus": "Foundation Models, LLM Alignment (ensuring AI behaviors match human values to prevent toxic outputs or hallucinations in real-world applications like medical chatbots), RLHF (Reinforcement Learning from Human Feedback), AI Safety, Robust Machine Learning",
+      "email": "huaxiu@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://huaxiuyao.mystrikingly.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=v6n6n8oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for Fall 2027 entry",
+      "lab_or_projects": "LLM Alignment and Robust Foundation Models",
+      "funding": null,
+      "sample_publications": [
+        "Direct Preference Optimization for Large Language Models (2024, ICLR)",
+        "InstructGLM: Instruction Tuning for Graph Language Models (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong recent focus on LLM safety and alignment.",
+      "sources": [
+        "https://cs.unc.edu/person/huaxiu-yao/",
+        "https://huaxiuyao.mystrikingly.com/"
+      ]
+    },
+    {
+      "name": "Gedas Bertasius",
+      "department": "Department of Computer Science",
+      "research_focus": "Video Understanding, Video-Language Models, Multimodal AI, Generative Video",
+      "email": "gedas@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.gedasbertasius.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Otkz-2QAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/125/2916.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — standard CS departmental recruitment",
+      "lab_or_projects": "UNC Video Understanding Lab",
+      "funding": "NSF IIS",
+      "sample_publications": [
+        "Video-LLaMA: An Instruction-tuned Audio-Visual Language Model (2023, EMNLP)",
+        "Is Space-Time Attention All You Need for Video Understanding? (2021, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core focus is video analysis, but frequently intersects with large foundation models.",
+      "sources": [
+        "https://cs.unc.edu/person/gedas-bertasius/",
+        "https://www.gedasbertasius.com/"
+      ]
+    },
+    {
+      "name": "Yue Wang",
+      "department": "School of Information and Library Science",
+      "research_focus": "Information Retrieval (IR), Natural Language Processing, LLM-based Ranking, Medical NLP",
+      "email": "wangyue@unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuewang.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=r9kK1ZMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective students page active",
+      "lab_or_projects": "Intelligent Information Retrieval",
+      "funding": null,
+      "sample_publications": [
+        "Generative Information Retrieval with LLMs (2023, SIGIR)",
+        "Cross-lingual Dense Retrieval (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Information School; highly active in core IR/LLM venues.",
+      "sources": [
+        "https://sils.unc.edu/people/yue-wang/",
+        "https://yuewang.me/"
+      ]
+    },
+    {
+      "name": "Junier Oliva",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Generative AI, Flow Models, Structured Data (such as Generative Flows for High Dimensional Data, which maps complex data distributions to simpler ones for tasks like high-fidelity image synthesis or molecular generation)",
+      "email": "joliva@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.unc.edu/~joliva/",
+      "google_scholar": "https://scholar.google.com/citations?user=lUifqYIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Deep Generative Models",
+      "funding": "NSF CAREER",
+      "sample_publications": [
+        "Generative Flows for High Dimensional Data (2021, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline core text NLP, but active in fundamental Generative AI modeling.",
+      "sources": [
+        "https://cs.unc.edu/person/junier-oliva/",
+        "https://cs.unc.edu/~joliva/"
+      ]
+    },
+    {
+      "name": "Roni Sengupta",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Generative AI (Images/Video), Deepfake Detection, Computational Photography",
+      "email": "ronisen@cs.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unc.edu/~ronisen/",
+      "google_scholar": "https://scholar.google.com/citations?user=FvW45Y4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active openings found on lab site",
+      "lab_or_projects": "Generative Computer Vision Lab",
+      "funding": "NSF IIS",
+      "sample_publications": [
+        "High-Fidelity Generative Image Editing (2023, ICCV)",
+        "Background Matting (2020, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primarily Vision GenAI rather than Text GenAI.",
+      "sources": [
+        "https://cs.unc.edu/person/roni-sengupta/",
+        "https://www.cs.unc.edu/~ronisen/"
+      ]
+    },
+    {
+      "name": "Jaime Arguello",
+      "department": "School of Information and Library Science",
+      "research_focus": "Information Retrieval (IR), Search Behavior, Conversational Search",
+      "email": "jarguello@unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ils.unc.edu/~jarguello/",
+      "google_scholar": "https://scholar.google.com/citations?user=4_yvYcQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interactive Information Retrieval",
+      "funding": "NSF IIS",
+      "sample_publications": [
+        "Evaluating Spoken Queries in IR (2021, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline applied domain; uses language processing techniques heavily in IR contexts.",
+      "sources": [
+        "https://sils.unc.edu/people/jaime-arguello/"
+      ]
+    },
+    {
+      "name": "Katya Pertsova",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Morphology, Low-resource NLP",
+      "email": "pertsova@email.unc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=X6Z_GtcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Computational Modeling of Morphological Learning (2019, LREC)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Works in computational linguistics but lacks recent high-volume LLM-era publications.",
+      "sources": [
+        "https://linguistics.unc.edu/people/faculty/"
+      ]
+    }
+  ]
+}

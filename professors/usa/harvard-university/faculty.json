@@ -1,0 +1,490 @@
+{
+  "university": "Harvard University",
+  "short_name": "Harvard",
+  "country": "United States",
+  "domain": "harvard.edu",
+  "us_news_cs_rank": 19,
+  "collected": "2026-06-27",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Yilun Du",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, Embodied Agents, Vision-Language-Action Models, LLM Agents",
+      "email": "ydu@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yilundu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=GRMMc_MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students this graduate application cycle (December 2025)",
+      "lab_or_projects": "Embodied Minds lab — constructing intelligent embodied agents using generative AI",
+      "funding": null,
+      "sample_publications": [
+        "3D-VLA: A 3D Vision-Language-Action Generative World Model (2024, ICML)",
+        "Video Language Planning (2024, ICLR)",
+        "Building Cooperative Embodied Agents Modularly with Large Language Models (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Kempner Institute and SEAS faculty in July 2025.",
+      "sources": [
+        "https://seas.harvard.edu/person/yilun-du",
+        "https://yilundu.github.io/",
+        "https://kempnerinstitute.harvard.edu/people/our-people/yilun-du/"
+      ]
+    },
+    {
+      "name": "Kianté Brantley",
+      "department": "Computer Science",
+      "research_focus": "RLHF (Reinforcement Learning from Human Feedback), LLM post-training, Reinforcement Learning, Imitation Learning",
+      "email": "kdbrantley@g.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xkianteb.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=8S5AOggAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective PhD students applying to Harvard, please mention my name in your research statement",
+      "lab_or_projects": null,
+      "funding": "Microsoft Dissertation Research Grant, NSF CIFellow Postdoctoral Fellowship",
+      "sample_publications": [
+        "Accelerating RL for LLM Reasoning with Optimal Advantage Regression (2025, arXiv)",
+        "Q#: Provably Optimal Distributional RL for LLM Post-Training (2024)",
+        "Regressing the Relative Future: Efficient Policy Optimization for Multi-turn RLHF (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Kempner Institute and SEAS faculty in July 2024.",
+      "sources": [
+        "https://xkianteb.github.io/",
+        "https://kempnerinstitute.harvard.edu/people/our-people/kiante-brantley/"
+      ]
+    },
+    {
+      "name": "Sham Kakade",
+      "department": "Computer Science / Statistics (Joint)",
+      "research_focus": "LLM pretraining scaling laws, Generative AI, Mathematical foundations of Deep Learning",
+      "email": "sham@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shamulent.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Kempner Institute — Co-director of the institute focused on natural and artificial intelligence",
+      "funding": "Washington Research Foundation Fund for Innovation in Data-Intensive Discovery; NSF AI Institute for Societal Decision Making",
+      "sample_publications": [
+        "Critical Batch Size for LLM Policy Optimization (2026, ICML)",
+        "Stop Training for the Worst: Progressive Unmasking Accelerates Masked Diffusion Training (2026, ICLR)",
+        "RL Excursions during Pre-training: How early is too early for On-policy Learning? (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://seas.harvard.edu/person/sham-kakade",
+        "https://kempnerinstitute.harvard.edu/people/our-people/sham-kakade/",
+        "https://shamulent.github.io/bio"
+      ]
+    },
+    {
+      "name": "Himabindu (Hima) Lakkaraju",
+      "department": "Business Administration / Computer Science (Joint)",
+      "research_focus": "Trustworthy ML, LLM Safety, Explainability, Fairness in Generative AI",
+      "email": "hlakkaraju@hbs.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://himalakkaraju.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4LIFE research group / Trustworthy ML Initiative (TrustML) — focusing on algorithmic foundations of responsible AI",
+      "funding": "NSF CAREER Award (2023); Schmidt Sciences AI2050 Early Career Fellowship (2024)",
+      "sample_publications": [
+        "Enforcing Right to Explanation: Algorithmic Challenges and Opportunities (2024, ASSET / JHU Seminar)",
+        "On Minimizing the Impact of Dataset Shifts on Actionable Explanations (2023, UAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with HBS.",
+      "sources": [
+        "https://himalakkaraju.github.io/",
+        "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=1057381",
+        "https://ai2050.schmidtsciences.org/fellow/hima-lakkaraju/"
+      ]
+    },
+    {
+      "name": "David Alvarez-Melis",
+      "department": "Computer Science / Applied Mathematics",
+      "research_focus": "NLP, Generative AI, Interpretability, Optimal Transport for LLMs",
+      "email": "dam@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dmelis.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data-Centric Machine Learning (DCML) group — developing foundational methods for optimizing datasets",
+      "funding": null,
+      "sample_publications": [
+        "Investigating the interaction of linguistic and mathematical reasoning in language models using multilingual number puzzles (2025, arXiv)",
+        "Are GANs (Generative Adversarial Networks) overkill for NLP? (2022, NeurIPS)",
+        "InfoOT: Information Maximizing Optimal Transport (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://kempnerinstitute.harvard.edu/people/our-people/david-alvarez-melis/",
+        "https://dmelis.github.io/"
+      ]
+    },
+    {
+      "name": "Qianqian Wang",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models, 3D Scene Perception, Long-form Video Understanding",
+      "email": "qwang@seas.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://seas.harvard.edu/person/qianqian-wang",
+      "website": "https://qianqianwang68.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I will be recruiting PhD students in the December 2025 application cycle!",
+      "lab_or_projects": "Kempner Institute Investigator — exploring how machines learn to perceive in 4D",
+      "funding": null,
+      "sample_publications": [
+        "St4RTrack: Simultaneous 4D Reconstruction and Tracking in the World (2025, ICCV)",
+        "Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Appointment technically begins Fall 2026, but is actively recruiting PhD students now.",
+      "sources": [
+        "https://qianqianwang68.github.io/",
+        "https://kempnerinstitute.harvard.edu/people/our-people/qianqian-wang/"
+      ]
+    },
+    {
+      "name": "Stuart M. Shieber",
+      "department": "Computer Science / Linguistics (Affiliate)",
+      "research_focus": "Computational Linguistics, NLP, Chain of Thought Reasoning",
+      "email": "shieber@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.harvard.edu/shieber/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step (2024, arXiv)",
+        "Implicit Chain of Thought Reasoning via Knowledge Distillation (2023, arXiv)",
+        "Causal Analysis of Syntactic Agreement Mechanisms in Neural Language Models (2021, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://seas.harvard.edu/person/stuart-shieber",
+        "https://research.com/u/stuart-m-shieber",
+        "https://www.eecs.harvard.edu/shieber/"
+      ]
+    },
+    {
+      "name": "Jie Yang",
+      "department": "Medicine / Computer Science (Affiliate)",
+      "research_focus": "Medical & Clinical NLP, Biomedical LLMs, EHR (Electronic Health Records) Analysis",
+      "email": "jyang66@bwh.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ylab.top/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We welcome students, trainees... email with your CV",
+      "lab_or_projects": "YLab at Harvard Medical School — AI in healthcare and clinical NLP",
+      "funding": "NIH-NIA RF1AG090405; NIH NLM R01LM014667 (Developing large language models for drug safety and effectiveness causal analysis)",
+      "sample_publications": [
+        "BRIDGE: Real-world clinical practice benchmark (2025)",
+        "LLMs for postmarketing surveillance (2024, JAMA Network Open)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; email de-obfuscated from profile.",
+      "sources": [
+        "https://ylab.top/",
+        "https://www.drugepi.org/team/jie-yang-phd",
+        "https://connects.catalyst.harvard.edu/Profiles/display/Person/176151"
+      ]
+    },
+    {
+      "name": "Fernanda Viégas",
+      "department": "Computer Science",
+      "research_focus": "AI Interpretability, Human/AI Interaction, Visualizing LLMs",
+      "email": "fernanda@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.fernandaviegas.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Insight + Interaction Lab / Google PAIR — focusing on AI transparency and human-AI interaction",
+      "funding": null,
+      "sample_publications": [
+        "Chronotome: Real-Time Topic Modeling for Streaming Embedding Spaces (2025, IEEE VIS)",
+        "Inside the Black Box: Interpretability dashboard for chatbots (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://kempnerinstitute.harvard.edu/people/our-people/fernanda-viegas/",
+        "https://seas.harvard.edu/person/fernanda-viegas"
+      ]
+    },
+    {
+      "name": "Martin Wattenberg",
+      "department": "Computer Science",
+      "research_focus": "AI Interpretability, Machine Learning Visualization, NLP Visualization",
+      "email": "wattenberg@seas.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://seas.harvard.edu/person/martin-wattenberg",
+      "website": "https://www.bewitched.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Insight + Interaction Lab / Google PAIR",
+      "funding": null,
+      "sample_publications": [
+        "Chronotome: Real-Time Topic Modeling for Streaming Embedding Spaces (2025, IEEE VIS)",
+        "Inside the Black Box: Interpretability dashboard for chatbots (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cyber.harvard.edu/people/martin-wattenberg",
+        "https://www.bewitched.com/about.html"
+      ]
+    },
+    {
+      "name": "Milind Tambe",
+      "department": "Computer Science",
+      "research_focus": "LLM-powered agents, AI for Social Good, Multi-agent LLM reasoning",
+      "email": "tambe@seas.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://seas.harvard.edu/person/milind-tambe",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Research on Computation and Society — Director",
+      "funding": null,
+      "sample_publications": [
+        "Translate Policy to Language: Flow Matching Generated Rewards for LLM Explanations (2025, arXiv)",
+        "Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information (2024)",
+        "Debate or vote: Which yields better decisions in multi-agent large language models? (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/view/prima-2024/program/keynote-speakers",
+        "https://www.researchgate.net/publication/396142736_Beyond_Majority_Voting_LLM_Aggregation_by_Leveraging_Higher-Order_Information",
+        "https://arxiv.org/abs/2502.12530"
+      ]
+    },
+    {
+      "name": "Cynthia Dwork",
+      "department": "Computer Science",
+      "research_focus": "Algorithmic Fairness, Differential Privacy, LLM Evaluation",
+      "email": "dwork@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Simons Collaboration on the Theory of Algorithmic Fairness",
+      "funding": "Sloan Foundation",
+      "sample_publications": [
+        "Differentially Private Verification of Distribution Properties (2026, arXiv)",
+        "Equitable Evaluation via Elicitation (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://srinstitute.utoronto.ca/events-archive/seminar-2024-cynthia-dwork",
+        "https://arxiv.org/html/2604.10819v1"
+      ]
+    },
+    {
+      "name": "Jonathan Frankle",
+      "department": "Computer Science",
+      "research_focus": "Neural Network Pruning, Efficient LLM Training",
+      "email": "jfrankle@seas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.jfrankle.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MosaicML — Chief Scientist focusing on reducing neural net training costs",
+      "funding": null,
+      "sample_publications": [
+        "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks (2019, ICLR)",
+        "Linear Mode Connectivity and the Lottery Ticket Hypothesis (2020, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://seas.harvard.edu/person/jonathan-frankle",
+        "https://peoplereign.io/jonathan-frankle-harvard-professor-and-mosaicml-chief-scientist-discusses-the-past-present-and-future-of-deep-learning/"
+      ]
+    },
+    {
+      "name": "Kathryn Davidson",
+      "department": "Linguistics",
+      "research_focus": "NLP, LLM Pragmatics, Semantics",
+      "email": "kathryndavidson@fas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kathryndavidson.scholars.harvard.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "M&M Linguistics Lab",
+      "funding": null,
+      "sample_publications": [
+        "Investigating the interaction of linguistic and mathematical reasoning in language models using multilingual number puzzles (2025, arXiv)",
+        "Is artificial intelligence still intelligence? LLMs generalize to novel adjective-noun pairs (2024, GenBench)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://linguistics.fas.harvard.edu/people/kathryn-davidson",
+        "https://aclanthology.org/2024.genbench-1.9/"
+      ]
+    },
+    {
+      "name": "Michael Albergo",
+      "department": "Applied Mathematics",
+      "research_focus": "Generative AI, Flow and Diffusion Models",
+      "email": "malbergo@fas.harvard.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Kempner Institute Investigator",
+      "funding": "Schmidt Sciences AI2050 Fellowship",
+      "sample_publications": [
+        "Multitask Learning with Stochastic Interpolants (2025, arXiv)",
+        "Debiasing Guidance for Discrete Diffusion with Sequential Monte Carlo (2025, ICLR Workshop)",
+        "Generalised Flow Maps for Few-Step Generative Modelling on Riemannian Manifolds (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://kempnerinstitute.harvard.edu/people/our-people/michael-albergo/",
+        "https://socfell.fas.harvard.edu/people/michael-albergo"
+      ]
+    },
+    {
+      "name": "Marinka Zitnik",
+      "department": "Biomedical Informatics / Kempner Institute (Joint)",
+      "research_focus": "Multimodal Knowledge Graph Networks, Pretrained Language Models, Biomedical AI",
+      "email": "marinka@hms.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://bmiphd.hms.harvard.edu/people/marinka-zitnik",
+      "website": "https://zitniklab.hms.harvard.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Therapeutics Data Commons, AI4Science initiative",
+      "funding": "NSF CAREER Award, Amazon Faculty Research Award, Google Faculty Research Scholar Award",
+      "sample_publications": [
+        "Prompting Decision Transformers for Zero-Shot Reach-Avoid Policies (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zitniklab.hms.harvard.edu/bio/",
+        "https://kempnerinstitute.harvard.edu/people/our-people/marinka-zitnik/"
+      ]
+    },
+    {
+      "name": "Elena Leah Glassman",
+      "department": "Computer Science",
+      "research_focus": "HCI (Human-Computer Interaction), LLMs for Code and Writing, AI Memory",
+      "email": "glassman@seas.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://seas.harvard.edu/person/elena-glassman",
+      "website": "https://people.csail.mit.edu/elg/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI",
+      "funding": null,
+      "sample_publications": [
+        "Creative Writers' Attitudes on Writing as Training Data for Large Language Models (2025, CHI)",
+        "Semantic Commit: Helping Users Update Intent Specifications for AI Memory at Scale (2025, UIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://orcid.org/0000-0001-5178-3496",
+        "https://seas.harvard.edu/person/elena-glassman"
+      ]
+    },
+    {
+      "name": "Finale Doshi-Velez",
+      "department": "Computer Science",
+      "research_focus": "AI Interpretability, Human+AI Interaction, Medical AI",
+      "email": "finale@seas.harvard.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://seas.harvard.edu/person/finale-doshi-velez",
+      "website": "https://finale.seas.harvard.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Accountability of AI Under the Law: The Role of Explanation (2017, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focused predominantly on healthcare ML and interpretability but relevant to LLM explainability.",
+      "sources": [
+        "https://finale.seas.harvard.edu/",
+        "https://cyber.harvard.edu/people/finale-doshi-velez"
+      ]
+    }
+  ]
+}

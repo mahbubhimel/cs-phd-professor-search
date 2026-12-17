@@ -1,0 +1,414 @@
+{
+  "university": "University of North Texas",
+  "short_name": "UNT",
+  "country": "United States",
+  "domain": "unt.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Sagnik Ray Choudhury",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, explaining the behavior and limitations of LLMs, bias, reasoning, information extraction from scholarly text, and digital libraries.",
+      "email": "Sagnik.Raychoudhury@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sagnikrayc.xyz/",
+      "google_scholar": "https://scholar.google.com/citations?user=xl5b_vcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/132/5374",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "BAGELS: Benchmarking the Automated Generation and Extraction of Limitations from Scholarly Text (2025, EMNLP)",
+        "NLP for Social Good: A Survey and Outlook of Challenges, Opportunities and Responsible Deployment (2026, EACL)",
+        "S-GRADES – Studying Generalization of Student Response Assessments in Diverse Evaluative Settings (2026, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Local chair for JCDL 2026 in Denton, TX",
+      "sources": [
+        "https://engineering.unt.edu/people/sagnik-ray-choudhury.html",
+        "https://sagnikrayc.xyz/",
+        "https://facultyinfo.unt.edu/faculty-profile?profile=sr2004"
+      ]
+    },
+    {
+      "name": "Lingzi Hong",
+      "department": "Data Science",
+      "research_focus": "Computational linguistics, Large Language Models, Crisis Informatics, Human-centered AI, Counterspeech generation.",
+      "email": "Lingzi.Hong@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ci.unt.edu/lingzi-hong/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Inclusive Services to Enhance Immigrants' Resilience to Crisis",
+      "funding": "Institute of Museum and Library Services (IMLS) - LG-256661-OLS-24 ($415,366)",
+      "sample_publications": [
+        "Speaking at the Right Level: Literacy-Controlled Counterspeech Generation with RAG-RL (2025, EMNLP)",
+        "Outcome-Constrained Large Language Models for Countering Hate Speech (2025)",
+        "Echoes of Discord: Forecasting Hater Reactions to Counterspeech (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://datascience.unt.edu/people/lingzi-hong.html",
+        "https://ci.unt.edu/lingzi-hong/index.html",
+        "https://facultyinfo.unt.edu/faculty-profile?query=Lingzi+Hong&type=name&profile=lh0463"
+      ]
+    },
+    {
+      "name": "Yunhe Feng",
+      "department": "Computer Science and Engineering; Joint appointment: Data Science",
+      "research_focus": "Responsible AI, Efficient Generative AI, LLM agents, Code Generation with ChatGPT, AI Security & Privacy.",
+      "email": "Yunhe.Feng@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yunhefeng.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/206/7646",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab explicitly recruiting and leading the Master of Science in AI program",
+      "lab_or_projects": "Responsible AI Lab (RAIL); Learning, Language, Vision (LLaVi) Lab",
+      "funding": "NSF-funded XSEDE Startup Allocation; Google Cloud & Harvard Global Health Institute COVID-19 Research Credits",
+      "sample_publications": [
+        "ProMCP: A Framework for Profiling Token Flows and Latency Costs in MCP-Based LLM Agents (2026, ACL)",
+        "Investigating Code Generation Performance of ChatGPT with Crowdsourcing Social Data (2023, COMPSAC)",
+        "Harmful Factuality: LLMs Correcting What They Shouldn't (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.unt.edu/people/yunhe-feng.html",
+        "https://yunhefeng.me/",
+        "https://facultyinfo.unt.edu/faculty-profile?profile=yf0140"
+      ]
+    },
+    {
+      "name": "Heng Fan",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computer vision, Vision-Language Models, Multimodal object tracking, Video+Language understanding, LLM hallucination.",
+      "email": "Heng.Fan@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hengfan2010.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=MVQYJiMAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision and Artificial Intelligence Lab (VAIL)",
+      "funding": null,
+      "sample_publications": [
+        "Divert More Attention to Vision-Language Object Tracking (2024, IEEE TPAMI)",
+        "Harmful Factuality: LLMs Correcting What They Shouldn't (2026, EACL)",
+        "ProMCP: Profiling Token Flows and Latency Costs in Model Context Protocol–Based LLM Agents (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.unt.edu/people/heng-fan.html",
+        "https://hengfan2010.github.io/",
+        "https://facultyinfo.unt.edu/faculty-profile?profile=hf0115"
+      ]
+    },
+    {
+      "name": "Haihua Chen",
+      "department": "Data Science; Joint appointment: Health Informatics",
+      "research_focus": "Data-centric AI, Natural Language Processing, evaluating and enhancing LLMs for medical concept normalization and legal informatics.",
+      "email": "Haihua.Chen@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haihua0913.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=URmnWAQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab director",
+      "lab_or_projects": "Intelligent Data Engineering & Analytics (IDEA) Lab",
+      "funding": "NSF, NIH, and IMLS (PI, Co-PI, or senior personnel)",
+      "sample_publications": [
+        "Enhancing Data Quality in Medical Concept Normalization through Large Language Models (2025, Journal of Biomedical Informatics)",
+        "The evolving role of large language models in scientific innovation (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://datascience.unt.edu/people/haihua-chen.html",
+        "https://haihua0913.github.io/",
+        "https://facultyinfo.unt.edu/faculty-profile?query=Haihua+Chen&type=name&profile=hhc0025"
+      ]
+    },
+    {
+      "name": "Junhua Ding",
+      "department": "Data Science",
+      "research_focus": "LLM-generated reviews, Natural Language Processing, Biomedical Computation, LLM evaluation and documentation (Model/Data cards).",
+      "email": "Junhua.Ding@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MetaGAI benchmark for GenAI documentation",
+      "funding": "NSF and NSA grants for STEM education and data science methodologies",
+      "sample_publications": [
+        "ReviewGuard: Enhancing Deficient Peer Review Detection via LLM-Driven Data Augmentation (2025, JCDL)",
+        "Unveiling the Merits and Defects of LLMs in Automatic Review Generation for Scientific Papers (2025, ICDM)",
+        "MetaGAI: A Comprehensive Benchmark for GenAI Documentation (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://facultyinfo.unt.edu/faculty-profile?profile=jd0595",
+        "https://ci.unt.edu/exec/data-centric-ai/faculty.html"
+      ]
+    },
+    {
+      "name": "Yang Zhang",
+      "department": "Data Science",
+      "research_focus": "Natural Language Processing, Generative AI, Recommender Systems, LLMs for advanced data mining and intelligent IoT.",
+      "email": "Yang.Zhang@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yangzhang10/home",
+      "google_scholar": "https://scholar.google.com/citations?user=H4gd4xAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/06/6785-95.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'We are currently inviting applications from highly motivated PhD students for fully funded positions in our research team'",
+      "lab_or_projects": "IDEA Lab (member)",
+      "funding": "ARC DP230100233 ($450K) - Australian Research Council Discovery Project",
+      "sample_publications": [
+        "AdaQE-CG: Adaptive Query Expansion for Web-Scale Generative AI Model and Data Card Generation (2026, WWW)",
+        "Ontology-Driven Archival Knowledge Graph Construction Leveraging Large Language Models (2024, ACIS)",
+        "OCR-Memory: Optical Context Retrieval for Long-Horizon Agent Memory (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://datascience.unt.edu/people/yang-zhang.html",
+        "https://sites.google.com/view/yangzhang10/home",
+        "https://facultyinfo.unt.edu/faculty-profile?profile=yz0392"
+      ]
+    },
+    {
+      "name": "Wei Jin",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Information Retrieval, LLM-Assisted Semantic Query Interpretation.",
+      "email": "Wei.Jin@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Retrieval and Text Mining Lab",
+      "funding": "NSF CAREER: Creation, Visualization, and Mining of Domain Textual Graphs ($498,432)",
+      "sample_publications": [
+        "SQUIRE+LLM: An LLM-Assisted ESA-Based Unsupervised Semantic Query Interpretation and Ranking Engine (2025, WI-IAT)",
+        "ESAQueryRank: Ranking Query Interpretations for Document Retrieval Using Explicit Semantic Analysis (2025, RANLP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://facultyinfo.unt.edu/faculty-profile?profile=wj0041",
+        "https://engineering.unt.edu/research/ai/language-processing.html"
+      ]
+    },
+    {
+      "name": "Frederik Hartmann",
+      "department": "Linguistics; Joint appointment: Computer Science and Engineering",
+      "research_focus": "Computational Linguistics, Artificial Neural Networks, phylogenetic signals in syntactic data, diachronic models.",
+      "email": "Frederik.Hartmann@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://frithureiks.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF - NeuraRec - Comparative Reconstruction of Proto-Languages using Artificial Neural Networks ($224,769)",
+      "sample_publications": [
+        "The strength of the phylogenetic signal in syntactic data (2024, Glossa)",
+        "Deciphering Undersegmented Ancient Scripts Using Phonetic Prior (2021, TACL)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Department eligibility confirmed via Courtesy Faculty status in CSE.",
+      "sources": [
+        "https://linguistics.unt.edu/people/frederik-hartmann.html",
+        "https://frithureiks.github.io/",
+        "https://engineering.unt.edu/people/frederik-hartmann.html"
+      ]
+    },
+    {
+      "name": "Ting Xiao",
+      "department": "Data Science; Joint appointment: Computer Science and Engineering",
+      "research_focus": "Multimodal large language models, radiology VQA, clinical applications, LLMs in scientific innovation.",
+      "email": "Ting.Xiao@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/tingxiao/home",
+      "google_scholar": "https://scholar.google.com/citations?user=VhcApQ4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UNT AI/CS Summer Research Program (co-coordinator)",
+      "funding": "NSF REU site: Beyond Language: Training to Create and Share Vector Embeddings across Application ($403,547)",
+      "sample_publications": [
+        "A survey on multimodal large language models in radiology for report generation and visual question answering (2025, Information)",
+        "A Multimodal Multi-Agent Framework for Radiology Report Generation (2025)",
+        "The evolving role of large language models in scientific innovation: Evaluator, collaborator, and scientist (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://facultyinfo.unt.edu/faculty-profile?profile=tx0014",
+        "https://sites.google.com/view/tingxiao/home",
+        "https://cahsi.utep.edu/expert/ting-xiao/"
+      ]
+    },
+    {
+      "name": "Bishnu Sarker",
+      "department": "Information Science",
+      "research_focus": "Generative AI, NLP, Clinical Language Models, Knowledge Graph Embedding for biomedical discovery.",
+      "email": "bishnu.sarker@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/bishnusarker/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'looking for full time 1 PhD students (Information Science Concentration in Health Informatics/Data Science) for Fall 2026'",
+      "lab_or_projects": "Health Informatics Lab; Center for Computational Life Sciences",
+      "funding": null,
+      "sample_publications": [
+        "MetaLLM: Residue-wise Metal ion Prediction Using Deep Transformer Model (2023, IWBBIO)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain.",
+      "sources": [
+        "https://sites.google.com/view/bishnusarker/home",
+        "https://informationscience.unt.edu/people/bishnu-sarker.html",
+        "https://ccls.unt.edu/people.html"
+      ]
+    },
+    {
+      "name": "Rodney Nielsen",
+      "department": "Computer Science and Engineering",
+      "research_focus": "NLP, Machine Learning, Cognitive Science, Companionbots, text mining.",
+      "email": "Rodney.Nielsen@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.unt.edu/~nielsen/",
+      "google_scholar": "https://scholar.google.com/citations?user=6GN3BG8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human Intelligence and Language Technologies (HiLT) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Exploring the Terrain of Metaphor Novelty: A Regression-based Approach for Automatically Scoring Metaphors (2018, AAAI)",
+        "Detecting Sarcasm is Extremely Easy ;-) (2018, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most prominent publications pre-date 2019, though he remains active advising PhD students working on LLMs/NLP (e.g. Poli Nemkova 2024-2025).",
+      "sources": [
+        "https://scholar.google.com/citations?user=6GN3BG8AAAAJ",
+        "https://s3.amazonaws.com/mirror.facultyinfo.unt.edu/rdn0029/pci/nielsenr_cv_200122-1.pdf",
+        "https://engineering.unt.edu/cse/research/labs/hilt/index.html"
+      ]
+    },
+    {
+      "name": "Thuan L. Nguyen",
+      "department": "Data Analytics and Statistics",
+      "research_focus": "Conversational AI, AI dialogue systems using Large Language Models, Applied NLP.",
+      "email": "Thuan.Nguyen@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Generative Conversational AI: Design AI Dialogue Systems Using Speech Act Theory and Object-Oriented Methodology (2024, ISCAP)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Clinical Associate Professor actively teaching Applied NLP.",
+      "sources": [
+        "https://facultyinfo.unt.edu/faculty-profile?profile=tln0076",
+        "https://iscap.us/proceedings/2024/pdf/6126.pdf"
+      ]
+    },
+    {
+      "name": "Mark V. Albert",
+      "department": "Information Science; Joint appointment: Computer Science and Engineering, Biomedical Engineering",
+      "research_focus": "Biomedical AI, wearable device analytics, clinical applications intersecting with language models/multimodal VQA.",
+      "email": "Mark.Albert@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/biomed-ai/people/mark-v-albert",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Biomedical AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "A survey on multimodal large language models in radiology for report generation and visual question answering (2025, Information)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. LLM/VQA usage appears collaborative rather than core focus.",
+      "sources": [
+        "https://facultyinfo.unt.edu/faculty-profile?profile=mva0023",
+        "https://sites.google.com/view/biomed-ai/people/mark-v-albert"
+      ]
+    },
+    {
+      "name": "Tozammel Hossain",
+      "department": "Data Science",
+      "research_focus": "Social Media Analytics, Health Informatics, Event Forecasting (using text analytics and ML).",
+      "email": "Ksmtozammel.Hossain@unt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tozammel.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Fpnq9skAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DHS Cyber-CREWS ($999,688 - Co-PI)",
+      "sample_publications": [
+        "Health and Wellness Influencers' Role in COVID-19 Misinformation: Social Influence Perspective (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy focus on ML and Data Science in social media contexts.",
+      "sources": [
+        "https://tozammel.github.io/",
+        "https://facultyinfo.unt.edu/faculty-profile?profile=kh0718"
+      ]
+    }
+  ]
+}

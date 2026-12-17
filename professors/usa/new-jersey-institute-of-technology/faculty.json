@@ -1,0 +1,326 @@
+{
+  "university": "New Jersey Institute of Technology",
+  "short_name": "NJIT",
+  "country": "United States",
+  "domain": "njit.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Yingcong Li",
+      "department": "Department of Data Science",
+      "research_focus": "Large Language Models, In-context Learning, Transformers, Linear Attention",
+      "email": "yl258@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yingcong-li.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yingcong_Li1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF - Collaborative Research: III: Medium: Towards Effective Detection and Mitigation for Shortcut Learning: A Data Modeling Framework",
+      "sample_publications": [
+        "BREAD: Branched Rollouts from Expert Anchors Bridge SFT (Supervised Fine-Tuning) & RL (Reinforcement Learning) for Reasoning (2025, NeurIPS)",
+        "When and How Unlabeled Data Provably Improve In-Context Learning (2025, NeurIPS)",
+        "Gating is Weighting: Understanding Gated Linear Attention through In-context Learning (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined NJIT in Fall 2025. Google Scholar was inaccessible; publications verified via OpenReview and personal website.",
+      "sources": [
+        "https://yingcong-li.github.io/",
+        "https://openreview.net/profile?id=~Yingcong_Li1",
+        "https://researchwith.njit.edu/en/persons/yingcong-li/"
+      ]
+    },
+    {
+      "name": "Mengjia Xu",
+      "department": "Department of Data Science; Joint appointment in Department of Computer Science",
+      "research_focus": "Hyperbolic Large Language Models, Geometric Deep Learning, Structured Language Embeddings, Neuroimaging NLP",
+      "email": "MX6@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.njit.edu/profile/mx6",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Mengjia_Xu1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "MIT NSF Center for Brains, Minds, and Machines (CBMM) affiliate",
+      "sample_publications": [
+        "Hierarchical Mamba Meets Hyperbolic Geometry: A New Paradigm for Structured Language Embeddings (2026, Findings of ACL)",
+        "HypEHR: Hyperbolic Modeling of Electronic Health Records (EHR) for Efficient Question Answering (2026, OpenReview)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://people.njit.edu/profile/mx6",
+        "https://openreview.net/profile?id=~Mengjia_Xu1",
+        "https://events.udel.edu/event/cis-seminar-series-2026-mengjia-xu-phd-ying-wu-college-of-computing-njit"
+      ]
+    },
+    {
+      "name": "Thanh Nguyen-Tang",
+      "department": "Department of Data Science",
+      "research_focus": "Reinforcement Learning, Safe RL, Offline RL, Reasoning with Transformers, AI Alignment",
+      "email": "thanh.nguyen@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thanhnguyentang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=UrTlMiwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 2 fully funded positions, start dates: January 2026 or September 2026 ($47,000 stipend, full tuition)",
+      "lab_or_projects": "Statistical and Algorithmic ML Lab @ NJIT",
+      "funding": "NSF - Fair and Efficient ML for Environmental Monitoring",
+      "sample_publications": [
+        "Offline Safe Reinforcement Learning (2025, arXiv)",
+        "Certifiable Safe RLHF (Reinforcement Learning from Human Feedback): Fixed-Penalty Constraint Optimization for Safer Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://thanhnguyentang.github.io/",
+        "https://people.njit.edu/profile/tn294",
+        "https://scouts.yutori.com/9ecf6bee-aa38-4e05-b23e-6e5c58a46096"
+      ]
+    },
+    {
+      "name": "Lijing Wang",
+      "department": "Department of Data Science; Joint appointment in Department of Computer Science",
+      "research_focus": "Generalization of LLMs, Clinical Narrative Extraction, Epidemic Forecasting NLP",
+      "email": "lijing.wang@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://christa60.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=08_letIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for highly motivated students (PhD, Master's) to join my group",
+      "lab_or_projects": null,
+      "funding": "Grace Hopper AI Research Institute Grant - Large Language Model-Driven AI Platform for Next-Generation Surgical Planning and Navigation ($25,000)",
+      "sample_publications": [
+        "Assessing the Micro and Macro Effects of Random Seeds on Fine-Tuning Large Language Models (2025, ACL short paper under review)",
+        "DEFSI: Deep Epidemic Forecasting with Synthetic Information (2019, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://christa60.github.io/",
+        "https://researchwith.njit.edu/en/persons/lijing-wang/"
+      ]
+    },
+    {
+      "name": "Shivvrat Arya",
+      "department": "Department of Computer Science",
+      "research_focus": "Neurosymbolic AI, Explainable Systems, Natural Language Processing, Multimodal Reasoning",
+      "email": "sa3339@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shivvrat.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=eM1co-kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting motivated Ph.D. students (Spring & Fall 2026)",
+      "lab_or_projects": "ARIA Lab - Algorithms and Architectures for Reasoning and Intelligent Automation",
+      "funding": null,
+      "sample_publications": [
+        "Deep Dependency Networks and Advanced Inference Schemes for Multi-Label Classification (2024, PMLR)",
+        "SINE: Scalable MPE (Most Probable Explanation) Inference for Probabilistic Graphical Models using Advanced Neural Embeddings (2025, PMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://shivvrat.github.io/",
+        "https://people.njit.edu/profile/sa3339"
+      ]
+    },
+    {
+      "name": "Hai Nhat Phan",
+      "department": "Department of Data Science",
+      "research_focus": "Privacy and Security, Federated LLMs, Trustworthy Machine Learning",
+      "email": "PHAN@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/ihaiphan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence for Good Lab",
+      "funding": "NSF - SaTC (Secure and Trustworthy Cyberspace): CORE: Small: Collaborative: When Adversarial Learning Meets Differential Privacy",
+      "sample_publications": [
+        "FedChip: Federated LLM for Artificial Intelligence Accelerator Chip Design (2025, Not listed)",
+        "FairDP: Achieving Fairness Certification with Differential Privacy (2025, SaTML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "PhD recruiting post on site specifies Spring/Fall 2024, assumed not actively recruiting for Fall 2026 unless updated.",
+      "sources": [
+        "https://sites.google.com/site/ihaiphan/",
+        "https://researchwith.njit.edu/en/persons/hai-phan/"
+      ]
+    },
+    {
+      "name": "Arnob Ghosh",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Safe RLHF (Reinforcement Learning from Human Feedback) for Large Language Models, Constrained Markov Decision Processes",
+      "email": "arnob.ghosh@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/arnob008/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for motivated, hard-working Ph.D. students in Applied Mathematics, Machine Learning, etc.",
+      "lab_or_projects": null,
+      "funding": "NSF AI-EDGE Institute",
+      "sample_publications": [
+        "Certifiable Safe RLHF (Reinforcement Learning from Human Feedback): Fixed-Penalty Constraint Optimization for Safer Language Models (2025, arXiv)",
+        "Limca: Llm for automating analog in-memory computing architecture design exploration (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/site/arnob008/",
+        "https://people.njit.edu/profile/ag2682"
+      ]
+    },
+    {
+      "name": "Yi Chen",
+      "department": "Martin Tuchman School of Management; Joint appointment in Department of Computer Science",
+      "research_focus": "Clinical NLP, Biomedical Information Extraction, Social Media Mining",
+      "email": "yi.chen@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.njit.edu/~ychen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/88/6466-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Leir Research Institute for Business, Technology and Society / Center for Big Data",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "DI++: A deep learning system for patient condition identification in clinical notes (2022, Artificial Intelligence in Medicine)",
+        "BioReX: Biomarker Information Extraction Inspired by Aspect-Based Sentiment Analysis (2024, Not listed)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://web.njit.edu/~ychen/",
+        "https://pubmed.ncbi.nlm.nih.gov/34998515/",
+        "https://people.njit.edu/profile/ychen"
+      ]
+    },
+    {
+      "name": "Jing Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Narrative Reading Comprehension, Real-Time Machine Learning Systems",
+      "email": "jing.li.9@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.njit.edu/profile/jingli",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2024)",
+      "sample_publications": [
+        "A Survey of Machine Narrative Reading Comprehension Assessments (2022, IJCAI)",
+        "Findings of Conference on Empirical Methods in Natural Language Processing (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explicit NLP connection through reading comprehension and EMNLP publication. Official email verified.",
+      "sources": [
+        "https://people.njit.edu/profile/jingli",
+        "https://cs.njit.edu/research-areas"
+      ]
+    },
+    {
+      "name": "Shaahin Angizi",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware Acceleration for LLMs and Vision Transformers, AI-driven Hardware Code Generation",
+      "email": "shaahin.angizi@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.shaahinangizi.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=iLiCiFEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Advanced Circuit-to-Architecture Design Laboratory (ACAD Lab)",
+      "funding": "Synopsys and Semiconductor Research Corporation (SRC) scholar",
+      "sample_publications": [
+        "TPU-Gen: LLM-Driven Custom Tensor Processing Unit Generator (2025, ICLAD)",
+        "Certifiable Safe RLHF (Reinforcement Learning from Human Feedback): Fixed-Penalty Constraint Optimization for Safer Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focuses on hardware/architecture specifically geared toward LLM execution.",
+      "sources": [
+        "https://www.shaahinangizi.com/",
+        "https://people.njit.edu/profile/sa2564"
+      ]
+    },
+    {
+      "name": "Guiling (Grace) Wang",
+      "department": "Department of Computer Science; Joint appointment in Department of Data Science",
+      "research_focus": "Applied AI, LLMs for Chatbots",
+      "email": "guiling.wang@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://guilinggracewang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Center for Research (Founding Director)",
+      "funding": "New Jersey Health Foundation: Multi-LLM Guardrails for Suicide-Prevention Chatbots (M-SAFE)",
+      "sample_publications": [
+        "Multi-LLM Guardrails for Suicide-Prevention Chatbots (M-SAFE) (2026, Grant/Project)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research shifted into applied LLMs recently. Official email verified.",
+      "sources": [
+        "https://guilinggracewang.github.io/",
+        "https://web.njit.edu/~gwang/people.html"
+      ]
+    },
+    {
+      "name": "James Geller",
+      "department": "Department of Data Science",
+      "research_focus": "Medical Informatics, Natural Language Processing, Medical Terminologies, Ontologies",
+      "email": "james.geller@njit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.njit.edu/~geller/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SABOC (Structural Analysis of Biomedical Ontologies Center)",
+      "funding": "NSF S-STEM grant, NJ ACTS program",
+      "sample_publications": [
+        "Transfer Learning from BERT to Support Insertion of New Concepts into SNOMED CT (Systematized Nomenclature of Medicine - Clinical Terms) (2020, PubMed)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Recent publications focus on broader biomedical informatics with older applications of BERT. Official email verified.",
+      "sources": [
+        "https://web.njit.edu/~geller/",
+        "https://people.njit.edu/profile/geller"
+      ]
+    }
+  ]
+}

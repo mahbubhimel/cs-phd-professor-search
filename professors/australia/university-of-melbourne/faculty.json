@@ -1,0 +1,549 @@
+{
+  "university": "University of Melbourne",
+  "short_name": "UniMelb",
+  "country": "Australia",
+  "domain": "unimelb.edu.au",
+  "collected": "2026-07-20",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Jey Han Lau",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural Language Processing, Large Language Models, Text Generation, Misinformation Detection",
+      "email": "jeyhan.lau@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jeyhan.my/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively seeking PhD proposals, instructs applicants to review publications and send a thoughtful research proposal",
+      "lab_or_projects": "UniMelb NLP Group — Information and Influence Hub",
+      "funding": "ARC, NHMRC, MRFF (Medical Research Future Fund) + Justice Connect (AFR 2026 AI Award)",
+      "sample_publications": [
+        "Measuring information gain in conversations (2026, ACL)",
+        "On the Interplay between Human Label Variation and Model Fairness (2023, Conference Proceedings)",
+        "COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations (2024, Conference Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core NLP/LLM tasks. Awarded ACL 2026 Outstanding Paper.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://jeyhan.my/"
+      ]
+    },
+    {
+      "name": "Lea Frermann",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural Language Processing, Fairness in LLMs, Narrative Understanding, VQA (Visual Question Answering), LLM Probing",
+      "email": "lea.frermann@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.frermann.de/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentions 'Prospective students, please read this first' on her personal homepage",
+      "lab_or_projects": "Identifying Biases in News Using Models of Narrative Framing",
+      "funding": "ARC DECRA (Discovery Early Career Researcher Award) 2023 Fellow; ARC, NHMRC, MRFF (Medical Research Future Fund) grants",
+      "sample_publications": [
+        "Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning (2026, ACL)",
+        "Control Illusion: The Failure of Instruction Hierarchies in Large Language Models (2025, Journal Article)",
+        "Not all ANIMALs are equal: metaphorical framing through source domains and semantic frames (2026, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (lea.{my_lastname}@unimelb.edu.au) and verified against mailing list archives.",
+      "sources": [
+        "https://findanexpert.unimelb.edu.au/profile/835002-lea-frermann",
+        "https://www.frermann.de/"
+      ]
+    },
+    {
+      "name": "Caren Han",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural Language Processing, Multi-modal Learning, Visual Question Answering, LLM Agents",
+      "email": "caren.han@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://drcarenhan.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AD-NLP (Australia Deep Learning NLP Group)",
+      "funding": "Google Research Award (2024)",
+      "sample_publications": [
+        "EvoTool: Self-Evolving Tool-Use Policy Optimization in LLM Agents via Blame-Aware Mutation and Diversity-Aware Selection (2026, ACL)",
+        "Toward Understanding Misalignment in LLM Agents: A Survey of Taxonomy, Causes, Mitigation, and Evaluation (2026, ACL)",
+        "Multimodal Commonsense Knowledge Distillation for Visual Question Answering (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Maintains an honorary/adjunct affiliation with USYD and Edinburgh.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://drcarenhan.github.io/"
+      ]
+    },
+    {
+      "name": "Trevor Cohn",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Probabilistic Machine Learning for NLP, Machine Translation, Adversarial Robustness in NLP, Tokenization",
+      "email": "trevor.cohn@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.eng.unimelb.edu.au/tcohn/",
+      "google_scholar": "https://scholar.google.com/citations?user=FCom398AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "ARC Training Centre in Cognitive Computing for Medical Technologies",
+      "funding": "ARC Future Fellow, Director of ITTC on medtech",
+      "sample_publications": [
+        "Planning in the Dark: LLM-Symbolic Planning Pipeline Without Experts (2025, AAAI)",
+        "Revisiting subword tokenization: A case study on affixal negation in large language models (2024, NAACL)",
+        "SEEP: Training Dynamics Grounds Latent Representation Search for Mitigating Backdoor Poisoning Attacks (2024, TACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dual appointment at Google Research Australia (since 2023). Explicitly stated in 2023 he is not taking on new students.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://people.eng.unimelb.edu.au/tcohn/"
+      ]
+    },
+    {
+      "name": "Tim Baldwin",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural Language Processing, Large Language Models, Deep Learning, Social Media Analytics",
+      "email": "tbaldwin@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LibrAI (Chief Scientist) / ARC Training Centre",
+      "funding": "ARC Future Fellow, ARC Training Centre in Cognitive Computing for Medical Technologies",
+      "sample_publications": [
+        "Uncertainty Quantification for Large Language Models (2024, Book Chapter)",
+        "SCALAR: Scientific Citation-based Live Assessment of Long-context Academic Reasoning (2024, Conference Proceedings)",
+        "On the Interplay between Human Label Variation and Model Fairness (2023, Conference Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at MBZUAI (Provost) as of 2022. Remains a Melbourne Laureate Professor at UniMelb.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://mbzuai.ac.ae/study/faculty/timothy-baldwin/"
+      ]
+    },
+    {
+      "name": "Xingliang Yuan",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "LLM Safety, Trustworthy and Secure AI, Privacy-preserving ML, Multi-modal Jailbreak Prompts",
+      "email": "Xingliang.Yuan@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xyuancs.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'I am always interested in hearing from strong prospective students' and provides application instructions",
+      "lab_or_projects": null,
+      "funding": "ARC Future Fellow",
+      "sample_publications": [
+        "Arondight: Red teaming large vision language models with auto-generated multi-modal jailbreak prompts (2025, Conference Proceedings)",
+        "Training-free Lexical Backdoor Attacks on Language Models (2025, Conference Proceedings)",
+        "PrivTune: Efficient and Privacy-Preserving Fine-Tuning of Large Language Models via Device-Cloud Collaboration (2025, Conference Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Formerly at Monash (until 2024); highly active in LLM security topics at UniMelb.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://xyuancs.github.io/"
+      ]
+    },
+    {
+      "name": "Ekaterina Vylomova",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Computational Morphology, Linguistic Typology, Low-resource NLP, Diachronic Language Models",
+      "email": "ekaterina.vylomova@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rycolab.io/authors/kat/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Computational Approach to Identifying Cultural Keywords Across Languages (2024, Conference Proceedings)",
+        "CommonMorph: Participatory Morphological Documentation Platform (2024, Conference Proceedings)",
+        "Tokenizer-Aware Cross-Lingual Adaptation of Decoder-Only LLMs through Embedding Relearning (2024, Conference Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://findanexpert.unimelb.edu.au/profile/738094-ekaterina-vylomova"
+      ]
+    },
+    {
+      "name": "Olya Ohrimenko",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Security and Privacy of Machine Learning, Data-oblivious Computation, LLM Privacy (Differential Privacy in Generative Models)",
+      "email": "oohrimenko@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oohrimenko.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AUSMURI Cybersecurity Assurance for Teams of Computers and Humans (CATCH)",
+      "funding": "ARC Training Centre for Transformative Health Sensing Technologies ($5M); National Intelligence Defence Grant (ONI, 2025)",
+      "sample_publications": [
+        "Elephants Do Not Forget: Differential Privacy with State Continuity for Privacy Budget (2024, Conference Proceedings)",
+        "Combining Differential Privacy and Federated Learning to Protect Against Privacy Leaks (2024, Research Grant)",
+        "Are We There Yet? Timing and Floating-Point Attacks on Differential Privacy Systems (2024, Conference Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on privacy leaks in modern ML/Generative Models.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/computer-science/security-privacy",
+        "https://oohrimenko.github.io/"
+      ]
+    },
+    {
+      "name": "Eduard Hovy",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Computational Semantics, Machine Reading, Automated Text Summarization, QA, Ontology Construction",
+      "email": "eduard.hovy@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Melbourne Connect (Executive Director)",
+      "funding": "DAIRNET, ARC/NHMRC/MRFF",
+      "sample_publications": [
+        "EvoTool: Self-Evolving Tool-Use Policy Optimization in LLM Agents via Blame-Aware Mutation and Diversity-Aware Selection (2026, ACL)",
+        "IYKYK: Using language models to decode extremist cryptolects (2024, Conference Proceedings)",
+        "Misinformation in the Era of ChatGPT (2024, Research Grant)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Executive Director of Melbourne Connect, remains heavily active in publishing LLM-based agent and NLP papers.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://findanexpert.unimelb.edu.au/profile/887453-eduard-hovy"
+      ]
+    },
+    {
+      "name": "Naveed Akhtar",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Computer Vision, Vision-Language Models, Explainable AI, Adversarial Machine Learning",
+      "email": "naveed.akhtar1@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Xqmlj18AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC DECRA (Discovery Early Career Researcher Award) Fellow",
+      "sample_publications": [
+        "Large Language Models for Computer-Aided Design: A Survey (2024, Journal article)",
+        "Glass-Box Deep Machine Perception for Trustworthy Artificial Intelligence (2024, Research grants)",
+        "GenMix: Effective data augmentation with generative diffusion model image editing (2024, Journal article)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on Vision & Language and Generative Diffusion Models.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://findanexpert.unimelb.edu.au/profile/1050019-naveed-akhtar"
+      ]
+    },
+    {
+      "name": "Mingming Gong",
+      "department": "School of Mathematics and Statistics",
+      "research_focus": "Causal Reasoning, Machine Learning, Deep Generative Models, Vision-Language Integration (3D Mesh Gen from Text)",
+      "email": "mingming.gong@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mingming-gong.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Full scholarships available for exceptional PhD applicants; explicit note to potential PhD/MPhil students on homepage",
+      "lab_or_projects": "Machine Learning and Reasoning (MLR) group",
+      "funding": "ARC Discovery Early Career Research Award (2021), ARC Discovery Project (2023)",
+      "sample_publications": [
+        "Mitigating Hidden Confounding by Progressive Confounder Imputation via Large Language Models (2026, ICLR)",
+        "Efficient 3D Mesh Generation From Text Descriptions (2024, Research Contract)",
+        "Admitting Ignorance Helps the Video Question Answering Models to Answer (2024, Journal article)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department is eligible (Math/Stats) because research is explicitly ML/AI (ICML/NeurIPS) with applied VLM output.",
+      "sources": [
+        "https://findanexpert.unimelb.edu.au/profile/853769-mingming-gong",
+        "https://mingming-gong.github.io/"
+      ]
+    },
+    {
+      "name": "Eduardo Araujo Oliveira",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Educational Technology, LLMs, Learning Analytics, Authorship Verification",
+      "email": "eduardo.oliveira@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eduoliveira.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Promoting Positive Behaviour Support Practice (NDIS (National Disability Insurance Scheme) AI-supported learning system). Case Study: The system uses an AI-based online summary plan form to read, analyze, and provide feedback on behavioral support plans, overcoming manual review constraints for over 800 practitioners.",
+      "funding": "University of Melbourne GEM Scott Teaching Fellowship (2024)",
+      "sample_publications": [
+        "Delving into the psychology of Machines: Exploring the structure of self-regulated learning via LLM-generated survey responses (2025, Computers in Human Behavior)",
+        "AI collaboration or cheating? Using explainable authorship verification to measure AI assistance in academic writing (2026, Educational Technology & Society)",
+        "Profiling Writing Skills at Scale: A Hybrid Stylometry-LLM Pipeline for Formative Feedback (2026, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: highly active in using LLMs and Generative AI for education tech and learning analytics.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://www.eduoliveira.com/"
+      ]
+    },
+    {
+      "name": "Wafa Johal",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Human-Robot Interaction, Embodied AI, Multimodal Interaction",
+      "email": "wafa.johal@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://robohub.org/author/wafa-johal/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Future Fellow (2026-2030), ARC DECRA (2021)",
+      "sample_publications": [
+        "Let's Compete! The Influence of Human-Agent Competition and Collaboration on Agent Learnin.. (2024, Conference Proceedings)",
+        "Human-Centred Robot Training (Transfer In) (2024, Research grants)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explicit NLP/Language conditioning not fully detailed in recent snippets, but heavily involved in human-agent/human-robot multimodal interaction.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://findanexpert.unimelb.edu.au/profile/892823-wafa-johal"
+      ]
+    },
+    {
+      "name": "Kris Ehinger",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Computer Vision, Vision-Language Models, Visual Search",
+      "email": "kris.ehinger@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://kehinger.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC, NHMRC, MRFF",
+      "sample_publications": [
+        "Reasoning Like Experts: Leveraging Multimodal Large Language Models for Drawing-based Psyc.. (2024, Conference Proceedings)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is human/computer vision, extending to multimodal LLMs.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://findanexpert.unimelb.edu.au/profile/850727-kris-ehinger"
+      ]
+    },
+    {
+      "name": "Daniel Capurro",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Health Informatics, Medical NLP, Clinical Data Analytics",
+      "email": "dcapurro@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.danielcapurro.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=4P0zi4IAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Health Validitron",
+      "funding": "ASPIRE, GenV",
+      "sample_publications": [
+        "Measuring and Visualizing Healthcare Process Variability (2025, Journal of Biomedical Informatics)",
+        "Comparing Text-Based Clinical Risk Prediction in Critical Care: A Note-Specific Hierarchical Network and Large Language Models (2025, IEEE Journal of Biomedical and Health Informatics)",
+        "Adapting an Environmental Scan for 'Insights Reporting': Learnings from an Online Brain Cancer Peer Support Platform (2024, Studies in health technology and informatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Health informatics work encompasses clinical NLP, but explicit recent generative LLM papers were not prominently highlighted as core methodology.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://findanexpert.unimelb.edu.au/profile/852679-daniel-capurro",
+        "https://www.danielcapurro.com/pages/publications.html"
+      ]
+    },
+    {
+      "name": "Ling Luo",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Data Mining, Time Series Analysis, Multi-modal Fake News Detection",
+      "email": "ling.luo@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/ling-luo/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Research Hub for Digital Bioprocess Development",
+      "sample_publications": [
+        "Unsupervised Domain-Agnostic Fake News Detection Using Multi-Modal Weak Signals (2024, Journal article)",
+        "Embracing Domain Differences in Fake News: Cross-domain Fake News Detection using Multi-mo.. (2024, Conference Proceedings)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. NLP techniques applied to fake news. Contact email identified.",
+      "sources": [
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://findanexpert.unimelb.edu.au/profile/849504-ling-luo",
+        "https://sites.google.com/view/ling-luo/home"
+      ]
+    },
+    {
+      "name": "Danny Xu",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Computer Vision, Generative AI, Image Generative AI",
+      "email": "danny.xu@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Deep Angular A* for Image-based Path Planning (2025, ICCV)",
+        "Unleashing Artificial Cognition: Integrating Multiple AI Systems (2024, Conference Proceedings)",
+        "IMPUS: Image Morphing with Perceptually-Uniform Sampling Using Diffusion Models (2024, Conference Proceedings)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline. Postdoctoral fellow in computer vision utilizing generative diffusion models and language models.",
+      "sources": [
+        "https://findanexpert.unimelb.edu.au/profile/1120327-danny-xu",
+        "https://cis.unimelb.edu.au/people/research"
+      ]
+    },
+    {
+      "name": "Mike Conway",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Digital Health, AI-NLP",
+      "email": "mike.conway@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://maconway.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "What do you meme? – Identifying characteristics and user perceptions of suicide memes in social media (2025, ICWSM)",
+        "Converging representations of attention-deficit/hyperactivity disorder and autism have converged on social media: linguistic and topic analysis of trends in Reddit data (2025, JMIR)",
+        "Natural language processing methods to classify unplanned returns following dental extraction (2024, Journal article)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Listed as faculty in the NLP group, but publication record reflects applied bio-NLP.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://cis.unimelb.edu.au/people/academic",
+        "https://maconway.github.io/"
+      ]
+    },
+    {
+      "name": "Christine de Kock",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "AI-NLP, Online Communities, Extremism and Disinformation",
+      "email": "christine.dekock@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://christinedekock.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Hallmark Research Initiative, Google Faculty Credits",
+      "sample_publications": [
+        "RAEmoLLM: Retrieval Augmented LLMs for Cross-Domain Misinformation Detection Using In-Context Learning (2024, Conference Proceedings)",
+        "Detecting Sockpuppetry on Wikipedia Using Meta-Learning (2024, Conference Proceedings)",
+        "Leveraging Wikipedia article evolution for promotional tone detection (2022, ACL)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Member of the NLP group, heavily involved in disinformation detection and Wikipedia sockpuppetry using modern models.",
+      "sources": [
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty",
+        "https://christinedekock.com/"
+      ]
+    },
+    {
+      "name": "Daniel Beck",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural Language Processing, Machine Learning, Emotion Analysis, Bayesian Methods",
+      "email": "beck.d@unimelb.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://beckdaniel.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Training Centre in Cognitive Computing for Medical Technologies",
+      "sample_publications": [
+        "Large Language Models for Predicting Empathic Accuracy Between a Designer and a User (2024, Journal article)",
+        "FLUKE: A Linguistically-Driven and Task-Agnostic Framework for Robustness Evaluation (2024, Conference Proceedings)",
+        "Accelerated query processing via similarity score prediction (2024, Conference Proceedings)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Uses Bayesian Methods and LLMs for applied metrics.",
+      "sources": [
+        "https://findanexpert.unimelb.edu.au/profile/672197-daniel-beck",
+        "https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/faculty"
+      ]
+    }
+  ]
+}

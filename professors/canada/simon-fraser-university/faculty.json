@@ -1,0 +1,486 @@
+{
+  "university": "Simon Fraser University",
+  "short_name": "SFU",
+  "country": "Canada",
+  "domain": "sfu.ca",
+  "collected": "2026-07-03",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Linyi Li",
+      "department": "School of Computing Science",
+      "research_focus": "Trustworthy deep learning, large language models, computer security, certified trustworthiness for LLMs, open-world question-answering for code LLMs",
+      "email": "linyi_li@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linyil.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=-b0sk-YAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab (noted multiple PhD openings for Fall 2025, likely continuing into current cycles)",
+      "lab_or_projects": "TAI Lab — Trustworthy deep learning systems and foundation models",
+      "funding": "Wing Kai Cheng Fellowship",
+      "sample_publications": [
+        "InfiBench: Evaluating the Question-Answering Capabilities of Code Large Language Models (2024, NeurIPS)",
+        "Can Pruning Improve Certified Robustness of Neural Networks? (2023, TMLR)",
+        "SoK: Certified Robustness for Deep Neural Networks (2023, IEEE SP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined SFU in Aug 2024. Talk at AAAI 2025 on Certified Trustworthiness in the Era of LLMs.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html",
+        "https://linyil.com/"
+      ]
+    },
+    {
+      "name": "Marzena Karpinska",
+      "department": "School of Computing Science",
+      "research_focus": "Natural Language Processing (NLP), large language models, machine translation of creative texts, multilingual long-form question answering, AI-generated text detection",
+      "email": "marzena_karpinska@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://marzenakrp.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=-sWY5igAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — may consider hiring more students for later dates (Fall 2026 offers already given)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AI-generated text in US news articles (2026, ACL)",
+        "Interdisciplinary approach to MT, cross-lingual memorization, and quantization effects on long-context tasks (2025, EMNLP)",
+        "Multilingual long-context processing (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published at least 5 papers in Tier A venues since 2024, including ACL 2026, COLM 2025, and 3 at EMNLP 2025. Co-organizer/Chair at EMNLP.",
+      "sources": [
+        "http://www.sfu.ca/fas/computing/people/faculty/faculty-members/marzena-karpinska.html",
+        "https://marzenakrp.github.io/"
+      ]
+    },
+    {
+      "name": "Anoop Sarkar",
+      "department": "School of Computing Science",
+      "research_focus": "Multilingual Natural Language Processing, Machine learning for NLP, Machine Translation, Statistical Parsing",
+      "email": "anoop@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.sfu.ca/~anoop/",
+      "google_scholar": "https://scholar.google.com/citations?user=KhJJchQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website mentions taking on new students (requires reading 'First Contact' guide before emailing)",
+      "lab_or_projects": "SFU Natural Language Lab — Co-Director",
+      "funding": null,
+      "sample_publications": [
+        "Semi-supervised learning for structured models in NLP (Various)",
+        "Statistical syntactic and semantic parsing using treebanks (Various)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of the SFU Natural Language Lab, one of the largest NLP labs in Canada.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/anoop.html",
+        "https://www.cs.sfu.ca/~anoop/"
+      ]
+    },
+    {
+      "name": "Angel Xuan Chang",
+      "department": "School of Computing Science",
+      "research_focus": "Natural language processing and understanding, vision-language models (VLM), grounding language for embodied agents, text-to-3D, semantic layout generation",
+      "email": "angel_xuan_chang@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://angelxuanchang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GrUVi Lab / SFU Nat Lang Lab — Member",
+      "funding": "Canada CIFAR AI Chair at Amii",
+      "sample_publications": [
+        "Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation (2026, ACL)",
+        "SemLayoutDiff: Semantic Layout Generation with Diffusion Model for Indoor Scene Synthesis (2026, 3DV)",
+        "MultiScan: Scalable RGBD scanning for 3D environments with articulated objects (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair with Amii; works actively at the intersection of NLP and 3D vision.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/angel-chang.html",
+        "https://angelxuanchang.github.io/",
+        "https://www.amii.ca/people/angel-x-chang"
+      ]
+    },
+    {
+      "name": "Manolis Savva",
+      "department": "School of Computing Science",
+      "research_focus": "3D scene understanding, generating 3D content from text (text-to-3D), vision-language models (VLM), connecting natural language with 3D representations, Embodied AI",
+      "email": "msavva@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://msavva.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=4D2vsdYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "3DLG / GrUVi / SFU AI/ML — Member",
+      "funding": "Canada Research Chair in Computer Graphics",
+      "sample_publications": [
+        "Visual Program Learning for Generating 3D Object Arrangements (2025, 3DV)",
+        "SceneEval: Evaluating Semantic Coherence in Text-Conditioned 3D Indoor Scene Synthesis (2024)",
+        "Text2shape: Generating shapes from natural language by learning joint embeddings (2018, ACCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published multiple recent Tier A papers (2024, 2025) focusing on LLM-based program synthesis for 3D generation (e.g., SceneMotifCoder) and semantic coherence.",
+      "sources": [
+        "https://msavva.github.io/",
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/msavva.html"
+      ]
+    },
+    {
+      "name": "Ke Li",
+      "department": "School of Computing Science",
+      "research_focus": "Machine Learning, LLM inference acceleration, KV-cache (Key-Value cache for storing intermediate attention states) management for Long-Sequence LLMs, generative models, computer vision",
+      "email": "keli@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sfu.ca/~keli/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Ke_Li1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — taking on a few new students this year (directs applicants to fill out a specific form)",
+      "lab_or_projects": "Apex Lab — Director",
+      "funding": "Canada CIFAR AI Chair at Amii",
+      "sample_publications": [
+        "IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs (2026, ICLR)",
+        "IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs (2024, ICLR)",
+        "Global Motion Corresponder for 3D Point-Based Scene Interpolation under Large Motion (2025, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair. Developer of IceFormer (achieves up to 2.5x speed-up for LLM inference) and IceCache (superior latency under same Key-Value cache budget).",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html",
+        "https://www.sfu.ca/~keli/",
+        "https://arxiv.org/html/2604.10539v1"
+      ]
+    },
+    {
+      "name": "Xue Bin (Jason) Peng",
+      "department": "School of Computing Science",
+      "research_focus": "Reinforcement learning, motion control, simulated characters, Embodied AI, Language-Directed Physics-Based Character Control",
+      "email": "xbpeng@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xbpeng.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website notes 'Prospective students: Information is available here'",
+      "lab_or_projects": "Visual Computing Research Chair",
+      "funding": "Canada CIFAR AI Chair at Amii",
+      "sample_publications": [
+        "Generating Human Interaction Motions in Scenes with Text Control (2024, ECCV)",
+        "PADL: Language-Directed Physics-Based Character Control (2022, SIGGRAPH Asia)",
+        "Reinforcement Learning for Versatile, Dynamic, and Robust Bipedal Locomotion Control (2024, IJRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds a Research Scientist position at NVIDIA. Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/xbpeng.html",
+        "https://xbpeng.github.io/"
+      ]
+    },
+    {
+      "name": "Wuyang Chen",
+      "department": "School of Computing Science",
+      "research_focus": "Scientific Machine Learning, Foundation Models for Science, large language models, reasoning, computer vision",
+      "email": "wuyang@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chenwydj.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=RHOcEtsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NVIDIA Academic Grant Award",
+      "sample_publications": [
+        "Demystifying Deep Network Architectures: from Theory to Applications (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Host of the Foundation Models for Science workshop at NeurIPS 2024. Active in hybrid ML models bridging AI with physics.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/wuyang-chen.html",
+        "https://scholar.google.com/citations?user=RHOcEtsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Nicholas Vincent",
+      "department": "School of Computing Science",
+      "research_focus": "Responsible AI, human-computer interaction, LLM Agent Simulation for Policy (PoliSim), data leverage against AI systems, algorithmic collective action",
+      "email": "nicholas_vincent@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nickmvincent.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "People and Data-Centric Computing Research Group",
+      "funding": "NSF Computing Grant (2025)",
+      "sample_publications": [
+        "PoliSim@CHI 2026: LLM Agent Simulation for Policy (2026, CHI)",
+        "Step-By-Step Reasoning with Meta Cognitive Prompts to Reduce Contextual Hallucination (2026)",
+        "Can 'Conscious Data Contribution' Help Users to Exert 'Data Leverage' Against Technology Companies? (2021, ACM HCI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong intersection with LLM policy and AI governance. His students actively explore LLMs as cognitive agents in simulations.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/nicholas_vincent.html",
+        "https://nickmvincent.com/"
+      ]
+    },
+    {
+      "name": "Mo Chen",
+      "department": "School of Computing Science",
+      "research_focus": "Robotics, multi-agent systems, language-supervised human action recognition, human-robot interactions, reinforcement learning",
+      "email": "mochen@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sfumars.com/people/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multi-Agent Robotic Systems Lab — Director",
+      "funding": "Canada CIFAR AI Chair at Amii",
+      "sample_publications": [
+        "LS-HAR: Language Supervised Human Action Recognition with Salient Fusion, Construction Sites as a Use-Case (2025)",
+        "On Infusing Reachability-Based Safety Assurance within Planning Frameworks for Human-Robot Vehicle Interactions (2020, IJRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair. Integrates Language Models for feature extraction in action recognition.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/mo-chen.html",
+        "https://sfumars.com/people/"
+      ]
+    },
+    {
+      "name": "Martin Ester",
+      "department": "School of Computing Science",
+      "research_focus": "Data mining, machine learning, efficient LLM inference, KV-cache (Key-Value cache for storing intermediate attention states) management, bioinformatics NLP",
+      "email": "ester@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/esterlab",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining Research Lab — Co-Director",
+      "funding": "SFU Data Mining Research Lab",
+      "sample_publications": [
+        "IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs (2026, ICLR)",
+        "IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs (2024, ICLR)",
+        "Phenotype prediction from single-cell RNA-seq data using attention-based neural networks (2024, Bioinformatics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent strong shift toward foundational LLM systems research (e.g., IceCache and IceFormer) with Ke Li.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/martin-ester.html",
+        "https://arxiv.org/pdf/2604.10539"
+      ]
+    },
+    {
+      "name": "Zhengjie Miao",
+      "department": "School of Computing Science",
+      "research_focus": "Database Systems, Data Management, Human-LLM Collaborative Data Annotation, Table Understanding",
+      "email": "zhengjie_miao@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.miaozhengjie.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SFU Data Science Research Group — Member",
+      "funding": null,
+      "sample_publications": [
+        "Human-LLM Collaborative Annotation Through Effective Verification of LLM Labels (2024, CHI)",
+        "Watchog: A Light-weight Contrastive Learning based Framework for Table Understanding (2024, SIGMOD)",
+        "Understanding Queries by Conditional Instances (2022, SIGMOD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied LLM domain; uses LLMs for collaborative data annotation and table reasoning.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/zhengjie_miao.html",
+        "https://www.miaozhengjie.com/"
+      ]
+    },
+    {
+      "name": "Maite Taboada",
+      "department": "Department of Linguistics; Joint appointment: School of Computing Science",
+      "research_focus": "Discourse analysis, computational linguistics, sentiment analysis, toxic comment modeling, NLP for measuring gender bias in media",
+      "email": "maite_taboada@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.sfu.ca/~mtaboada/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Discourse Processing Lab — Director; Gender Gap Tracker",
+      "funding": null,
+      "sample_publications": [
+        "Linguistic approaches to fake news research are growing and maturing: commentary on a special issue (2025, Linguistics Vanguard)",
+        "Conflicting feelings: sociological and computational sentiment in workplace sentiment surveillance (2025, AI & SOCIETY)",
+        "Radar de Parité: An NLP system to measure gender representation in French news stories (2023, Canadian Conference on AI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Distinguished Professor in Linguistics. Highly active in computational linguistics. If primary email is unresponsive, contact the Discourse Processing Lab directly via her website or the Linguistics department graduate secretary.",
+      "sources": [
+        "http://www.sfu.ca/~mtaboada/",
+        "https://www.caiac.ca/en/conferences/canadianai-2019/invited-speakers",
+        "https://www.sfu.ca/linguistics/about/people/faculty/taboada.html"
+      ]
+    },
+    {
+      "name": "Sara Ng",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, NLP, computational models of prosody, speech perception, commercial speech recognition systems (Whisper)",
+      "email": "sara_ng@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sarablalockng.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=w_rGlKYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joined SFU Linguistics as Assistant Professor in 2024 (Ph.D. UW 2024). Actively works on NLP and speech models (e.g., OpenAI's Whisper).",
+      "sources": [
+        "https://www.sfu.ca/linguistics/about/people/faculty/ng.html",
+        "https://sarablalockng.github.io/teaching"
+      ]
+    },
+    {
+      "name": "Chung-hye Han",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, Synchronous Tree Adjoining Grammar (STAG, a formalism for compositional semantics), experimental syntax",
+      "email": "chunghye_han@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.sfu.ca/~chunghye/",
+      "google_scholar": "https://scholar.google.com.au/citations?user=-lhcVgYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "XSyn Experimental Syntax Lab",
+      "funding": null,
+      "sample_publications": [
+        "A Comparative Study of Compliment Responses: Korean Females in Korean Interactions and in English Interactions (Year unknown)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline/Applied domain: primary focus is theoretical syntax, but actively uses computational modeling (TAG).",
+      "sources": [
+        "https://www.sfu.ca/linguistics/about/people/faculty/han.html",
+        "https://www.sfu.ca/people/chunghye.html"
+      ]
+    },
+    {
+      "name": "Ivan Bajic",
+      "department": "School of Engineering Science",
+      "research_focus": "Signal processing, machine learning, visual signal processing, collaborative intelligence, evaluation of LLM-based chatbots",
+      "email": "ibajic@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sfu.ca/~ibajic/",
+      "google_scholar": "https://scholar.google.com/citations?user=LGOUj04AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Discovery Accelerator Supplement (DAS)",
+      "sample_publications": [
+        "Point Cloud Denoising via Feature Graph Laplacian Regularization (2020, IEEE Trans Image Processing)",
+        "Appliance Water Disaggregation via Non-Intrusive Load Monitoring (NILM, disaggregating electrical loads) (2015)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline match: Primary work is signal processing, but recently engaged in LLM evaluation (Sinteza 2025).",
+      "sources": [
+        "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/ivan-bajic.html",
+        "https://vista.info.yorku.ca/researchers/affiliate-members/"
+      ]
+    },
+    {
+      "name": "Greg Mori",
+      "department": "School of Computing Science",
+      "research_focus": "Computer vision, machine learning, Reinforcement Learning-Enhanced Reasoning LLMs for tabular data, human activity recognition",
+      "email": "mori@cs.sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.sfu.ca/~mori/",
+      "google_scholar": "https://scholar.google.com/citations?user=Bl9FSL0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/GregMori",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": null,
+      "funding": "RBC Borealis; NSERC Discovery Accelerator Supplement",
+      "sample_publications": [
+        "TabReason: A Reinforcement Learning-Enhanced Reasoning LLM for Explainable Tabular Data Prediction (Recent)",
+        "Learning agile robotic locomotion skills by imitating animals (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor. VP at RBC Borealis. Profile states he is 'Not Currently Taking New Students'.",
+      "sources": [
+        "https://www.cs.sfu.ca/~mori/",
+        "https://rbcborealis.com/team-member/prof-greg-mori/"
+      ]
+    },
+    {
+      "name": "Fred Popowich",
+      "department": "School of Computing Science",
+      "research_focus": "Natural Language Processing, artificial intelligence, information extraction, machine translation, healthcare text mining",
+      "email": "popowich@sfu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sfu.ca/~popowich/public/Home.html",
+      "google_scholar": "https://scholar.google.com/citations?user=auCVNSUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Lab — Co-Founder",
+      "funding": null,
+      "sample_publications": [
+        "Self-Attention: A Better Building Block for Sentiment Analysis Neural Network Classifiers (2018)",
+        "Opinion Polarity Identification through Adjectives (2010)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Highly foundational to the SFU NLP group but recent active deep learning/LLM publications are scarce compared to newer faculty.",
+      "sources": [
+        "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/popowich.html",
+        "https://www.cs.sfu.ca/~popowich/bio.htm"
+      ]
+    }
+  ]
+}

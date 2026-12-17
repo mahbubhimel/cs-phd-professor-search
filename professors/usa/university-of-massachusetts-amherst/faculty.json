@@ -1,0 +1,457 @@
+{
+  "university": "University of Massachusetts, Amherst",
+  "short_name": "UMass",
+  "country": "United States",
+  "domain": "umass.edu",
+  "us_news_cs_rank": 21,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Shlomo Zilberstein",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Multi-agent systems, automated planning, agentic LLMs (Large Language Models acting as autonomous agents to pursue multi-step goals), distributed constraint reasoning, trustworthy AI",
+      "email": "shlomo@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.umass.edu/~shlomo/",
+      "google_scholar": "https://scholar.google.com/citations?user=q_n7d6EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/z/ShlomoZilberstein",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Resource-Bounded Reasoning Laboratory - Developing robust AI and multi-agent systems",
+      "funding": "Schmidt Sciences (Trustworthy AI Grant), NSF (CAREER)",
+      "sample_publications": [
+        "CoLLAB: A Framework for Designing Scalable Benchmarks for Agentic LLMs (2025, NeurIPS)",
+        "Persuasion Propagation in LLM Agents (2026, arXiv/CoRR)",
+        "Distributed Multi-Agent Coordination Using Multi-Modal Foundation Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/shlomo-zilberstein",
+        "https://agents-collab.github.io/"
+      ]
+    },
+    {
+      "name": "Subhransu Maji",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Computer vision, Vision-Language Models (VLM), multimodal learning, zero-shot and few-shot recognition",
+      "email": "smaji@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.umass.edu/~smaji/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/rec/journals/corr/abs-2501-06031",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Computer Vision Lab - Adapting VLMs for zero-shot and few-shot recognition",
+      "funding": "National Science Foundation (NSF) CAREER Award, NSF grant #2329927",
+      "sample_publications": [
+        "Generate, Transduct, Adapt: Iterative Transduction with VLMs (2025, ICCV)",
+        "You May Speak Freely: Improving the Fine-Grained Visual Recognition Capabilities of Multimodal Large Language Models with Answer Extraction (2025, arXiv)",
+        "Improved Zero-Shot Classification by Adapting VLMs with Text Descriptions (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/subhransu-maji",
+        "https://people.cs.umass.edu/~smaji/projects.html"
+      ]
+    },
+    {
+      "name": "Chuang Gan",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Video understanding, multi-modal learning, embodied intelligence, Vision-Language Models, multi-agent behavior",
+      "email": "chuangg@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/chuang-gan",
+      "website": "https://mitibm.mit.edu/people/chuang-gan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/139/6993",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "MIT-IBM Watson AI Lab (Joint affiliation) - Neuro-symbolic visual reasoning and multimodal models",
+      "funding": null,
+      "sample_publications": [
+        "LLawCo: Learning Laws of Cooperation for Modeling Embodied Multi-Agent Behavior (2026, ICML)",
+        "FlexAttention for Efficient High-Resolution Vision-Language Models (2025)",
+        "Aligning Large Multimodal Models with Factually Augmented RLHF (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds a dual role at MIT-IBM Watson AI Lab.",
+      "sources": [
+        "https://mitibm.mit.edu/people/chuang-gan/",
+        "https://openreview.net/profile?id=~Chuang_Gan1"
+      ]
+    },
+    {
+      "name": "Andrew McCallum",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Natural language processing, information extraction, machine learning, RAG (Retrieval-Augmented Generation), ranking models",
+      "email": "mccallum@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/andrew-mccallum",
+      "website": "https://www.cics.umass.edu/about/directory/andrew-mccallum",
+      "google_scholar": "https://scholar.google.com/citations?user=yILa1y0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/AndrewMcCallum",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Information Extraction and Synthesis Laboratory (IESL) / Center for Data Science - Mining actionable knowledge from unstructured text and developing statistical machine learning methods.",
+      "funding": "NSF Medium ITR grant",
+      "sample_publications": [
+        "Autoregressive Ranking: Bridging the Gap Between Dual and Cross Encoders (2026, ICML)",
+        "Adaptive Retrieval and Scalable Indexing for k-NN (k-Nearest Neighbors) Search with Cross-Encoders (2024, arXiv)",
+        "Multistage Collaborative Knowledge Distillation from a Large Language Model for Semi-Supervised Sequence Generation (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email obfuscated on OpenReview; official profile lacks direct email string.",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/andrew-mccallum",
+        "https://openreview.net/profile?id=~Andrew_McCallum1"
+      ]
+    },
+    {
+      "name": "Hamed Zamani",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Neural information retrieval, conversational search, retrieval-enhanced machine learning (REML), question answering",
+      "email": "zamani@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://groups.cs.umass.edu/zamani/",
+      "google_scholar": "https://scholar.google.com/citations?user=d2uzDIAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Hamed-Zamani/2499986",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am always looking for highly motivated and talented students. If you're interested in my research, please apply to our PhD program and list me as a potential advisor. (Centralized CICS Fall 2027 applications due mid-December).",
+      "lab_or_projects": "Center for Intelligent Information Retrieval (CIIR) - Studying and developing tools that provide effective and efficient access to large collections of heterogeneous, multimedia, and multilingual information.",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "FiD-Light: Efficient and Effective Retrieval-Augmented Text Generation (2022, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/hamed-zamani",
+        "https://groups.cs.umass.edu/zamani/"
+      ]
+    },
+    {
+      "name": "Razieh Negin Rahimi",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Information retrieval, long-horizon reasoning in agentic AI, self-evolving agents, reasoning-aware retrieval for augmented LLMs",
+      "email": "rahimi@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/razieh-rahimi",
+      "website": "https://people.cs.umass.edu/~rahimi/",
+      "google_scholar": "https://scholar.google.com/citations?user=zk3TSwIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Information seeking as learning / CIIR - Investigating search result diversification and methods for retrieving opposing stances in controversial topics.",
+      "funding": "NSF CAREER Award (2024), Google Research Scholar Award (2022)",
+      "sample_publications": [
+        "Generative rankers toward trustworthy search result diversification (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also goes by Negin Rahimi.",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/razieh-rahimi",
+        "https://people.cs.umass.edu/~rahimi/"
+      ]
+    },
+    {
+      "name": "Scott Niekum",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Imitation learning, reinforcement learning from human feedback (RLHF), LLM-based evaluation, robotics and embodied AI with language",
+      "email": "sniekum@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.umass.edu/~sniekum/",
+      "google_scholar": "https://scholar.google.com/citations?user=4wXYfSUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Safe, Confident, and Aligned Learning + Robotics Lab (SCALAR)",
+      "funding": "NSF CAREER Award, AFOSR Young Investigator Award",
+      "sample_publications": [
+        "Pairwise or Pointwise? Evaluating Feedback Protocols for Bias in LLM-Based Evaluation (2025, COLM)",
+        "RL Zero: Zero-Shot Language to Behaviors Without Any Supervision (2025, NeurIPS)",
+        "D2PO: Discriminator-Guided DPO (Direct Preference Optimization) with Response Evaluation Models (2024, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.umass.edu/robotics/people/scott-niekum",
+        "https://people.cs.umass.edu/~sniekum/"
+      ]
+    },
+    {
+      "name": "Eugene Bagdasarian",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Security and privacy in emerging AI-based systems, conversational LLM agents, LLM safety, red-teaming multimodal models",
+      "email": "eugene@umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.umass.edu/~eugene/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/213/9150",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found (Not looking for new PhD students as of latest profile update. Note: Centralized CICS Fall 2027 applications are due mid-December).",
+      "lab_or_projects": "AI Security Lab / AI Safety Initiative / Terrarium Framework",
+      "funding": "Schmidt Sciences Trustworthy AI Grant",
+      "sample_publications": [
+        "Spinning Language Models: Risks of Propaganda-As-A-Service and Countermeasures (2024)",
+        "AirGapAgent: Protecting Privacy-Conscious Conversational Agents (2024)",
+        "CoLLAB: A Framework for Designing Scalable Benchmarks for Agentic LLMs (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Not looking for new PhD students as of latest profile update.",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/eugene-bagdasarian",
+        "https://people.cs.umass.edu/~eugene/"
+      ]
+    },
+    {
+      "name": "Hui Guan",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Machine learning systems, efficient LLM finetuning, memory-aware techniques for LLMs, federated learning for LLMs",
+      "email": "huiguan@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/hui-guan",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=rfPAfBkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Programming Language and Systems at Massachusetts (PLASMA) lab",
+      "funding": "ADVANCE Seed Grant (2021-2022)",
+      "sample_publications": [
+        "Protrain: Efficient llm training via memory-aware techniques (2024, arXiv/ICLR submission)",
+        "Spry: Federated Finetuning of Large Language Models using Forward-mode Auto Differentiation (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/hui-guan",
+        "https://openreview.net/forum?id=dGQtja9X2C"
+      ]
+    },
+    {
+      "name": "Brendan O'Connor",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "NLP for computational social science, LLMs for grounding complex location references, automated content analysis, narrative tropes",
+      "email": "brenocon@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/brendan-oconnor",
+      "website": "http://brenocon.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Brendan_O",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Computational Social Science Institute (CSSI) - A cross-disciplinary, collaborative group designed to address the challenges and opportunities presented by collecting, storing, and analyzing large-scale data related to the social world.",
+      "funding": "Volkswagen Foundation Interdisciplinary Research Grant",
+      "sample_publications": [
+        "Coordinates from Context: Using LLMs to Ground Complex Location References (2026, EACL)",
+        "Large Language Models' Ability to Assess Main Concepts in Story Retelling (2025)",
+        "Harnessing Toulmin's theory for zero-shot argument explication (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email masked on OpenReview.",
+      "sources": [
+        "http://brenocon.com/",
+        "https://nlp.cs.umass.edu/affiliates/"
+      ]
+    },
+    {
+      "name": "Philip Thomas",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Reinforcement learning, AI safety, RLHF, off-policy evaluation, high-confidence safety guarantees for machine learning algorithms",
+      "email": "pthomas@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cssi.umass.edu/people/philip-thomas",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "AI Safety Initiative - Advancing research to ensure the safe, secure, and ethical development of artificial intelligence, including AI alignment, robustness, and interpretability.",
+      "funding": "Army Research Grant (IoBT), NSF grant (FMitF), Adobe Research",
+      "sample_publications": [
+        "High-Confidence Policy Improvement from Human Feedback (2025, RLC)",
+        "Reinforcement Learning from Human Feedback with High-Confidence Safety Guarantees (2025, RLC)",
+        "Supervised Reward Inference (2026, RLC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also goes by Philip S. Thomas.",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/philip-thomas",
+        "https://aisafety.cs.umass.edu/who-we-are.html"
+      ]
+    },
+    {
+      "name": "Andrew Lan",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Machine Learning for Education, NLP methods for personalized learning, Generative AI for education, LLM-based tutors, automated grading",
+      "email": "andrewlan@cs.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.umass.edu/~andrewlan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/paper/Exploring-Knowledge-Tracing-in-Tutor-Student-using-Scarlatos-Baker/06e9ec37cc25980544d0a78b5aa4893dafc65fd3",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Machine Learning for Education Lab - Developing AI-enabled continuous workforce training and evaluating AI accuracy in educational and personalized learning interventions.",
+      "funding": null,
+      "sample_publications": [
+        "Training LLM-based Tutors to Improve Student Learning Outcomes in Dialogues (2025, AIED)",
+        "Exploring Knowledge Tracing in Tutor-Student Dialogues using LLMs (2024)",
+        "Mining the Gold: Student-AI Chat Logs as Rich Sources for Automated Knowledge Gap Detection (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('andrewlan at cs dot umass dot edu').",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/andrew-lan",
+        "https://people.umass.edu/~andrewlan/"
+      ]
+    },
+    {
+      "name": "Katrin Erk",
+      "department": "Department of Linguistics; College of Information and Computer Sciences",
+      "research_focus": "Computational semantics, word embeddings, narrative schemas and LLMs, integrating flexible word meanings with sentence meaning",
+      "email": "kerk@umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.katrinerk.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=v7kFHRoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile; Linguistics and CICS PhD applications typically follow centralized university timelines for Fall 2027 (due mid-December).",
+      "lab_or_projects": null,
+      "funding": "NSF Directorate for Computer & Information Science & Engineering: Deep Natural Language Understanding with Probabilistic Logic and Distributional Similarity ($408,287)",
+      "sample_publications": [
+        "What is word meaning, really? (And how can distributional models help us describe it?)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Linguistics and CICS. Joined UMass from UT Austin in September 2025.",
+      "sources": [
+        "https://www.umass.edu/linguistics/welcome-katrin-erk",
+        "https://www.katrinerk.com/",
+        "https://www.cics.umass.edu/about/directory/katrin-erk"
+      ]
+    },
+    {
+      "name": "Madalina Fiterau",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Multimodal learning, healthcare NLP/ML, retrieval augmented zero-shot forecasting, hybrid systems integrating unstructured datasets",
+      "email": "mfiterau@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/ina-fiterau-brostean",
+      "website": "https://people.cs.umass.edu/~mfiterau/",
+      "google_scholar": "https://scholar.google.com/citations?user=NTHsaUQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Madalina_Fiterau3",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Information Fusion Lab - Developing hybrid machine learning models for multimodal, heterogeneous biomedical data (time series, text, and images) to predict clinical outcomes.",
+      "funding": "NIH R03, Institute of Diversity Sciences Seed Grant",
+      "sample_publications": [
+        "Towards Resolution-Aware Retrieval Augmented Zero-Shot Forecasting (2024, NeurIPS TSALM Workshop)",
+        "Video2Reaction: Mapping Video to Audience Reaction Distribution in the Wild (2026, ICLR submission)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain: highly focused on clinical/biomedical time-series and healthcare integration, but utilizes multimodal data fusion methods.",
+      "sources": [
+        "https://www.cssi.umass.edu/people/madalina-fiterau",
+        "https://people.cs.umass.edu/~mfiterau/"
+      ]
+    },
+    {
+      "name": "Ethan Zuckerman",
+      "department": "Department of Public Policy, Communication, and Information",
+      "research_focus": "Civic media, online community governance, computational social science, zero-shot argument explication with LLMs (extracting reasoning structures without task-specific training examples)",
+      "email": "ethanz@umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/ethan-zuckerman",
+      "website": "https://ethanzuckerman.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile. Public Policy/CICS PhD applications follow standard Fall 2027 centralized timelines.",
+      "lab_or_projects": "Initiative for Digital Public Infrastructure - Leading research to understand the civic and social role of internet platforms and reimagining social media for the public good.",
+      "funding": null,
+      "sample_publications": [
+        "Harnessing Toulmin's theory for zero-shot argument explication (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Department is Public Policy/Information; affiliated with UMass NLP. Co-authored an ACL 2024 paper involving LLM zero-shot capabilities.",
+      "sources": [
+        "https://www.cics.umass.edu/about/directory/ethan-zuckerman",
+        "https://nlp.cs.umass.edu/affiliates/"
+      ]
+    },
+    {
+      "name": "Gaja Jarosz",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational phonology, language learning and development, statistical learning, quantitative modeling in phonology",
+      "email": "jarosz@linguist.umass.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://websites.umass.edu/jarosz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile; Linguistics PhD applications typically follow centralized university timelines for Fall 2027.",
+      "lab_or_projects": "Cognitive Science of Language laboratory - Investigating the cognitive resources, real-time comprehension, and acquisition of language.",
+      "funding": "NSF-sponsored workshop grant",
+      "sample_publications": [
+        "Training Duration Interacts with Prior Bias in Artificial Learning of Morphology (2025, BUCLD)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain (Computational Linguistics / Cognitive Science). Email de-obfuscated from profile.",
+      "sources": [
+        "https://www.umass.edu/linguistics/about/directory/gaja-jarosz",
+        "https://websites.umass.edu/jarosz/"
+      ]
+    },
+    {
+      "name": "James Allan",
+      "department": "College of Information and Computer Sciences",
+      "research_focus": "Information retrieval, search engines, trustworthiness, search result diversification",
+      "email": "allan@cs.umass.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cics.umass.edu/about/directory/james-allan",
+      "website": "https://ciir.cs.umass.edu/history",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not explicitly stated on profile, but centralized CICS Fall 2027 PhD applications are due mid-December with standard RA/TA funding.",
+      "lab_or_projects": "Center for Intelligent Information Retrieval (CIIR) - Studying and developing tools that provide effective and efficient access to large networks of heterogeneous, multimedia, and multilingual information.",
+      "funding": "Translational Seed Award (2020), Amazon Research Award (2019)",
+      "sample_publications": [
+        "Improving Entity Ranking for Keyword Queries (2016, CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Distinguished Professor and CIIR Director, but most recent active computational NLP/LLM publication leadership appears historical; actively co-directs CIIR projects.",
+      "sources": [
+        "https://ciir.cs.umass.edu/history",
+        "https://nlp.cs.umass.edu/affiliates/"
+      ]
+    }
+  ]
+}

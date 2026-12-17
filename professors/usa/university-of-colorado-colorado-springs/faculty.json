@@ -1,0 +1,222 @@
+{
+  "university": "University of Colorado, Colorado Springs",
+  "short_name": "UCCS",
+  "country": "United States",
+  "domain": "uccs.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Jugal Kalita",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Deep Learning, Multimodal Vision-Language Models (VLMs)",
+      "email": "jkalita@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.uccs.edu/jkalita/",
+      "google_scholar": "https://scholar.google.com/citations?user=dXITneMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I will take students in this area, only if the research involves natural language processing and/or deep learning in a substantial way",
+      "lab_or_projects": "LINC Lab (Language Information and Computation Lab) — Natural language processing and computational learning",
+      "funding": "NSF REU Site for Deep Learning: Theory, Concepts and Applications (2021-2023); NSF REU Site: Recent Advances in Natural Language Processing (2024-2026); NIH R15 (2024-2026)",
+      "sample_publications": [
+        "Adapting Feature Attenuation to NLP (2026, arXiv)",
+        "ZoDIAC: Zoneup Dropout Injection Attention Calculation (2024, IEEE CAI)",
+        "Towards Multimodal Vision-Language Models Generating Non-Generic Text (2021, ICON)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in NLP, evidenced by a publication volume of over 50 refereed papers, historic advising of 8 PhD students, and consistent top-tier output since 2020. Directs the LINC Lab and runs the NSF Research Experiences for Undergraduates (REU) for Natural Language Processing. Note on ZoDIAC (Zoneup Dropout Injection Attention Calculation): This is an architectural approach that strategically drops zones of features to improve attention mechanism robustness, practically enabling multimodal Vision-Language Models (VLMs) to generate more specific, non-generic text for real-world image/text tasks.",
+      "sources": [
+        "https://eas.uccs.edu/departments/computer-science/directory/faculty/jugal-kalita",
+        "https://faculty.uccs.edu/jkalita/"
+      ]
+    },
+    {
+      "name": "Zanyar Zohourianshahzadi",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models (VLMs), Multimodal Deep Learning, Image Captioning, Neural Attention",
+      "email": "zzohouri@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/zanyarz",
+      "google_scholar": "https://scholar.google.com/citations?user=IhmQplMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "An Ablation Study on ZoDIAC Via Utilization of Convolutional Features (2025, International Journal of Semantic Computing)",
+        "ZoDIAC: Zoneup Dropout Injection Attention Calculation (2024, IEEE CAI)",
+        "Towards Multimodal Vision-Language Models Generating Non-Generic Text (2021, ICON)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Directory lists as Assistant Teaching Professor / Postdoc Researcher, but maintains a strong active publication record in core Vision-Language Models (VLMs) with at least 3 key papers in top venues (e.g., IEEE CAI) over the last 3 years (2021-2025). Collaborates heavily with Prof. Kalita on the ZoDIAC project, applying attention dropout to improve image captioning specificity.",
+      "sources": [
+        "https://eas.uccs.edu/cs/directory",
+        "https://research.uccs.edu/biographies"
+      ]
+    },
+    {
+      "name": "Yanyan Zhuang",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP) for Software Engineering, Adversarial Attacks and Defenses in Text Classification",
+      "email": "yzhuang@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.uccs.edu/yzhuang/",
+      "google_scholar": "https://scholar.google.com/citations?user=jIgMxhEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/32/3609",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF — Enforcing Security and Privacy Policies to Protect Research Data",
+      "sample_publications": [
+        "Do developer perceptions have borders? Comparing C code responses across continents (2023, Empirical Software Engineering)",
+        "Understanding Misunderstandings in Source Code (2017, ESEC/FSE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Supervised PhD student Basemah Alshemali, whose dissertation was 'Adversarial Attacks and Defenses in Text Classification' (NLP model robustness).",
+      "sources": [
+        "https://eas.uccs.edu/departments/computer-science/directory/faculty/yanyan-zhuang",
+        "https://faculty.uccs.edu/yzhuang/"
+      ]
+    },
+    {
+      "name": "Terrance Boult",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Multimodal Learning, Open-Set Recognition, Feature Attenuation in NLP",
+      "email": "tboult@vast.uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.vast.uccs.edu/~tboult/",
+      "google_scholar": "https://scholar.google.com/citations?user=fF1B7mAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "VAST Lab (Vision And Security Technology)",
+      "funding": "DARPA SAIL-ON, Office of Naval Research (ONR), Army, SOCOM (Historical/Active)",
+      "sample_publications": [
+        "Adapting Feature Attenuation to NLP (2026, arXiv)",
+        "An Ablation Study on ZoDIAC Via Utilization of Convolutional Features (2025, International Journal of Semantic Computing)",
+        "ZoDIAC: Zoneup Dropout Injection Attention Calculation (2024, IEEE CAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Distinguished Professor Emeritus. Note: VAST Lab site states he is 'winding down its research... and not taking on any new students', however he maintains a massive citation velocity (over 16,000 total citations) and continues to actively publish VLM/NLP-adjacent work into 2026.",
+      "sources": [
+        "https://eas.uccs.edu/departments/computer-science/directory/faculty/terrance-boult",
+        "https://vast.uccs.edu/"
+      ]
+    },
+    {
+      "name": "Armin Moin",
+      "department": "Department of Computer Science",
+      "research_focus": "AI for Software Engineering (AI4SE), LLMs for code, Software Engineering for AI, Quantum AI",
+      "email": "amoin@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.uccs.edu/amoin/",
+      "google_scholar": "https://scholar.google.com/citations?user=Pf1FmVYAAAAJ&hl=de",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "QAS (Quantum-Classical AI and Software Engineering) Lab",
+      "funding": "NSF TIP $1.2M (2025); DARPA HARDEN project",
+      "sample_publications": [
+        "Supporting AI Engineering on the Internet of Things (IoT) Edge through Model-Driven TinyML (2022, arXiv)",
+        "ThingML+: Augmenting Model-Driven Software Engineering for the Internet of Things with Machine Learning (2018, MODELS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. NOTE: His profile clearly states he will be leaving UCCS to join Purdue University in August 2026. Implication for Fall 2027 Applicants: Because his departure predates the Fall 2027 intake, he is completely unviable as a primary UCCS advisor for this cycle; prospective UCCS students must not apply to work with him here.",
+      "sources": [
+        "https://faculty.uccs.edu/amoin/",
+        "https://eas.uccs.edu/cs/directory"
+      ]
+    },
+    {
+      "name": "Darshika G. Perera",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Neuromorphic Sentiment Analysis, Hardware Acceleration for AI, Embedded Systems, Field-Programmable Gate Arrays (FPGAs)",
+      "email": "dperera@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.darshikagperera.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EmSys Lab — Composing FPGA-based architectures and techniques for compute and data-intensive applications",
+      "funding": null,
+      "sample_publications": [
+        "Neuromorphic Sentiment Analysis Using Spiking Neural Networks (2023, Sensors)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research primarily focuses on embedded systems and Field-Programmable Gate Array (FPGA) hardware. Note on Neuromorphic Sentiment Analysis: This involves using spiking neural networks inspired by the human brain to process sentiment data, practically allowing for ultra-low-power, real-time emotion recognition on edge computing devices rather than relying on cloud servers.",
+      "sources": [
+        "http://www.darshikagperera.com/",
+        "https://communique.uccs.edu/?p=132929"
+      ]
+    },
+    {
+      "name": "Shouhuai Xu",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity Dynamics, Deep Learning for Vulnerability Detection, LLM Safety and Explanations",
+      "email": "sxu@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xu-lab.org",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/78/2715",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I'm always looking for motivated students to pursue Honor's Thesis, MS Thesis and PhD Dissertation research",
+      "lab_or_projects": "Laboratory for Cybersecurity Dynamics (LCD)",
+      "funding": "Air Force Office of Scientific Research (AFOSR), AFRL, ARL, ARO, DOE, NSA, NSF and Office of Naval Research (ONR) grants",
+      "sample_publications": [
+        "Large Language Model for Vulnerability Detection and Repair: Literature Review and Roadmap (2025, USENIX)",
+        "Towards effectively detecting and explaining vulnerabilities using large language models (2024)",
+        "Sysevr: A framework for using deep learning to detect software vulnerabilities (2021, IEEE TDSC)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy ML/DL focus in cybersecurity, specifically utilizing Large Language Models (LLMs), CodeBERT, and transformer-based architectures for line-level software vulnerability detection and cyber threat intelligence, evidenced by over 5 targeted publications in this specific intersection since 2021 in venues like IEEE TDSC.",
+      "sources": [
+        "https://eas.uccs.edu/gallogly-chair-cybersecurity",
+        "https://xu-lab.org/team/"
+      ]
+    },
+    {
+      "name": "Sandeep Suntwal",
+      "department": "Department of Information Systems (College of Business)",
+      "research_focus": "Natural Language Processing, Information Security, Fake News, Emojis in Information Propagation",
+      "email": "ssuntwal@uccs.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://business.uccs.edu/about/directory/faculty/sandeep-suntwal",
+      "google_scholar": "https://scholar.google.com/citations?user=9GEF2eIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Enriching Digital Sport Marketing Communication: Examining Emoji Functions Through Media Richness Theory (2026)",
+        "Automated fake news detection using emojis and text (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Dept unverified — check manually. Listed as an Assistant Professor of Information Systems in the College of Business, which is generally ineligible unless cross-listed with CS. Research deeply involves the intersection of NLP and behavioral sciences, focusing on the functional roles of emojis in information propagation.",
+      "sources": [
+        "https://scholar.google.com/citations?user=9GEF2eIAAAAJ&hl=en",
+        "https://business.uccs.edu/about/directory/faculty/sandeep-suntwal"
+      ]
+    }
+  ]
+}

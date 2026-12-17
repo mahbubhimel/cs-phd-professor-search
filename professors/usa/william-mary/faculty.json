@@ -1,0 +1,542 @@
+{
+  "university": "William & Mary",
+  "short_name": "W&M",
+  "country": "United States",
+  "domain": "wm.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-29",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Jindong Wang",
+      "department": "Data Science",
+      "research_focus": "Machine Learning, Transfer Learning, Foundation Models, Large Language Models, Generative AI, AI for Social Sciences",
+      "email": "jwang80@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jd92.wang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD recruitment for 2027 Spring",
+      "lab_or_projects": "AI Safety Community Faculty (Future of Life Institute); Generative AI for Health Products",
+      "funding": "Google Awards for Machine Learning Research and Education with TPUs; Amazon Research Award (Agentic AI); Lambda Research Grant",
+      "sample_publications": [
+        "CAReDiO: Enhancing Cultural Alignment of LLM via Representativeness and Distinctiveness Guided Data Optimization (2026, ICML)",
+        "Classroom AI: Large Language Models as Grade-Specific Teachers (2026, NPJ Artificial Intelligence)",
+        "DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "27,000+ citations and an H-index of 58 (per Google Scholar), verifying Top 2% global scientist metrics; joined W&M recently (2024/2025) from Microsoft Research Asia. Email also listed as jdw@wm.edu on personal site.",
+      "sources": [
+        "https://cdsp.wm.edu/data-science/people/wang-jindong.php",
+        "https://jd92.wang/"
+      ]
+    },
+    {
+      "name": "Qingyun Wang",
+      "department": "Data Science",
+      "research_focus": "Natural Language Processing, AI for Scientist, Scientific Multimodal Foundation Models, LLMs",
+      "email": "qwang16@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eaglew.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=HQcZOHMAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Qingyun-Wang/1786863",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking students passionate about NLP, mentions deadlines for Fall and Spring admission",
+      "lab_or_projects": "AI for Scientist (AI4Scientist) tools; PaperRobot virtual scientific research assistant",
+      "funding": null,
+      "sample_publications": [
+        "Self-Correction is More than Refinement: A Learning Framework for Visual and Language Reasoning Tasks (2024)",
+        "SciMON: Scientific Inspiration Machines Optimized for Novelty (2023, ACL)",
+        "A Survey of Knowledge-enhanced Text Generation (2020, ACM Computing Surveys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mentored by Heng Ji; published foundational AI for Science literature with 14 citations for the 2023 C-LBD paper and multiple models like Scideator (2025).",
+      "sources": [
+        "https://cdsp.wm.edu/data-science/people/wang-qingyun.php",
+        "https://eaglew.github.io/"
+      ]
+    },
+    {
+      "name": "Yanfu Zhang",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Data Mining, Natural Language Processing, Computer Vision",
+      "email": "yzhang105@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yaz91.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Multiple PhD Positions in Data Mining and Machine Learning",
+      "lab_or_projects": "Brain-computer interfaces for password input (CCI funded)",
+      "funding": "Commonwealth Cyber Initiative (CCI)",
+      "sample_publications": [
+        "Controllable Memorization in LLMs via Weight Pruning (2024)",
+        "Dynamic Retriever for In-Context Knowledge Editing via Policy Optimization (2024)",
+        "CLEP-DG: Contrastive Learning for Speech Emotion Domain Generalization via Soft Prompt Tuning (2025, Interspeech)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar link broken/unverified during search, but publication record matches Tier A venues (ACL, EMNLP, CVPR, IJCAI).",
+      "sources": [
+        "https://www.wm.edu/as/computerscience/people/yzhang105.php",
+        "https://yaz91.github.io/"
+      ]
+    },
+    {
+      "name": "MD Mahfuz Ibn Alam",
+      "department": "Data Science",
+      "research_focus": "Natural Language Processing, Machine Translation, Low-Resource Languages, Large Language Models",
+      "email": "malam02@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mahfuzibnalam.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=6khjEYoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NEWS Lab affiliate; low-resource and multilingual LLMs",
+      "funding": null,
+      "sample_publications": [
+        "LIMIT: Language Identification, Misidentification, and Translation using Hierarchical Models in 350+ Languages (2023)",
+        "CODET: A Benchmark for Contrastive Dialectal Evaluation of Machine Translation (2023)",
+        "A Morphologically-Aware Dictionary-based Data Augmentation Technique for Machine Translation of Under-Represented Languages"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Teaching Professor, but actively publishes in top NLP venues (ACL/WMT) from recent PhD (2024).",
+      "sources": [
+        "https://cdsp.wm.edu/data-science/people/alam-md.php",
+        "https://mahfuzibnalam.github.io/"
+      ]
+    },
+    {
+      "name": "Antonio Mastropaolo",
+      "department": "Computer Science",
+      "research_focus": "AI, NLP, and Software Engineering, Foundation Models for Code, LLMs for Code",
+      "email": "amastropaolo@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://antoniomastropaolo.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=A6E30JkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — notes advising six PhD students, leads capstone-driven studio",
+      "lab_or_projects": "AURA Lab — investigates how LLMs reason about source code",
+      "funding": null,
+      "sample_publications": [
+        "On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization (2025)",
+        "Studying the usage of text-to-text transfer transformer to support code-related tasks (2021, ICSE)",
+        "An Empirical Study on Language Models for Generating Log Statements in Test Code (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directly researches code intelligence models and teaches 'Generative AI for Software Development'.",
+      "sources": [
+        "https://antoniomastropaolo.io/",
+        "https://www.codelab.sh/"
+      ]
+    },
+    {
+      "name": "Ye (Ashley) Gao",
+      "department": "Computer Science",
+      "research_focus": "Audio Large Language Models (Audio LLMs), Affective Computing, Natural Language Processing, Smart Healthcare",
+      "email": "ygao18@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lindagaw.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Smarthealth technology study for dementia caregiving",
+      "funding": null,
+      "sample_publications": [
+        "EAA: Emotion-Aware Audio Large Language Models with Dual Cross-Attention and Context-Aware Instruction Tuning (2025, Interspeech)",
+        "Confidence-Aware Ranker Ensembles for Robust In-Context Knowledge Editing (2026, ACL)",
+        "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Publications at venues with highly competitive acceptance rates (e.g., ACL at ~20-25%, ICML at ~26.6%, and Interspeech at ~46-48%) on Audio LLMs and RAG.",
+      "sources": [
+        "https://lindagaw.github.io/",
+        "https://www.wm.edu/as/computerscience/people/ygao18.php"
+      ]
+    },
+    {
+      "name": "Yixuan (Janice) Zhang",
+      "department": "Computer Science",
+      "research_focus": "Human-LLM Interaction, Generative AI trust, AI in mental health",
+      "email": "yzhang104@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zjanice.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — notes active lab with Ph.D. students, lists joining dates and ongoing lab recruitment implicitly",
+      "lab_or_projects": "Interactive AI-enabled learning system; LLM-powered CodeTutor longitudinal study",
+      "funding": "NSF grant (2025); Accelerate Funding grant on AI in education; Microsoft Research grant",
+      "sample_publications": [
+        "Understanding Attitudes and Trust of Generative AI Chatbots for Social Anxiety Support (2025, CHI)",
+        "MetaAgents: Large Language Model Based Agents for Decision-Making on Teaming (2025, CSCW)",
+        "Understanding the Practices, Perceptions, and (Dis)Trust of Generative AI among Instructors (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Tier A for HCI venues (CHI/CSCW); deeply focused on LLM interaction and trust.",
+      "sources": [
+        "https://zjanice.github.io/",
+        "https://www.wm.edu/as/computerscience/people/yzhang104.php"
+      ]
+    },
+    {
+      "name": "Yue Xiao",
+      "department": "Computer Science",
+      "research_focus": "Application of LLMs in security, privacy compliance analysis, GenAI security",
+      "email": "yxiao05@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yue-xiao/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently recruiting self-motivated Ph.D. students and research interns",
+      "lab_or_projects": "LLM-Based Vulnerability Detector with Conversational Assistance",
+      "funding": "CCI Grant (Multitask LLM-Based Vulnerability Detector)",
+      "sample_publications": [
+        "Self-Organizing Multi-Agent Systems for Continuous Software Development (2026)",
+        "DiagVuln: A Holistic Conversational Benchmark for Evaluating LLMs on Vulnerability Assessment (2026, ICLR)",
+        "Tracy: Privacy Compliance Check (2025, NDSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Teaches a course on 'Smashing LLMs for Fun and Profit'.",
+      "sources": [
+        "https://sites.google.com/view/yue-xiao/",
+        "https://cdsp.wm.edu/computerscience/about/news/cs@wm-welcomes-three-new-faculty.php"
+      ]
+    },
+    {
+      "name": "Denys Poshyvanyk",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering, Deep Learning for SE, Large Language Models for Code",
+      "email": "dposhyvanyk@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.wm.edu/~denys/",
+      "google_scholar": "https://scholar.google.com/citations?user=",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/02/320",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SEMERU research group; ASTrust interpretability method for LLMs of code",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization (2025)",
+        "Evaluating and Explaining Large Language Models for Code Using Syntactic Structures (2023, arXiv/ICSE)",
+        "Challenges and Practices in Quantum Software Testing and Debugging: Insights from Practitioners (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "ACM and IEEE Fellow. Heavily researching code-centric LLMs and their reliability.",
+      "sources": [
+        "https://www.cs.wm.edu/~denys/",
+        "https://dblp.org/pid/02/320"
+      ]
+    },
+    {
+      "name": "Huajie Shao",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, Foundation Models, Large Language Model (LLM), Embodied AI",
+      "email": "hshao@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://huajieshao.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Physics-Guided Machine Learning for Embodied AI; Medical FMs",
+      "funding": "CCI grant",
+      "sample_publications": [
+        "EAA: Emotion-Aware Audio Large Language Models with Dual Cross-Attention and Context-Aware Instruction Tuning (2025)",
+        "WestWorld: A Knowledge-Encoded Scalable Trajectory World Model for Diverse Robotic Systems (2024)",
+        "Gait-Guard: Turn-aware Freezing of Gait Detection for Non-intrusive Intervention Systems (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly listed in W&M experts directory for LLMs.",
+      "sources": [
+        "https://cyberinitiative.org/research/researcher-directory/shao-huajie.html",
+        "https://www.wm.edu/offices/uc/mediarelations/experts/name/hshao.php"
+      ]
+    },
+    {
+      "name": "Haipeng Chen",
+      "department": "Data Science",
+      "research_focus": "Reinforcement learning, Generative AI, LLM-based multi-agent systems, AI for Health",
+      "email": "hchen23@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haipeng-chen.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=YT-b72QAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/53/8073-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data-Driven Decision Intelligence (D3i) Lab; 'Florence' Generative AI Digital Nurse",
+      "funding": "Generated Health (industry partnership)",
+      "sample_publications": [
+        "Can Speculative Sampling Accelerate ReAct Without Compromising Reasoning Quality? (2024)",
+        "Steering LLMs with Light-Weight Auxiliary Policy Models using Reinforcement Learning (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organizing ICLR 2026 workshop on Multi-Agent Learning and Generative AI (LLM multi-agent systems).",
+      "sources": [
+        "https://haipeng-chen.github.io/",
+        "https://cdsp.wm.edu/data-science/news/wm-industry-partnership-leverages-ai-to-support-patients-with-chronic-conditions.php"
+      ]
+    },
+    {
+      "name": "Yifan Sun",
+      "department": "Computer Science",
+      "research_focus": "GPU architecture, LLM Systems, Generative AI in education, LLM Reinforcement Fine-Tuning",
+      "email": "ysun25@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://syifan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=16",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/99/10261-10",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scalable Architecture Lab",
+      "funding": "NSF CAREER award (2025)",
+      "sample_publications": [
+        "Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection (2025, arXiv)",
+        "Designing AI Peers for Collaborative Mathematical Problem Solving with Middle School Students (2026, CHI)",
+        "Self-Organizing Multi-Agent Systems for Continuous Software Development (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily on optimizing LLM training/fine-tuning pipelines and evaluating GenAI pair programming tools.",
+      "sources": [
+        "https://syifan.github.io/",
+        "https://news.wm.edu/2025/05/12/william-mary-professor-wins-nsf-career-award-to-study-computer-chip-performance/"
+      ]
+    },
+    {
+      "name": "Bin Ren",
+      "department": "Computer Science",
+      "research_focus": "High-Performance Computing, Compiler Techniques, Machine Learning Systems, LLM inference/training",
+      "email": "bren@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.wm.edu/~bren",
+      "google_scholar": "https://scholar.google.com/citations?user=9Uqwy4UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SpecInfer and SpotServe systems for LLM inference efficiency",
+      "funding": null,
+      "sample_publications": [
+        "ATTNChecker: Highly-Optimized Fault Tolerant Attention for Large Language Model Training (2025, PPoPP)",
+        "QIGen: A Kernel Generator for Inference on Nonuniformly Quantized Large Language Models (2026, CGO)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Builds efficient software systems for large language models.",
+      "sources": [
+        "http://www.cs.wm.edu/~bren",
+        "https://www.cs.wm.edu/offices/uc/mediarelations/experts/name/bren.php"
+      ]
+    },
+    {
+      "name": "Jie Ren",
+      "department": "Computer Science",
+      "research_focus": "High-Performance Computing, LLM inference systems, fault tolerance for LLMs",
+      "email": "jren03@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jren73.github.io",
+      "google_scholar": "https://scholar.google.com/citations?user=3PjCzH4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/181/2887",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am seeking self-motivated Ph.D. students to join my research group.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ATTNChecker: Highly-Optimized Fault Tolerant Attention for Large Language Model Training (2025, PPoPP)",
+        "Enhancing Large Language Model Fine-Tuning with Sharpness-Aware Minimization Under Split Federated Learning (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research highly active in ML systems and LLM optimization.",
+      "sources": [
+        "https://jren73.github.io",
+        "https://cdsp.wm.edu/computerscience/people/ren-jie.php"
+      ]
+    },
+    {
+      "name": "Evgenia Smirni",
+      "department": "Computer Science",
+      "research_focus": "Reliability, Performance prediction, Modeling of Error Propagation in LLM Inference",
+      "email": "exsmir@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.wm.edu/~esmirni/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/91/6680",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-Pilot, chatHPC (chatbot for HPC QA and script generation)",
+      "funding": null,
+      "sample_publications": [
+        "Not All Errors Are Equal: A Systematic Study of Error Propagation in Large Language Model Inference (2024)",
+        "LLM-Driven Pareto-Optimal Multi-Mode Reinforcement Learning for Adaptive UAV Navigation in Urban Wind Environments (2025, IEEE Access)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Chair and IEEE Fellow; integrating LLMs into HPC workflows.",
+      "sources": [
+        "http://www.cs.wm.edu/~esmirni/",
+        "https://www.wm.edu/as/computerscience/people/smirni_e.php"
+      ]
+    },
+    {
+      "name": "Sidi Lu",
+      "department": "Computer Science",
+      "research_focus": "Edge computing, Connected Vehicles, Audio LLMs, Multimodal Large Language Models",
+      "email": "sidi@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sidilu.org",
+      "google_scholar": "https://scholar.google.com/citations?user=9mB_KO0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vehicle Computing Lab",
+      "funding": "NSF grant; CCI grant",
+      "sample_publications": [
+        "EAA: Emotion-Aware Audio LLMs with Dual Cross-Attention and Context-Aware Instruction Tuning (2025, Interspeech)",
+        "An Advanced Driving Agent with the Multimodal Large Language Model for Autonomous Vehicles (2024, IEEE MOST)",
+        "Context-Aware Perception: VLM-Augmented All-Weather Detection for Autonomous Driving (2025, SEC Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works on deploying ML and VLMs on embedded/vehicle edge nodes.",
+      "sources": [
+        "https://sidilu.org",
+        "https://www.cs.wm.edu/as/computerscience/people/sidi.php"
+      ]
+    },
+    {
+      "name": "Oscar Chaparro",
+      "department": "Computer Science",
+      "research_focus": "Software maintenance, text analysis applied to software engineering, bug reports",
+      "email": "oscarch@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ojcchar.github.io",
+      "google_scholar": "https://scholar.google.com/citations?user=B90VFVYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Evolution and Analysis (SEA) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Challenges and Practices in Quantum Software Testing and Debugging: Insights from Practitioners (2025)",
+        "Translating Video Recordings of Mobile App Usages into Replayable Scenarios (2020, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses text analysis and NLP applied to Software Engineering, but recent LLM integration is implicit/borderline.",
+      "sources": [
+        "https://ojcchar.github.io",
+        "https://www.wm.edu/as/computerscience/people/chaparro_oscar.php"
+      ]
+    },
+    {
+      "name": "Alexander Nwala",
+      "department": "Data Science",
+      "research_focus": "Computational social science, NLP, social media analysis",
+      "email": "acnwala@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alexandernwala.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "News Web and Social Media (NEWS) research lab",
+      "funding": null,
+      "sample_publications": [
+        "A Language Framework for Modeling Social Media Account Behavior (2023, EPJ Data Science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong focus on text analysis, NLP, and disinformation detection on the web.",
+      "sources": [
+        "https://alexandernwala.com/",
+        "https://cdsp.wm.edu/data-science/people/nwala-alexander.php"
+      ]
+    },
+    {
+      "name": "Gang Zhou",
+      "department": "Computer Science",
+      "research_focus": "Wearable sensing, LLMs, Medical Foundation Models, IoT",
+      "email": "gzhou@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.gang-zhou.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Gait-Guard: Turn-aware Freezing of Gait Detection for Non-intrusive Intervention Systems (2024)",
+        "EAA: Emotion-Aware Audio Large Language Models with Dual Cross-Attention and Context-Aware Instruction Tuning (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily on applying Large Language Models/Foundation Models to wearable sensor data and medical AI.",
+      "sources": [
+        "https://cdsp.wm.edu/computerscience/people/",
+        "https://arxiv.org/html/2509.24176v1"
+      ]
+    },
+    {
+      "name": "Rohaifa Khaldi",
+      "department": "Data Science",
+      "research_focus": "NLP, GenAI, Machine Learning, Computer Vision",
+      "email": "rkhaldi@wm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gCGkEfYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Recognition of Harmful Phytoplankton from Microscopic Images using Deep Learning (2024, arXiv)",
+        "Automated Disease Diagnosis in Pumpkin Plants Using Advanced CNN Models (2024, arXiv)",
+        "Sentinel2GlobalLULC: A dataset of Sentinel-2 georeferenced RGB imagery (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Listed NLP and GenAI as research interests, but primary recent publications appear to focus on remote sensing and CV.",
+      "sources": [
+        "https://cdsp.wm.edu/data-science/people/khaldi-rohaifa.php"
+      ]
+    }
+  ]
+}

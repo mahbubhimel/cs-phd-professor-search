@@ -1,0 +1,373 @@
+{
+  "university": "Worcester Polytechnic Institute",
+  "short_name": "WPI",
+  "country": "United States",
+  "domain": "wpi.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Walter Gerych",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, AI safety, debiasing large pretrained generative models, vision-language models (VLMs)",
+      "email": "wgerych@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://waltergerych.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=KwWQgaUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "BendVLM: Test-Time Debiasing of Vision-Language Embeddings (2024, NeurIPS)",
+        "TAXI: Evaluating Categorical Knowledge Editing for Language Models (2024, ACL)",
+        "Debiasing Pretrained Generative Models By Uniformly Sampling Semantic Attributes (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined WPI as tenure-track faculty in 2024/2025.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/wgerych",
+        "https://waltergerych.github.io/"
+      ]
+    },
+    {
+      "name": "Dachun Sun",
+      "department": "Computer Science; Joint: Data Science",
+      "research_focus": "Large language models (LLMs), retrieval-augmented generation (RAG), multimodal diffusion models, knowledge graphs, computational social science",
+      "email": "dsun4@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://openreview.net/profile?id=~Dachun_Sun1",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unsupervised Image Classification by Ideological Affiliation from User-Content Interaction Patterns (2023, CoRR)",
+        "Learning to Sample and Aggregate: Few-shot Reasoning over Temporal Knowledge Graphs (2022, NeurIPS)",
+        "Unsupervised Belief Representation Learning with Information-Theoretic Variational Graph Auto-Encoders (2022, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on combining LLMs and graph neural networks for modeling online communities.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/dsun4",
+        "https://openreview.net/profile?id=~Dachun_Sun1"
+      ]
+    },
+    {
+      "name": "Raha Moraffah",
+      "department": "Computer Science",
+      "research_focus": "Generative AI algorithms, Causal Machine Learning, Trustworthy and responsible ML/AI, AI safety",
+      "email": "rmoraffah@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rmoraffa.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=KwWQgaUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Raha-Moraffah/11064745",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated students/interns",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Zero-shot LLM-guided Counterfactual Generation: A Case Study on NLP Model Evaluation (2024, EACL)",
+        "Lineage Diffusion Models (2026, IEEE CONF / WSDM - ACM International Conference on Web Search and Data Mining)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined WPI in 2024.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/rmoraffah",
+        "https://rmoraffa.github.io/"
+      ]
+    },
+    {
+      "name": "Xiaozhong Liu",
+      "department": "Computer Science; Joint: Data Science",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM), text/graph mining, natural language generation via deep learning",
+      "email": "xliu14@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://xiaozhong.website2.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=1BUByMcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for PhD students with experience in NLP/deep learning",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Harvest Shopping Advice: Neural Question Generation from Multiple Information Sources in E-Commerce (Neurocomputing)",
+        "A Literature Review of Citation Recommendation: From Textual Content to Enriched Context (Scientometrics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from personal site and cross-verified via WPI directory (xliu14@wpi.edu).",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/xliu14",
+        "http://xiaozhong.website2.me/"
+      ]
+    },
+    {
+      "name": "Jun Dai",
+      "department": "Computer Science",
+      "research_focus": "Large language model (LLM) security, autonomous agent security, AI in cybersecurity",
+      "email": "jdai@wpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.wpi.edu/people/faculty/jdai",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated students, stipends competitive",
+      "lab_or_projects": null,
+      "funding": "DoD Cyber Scholarship Program (August 2024 to December 2025)",
+      "sample_publications": [
+        "Publications in NDSS, ICML, SenSys, SIGMOD, TDSC (Pre-2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official WPI email was not directly visible in the scraped profile text, relying on directory listing.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/jdai",
+        "https://www.wpi.edu/academics/departments/computer-science/faculty-staff"
+      ]
+    },
+    {
+      "name": "Dmitry Korkin",
+      "department": "Computer Science; Joint: Bioinformatics & Computational Biology",
+      "research_focus": "BioNLP (Biomedical Natural Language Processing), Large language models for bioinformatics, macromolecular complex composition via LLMs",
+      "email": "dkorkin@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=xMZfud0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "M&H Foundation Grant ($100,000 in 2026)",
+      "sample_publications": [
+        "Performance of a large language model on the reasoning tasks of a physician (2026, Science)",
+        "Large language model inference of macromolecular complex composition via model consensus and experimental data integration (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong applied LLM focus in top-tier journals (Science).",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/dkorkin",
+        "https://www.researchgate.net/profile/Dmitry-Korkin"
+      ]
+    },
+    {
+      "name": "Neil Heffernan",
+      "department": "Computer Science",
+      "research_focus": "AI in education, Large Language Models for Education, Vision-Language Models for math, intelligent tutoring systems",
+      "email": "nth@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.neilheffernan.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=dmCZvnsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — enjoys supervising WPI students for ASSISTments content/features",
+      "lab_or_projects": "ASSISTments Lab — Web-based learning platform/AI tutoring",
+      "funding": "U.S. Department of Education (DOE) Institute of Education Sciences — AI tutor for middle-school math",
+      "sample_publications": [
+        "DrawEduMath: Evaluating Vision Language Models with Expert-Annotated Students' Hand-Drawn Math Images (2025, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directs the Learning Sciences and Technologies Program. Teaching a specific course on 'Large Language Models for Education' in 2026-27.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/nth",
+        "https://www.neilheffernan.net/"
+      ]
+    },
+    {
+      "name": "Jacob Whitehill",
+      "department": "Computer Science",
+      "research_focus": "Multi-modal Large Language Models (MLLMs), LLMs for teacher feedback, prompt tuning, speech and multimodal processing",
+      "email": "jrwhitehill@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/17/2833",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ACORN (Automatic Classroom Observation Recognition neural Network) platform",
+      "funding": "National Science Foundation (NSF) — $750k grant for ACORN platform",
+      "sample_publications": [
+        "Discrete Multimodal Transformers with a Pretrained Large Language Model for Mixed-Supervision Speech Processing (2024, arXiv)",
+        "Learning to Translate from Soft to Hard LLM Prompts (2026, Preprint)",
+        "In search of negative moments: Multi-modal analysis of teacher negativity in classroom observation videos (2023, EDM - International Conference on Educational Data Mining)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in the intersection of LLMs/MLLMs and education technology.",
+      "sources": [
+        "https://www.wpi.edu/academics/departments/learning-sciences-technologies/faculty-staff",
+        "https://arxiv.org/abs/2406.06582"
+      ]
+    },
+    {
+      "name": "Xiangnan Kong",
+      "department": "Computer Science",
+      "research_focus": "Text Mining, Natural Language Processing, Supervised Topic Compositional Neural Language Models, Clinical Narrative Understanding",
+      "email": "xkong@wpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.wpi.edu/people/faculty/xkong",
+      "website": "https://web.cs.wpi.edu/~xkong/publication.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Supervised Topic Compositional Neural Language Model for Clinical Narrative Understanding (2020, BIGDATA)",
+        "Human Attention Maps for Text Classification: Do Humans and Neural Networks Focus on the Same Words? (2020, ACL)",
+        "Semi-Supervised Knowledge Amalgamation for Sequence Classification (2021, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official WPI email was not directly visible on retrieved profile pages.",
+      "sources": [
+        "https://www.wpi.edu/academics/departments/data-science/faculty-staff",
+        "https://web.cs.wpi.edu/~xkong/publication.html"
+      ]
+    },
+    {
+      "name": "Bahman Moraffah",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, diffusion models, Bayesian inference, representation learning",
+      "email": "bmoraffah@wpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.wpi.edu/people/faculty/bmoraffah",
+      "website": "https://bmoraffa.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/178/5190",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Statistical Artificial Intelligence Lab (SAIL)",
+      "funding": null,
+      "sample_publications": [
+        "Lineage Diffusion Models (2026, IEEE CONF / WSDM - ACM International Conference on Web Search and Data Mining)",
+        "Causal Adversarial Network for Learning Conditional and Interventional Distributions (2020, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined WPI in 2025. WPI email not listed on personal site (lists old ASU email).",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/bmoraffah",
+        "https://bmoraffa.github.io/"
+      ]
+    },
+    {
+      "name": "Bashima Islam",
+      "department": "Electrical and Computer Engineering; Joint: Computer Science, Data Science",
+      "research_focus": "Sensor-grounded language models, multimodal representation learning, integrating sensor data with large language models, TinyML (Tiny Machine Learning - deploying ML models on resource-constrained edge devices)",
+      "email": "bislam@wpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.wpi.edu/people/faculty/bislam",
+      "website": "https://users.wpi.edu/~bislam/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ft_8Ju8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/188/6243",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bringing Awareness through Systems for Humans Lab (BASH Lab)",
+      "funding": "NSF CRII Award",
+      "sample_publications": [
+        "Listings in Interspeech 2025 and CoRR 2025/2026 (exact titles masked in DBLP scrape)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Official WPI email not directly accessible. High relevance for edge AI and multimodal LLMs.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/bislam",
+        "https://users.wpi.edu/~bislam/"
+      ]
+    },
+    {
+      "name": "Kyumin Lee",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing (NLP), social computing, misinformation/hate speech detection, LLM safety, red-teaming",
+      "email": "kmlee@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.wpi.edu/~kmlee/",
+      "google_scholar": "https://scholar.google.com/citations?user=F3_1YhsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "InfoLab",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "ToxiPrompt: A Two-Stage Red-Teaming Approach for Balancing Adversarial Prompt Diversity and Response Toxicity (2026, EACL)",
+        "WildLLM: Uncovering Hidden Wildlife Trafficking on Social Media with Augmented and Fine-Tuned LLMs (2026, ICWSM)",
+        "Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning (2024, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM safety and applied NLP. Upgraded to Tier A based on prominent EACL, EMNLP, and ICWSM outputs.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/kmlee",
+        "https://web.cs.wpi.edu/~kmlee/"
+      ]
+    },
+    {
+      "name": "Torumoy Ghoshal",
+      "department": "Data Science",
+      "research_focus": "Natural Language Processing, deep learning, feature engineering",
+      "email": "tghoshal@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.lt/citations?user=g6WEpmcAAAAJ&hl=fil",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — interested in advising undergraduate and graduate students in DS projects",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Prior Knowledge Based Tumor and Tumoral Subregion Segmentation Tool for Pediatric Brain Tumors (2021, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — Assistant Teaching Professor with stated NLP research interests but limited recent top-tier NLP outputs.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/tghoshal",
+        "https://www.wpi.edu/academics/departments/data-science/faculty-staff"
+      ]
+    },
+    {
+      "name": "Ethan Prihar",
+      "department": "Computer Science",
+      "research_focus": "Artificial Intelligence in Education, machine learning for predicting student behavior, personalized tutoring via RL",
+      "email": "ebprihar@wpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ASSISTments Lab",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — Teaching Professor working in the ASSISTments Lab alongside NLP/LLM researchers; exact independent LLM activity is incidental.",
+      "sources": [
+        "https://www.wpi.edu/people/faculty/ebprihar",
+        "https://www.wpi.edu/academics/departments/computer-science/faculty-staff"
+      ]
+    }
+  ]
+}

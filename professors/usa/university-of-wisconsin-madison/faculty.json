@@ -1,0 +1,531 @@
+{
+  "university": "University of Wisconsin, Madison",
+  "short_name": "UW Madison",
+  "country": "United States",
+  "domain": "wisc.edu",
+  "us_news_cs_rank": 13,
+  "collected": "2026-06-28",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Junjie Hu",
+      "department": "Computer Sciences, Biostatistics & Medical Informatics",
+      "research_focus": "NLP, LLMs, Multilingual NLP, Efficient Multimodal LLMs, Cognitive Language Agents",
+      "email": "junjie.hu@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://junjiehu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=j-42gHYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for 1-3 creative and curiosity-driven PhD students to join lab in fall 2026",
+      "lab_or_projects": null,
+      "funding": "NSF CISE/IIS (National Science Foundation Computer and Information Science and Engineering / Information and Intelligent Systems) core",
+      "sample_publications": [
+        "Chatbot Meets Pipeline: Augment Large Language Model with Definite Finite Automaton (2024, ICML)",
+        "How does Multi-Task Training Affect Transformer In-Context Capabilities? (2024, NAACL)",
+        "GRAFF: GRaph-Augmented Fine-grained Fusion for Large Language Models (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://junjiehu.github.io/",
+        "https://www.cs.wisc.edu/new-and-incoming-faculty-members/"
+      ]
+    },
+    {
+      "name": "Yong Jae Lee",
+      "department": "Computer Sciences",
+      "research_focus": "Computer Vision, Multimodal Learning, VLM, LLaVA (Large Language-and-Vision Assistant), Generative AI",
+      "email": "yongjaelee@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pages.cs.wisc.edu/~yongjaelee/",
+      "website": "https://pages.cs.wisc.edu/~yongjaelee/bio.html",
+      "google_scholar": "https://scholar.google.com/citations?user=4GTpCxcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award, Sony Focused Research Awards (2023)",
+      "sample_publications": [
+        "Visual Instruction Tuning (2023, NeurIPS)",
+        "Generalized decoding for pixel, image, and language (2023, CVPR)",
+        "Yo'Chameleon: Personalized Vision and Language Generation (2025, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://pages.cs.wisc.edu/~yongjaelee/bio.html",
+        "https://embeddedvisionsummit.com/2026/speaker/yong-jae-lee/"
+      ]
+    },
+    {
+      "name": "Ming Jiang",
+      "department": "Biostatistics & Medical Informatics, Information School",
+      "research_focus": "NLP, LLMs, VLMs, Human-centered AI, Cultural Competence of LLMs",
+      "email": "ming.jiang@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://seleenajm.github.io/",
+      "google_scholar": "https://scholar.google.be/citations?user=fJLNqvIAAAAJ&hl=fil",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly-motivated PhD students in CS, BDS, and Information programs",
+      "lab_or_projects": null,
+      "funding": "NSF EAGER award (2024), Google Research Scholar Award (2024)",
+      "sample_publications": [
+        "No Preference Left Behind: Group Distributional Preference Optimization (2025, ICLR)",
+        "V-SEAM: Visual Semantic Editing and Attention Modulating for Causal Interpretability of Vision-Language Models (2025, EMNLP)",
+        "SciEvent: Benchmarking Multi-domain Scientific Event Extraction (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; email de-obfuscated from profile",
+      "sources": [
+        "https://seleenajm.github.io/",
+        "https://wisc.discovery.academicanalytics.com/scholar/913899/JODI-SCHNEIDER"
+      ]
+    },
+    {
+      "name": "Xiao Luo",
+      "department": "Statistics",
+      "research_focus": "LLM Post-training, LLM Agent Applications, Graph ML, AI for Science",
+      "email": "xiao.luo@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luoxiao12.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=yJgX8agAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — open to onsite/remote internship/collaboration",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Sample Lottery: Unsupervised Discovery of Critical Instances for LLM Reasoning (2026, ICLR)",
+        "PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://luoxiao12.github.io/",
+        "https://stat.wisc.edu/staff/luo-xiao/"
+      ]
+    },
+    {
+      "name": "Dimitris Papailiopoulos",
+      "department": "Electrical and Computer Engineering, Computer Sciences",
+      "research_focus": "LLM Reasoning, Weak-to-strong training, Information theory",
+      "email": "dimitris@ece.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.wisc.edu/directory/profile/dimitris-papailiopoulos/",
+      "website": "https://engineering.wisc.edu/directory/profile/dimitris-papailiopoulos/",
+      "google_scholar": "https://wisc.discovery.academicanalytics.com/scholar/277468/DIMITRIS-PAPAILIOPOULOS",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found (Note: Leave of absence ends Spring 2026, meaning he will be available to recruit during the Fall 2026 application window for Fall 2027 intake)",
+      "lab_or_projects": null,
+      "funding": "NSF Collaborative Research: CIF:Medium:Theoretical Foundations of Compositional Learning in Transformer Models",
+      "sample_publications": [
+        "SuperThoughts: Reasoning Tokens in Superposition (2026)",
+        "ReJump: A Tree-Jump Representation for Analyzing and Improving LLM Reasoning (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave Fall 2025 - Spring 2026 (returns in time for Fall 2027 intake recruiting); Joint appointment",
+      "sources": [
+        "https://engineering.wisc.edu/directory/profile/dimitris-papailiopoulos/",
+        "https://sites.usc.edu/aif4s/cool_timeline/talk-by-dimitris-papiliopoulos-university-of-wisconsin-madison/"
+      ]
+    },
+    {
+      "name": "Yiqiao Zhong",
+      "department": "Statistics, Computer Sciences",
+      "research_focus": "Scientific foundations of LLMs, Interpretability, Deep learning theory",
+      "email": "yiqiao.zhong@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.stat.wisc.edu/~zhong35/",
+      "google_scholar": "https://wisc.discovery.academicanalytics.com/scholar/778457/YIQIAO-ZHONG",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for motivated students (CS, statistics, applied math, etc.)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Geometric Journey into the World of Large Language Models (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; email de-obfuscated from profile",
+      "sources": [
+        "https://pages.stat.wisc.edu/~zhong35/",
+        "https://cmlr.pku.edu.cn/Events/Colloquium/a58ff363e1fb452284e1a8045e71d8ad.htm"
+      ]
+    },
+    {
+      "name": "Grigoris Chrysos",
+      "department": "Electrical and Computer Engineering, Computer Sciences",
+      "research_focus": "Trustworthy Machine Learning, LLM Hallucination, Robustness, Generative AI",
+      "email": "chrysos@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://grigoris.ece.wisc.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting motivated PhD students through ECE, CS, and Math programs",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Inducing Uncertainty on Open-Weight Models for Test-Time Privacy in Image Recognition (2025, NeurIPS)",
+        "Towards Interpretability Without Sacrifice (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; email de-obfuscated from profile",
+      "sources": [
+        "https://grigoris.ece.wisc.edu/",
+        "https://engineering.wisc.edu/directory/profile/grigoris-chrysos/"
+      ]
+    },
+    {
+      "name": "Tengyang Xie",
+      "department": "Computer Sciences",
+      "research_focus": "Reinforcement Learning, LLM Reasoning, World Models",
+      "email": "tx@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.wisc.edu/people/faculty-2/",
+      "website": "https://mdp.sh/",
+      "google_scholar": "https://scholar.google.com/citations?user=rlmROVsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DARPA Theory of Learning (2024)",
+      "sample_publications": [
+        "Trajectory Bellman Residual Minimization: A Simple Value-Based Method for LLM Reasoning (2025, NeurIPS)",
+        "Exploratory Preference Optimization (2025, ICLR)",
+        "Outcome-Based Online Reinforcement Learning (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mdp.sh/",
+        "https://openreview.net/profile?id=~Tengyang_Xie1"
+      ]
+    },
+    {
+      "name": "Frederic Sala",
+      "department": "Computer Sciences",
+      "research_focus": "Data-centric AI, LLMs, Model Steering",
+      "email": "fredsala@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pages.cs.wisc.edu/~fredsala/",
+      "website": "https://pages.cs.wisc.edu/~fredsala/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Foundations of AI initiative",
+      "funding": "DARPA Young Faculty Award (2024)",
+      "sample_publications": [
+        "Train-to-Test Scaling Laws (2026, arXiv)",
+        "Tabby: Tabular Data Synthesis with Language Models (2026, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://pages.cs.wisc.edu/~fredsala/",
+        "https://arxiv.org/html/2604.01411v1"
+      ]
+    },
+    {
+      "name": "Aws Albarghouthi",
+      "department": "Computer Sciences",
+      "research_focus": "Program Synthesis, LLMs, Neural Architecture",
+      "email": "aws@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pages.cs.wisc.edu/~aws/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/90/8295",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amazon Research Award (2021)",
+      "sample_publications": [
+        "Train-to-Test Scaling Laws (2026, arXiv)",
+        "A One-Layer Decoder-Only Transformer is a Two-Layer RNN (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2604.01411v1",
+        "https://dblp.org/pid/90/8295"
+      ]
+    },
+    {
+      "name": "Misha Khodak",
+      "department": "Computer Sciences",
+      "research_focus": "Meta-learning, AI for Scientific Computing, NLP",
+      "email": "khodak@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.cs.wisc.edu/~khodak/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Is Random Attention Sufficient for Sequence Modeling? Disentangling Trainable Components in the Transformer (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://pages.cs.wisc.edu/~khodak/",
+        "https://www.cs.wisc.edu/2025/09/18/welcome-new-faculty-member-misha-khodak/"
+      ]
+    },
+    {
+      "name": "Somesh Jha",
+      "department": "Computer Sciences",
+      "research_focus": "Trustworthy ML, LLM Security, Prompt Injections, Formal Methods",
+      "email": "jha@cs.wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=asC9xlsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DARPA LLM-assisted translation of C to Rust",
+      "sample_publications": [
+        "LLM-Based Code Translation Needs Formal Compositional Reasoning (2024)",
+        "How Not to Detect Prompt Injections with an LLM (2025, AISec)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.wisc.edu/people/faculty-2/",
+        "https://scholar.google.com/citations?user=asC9xlsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Yin Li",
+      "department": "Computer Sciences",
+      "research_focus": "Vision-Language Models, Visual Grounding, Video Understanding",
+      "email": "yin.li@wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://vision.wisc.edu/staff/yin-li/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models (2026)",
+        "RegionCLIP: Region-based Language-Image Pretraining (2022, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://huggingface.co/papers/2606.05758",
+        "https://yiwuzhong.notion.site/Yiwu-Zhong-b5f40832583b49d793c8edc1e060221b"
+      ]
+    },
+    {
+      "name": "Bilge Mutlu",
+      "department": "Computer Sciences, Psychology, Industrial Engineering",
+      "research_focus": "Human-Robot Interaction (HRI), Social Robots, LLM-based interfaces",
+      "email": "bilge@cs.wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bmutlu.github.io/",
+      "google_scholar": "https://scholar.google.ca/citations?user=VGr54BoAAAAJ&hl=vi",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "People and Robots Laboratory",
+      "funding": "NSF INTEGRATE NRT program",
+      "sample_publications": [
+        "Understanding large-language model (llm)-powered human-robot interaction (2024, HRI)",
+        "NarraGuide: an LLM-based Narrative Mobile Robot for Remote Place Exploration (2025, UIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://bmutlu.github.io/",
+        "https://peopleandrobots.wisc.edu/staff/mutlu-bilge/"
+      ]
+    },
+    {
+      "name": "Mike Hagenow",
+      "department": "Computer Sciences",
+      "research_focus": "Robotics, HRI (Human-Robot Interaction), LLM-powered Human-Robot Interaction",
+      "email": "mhagenow@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=1VSKpsIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Understanding large-language model (llm)-powered human-robot interaction (2024, HRI)",
+        "NarraGuide: an LLM-based Narrative Mobile Robot for Remote Place Exploration (2025, UIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://scholar.google.com/citations?user=1VSKpsIAAAAJ&hl=en",
+        "https://www.cs.wisc.edu/new-and-incoming-faculty-members/"
+      ]
+    },
+    {
+      "name": "Josiah Hanna",
+      "department": "Computer Sciences",
+      "research_focus": "Reinforcement Learning, Robotics, LLM grounding",
+      "email": "jphanna@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pages.cs.wisc.edu/~jphanna/",
+      "website": "https://pages.cs.wisc.edu/~jphanna/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLMs Empowered Multi-modal Agent for Materials Knowledge Retrieval and Distillation (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://pages.cs.wisc.edu/~jphanna/teaching/25spring_cs639/slides/lec21-LLM.pdf",
+        "https://yfdeng.com/uploads/CV.pdf"
+      ]
+    },
+    {
+      "name": "Lucy Li",
+      "department": "Computer Sciences, Information School",
+      "research_focus": "NLP, Computational Social Science, LLM Safety, Cultural Analytics",
+      "email": "lucyli@cs.wisc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://lucy3.github.io/",
+      "website": "https://lucy3.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — accepting students via official application for Fall 2026",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Language Model Math Reasoning via Grounding in Educational Curricula (2024, EMNLP)",
+        "On Classification with Large Language Models in Cultural Analytics (2024, CHR)",
+        "Gender and Representation Bias in GPT-3 Generated Stories (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor joining Fall 2026; Joint appointment",
+      "sources": [
+        "https://lucy3.github.io/",
+        "https://www.cs.wisc.edu/new-and-incoming-faculty-members/"
+      ]
+    },
+    {
+      "name": "Yonatan Mintz",
+      "department": "Industrial and Systems Engineering",
+      "research_focus": "ML for Healthcare, Reinforcement Learning",
+      "email": "ymintz@wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.wisc.edu/directory/profile/yonatan-mintz/",
+      "google_scholar": "https://scholar.google.com/citations?user=UaC_PvMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH Grant — Applying reinforcement learning to create a precision medicine weight loss intervention",
+      "sample_publications": [
+        "Applying natural language processing to understand motivational profiles for maintaining physical activity after a mobile app and accelerometer-based intervention: the mPED trial (2018)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain; Dept eligibility borderline",
+      "sources": [
+        "https://engineering.wisc.edu/directory/profile/yonatan-mintz/",
+        "https://scholar.google.com/citations?user=UaC_PvMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Xiaojin (Jerry) Zhu",
+      "department": "Computer Sciences",
+      "research_focus": "Machine Learning, Machine Teaching, NLP",
+      "email": "jerryzhu@cs.wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.cs.wisc.edu/~jerryzhu/",
+      "google_scholar": "https://scholar.google.com/citations?user=hqTu-QcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Hybrid RAG (Retrieval-Augmented Generation) System with Comprehensive Enhancement on Complex Reasoning (2024)",
+        "Persistent homology: An introduction and a new text representation for natural language processing (2013, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually",
+      "sources": [
+        "https://pages.cs.wisc.edu/~jerryzhu/",
+        "https://scholar.google.com/citations?user=hqTu-QcAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Benjamin Snyder",
+      "department": "Computer Sciences",
+      "research_focus": "Multilingual NLP, Computational Linguistics",
+      "email": "bsnyder@cs.wisc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.cs.wisc.edu/~bsnyder/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unsupervised Multilingual Learning (2010)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually; no recent publications found",
+      "sources": [
+        "https://pages.cs.wisc.edu/~bsnyder/",
+        "https://people.csail.mit.edu/bsnyder/"
+      ]
+    }
+  ]
+}

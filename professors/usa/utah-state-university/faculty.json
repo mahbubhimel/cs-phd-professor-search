@@ -1,0 +1,130 @@
+{
+  "university": "Utah State University",
+  "short_name": "USU",
+  "country": "United States",
+  "domain": "usu.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-07-01",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Shuhan Yuan",
+      "department": "School of Computing (CS)",
+      "research_focus": "Responsible AI; anomaly detection; AI security incl. backdoor/adversarial attacks on language models; log analysis with LM-based methods (LogBERT, LogGPT); AI for cybersecurity / IT ops",
+      "email": "shuhan.yuan@usu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=14J_wuIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "US CS PhD admission is dept-run (Dec deadline); inquire directly",
+      "lab_or_projects": "No named public lab found",
+      "funding": "Not verified — run NSF award search",
+      "sample_publications": [
+        "LogBERT: anomaly detection via BERT",
+        "LogGPT (log anomaly detection w/ GPT)",
+        "work on backdoor attacks in NLP models (2022–2025)"
+      ],
+      "venue_tier": "B/C",
+      "activity": "active",
+      "notes": "Strongest LLM-security fit at USU",
+      "sources": []
+    },
+    {
+      "name": "Hamid Karimi",
+      "department": "School of Computing (CS)",
+      "research_focus": "LLM evaluation (GPT-4/4o, Gemini 1.5, Llama 3.2, DeepSeek vs BERT for social-media tasks); social-media mining; misinformation detection; bias in text classification; graph mining; AI for social good; EDM",
+      "email": "hamid.karimi@usu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Qz9CCdwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Lab actively mentoring PhDs (Farokhi, Khan); dept-run admission",
+      "lab_or_projects": "Data Science & Applications (DSA) Lab — dsa.cs.usu.edu",
+      "funding": "Not verified — run NSF award search",
+      "sample_publications": [
+        "\"Comprehensive evaluation of modern LLMs across social-media analytics tasks\" (2024–25)",
+        "representation-learning paper accepted to The WebConf 2026"
+      ],
+      "venue_tier": "B/C",
+      "activity": "active",
+      "notes": "Strong LLM + NLP + social-media fit",
+      "sources": []
+    },
+    {
+      "name": "Yang (Arvin) Shi",
+      "department": "School of Computing (CS)",
+      "research_focus": "NLP (teaches CS 5615/6615 NLP); LLMs for education (ChatGPT auto-feedback, automated Q&A); programming-language processing; deep knowledge tracing; AI in education",
+      "email": "yang.shi@usu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=w9nxvo4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Active in EDM/AIED community; dept-run admission",
+      "lab_or_projects": "EDM/AI-in-Education group; co-organizes KDD AI-for-Education Day",
+      "funding": "Not verified — run NSF award search",
+      "sample_publications": [
+        "\"LLMs for education: open-source automated Q&A in the graduate classroom\" (Computers & Education: AI)",
+        "srcML-DKT (EDM 2025)",
+        "GenAI feedback for programming"
+      ],
+      "venue_tier": "C",
+      "activity": "active",
+      "notes": "Applied (EdTech) but genuinely NLP/LLM",
+      "sources": []
+    },
+    {
+      "name": "Shah Muhammad Hamdi",
+      "department": "School of Computing (CS)",
+      "research_focus": "ML / deep learning; representation learning on graphs, time series, multimodal; NLP (hate-speech detection; backdoor attacks on fine-tuned NLP models); space-weather ML; social-network mining",
+      "email": "s.hamdi@usu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Dept-run admission",
+      "lab_or_projects": "Collaborates closely w/ S. Boubrahimi (time-series/space-weather ML)",
+      "funding": "NSF/NASA space-weather work likely (verify NSF award search)",
+      "sample_publications": [
+        "Hate-speech detection on social platforms",
+        "backdoor-attack robustness in fine-tuned NLP models",
+        "solar-flare prediction (representative ML)"
+      ],
+      "venue_tier": "B/C",
+      "activity": "active",
+      "notes": "NLP is one of several active lines",
+      "sources": []
+    },
+    {
+      "name": "Seth Poulsen",
+      "department": "School of Computing (CS)",
+      "research_focus": "NLP for autograding (mathematical-induction proofs); LLM graders (few-shot; custom-GPT formative feedback); Proof Blocks; CS-education tools; EDM",
+      "email": "seth.poulsen@usu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=yoEvwpsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Dept-run admission",
+      "lab_or_projects": "Proof Blocks tool; CS-ed data projects",
+      "funding": "Not verified — run NSF award search",
+      "sample_publications": [
+        "\"Autograding mathematical induction proofs with NLP\" (2024)",
+        "\"Language Models are Few-Shot Graders\" (2025)",
+        "custom-GPT formative-feedback study"
+      ],
+      "venue_tier": "C",
+      "activity": "active",
+      "notes": "Applied (EdTech); LLM/NLP use is central to recent work",
+      "sources": []
+    }
+  ]
+}

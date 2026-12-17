@@ -1,0 +1,360 @@
+{
+  "university": "University of Waterloo",
+  "short_name": "UWaterloo",
+  "country": "Canada",
+  "domain": "uwaterloo.ca",
+  "collected": "2026-07-02",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Hongyang Zhang",
+      "department": "Computer Science (unverified primary) / Vector Institute | UPDATE: Confirmed David R. Cheriton School of Computer Science",
+      "research_focus": "Safe and Efficient Large Language Models, AI Safety, Decoding Efficiency, Self-evaluation mechanisms | UPDATE: Inference Acceleration, Speculative Sampling (EAGLE)",
+      "email": "hongyang.zhang@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hongyanz.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found | UPDATE: Yes — I am always looking for students who are interested in working with me.",
+      "lab_or_projects": "RAIN framework and EAGLE framework (LLM decoding acceleration) | UPDATE: SafeAI Lab",
+      "funding": "Amazon Research Award | UPDATE: 2025 Google Research Scholar Program ($60,000 USD)",
+      "sample_publications": [
+        "RAIN: Rewindable Auto-regressive INference for LLMs (2024, Unverified Venue)",
+        "EAGLE: Draft-verification technology for LLM decoding (2024, Unverified Venue)",
+        "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees (2024, Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with Vector Institute for AI. Dept unverified — check manually (assumed CS or ECE). Former area chair for NeurIPS, ICLR, AISTATS, AAAI. Confirmed through single external event source due to search limitations. | UPDATE: Department and profile fully verified.",
+      "sources": [
+        "https://caida.ubc.ca/event/new-advances-safe-and-efficient-large-language-models-hongyang-zhang-assistant-professor",
+        "https://cs.uwaterloo.ca/about/people/h935zhan",
+        "https://hongyanz.github.io/"
+      ]
+    },
+    {
+      "name": "Sirisha Rambhatla",
+      "department": "Management Science and Engineering | UPDATE: Cross-appointed in Systems Design Engineering and David R. Cheriton School of Computer Science",
+      "research_focus": "LLM Pre-training Efficiency, Green AI, Accessible AI | UPDATE: Reliable AI, Computer Vision, Spatiotemporal Data Analysis, AI for Healthcare",
+      "email": "sirisha.rambhatla@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sirisharambhatla.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found | UPDATE: Yes",
+      "lab_or_projects": "SubTrack++ project (supervised PhD student Sahar Rajabi) | UPDATE: Critical Machine Learning (ML) Lab",
+      "funding": null,
+      "sample_publications": [
+        "SubTrack++: Efficient pre-training of LLM models (2025, Unverified Venue)",
+        "I-SEA: Importance Sampling and Expected Alignment-based Deep Distance Metric Learning (AAAI)",
+        "How does this interaction affect me? Interpretable attribution for feature interactions (NeurIPS, 2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dept unverified — check manually. Management Science is traditionally an ineligible business/engineering department; flagged for joint CS-appointment check. Retained due to highly active core LLM research. | UPDATE: Verified cross-appointment validates eligibility.",
+      "sources": [
+        "https://educationnewscanada.com/article/education/level/university/1/1175761/making-powerful-ai-more-accessible-to-everyone.html",
+        "https://uwaterloo.ca/management-science-engineering/profile/srambhat"
+      ]
+    },
+    {
+      "name": "Freda Haoyue Shi",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Computational Linguistics, Natural Language Processing, Language Grounding, Multimodal Models, Computational Multilingualism",
+      "email": "fhs@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uwaterloo.ca/~fhs/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Takes 1-2 students every year. Apply through the system and list as potential advisor.",
+      "lab_or_projects": "CompLING Lab",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "The Mechanistic Emergence of Symbol Grounding in Language Models (Unverified Venue)",
+        "LingGym: How Far Are LLMs from Thinking Like Field Linguists? (Unverified Venue)",
+        "From Behavioral Performance to Internal Competence: Interpreting Vision-Language Models with VLM-Lens (Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Member at the Vector Institute. ELLIS advisor.",
+      "sources": [
+        "https://cs.uwaterloo.ca/~fhs/",
+        "https://vectorinstitute.ai/team/freda-shi/"
+      ]
+    },
+    {
+      "name": "Victor Zhong",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Machine Learning, Natural Language Processing, Intelligent Generalist Agents, Reinforcement Learning",
+      "email": "victor.zhong@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.victorzhong.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting PhD students with research experience in ML and NLP.",
+      "lab_or_projects": "R2L Lab (Deep Research Agents for Natural Science R&D)",
+      "funding": "NSERC Alliance Grant ($1.64M), Canada CIFAR AI Chair",
+      "sample_publications": [
+        "OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments (2024)",
+        "Policy Improvement using Language Feedback Models (2024)",
+        "Text2Reward: Reward shaping with language models for reinforcement learning (ICLR, 2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Member at Vector Institute.",
+      "sources": [
+        "https://www.victorzhong.com/",
+        "https://cs.uwaterloo.ca/news/victor-zhong-jimmy-lin-awarded-1-point-64-million-nserc-alliance-grant-deep-research-agents-natural-science-r-d"
+      ]
+    },
+    {
+      "name": "Wenhu Chen",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "LLM Reasoning, Multimodality, Knowledge Representation, Agentic Reinforcement Learning, Vision-Language Interaction",
+      "email": "wenhu.chen@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wenhuchen.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TIGER Lab",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "TheoremQA: A Theorem-driven Question Answering dataset (EMNLP, 2023)",
+        "Subject-driven Text-to-Image Generation via Apprenticeship Learning (NeurIPS, 2023)",
+        "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks (Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave as a Researcher at Meta Superintelligence Labs; core contributor to Google Gemini multimodal evaluation.",
+      "sources": [
+        "https://wenhuchen.github.io/",
+        "https://cs.uwaterloo.ca/about/people/wenhuche"
+      ]
+    },
+    {
+      "name": "Jimmy Lin",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Information Retrieval, Natural Language Processing, Data Management, Knowledge Graphs, Search Behavior",
+      "email": "jimmylin@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uwaterloo.ca/~jimmylin/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Alliance Grant (Co-investigator on $1.64M Deep Research Agents)",
+      "sample_publications": [
+        "Pretrained Transformers for Text Ranking: BERT and Beyond (2021)",
+        "A Few Brief Notes on DeepImpact, COIL, and a Conceptual Framework for Information Retrieval Techniques (2021)",
+        "Rapidly Bootstrapping a Question Answering Dataset for COVID-19 (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Chief Scientist at Yupp (AI evaluation startup). Fellow of ACM and ACL.",
+      "sources": [
+        "https://cs.uwaterloo.ca/~jimmylin/",
+        "https://uwaterloo.ca/computer-science/news/professor-jimmy-lin-ai-researcher-and-yupp-chief-scientist-vital-importance-academic-entrepreneurship"
+      ]
+    },
+    {
+      "name": "Yaoliang Yu",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Generative Models, Nonconvex Optimization, Trustworthy Machine Learning, Applications in NLP and Computer Vision",
+      "email": "yaoliang.yu@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uwaterloo.ca/~y328yu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Stochastic Forward-Backward Deconvolution: Training Diffusion Models with Finite Noisy Datasets (ICML, 2025)",
+        "Faster Approximation of Probabilistic and Distributional Values via Least Squares (ICLR, 2024)",
+        "Exploring the Limits of Model-Targeted Indiscriminate Data Poisoning Attacks (ICML, 2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Member at the Vector Institute.",
+      "sources": [
+        "https://cs.uwaterloo.ca/~y328yu/",
+        "https://cs.uwaterloo.ca/contacts/yaoliang-yu"
+      ]
+    },
+    {
+      "name": "Olga Vechtomova",
+      "department": "Management Science and Engineering / David R. Cheriton School of Computer Science",
+      "research_focus": "Natural Language Generation, Computational Creativity, AI and Music, Text Style Transfer, Aesthetic Preferences Modelling",
+      "email": "ovechtomova@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ov-research.uwaterloo.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Processing (NLP) Lab, LyricJam, LyricJam Sonic",
+      "funding": "Amazon Research Award, NSERC, SSHRC",
+      "sample_publications": [
+        "LyricJam: A system for generating lyrics for live instrumental music (ICCC, 2021)",
+        "Discrete optimization for unsupervised sentence summarization with word-level extraction (ACL, 2020)",
+        "Variational Attention for Sequence-to-Sequence Models (COLING, 2018)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Management Science but cross-appointed in CS; thoroughly validated NLP/LLM activity.",
+      "sources": [
+        "https://uwaterloo.ca/management-science-engineering/profile/ovechtom",
+        "https://ov-research.uwaterloo.ca/"
+      ]
+    },
+    {
+      "name": "Pengyu Nie",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Machine Learning and NLP for Software Engineering, LLMs for Code, Generative Bug Fixing",
+      "email": "pynie@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pengyunie.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "TokDrift: When LLM Speaks in Subwords but Code Speaks in Grammar (ACL, 2026)",
+        "When AI Coding Assistants Leak Training Data: A Study of LLM Memorization in Code Generation (AIWare, 2026)",
+        "CoditT5: Pretraining for Source Code and Natural Language Editing (ASE, 2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Integrates software engineering with ML and NLP.",
+      "sources": [
+        "https://pengyunie.github.io/",
+        "https://uwaterloo.ca/computer-science/contacts"
+      ]
+    },
+    {
+      "name": "Chengnian Sun",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Software Reliability, Compiler Engineering, LLM Code Capabilities, Security Vulnerability Detection",
+      "email": "cnsun@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uwaterloo.ca/~cnsun/public/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Funded PhD openings for self-motivated candidates.",
+      "lab_or_projects": null,
+      "funding": "2025 Google Research Scholar Program ($60,000 USD)",
+      "sample_publications": [
+        "LPO: Discovering Missed Peephole Optimizations with Large Language Models (ASPLOS, 2026)",
+        "Unmasking the Type Inference Capabilities of LLMs for Java Code Snippets (TOSEM, 2026)",
+        "Boosting Program Reduction with the Missing Piece of Syntax-Guided Transformations (OOPSLA, 2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Uses LLMs to discover novel peephole optimizations in compilers.",
+      "sources": [
+        "https://cs.uwaterloo.ca/~cnsun/public/",
+        "https://cs.uwaterloo.ca/news/chengnian-sun-hongyang-zhang-receive-google-research-scholar-program-funding"
+      ]
+    },
+    {
+      "name": "Ali Ghodsi",
+      "department": "Department of Statistics and Actuarial Science / David R. Cheriton School of Computer Science",
+      "research_focus": "Machine Learning, LLM Tuning, Bioinformatics, Dimensionality Reduction, Deep Learning",
+      "email": "ali.ghodsi@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aghodsib.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking motivated PhD students (in Statistics or Computer Science) to join lab.",
+      "lab_or_projects": "Data Science Lab",
+      "funding": null,
+      "sample_publications": [
+        "Qdylora: Quantized dynamic low-rank adaptation for efficient large language model tuning (EMNLP, 2024)",
+        "Efficient Citer: Tuning Large Language Models for Enhanced Answer Quality and Verification (2024)",
+        "Echoatt: Attend, copy, then adjust for more efficient large language models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Vector Institute. (Distinct from the Databricks CEO of the same name holding an adjunct role at Berkeley).",
+      "sources": [
+        "https://aghodsib.github.io/",
+        "https://uwaterloo.ca/computational-mathematics/profiles/ali-ghodsi"
+      ]
+    },
+    {
+      "name": "Pascal Poupart",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Reinforcement Learning, Federated Learning, NLP, Logical Deduction Integration",
+      "email": "ppoupart@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uwaterloo.ca/~ppoupart/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Waterloo AI Institute",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Vector-space Analysis of Belief-state Approximation for POMDPs (UAI, 2001)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Member at the Vector Institute.",
+      "sources": [
+        "https://uwaterloo.ca/math-innovation/contacts/pascal-poupart",
+        "https://cs.uwaterloo.ca/~ppoupart/"
+      ]
+    },
+    {
+      "name": "Gautam Kamath",
+      "department": "David R. Cheriton School of Computer Science",
+      "research_focus": "Data Privacy, Robustness, Trustworthy Machine Learning, Algorithms",
+      "email": "gckamath@uwaterloo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.gautamkamath.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Moving to Courant Institute at NYU in September 2026 and recruiting members for that specific group.",
+      "lab_or_projects": "The Salon",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "ContinuousBench: Can Differentially Private Synthetic Text Improve Capabilities? (ICML, 2026)",
+        "Not All Samples Are Equal: Quantifying Instance-level Difficulty in Targeted Data Poisoning (ICLR, 2026)",
+        "New Lower Bounds for Private Estimation and a Generalized Fingerprinting Lemma (NeurIPS, 2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Member at the Vector Institute. Important note for applicants: transitioning to NYU in 2026.",
+      "sources": [
+        "http://www.gautamkamath.com/",
+        "https://uwaterloo.ca/math-innovation/contacts/gautam-kamath"
+      ]
+    }
+  ]
+}

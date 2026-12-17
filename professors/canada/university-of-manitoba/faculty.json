@@ -1,0 +1,358 @@
+{
+  "university": "University of Manitoba",
+  "short_name": "UManitoba",
+  "country": "Canada",
+  "domain": "umanitoba.ca",
+  "collected": "2026-07-03",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Tristan Miller",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational Linguistics, Natural Language Processing, Computational Humour, Historical Born-digital Corpora, Indigenous Language Technology",
+      "email": "Tristan.Miller@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://clam.cs.umanitoba.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=XAfWDQUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently offering funded PhD positions for research topics in computational humour, historical born-digital corpora, and Indigenous language technology",
+      "lab_or_projects": "Computational Linguistics at Manitoba (CLAM) Lab — Developing digital tools and NLP systems for linguistic theories, humour detection, and interactive language technology",
+      "funding": "Austrian Science Fund (FWF)",
+      "sample_publications": [
+        "Transforming science with large language models: A survey on AI-assisted scientific discovery, experimentation, content generation, and evaluation (2025, arXiv)",
+        "CLEF 2026 JOKER track: Humour detection, search, and translation (2026, CLEF)",
+        "Overview of the CLEF 2025 JOKER task 2: Wordplay translation from English into French (2025, CEUR Workshop Proceedings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Head of the CLAM Lab. Co-organizer of the CLEF JOKER track and SciProdLLM.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/tristan-miller",
+        "https://clam.cs.umanitoba.ca/",
+        "https://logological.org/"
+      ]
+    },
+    {
+      "name": "Shaowei Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering AI, Code Generation and Search, LLMs for Bug Fixing, Vulnerability Detection, Prompt Engineering",
+      "email": "Shaowei.Wang@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/mambalab",
+      "google_scholar": "https://scholar.google.com/citations?user=PIBtljkAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/49/6937-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mamba Lab — Focuses on machine learning for software engineering, code search, and software security",
+      "funding": null,
+      "sample_publications": [
+        "Impact of input order and context size on LLM performance in Fault Localization (2026, arXiv)",
+        "PromptExp: Multi-granularity Prompt Explanation of Large Language Models (2025, AIware)",
+        "One-for-All Does Not Work! Enhancing Vulnerability Detection by Mixture-of-Experts (MoE) (2025, FSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in top-tier software engineering venues (ICSE, FSE, ASE) leveraging LLMs and RAG (Retrieval-Augmented Generation) pipelines.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/shaowei-wang",
+        "https://conf.researchr.org/profile/fse-2025/shaoweiwang",
+        "https://arxiv.org/html/2412.18750v4"
+      ]
+    },
+    {
+      "name": "Lei Ding",
+      "department": "Department of Statistics",
+      "research_focus": "Natural Language Processing, Large Language Models, RAG Systems, Multi-Agent LLMs, Computational Social Science, AI Fairness",
+      "email": "Lei.Ding@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lei-ding07.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=gNQIDzQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Research on measuring and mitigating social bias in LLM text generation, RAG, and agentic systems",
+      "funding": "Canada-UK AI Initiative — AI-driven Combat Against Bias in Job Recruitment",
+      "sample_publications": [
+        "Probing Social Bias in Labor Market Text Generation by ChatGPT: A Masked Language Model Approach (2024, NeurIPS)",
+        "VeritasFi: An Adaptable, Multi-Tiered RAG Framework for Multimodal Financial Question Answering (2026, WWW)",
+        "Advancing Multi-Agent RAG Systems with Minimalist Reinforcement Learning (2026, AAMAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department is Statistics but explicitly listed as ML/AI-facing. Instructs workshops on LLMs/NLP for CANSSI Prairies.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/statistics/lei-ding",
+        "https://lei-ding07.github.io/"
+      ]
+    },
+    {
+      "name": "Sadaf Salehkalaibar",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, Generative Models, Diffusion Models, Machine Learning, Information Theory",
+      "email": "Sadaf.Salehkalaibar@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sadafsaleh.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=aPV4dVkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting a PhD student for Winter 2027 in Generative AI with full funding (stipend and tuition)",
+      "lab_or_projects": "CORE AI Lab (Computer Vision, Optimization, Responsibility, AI) — Focuses on developing intelligent and transparent systems",
+      "funding": null,
+      "sample_publications": [
+        "Training-Free Rate-Distortion-Perception Traversal With Diffusion (2024, IEEE JSAC)",
+        "Rate-Distortion-Perception Tradeoff Based on the Conditional-Distribution Perception Measure (2024, IEEE TIT)",
+        "On Self-Adaptive Perception Loss Function for Sequential Lossy Compression (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined UManitoba in 2024. Actively applying information theory to the foundation of diffusion models.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/sadaf-salehkalaibar",
+        "https://www.applykite.com/positions/phd-position-in-generative-ai-at-university-of-manitoba-computer-science-7q9rtebpko"
+      ]
+    },
+    {
+      "name": "Ahmed Ashraf",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Medical Vision-Language Models, Biomedical Image Analysis, Deep Learning, Radiogenomics",
+      "email": "Ahmed.Ashraf@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=NNiAn08AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Manitoba Learning and AI Research (MLAIR)",
+      "funding": null,
+      "sample_publications": [
+        "ChestGPT: Integrating Large Language Models and Vision Transformers for Disease Detection and Localization in Chest X-Rays (2025, Preprint)",
+        "PLURAL: Vision-Language Model for Longitudinal Chest X-rays (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering ChestGPT using Llama 2 and Vision Transformers for medical diagnosis.",
+      "sources": [
+        "https://umanitoba.ca/engineering/faculty-staff/electrical-and-computer-engineering-faculty-and-staff/ahmed-ashraf",
+        "https://arxiv.org/html/2507.03739v1"
+      ]
+    },
+    {
+      "name": "Azadeh Tabiban",
+      "department": "Department of Computer Science",
+      "research_focus": "Cloud/Edge Security, Cyber Threat Intelligence NLP, LLMs for Security, Neural Machine Translation for Forensics",
+      "email": "azadeh.tabiban@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://azadeht.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=iyIEQJQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Funded PhD and MSc positions available in system/cloud/network security and ML applied to security",
+      "lab_or_projects": "FOCUS Research Lab — Building scalable technologies for security threat investigation using NLP/NMT",
+      "funding": "NSERC/Ericsson ARC Research Group",
+      "sample_publications": [
+        "CyberNER-LLM: Cyber Threat Intelligence Named Entity Recognition With Large Language Model (2025, ICICS)",
+        "VinciDecoder: Automatically Interpreting Provenance Graphs into Textual Forensic Reports with Application to OpenStack (2023, Springer)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Uses Neural Machine Translation (NMT) and LLMs to automate security forensic reports and threat intelligence.",
+      "sources": [
+        "https://azadeht.github.io/",
+        "https://www.acs.uwinnipeg.ca/assets/News/TabibanSeminar.pdf"
+      ]
+    },
+    {
+      "name": "Shaiful Chowdhury",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering AI, Mining Software Repositories, LLM-Based Code Analysis, Tangled Code Changes",
+      "email": "Shaiful.Chowdhury@umanitoba.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://umanitoba.ca/science/directory/computer-science/shaiful-chowdhury",
+      "website": "https://shaifulc.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/conf/shaifulchowdhury1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SQM Research Lab",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Based Detection of Tangled Code Changes for Higher-Quality Method-Level Bug Datasets (2025, MSR)",
+        "How Do Agentic AI Systems Deal With Software Energy Concerns? A Pull Request-Based Study (2025, MSR)",
+        "Think harder and Don't Overlook Your Options: Revisiting Issue-Commit Linking with LLM-Assisted Retrieval (2026, EASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Heavy focus on applying proprietary LLMs (GPT-4o, Gemini 2.0 Flash) to complex software maintenance tasks and bug prediction.",
+      "sources": [
+        "https://conf.researchr.org/profile/conf/shaifulchowdhury1",
+        "https://arxiv.org/html/2505.08263v2"
+      ]
+    },
+    {
+      "name": "Hamid Mansoor",
+      "department": "Department of Computer Science",
+      "research_focus": "Digital and Mobile Health, Generative AI for Healthcare, LLMs for Sleep/Cardiac Wellness, Visual Representations of Text",
+      "email": "Hamid.Mansoor@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hmanso02.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=aAe-LN0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Integrating GenAI (Generative Artificial Intelligence) and medical LLMs (e.g., BioMistral-7B, Google Gemini 1.5 Flash) with smartwatch and mHealth pipelines",
+      "funding": null,
+      "sample_publications": [
+        "A Scoping Review of Large Language Models in Personal Sleep Wellness (2025, Mayo Clinic Proceedings: Digital Health)",
+        "PARKA AI: A Sensor-Integrated Mobile Application for Parkinson's Disease Monitoring and Self-Management (2025, Bioengineering)",
+        "Cardia-AI: Passive Cardiac Event Monitoring Using Smartwatch Sensors and Predictive Analysis via Large Language Models (2025, Cureus)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies LLMs directly to sensor-driven patient health apps.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/hamid-mansoor",
+        "https://hmanso02.github.io/"
+      ]
+    },
+    {
+      "name": "Christopher Henry",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, Diffusion Models, Multimodal Learning for Agricultural AI, Remote Sensing",
+      "email": "Christopher.Henry@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://umanitoba.ca/science/directory/computer-science/christopher-henry",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-2624-1502",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TerraByte Research Group — Focuses on image-based generative models and automation for digital agriculture",
+      "funding": "NSERC Discovery Grant",
+      "sample_publications": [
+        "Generative diffusion models for agricultural AI: Plant image generation, indoor-to-outdoor translation, and expert preference alignment (2025, arXiv)",
+        "CWRepViT-Net: An encoder-decoder deep learning framework with RepViT blocks for crop weed semantic segmentation (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works heavily with Stable Diffusion fine-tuning for domain-specific visual synthesis.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/christopher-henry",
+        "https://arxiv.org/html/2512.19632v1"
+      ]
+    },
+    {
+      "name": "Carson Leung",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Security, Prompt Hacking, Data Mining, Big Data Analytics",
+      "email": "carson.leung@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/profile/Carson-Leung/4",
+      "google_scholar": "https://scholar.google.com/citations?user=v8L_d_QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UofM Database and Data Mining Lab",
+      "funding": null,
+      "sample_publications": [
+        "Are Existing Large Language Models Robust Against Jailbreak Attacks (2025, Preprint)",
+        "PromptExp: Multi-granularity Prompt Explanation of Large Language Models (2025, AIware)",
+        "A survey on large language model (LLM) security and privacy: The good, the bad, and the ugly (2024, CoRR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent work explicitly analyzes LLM vulnerabilities, jailbreaks, and prompt explainability.",
+      "sources": [
+        "https://arxiv.org/html/2410.13901v1",
+        "https://www.researchgate.net/profile/Carson-Leung"
+      ]
+    },
+    {
+      "name": "Noman Mohammed",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Privacy, Security, Differential Privacy for LLMs, Synthetic Data Generation",
+      "email": "Noman.Mohammed@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=f6oIYTEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/94/1458",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Security and Privacy Lab",
+      "funding": null,
+      "sample_publications": [
+        "Assessment of differentially private fine-tuning of large language models for synthetic clinical note generation (2024)",
+        "Privacy preserving vertical distributed learning for health data (2024, JSSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-supervises students developing NLP/LLM algorithms for misinformation detection while preserving privacy.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/noman-mohammed",
+        "https://scholar.google.com/citations?user=f6oIYTEAAAAJ"
+      ]
+    },
+    {
+      "name": "Houda Elmimouni",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Computer Interaction (HCI), Algorithmic Repression/Bias in LLMs, Misinformation Detection via NLP",
+      "email": "Houda.Elmimouni@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.houdaelmimouni.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=cWECFC4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recently recruited incoming students; active lab group",
+      "lab_or_projects": "Supervising MSc research on misinformation detection in social media using NLP and LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Stop Grading the Artifact: Traceability as the New Core Assessment in HCI (2026, EduCHI)",
+        "Silencing & Surging: A Layered Ecology of Algorithmic Repression and Resistance in the Gaza Escalations (2026, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research highly intersects with applied LLM ethics, misinformation, and GenAI assessment.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/houda-elmimouni",
+        "https://www.houdaelmimouni.com/"
+      ]
+    },
+    {
+      "name": "Celine Latulipe",
+      "department": "Department of Computer Science",
+      "research_focus": "HCI, Computer Science Education, GenAI Integration and Ethics, Mental Models of LLMs",
+      "email": "Celine.Latulipe@umanitoba.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=leLEF3wAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Accepting Student Researcher(s)",
+      "lab_or_projects": "Human-Computer Interaction (HCI) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Stop Grading the Artifact: Traceability as the New Core Assessment in HCI (2026, EduCHI)",
+        "The Implications of Large Language Models for CS Teachers and Students (2025)",
+        "'All Roads Lead to ChatGPT': How Generative AI is Eroding Social Interactions and Student Learning Communities (2025, ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily on the pedagogical impact of Generative AI and LLMs on CS students.",
+      "sources": [
+        "https://umanitoba.ca/science/directory/computer-science/celine-latulipe",
+        "https://educhi.org/2026/program/"
+      ]
+    }
+  ]
+}

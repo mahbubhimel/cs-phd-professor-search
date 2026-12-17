@@ -1,0 +1,387 @@
+{
+  "university": "Georgia Institute of Technology",
+  "short_name": "Georgia Tech",
+  "country": "United States",
+  "domain": "gatech.edu",
+  "us_news_cs_rank": 6,
+  "collected": "2026-06-29",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Alan Ritter",
+      "department": "School of Interactive Computing",
+      "research_focus": "Natural language processing, information extraction, machine learning, large language models, safe and expert-level reasoning models.",
+      "email": "alan.ritter@cc.gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aritter.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?hl=en&user=unXtH3IAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Alan-Ritter/4655992",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I advise students in both our ML and CS Ph.D. programs... email me a copy of your resume",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award, Amazon Research Award, Sony Faculty Innovation Award (2026)",
+      "sample_publications": [
+        "Can Language Models be Instructed to Protect Personal Information? (2023, arXiv)",
+        "Just Say No: Analyzing the Stance of Neural Dialogue Generation in Offensive Contexts (2021, EMNLP)",
+        "Pre-train or Annotate? Domain Adaptation with a Constrained Budget (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ic.gatech.edu/people/alan-ritter",
+        "https://aritter.github.io/"
+      ]
+    },
+    {
+      "name": "Wei Xu",
+      "department": "School of Interactive Computing",
+      "research_focus": "Natural language processing, machine learning, large language models, multilingual and cross-cultural LLMs, text generation, AI for accessibility, evaluation of long-context and agentic systems.",
+      "email": "wei.xu@cc.gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cocoxu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I typically recruit one or two new Ph.D. students each year",
+      "lab_or_projects": "NLP X Lab - building language technologies that are robust, useful, and accessible.",
+      "funding": "NSF CAREER Award (2022), Sony Faculty Innovation Award (2026), DARPA, IARPA, Google Academic Research Award (2024)",
+      "sample_publications": [
+        "Learning to Route Languages for Multilingual Policy Optimization (2026, ICML)",
+        "Flipping the Dialogue: Training and Evaluating User Language Models (2025, EMNLP)",
+        "Gavel: Agent Meets Checklist for Evaluating LLMs on Long-Context Legal Summarization (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cc.gatech.edu/people/wei-xu",
+        "https://cocoxu.github.io/"
+      ]
+    },
+    {
+      "name": "Chao Zhang",
+      "department": "School of Computational Science and Engineering",
+      "research_focus": "Text mining, machine learning, NLP, LLM agents for long-horizon problem solving, knowledge extraction, AI for scientific discovery.",
+      "email": "chaozhang@gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://chaozhang.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for Scientific Discovery - LLM agents for chemistry, materials science, and molecular design.",
+      "funding": "2022 NSF Career Award, 2020 Amazon AWS Machine Learning Research Award, 2020 Google Faculty Research Award",
+      "sample_publications": [
+        "Towards Diverse Scientific Hypothesis Search with Large Language Models (2026, ICML)",
+        "Efficient Evolutionary Search Over Chemical Space with Large Language Models (2025, ICLR)",
+        "Language Model Uncertainty Quantification with Attention Chain (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cc.gatech.edu/people/chao-zhang",
+        "http://chaozhang.org/"
+      ]
+    },
+    {
+      "name": "Tuo Zhao",
+      "department": "H. Milton Stewart School of Industrial and Systems Engineering; joint with School of Computational Science and Engineering",
+      "research_focus": "Machine learning, deep learning, large language models (LLMs), natural language processing, nonconvex optimization.",
+      "email": "tourzhao@gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tourzhao.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=EJXN6tYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students to work on modern circuit design and machine learning/molecular dynamics simulation.",
+      "lab_or_projects": "FLASH (Foundations of LeArning Systems for alcHemy) group",
+      "funding": "Google Faculty Research Award (2020), Industry partnerships with Microsoft and Amazon",
+      "sample_publications": [
+        "Efficient Long Sequence Modeling via State Space Augmented Transformer (2024, COLM)",
+        "Data Diversity Matters for Robust Instruction Tuning (2024, EMNLP)",
+        "RoseLoRA: Row and Column-wise Sparse Low-rank Adaptation of Pre-trained Language Model (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; email de-obfuscated from profile.",
+      "sources": [
+        "https://tourzhao.github.io/",
+        "https://research.gatech.edu/people/tuo-zhao"
+      ]
+    },
+    {
+      "name": "Zsolt Kira",
+      "department": "School of Interactive Computing",
+      "research_focus": "Machine learning, AI for perception and robotics, vision-language models, multimodal in-context learning (MM-ICL), continual/lifelong learning.",
+      "email": "zkira@gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.cc.gatech.edu/~zk15/",
+      "google_scholar": "https://scholar.google.com/citations?user=2a5XgNAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RobotIcs Perception and Learning (RIPL) lab",
+      "funding": null,
+      "sample_publications": [
+        "Mimicking or Reasoning: Rethinking Multi-Modal In-Context Learning in Vision-Language Models (2026, ICLR)",
+        "Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification (2026, ICLR)",
+        "EVE: A Generator-Verifier System for Generative Policies (2026, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://faculty.cc.gatech.edu/~zk15/",
+        "https://research.gatech.edu/people/zsolt-kira"
+      ]
+    },
+    {
+      "name": "Larry Heck",
+      "department": "School of Electrical and Computer Engineering; joint with School of Interactive Computing",
+      "research_focus": "Conversational AI, speech/speaker recognition, dialogue management, natural language processing, natural language generation.",
+      "email": "larryheck@gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=33ZWJmEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Georgia Research Alliance Eminent Scholar",
+      "sample_publications": [
+        "Unlearn: efficient removal of knowledge in large language models (2025, NAACL)",
+        "mForms: Multimodal Form Filling with Question Answering (2024, LREC-COLING)",
+        "Dense passage retrieval: Is it retrieving? (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://ece.gatech.edu/directory/larry-p-heck",
+        "https://research.gatech.edu/people/larry-heck"
+      ]
+    },
+    {
+      "name": "Srijan Kumar",
+      "department": "School of Computational Science and Engineering",
+      "research_focus": "Data Science, Machine Learning, NLP, multimodal misinformation, AI for web integrity, robustness of few-shot learning.",
+      "email": "srijan@gatech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cc.gatech.edu/people/srijan-kumar",
+      "website": "https://cc.gatech.edu/~srijan/",
+      "google_scholar": "https://scholar.google.com/citations?user=kqfLNK8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Adversarial Robustness of Prompt-based Few-Shot Learning for Natural Language Understanding (2023, ACL)",
+        "Robustness of Fusion-based Multimodal Classifiers to Cross-Modal Content Dilutions (2022, EMNLP)",
+        "Advances in AI for web integrity, equity, and well-being (2023, Frontiers in Big Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email could not be reliably verified; primary appointment in CSE.",
+      "sources": [
+        "https://cc.gatech.edu/~srijan/",
+        "https://research.gatech.edu/robustness-making-progress-poking-holes-artificial-intelligence-models"
+      ]
+    },
+    {
+      "name": "Matthew Gombolay",
+      "department": "School of Interactive Computing",
+      "research_focus": "Explainable Artificial Intelligence (XAI), human-robot interaction (HRI), natural language processing (NLP), language-model-guided search.",
+      "email": "matthew.gombolay@cc.gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.gatech.edu/matthew-gombolay/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ihyz20wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Optimization and Relational Robotics Lab (CORE)",
+      "funding": "NIH R01, NSF Early Career Award, NASA Early Career Fellowship",
+      "sample_publications": [
+        "Constraints-of-Thought: A Framework for Constrained Reasoning in Language-Model-Guided Search (2025, CoRR)",
+        "Teaching the Teacher: Live Foundation Model and Augmented Reality Feedback for Human-to-Robot Skill Transfer (2026, HRI)",
+        "Interactive Distillation for Cooperative Multi-Agent Reinforcement Learning (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.gatech.edu/matthew-gombolay/",
+        "https://ae.gatech.edu/directory/person/matthew-gombolay"
+      ]
+    },
+    {
+      "name": "Munmun De Choudhury",
+      "department": "School of Interactive Computing",
+      "research_focus": "Computational social science, mental health NLP, social computing, large language model alignment with counseling competencies.",
+      "email": "munmund@gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.munmund.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Dynamics and Well-Being Laboratory (SocWeB Lab)",
+      "funding": "NSF, NIH, Mozilla, Microsoft, Facebook, Yahoo! (over $14 million in research grants)",
+      "sample_publications": [
+        "Do Large Language Models Align with Core Mental Health Counseling Competencies? (2025, NAACL)",
+        "Lived Experience Not Found: LLMs Struggle to Align with Experts on Addressing Adverse Drug Reactions from Psychiatric Medication Use (2025, NAACL)",
+        "Characterizing and Detecting Anti-Asian Dangerous Speech and Estimating the Prevalence of Misinformation (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cc.gatech.edu/people/munmun-de-choudhury",
+        "http://www.munmund.net/"
+      ]
+    },
+    {
+      "name": "Mark Riedl",
+      "department": "School of Interactive Computing",
+      "research_focus": "Human-centered artificial intelligence, automated story generation, computational creativity, explainable AI, NLP, generative AI.",
+      "email": "riedl@cc.gatech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cc.gatech.edu/people/mark-riedl",
+      "website": "https://eilab.gatech.edu/mark-riedl.html",
+      "google_scholar": "https://scholar.google.com/citations?user=Yg_QjxcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Entertainment Intelligence and Human-Centered AI Lab",
+      "funding": "NSF CAREER Award, DARPA Young Faculty Award, ONR, U.S. Army",
+      "sample_publications": [
+        "Making Large Language Models into World Models with Precondition and Effect Knowledge (2025, COLING)",
+        "Reducing Non-Normative Text Generation from Language Models (2020, INLG)",
+        "Creating Suspenseful Stories: Iterative Planning with Large Language Models (2024, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of ML@GT. Email obfuscated on official sites; not guessed.",
+      "sources": [
+        "https://www.cc.gatech.edu/people/mark-riedl",
+        "https://eilab.gatech.edu/mark-riedl.html"
+      ]
+    },
+    {
+      "name": "Sonia Chernova",
+      "department": "School of Interactive Computing",
+      "research_focus": "Robotics, human-robot interaction, explainable AI, Vision-Language Models (VLMs) for robot fault recovery and navigation.",
+      "email": "chernova@cc.gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Robot Autonomy and Interactive Learning (RAIL) lab, AI-CARING",
+      "funding": "NSF AI Institute for Collaborative Assistance and Responsive Interaction for Networked Groups (AI-CARING)",
+      "sample_publications": [
+        "ARMOR: Adaptive Round-based Multi-task mOdel for Robotic failure detection and reasoning (2025, arXiv)",
+        "Explainable ai for robot failures: Generating explanations that improve user assistance in fault recovery (2021, HRI)",
+        "Sim2real predictivity: Does evaluation in simulation predict real-world performance? (2020, IEEE RAL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cc.gatech.edu/people/sonia-chernova",
+        "https://research.gatech.edu/robotics/faculty-contact-list"
+      ]
+    },
+    {
+      "name": "Danfei Xu",
+      "department": "School of Interactive Computing",
+      "research_focus": "Robot learning, Vision-Language-Action (VLA) models, long-horizon reasoning with generative models, neuro-symbolic models.",
+      "email": "danfei@gatech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cc.gatech.edu/people/danfei-xu",
+      "website": "https://faculty.cc.gatech.edu/~danfei/",
+      "google_scholar": "https://scholar.google.com/citations?user=J5D4kcoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Robot Learning and Reasoning Lab (RL2)",
+      "funding": null,
+      "sample_publications": [
+        "Emergence of Human to Robot Transfer in Vision-Language-Action Models (2026, RSS)",
+        "Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications (2025, arXiv)",
+        "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cc.gatech.edu/people/danfei-xu",
+        "https://faculty.cc.gatech.edu/~danfei/"
+      ]
+    },
+    {
+      "name": "Siddharth Karamcheti",
+      "department": "School of Interactive Computing",
+      "research_focus": "Robotics, multimodal machine learning, vision-language-action models, representation learning, human-robot interaction.",
+      "email": "skaramcheti@gatech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.siddkaramcheti.com/",
+      "website": "https://www.siddkaramcheti.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am recruiting multiple PhD students this cycle to join my lab at Georgia Tech (starting in Fall 2026)! Please apply to the PhD Program through the School of Interactive Computing",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "OpenVLA: An Open-Source Vision-Language-Action Model (2024, CoRL)",
+        "Language-Driven Representation Learning for Robotics (2023, RSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Fall 2026 faculty; actively recruiting PhDs for the target cycle.",
+      "sources": [
+        "https://www.siddkaramcheti.com/",
+        "https://scouts.yutori.com/c36157b3-2d00-4bf1-9f45-0d0b57a63349"
+      ]
+    },
+    {
+      "name": "Ashok Goel",
+      "department": "School of Computer Science",
+      "research_focus": "LLMs in education, virtual agents, cognitive AI, VQA (Visual Question Answering), self-explanation in interactive AI agents.",
+      "email": "ashok.goel@cc.gatech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Virtual Experimental Research Assistant (VERA)",
+      "funding": "NSF National AI Institute in adult learning and online education (AI-ALOE)",
+      "sample_publications": [
+        "Knowledge Model Prompting Increases LLM Performance on Planning Tasks (2026, arXiv)",
+        "T2MM: An LLM Supported Architecture For Inquiry-Based Modeling (2026, Unspecified Venue)",
+        "Combining cognitive and generative ai for self-explanation in interactive ai agents (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Chief Scientist at C21U (Center for 21st Century Universities), PI of National AI Institute.",
+      "sources": [
+        "https://c21u.gatech.edu/news/2023/03/assessing-student-learning-age-ai-white-paper-highlights-need-faculty-adaptation-and"
+      ]
+    }
+  ]
+}

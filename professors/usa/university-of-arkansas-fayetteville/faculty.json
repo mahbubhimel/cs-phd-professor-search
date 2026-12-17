@@ -1,0 +1,226 @@
+{
+  "university": "University of Arkansas, Fayetteville",
+  "short_name": "UArk",
+  "country": "United States",
+  "domain": "uark.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Khoa Luu",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Multimodal Large Language Models (LMMs), Vision-Language Models, AI Hallucination Mitigation, Video Scene Graph Generation",
+      "email": "khoaluu@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uark-cviu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=JPAl8-gAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Vision and Image Understanding (CVIU) Lab - Multimodal Foundation Models for Precision Agriculture and Smart Health",
+      "funding": "NSF CAREER Award ($499,728) - Research into AI Hallucinations in LMMs",
+      "sample_publications": [
+        "HyperGLM: HyperGraph for Video Scene Graph Generation and Anticipation (2025, Computer Vision and Pattern Recognition (CVPR))",
+        "Insect-Foundation: A Foundation Model and Large Multimodal Dataset for Vision-Language Insect Understanding (2025, International Journal of Computer Vision (IJCV))",
+        "Hallucination Prediction and Mitigation in Large Vision-Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published 3 Tier A papers in 2025.",
+      "sources": [
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty.php",
+        "https://news.uark.edu/articles/78724/computer-scientist-receives-nsf-career-award-to-support-research-into-ai-hallucinations-",
+        "https://uark-cviu.github.io/"
+      ]
+    },
+    {
+      "name": "Thi Hoang Ngan Le",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Vision-Language Models, Egocentric Video-Language, Medical Visual Question Answering (VQA), Grounded Reasoning in LLMs",
+      "email": "thile@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8ck0k_UAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence and Computer Vision (AICV) Lab - Interpretable AI for Chest X-Rays (ItpCtrl-AI)",
+      "funding": "NSF CAREER Award ($499,556) - Biologically inspired multimodal framework for video analytics",
+      "sample_publications": [
+        "Progressive Multi-granular Alignments for Grounded Reasoning in Large Vision-Language Models (2026, Association for the Advancement of Artificial Intelligence Conference (AAAI))",
+        "HENASY: Learning to Assemble Scene-Entities for Interpretable Egocentric Video-Language Model (2024, Conference on Neural Information Processing Systems (NeurIPS))",
+        "Language-driven 6-dof grasp detection using negative prompt guidance (2024, European Conference on Computer Vision (ECCV))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Commonly goes by Ngan Le. Published 3 Tier A papers in 2024-2026.",
+      "sources": [
+        "https://engineering.uark.edu/directory/profile/uid/thile",
+        "https://news.uark.edu/articles/79972/ngan-le-receives-prestigious-nsf-career-award-for-ai-research",
+        "https://openreview.net/profile?id=~Ngan_Le1"
+      ]
+    },
+    {
+      "name": "Xintao Wu",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Trustworthy Large Language Models, LLM Social Bias, Differential Privacy in LLMs, Text-Attributed Graphs with LLMs",
+      "email": "xintaowu@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sail.uark.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=ABnrRqQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Awareness and Intelligent Learning (SAIL) Lab - Trustworthy LLMs and Causal Representation Learning",
+      "funding": "NIH (1R01GM103309) / NSF (IIS-1502273) - Privacy preserving and fairness-aware data mining",
+      "sample_publications": [
+        "LLM-Enhanced Energy Contrastive Learning for Out-of-Distribution Detection in Text-Attributed Graphs (2026, Association for the Advancement of Artificial Intelligence Conference (AAAI))",
+        "Evidencing LLM Misuse: A Hands-on Forensic Tutorial on Copyright Infringement and Plagiarism Detection (2026, Knowledge Discovery and Data Mining (KDD))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sail.uark.edu/",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/39611",
+        "https://engineering.uark.edu/directory/profile/uid/xintaowu"
+      ]
+    },
+    {
+      "name": "Lu Zhang",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Fair Machine Learning, Causal Inference, Robust NLP, LLM-Powered Agents, NLP Adversarial Attacks",
+      "email": "lz006@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wordpressua.uark.edu/lz006/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award - Long-term fairness in sequential decision making",
+      "sample_publications": [
+        "FairAgent: Democratizing Fairness-Aware Machine Learning with LLM-Powered Agents (2025, Conference Paper)",
+        "Implications of Minimum Description Length for Adversarial Attack in Natural Language Processing (2024, Entropy)",
+        "Textual Adversarial attack with Minimal PErturbation in a Reduced Search Space (2021, Association for Computational Linguistics (ACL)/EMNLP venues)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar blocked/inaccessible during verification. Published 3 Tier A/B papers since 2021.",
+      "sources": [
+        "https://wordpressua.uark.edu/lz006/",
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty/uid/lz006"
+      ]
+    },
+    {
+      "name": "Qinghua Li",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "LLMs for Cybersecurity, Secure Fine-Tuning, Vulnerability Scoring using LLMs, Fuzzing via LLM Prompts",
+      "email": "qinghual@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haic.uark.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for strong Ph.D. and M.S. students with an interest in cybersecurity and privacy",
+      "lab_or_projects": "Human- and AI-Centered Cybersecurity Lab (HAIC)",
+      "funding": "NSF I/UCRC Center for Infrastructure Trustworthiness in Energy Systems (CITES) Site Director",
+      "sample_publications": [
+        "DiSec: Mitigating Backdoors in Pre-trained Language Models via Disentanglement of Adversarial Weights for Secure Fine-Tuning (2026, Association for Computational Linguistics (ACL) Findings)",
+        "Towards Robust LLM-Enabled Fuzzing: Enhancing Test Generation Prompts via Execution Feedback (2026, IEEE CSR)",
+        "JewelCVSS: A Domain-Tuned LLM for Automated Vulnerability Scoring (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://haic.uark.edu/",
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty.php"
+      ]
+    },
+    {
+      "name": "Susan Gauch",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Natural Language Processing, Emotion Analysis, Conversational Emotion Recognition, Annotator Disagreement in NLP",
+      "email": "sgauch@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Contrastive Learning for Conversational Emotion Recognition Using Knowledge Enhancement of Large Language Models (2025, ScitePress)",
+        "NUTMEG: Separating Signal From Noise in Annotator Disagreement (2025)",
+        "Detecting Fake News Through Emotion Analysis (2021)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty.php",
+        "https://scholarworks.uark.edu/dtscuht/14/"
+      ]
+    },
+    {
+      "name": "Tuan Dang",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Vision-Language Models in Robotics, Zero-Shot Visual Navigation with LLMs/VLMs",
+      "email": "tuand@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cogniboticslab.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=IEvlMosAAAAJ&hl=vi",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/126/5891",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Full funding (tuition + stipend) for Spring/Fall 2026 PhD students",
+      "lab_or_projects": "Cognitive Robotics Lab - Robot learning, 3D perception, and machine learning for robotics",
+      "funding": null,
+      "sample_publications": [
+        "T2-Nav: Algebraic-Topology-Aware Temporal Graph Memory and Loop Detection for Zero-Shot Visual Navigation (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cogniboticslab.org/joinus.php",
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty.php"
+      ]
+    },
+    {
+      "name": "Yanjun Pan",
+      "department": "Department of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Prompt Engineering on LLMs for 5G Protocols, LLM-Enabled Fuzzing, Cybersecurity",
+      "email": "yanjunp@uark.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=JSUtMwsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Towards Robust LLM-Enabled Fuzzing: Enhancing Test Generation Prompts via Execution Feedback (2026, IEEE CSR)",
+        "Formal Verification with Real-world Prompting on Large Language Models (LLMs) for 5G and NextG protocols (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Works in an applied domain (Cybersecurity/Networking) where LLMs are used incidentally.",
+      "sources": [
+        "https://engineering.uark.edu/electrical-engineering-computer-science/electrical-engineering-faculty.php",
+        "https://orcid.org/0000-0001-6425-7102"
+      ]
+    }
+  ]
+}

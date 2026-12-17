@@ -1,0 +1,13 @@
+{
+  "name": "United Arab Emirates",
+  "institutes": {
+    "mbzuai.ac.ae": "Institute of Foundation Models (IFM), MBZUAI — flagship LLM institute (LLM360 / K2 open models; Arabic-centric LLM work, e.g., the Jais family) / Department of Natural Language Processing / Department of Machine Learning / Department of Computer Vision"
+  },
+  "institute_hint": "\"{university} AI research institute\" OR \"{short} NLP group\" (search for it; enumerate the university's own AI/NLP/ML institutes, departments, and named research centers)",
+  "affiliate_domains": {},
+  "email_pattern_note": "MBZUAI addresses often follow a firstname.lastname@{dom} convention, which makes guessing tempting — do NOT do it.",
+  "email_extra_rules": [
+    "If a page shows only a generic/placeholder or departmental address (e.g., info@{dom}, admissions@{dom}), that is NOT the person's address — keep searching other authoritative pages; if nothing concrete is found, return \"Not found\" and say \"no personal address published\" in the basis.",
+    "A full address printed in a recent (2023+) paper the person authored while at {university} (e.g., an arXiv PDF's corresponding-author footnote) is acceptable — record the paper's URL as the source."
+  ]
+}

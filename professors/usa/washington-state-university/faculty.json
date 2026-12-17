@@ -1,0 +1,309 @@
+{
+  "university": "Washington State University",
+  "short_name": "WSU",
+  "country": "United States",
+  "domain": "wsu.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Honghao Wei",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Reinforcement Learning with Human Feedback (RLHF), LLM Alignment, Safe Reinforcement Learning, Optimization",
+      "email": "honghao.wei@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://honghaow.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=3nvACFcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am looking for motivated graduate students... highly motivated students with strong backgrounds in mathematics, reinforcement learning... to work with me\" (2026-2027 cycle)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Safety in Reinforcement Learning with Human Feedback via Rectified Policy Optimization (2025, NeurIPS)",
+        "Reinforcement Learning from Human Feedback without Reward Inference: Model-Free Algorithm and Instance-Dependent Analysis (2024, RLC)",
+        "Towards Fast Safe Online Reinforcement Learning via Policy Finetuning (2026, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Selected as AAAI 2026 New Faculty Highlights.",
+      "sources": [
+        "https://honghaow.me/",
+        "https://aaai.org/conference/aaai/aaai-26/new-faculty-highlights-program/",
+        "https://school.eecs.wsu.edu/2026/01/13/researchers-present-at-top-ai-conferences/"
+      ]
+    },
+    {
+      "name": "Trong Nghia Hoang",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Trustworthy AI across modalities, Large Language Models (LLM), Generative AI, Federated Learning, Meta Learning",
+      "email": "trongnghia.hoang@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://htnghia87.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=E-kZZeQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentions incoming PhD students for 2025 and 2026 on personal website",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2026) to improve the reliability of large AI models",
+      "sample_publications": [
+        "Principled Design for Trustworthy AI: Interpretability, Robustness, and Safety Across Modalities (2025, ICLR)",
+        "Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data (2025, OpenReview)",
+        "Rethinking Offline Optimization as Distributional Translation via Probabilistic Bridge (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organizing ICLR 2026 Workshop on Trustworthy AI across Modalities.",
+      "sources": [
+        "https://htnghia87.github.io/",
+        "https://news.wsu.edu/news/2026/05/21/nghia-hoang-receives-nsf-career-award-for-ai-research/",
+        "https://school.eecs.wsu.edu/directory/wsu-profile/trongnghia.hoang/"
+      ]
+    },
+    {
+      "name": "Abhishek Moitra",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Large Language Model Optimization, Scalable Vision-Language AI, Hardware-Algorithm Co-design",
+      "email": "abhishek.moitra@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Mv7T17QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Do we really need a large number of visual prompts? (2024, Neural Networks)",
+        "Rate coding or direct coding: Which one is better for accurate, robust, and energy-efficient spiking neural networks? (2022, ICASSP)",
+        "XploreNAS: Explore Adversarially Robust & Hardware-efficient Neural Architectures for Non-ideal Xbars (2023, ACM Transactions on Embedded Computing Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined WSU in 2025. Listed primary research interest includes 'Large Language Model Optimization'.",
+      "sources": [
+        "https://school.eecs.wsu.edu/directory/wsu-profile/abhishek.moitra/",
+        "https://vcea.wsu.edu/2025/08/01/voiland-college-welcomes-new-faculty-for-2025-26/"
+      ]
+    },
+    {
+      "name": "Yan Yan",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Uncertainty Quantification for LLMs, Conformal Prediction, Vision-Language Models (VLM), Risk-Aware Robust Learning",
+      "email": "yan.yan1@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yanyan.pro/",
+      "google_scholar": "https://scholar.google.com/citations?user=A6co_BAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"In Fall 2026 and Spring 2027, I have multiple openings for postdocs and Ph.D students...\"",
+      "lab_or_projects": "ROMA Lab - Robust and stochastic optimization for machine learning",
+      "funding": "NSF CAREER Award #2443828 (2025) and NSF Award #2519063 (2026) for robust AI and machine learning",
+      "sample_publications": [
+        "Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models (2026, ICML)",
+        "Direct Prediction Set Minimization via Bilevel Conformal Classifier Training (2025, ICML)",
+        "Conformal Prediction Sets for Deep Generative Models via Reduction to Conformal Regression (2025, UAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yanyan.pro/",
+        "https://school.eecs.wsu.edu/2025/09/02/researchers-receive-nsf-career-awards/"
+      ]
+    },
+    {
+      "name": "Janardhan Rao (Jana) Doppa",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Offline Reinforcement Learning, Conformal Prediction for Deep Classifiers and LLMs, Adaptive Experimental Design",
+      "email": "jana.doppa@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.wsu.edu/~jana/",
+      "google_scholar": "https://scholar.google.com/citations?user=x2mdFuwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI to Accelerate Science and Engineering",
+      "funding": "NSF CAREER Award (2019)",
+      "sample_publications": [
+        "Online Optimization for Offline Safe Reinforcement Learning (2025, NeurIPS)",
+        "Improving Uncertainty Quantification of Deep Classifiers via Neighborhood Conformal Prediction (2025, UAI)",
+        "Black-Box Optimization From Small Offline Datasets via Meta Learning with Synthetic Tasks (2026, AISTATS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequently co-authors with Yan Yan and Venera Arnaoudova on uncertainty quantification for deep generative models/LLMs.",
+      "sources": [
+        "https://eecs.wsu.edu/~jana/",
+        "https://school.eecs.wsu.edu/2026/01/13/researchers-present-at-top-ai-conferences/"
+      ]
+    },
+    {
+      "name": "Venera Arnaoudova",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Software Engineering AI, Code Generation via LLMs, Source Code Readability, LLM Generative Prediction Sets",
+      "email": "venera.arnaoudova@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.veneraarnaoudova.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2020)",
+      "sample_publications": [
+        "Generative Prediction Sets for Deep Generative Models (2025, UAI)",
+        "Improving Source Code Readability: Theory and Practice (2019, TSE - recent LLM experiments added)",
+        "Automatic Classification of Software Artifacts in Open-Source Applications (2018, MSR - heavily cited)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain. Explores how LLMs interpret source code readability and develops conformal prediction sets for code generation.",
+      "sources": [
+        "https://www.veneraarnaoudova.com/",
+        "https://school.eecs.wsu.edu/research/software-engineering/wsu-profile/venera.arnaoudova/"
+      ]
+    },
+    {
+      "name": "Lawrence Holder",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "LLM Evaluation (AIQ Framework), Multimodal Time Series + LLMs for Health, Graph Mining",
+      "email": "holder@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.wsu.edu/~holder",
+      "google_scholar": "https://scholar.google.com/citations?user=SjPX43QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multi-Stream Graph Mining",
+      "funding": "NIH Training Program in Gerontechnology (Co-Director)",
+      "sample_publications": [
+        "The Artificial Intelligence Quotient (AIQ): Measuring Machine Intelligence Based on Multi-Domain Complexity and Similarity (2025, AI)",
+        "A Feature-Augmented Transformer Model to Recognize Functional Activities From in-the-Wild Smartwatch Data (2026, IEEE Journal of Biomedical and Health Informatics)",
+        "Measuring the Complexity of Domains Used to Evaluate AI Systems (2020, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline/Applied Domain. Focuses heavily on the evaluation of LLMs and embedding them into intelligent systems.",
+      "sources": [
+        "https://eecs.wsu.edu/~holder/msgm/people.html",
+        "https://eecs.wsu.edu/~holder/pubs/Pereyda-AI-2025.pdf"
+      ]
+    },
+    {
+      "name": "Diane J. Cook",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Medical/Clinical NLP, Smart Environments, LLM Integration for Cognitive Health Interventions",
+      "email": "djcook@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://eecs.wsu.edu/~cook",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CASAS Smart Home Project (Director)",
+      "funding": "NIH R44AG078121 (National Institute on Aging)",
+      "sample_publications": [
+        "CogProg: Utilizing large language models to forecast in-the-moment health assessment (2025, ACM Transactions on Computing for Healthcare)",
+        "HDTwin: Building a human digital twin using large language models for cognitive diagnosis (2024, Preprint/JMIR)",
+        "Deep learning for early detection of mild cognitive impairment using smart home ambient sensor data (2022, Methods of Information in Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain. Collaborates with Lawrence Holder on combining time-series with LLMs for behavioral/health suggestions.",
+      "sources": [
+        "https://liveforever.club/resources/diane-cook",
+        "https://eecs.wsu.edu/~cook/pubs/llm25.pdf"
+      ]
+    },
+    {
+      "name": "Ananth Kalyanaraman",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Agricultural NLP/LLMs, RAG (Retrieval-Augmented Generation) Pipelines, Knowledge-grounded LLMs, Graph Analytics",
+      "email": "ananth@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.wsu.edu/~ananth/",
+      "google_scholar": "https://scholar.google.com/citations?user=x4_uRSUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AgAID Institute (Director) - Agricultural AI for Transforming Workforce and Decision Support",
+      "funding": "NSF-USDA NIFA ($20M) - AgAID AI Institute",
+      "sample_publications": [
+        "A Chatbot for potato nematode researchers and extension scientists (2026, AgAID)",
+        "PhenoTracker: A machine learning model to track grape phenology (2025, ICS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain. His AgAID institute actively deploys LLM chatbots and RAG workflows (Retrieval-Augmented Generation) for agricultural applications.",
+      "sources": [
+        "https://eecs.wsu.edu/~ananth/",
+        "https://agaid.org/",
+        "https://washacad.org/wp-content/uploads/2026/01/AgAID-Ananth-WSAS_1.12.26.pdf"
+      ]
+    },
+    {
+      "name": "Assefaw Gebremedhin",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Cybersecurity NLP, LLM-generated code detection, Generative Machine Learning, Network Science",
+      "email": "assefaw.gebremedhin@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.wsu.edu/~assefaw",
+      "google_scholar": "https://scholar.google.com/citations?user=iQs7spsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scalable Algorithms for Data Science (SCADS) Lab (Director)",
+      "funding": "DoD VICEROY Northwest Institute for Cybersecurity Education and Research (CySER)",
+      "sample_publications": [
+        "LLM-Based Explainable Detection of LLM-Generated Code in Python Programming Courses (2026, SIGCSE)",
+        "Generative Machine Learning Models for Intrusion Detection (2024, CSUR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain. Integrating NLP and deep learning into data provenance for cyberattack detection, and researching LLMs in education settings.",
+      "sources": [
+        "https://www.eecs.wsu.edu/~assefaw/",
+        "https://school.eecs.wsu.edu/directory/wsu-profile/assefaw.gebremedhin/"
+      ]
+    },
+    {
+      "name": "Parteek Kumar",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Conversational AI, AI Agents",
+      "email": "parteek.kumar@wsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=w5-YIk0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DLI Workshops and student-led AI projects",
+      "funding": "NVIDIA Deep Learning Institute (DLI) Gold-Tier Campus Ambassador",
+      "sample_publications": [
+        "Improving Hate Speech Classification Through Ensemble Learning and Explainable AI Techniques (2024, Arabian Journal for Science and Engineering)",
+        "Learner Attentiveness and Engagement Analysis in Online Education Using Computer Vision (2024, arXiv)",
+        "Deep Learning based Sentiment Analysis using Convolution Neural Network (2018, Arabian Journal for Science and Engineering)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Associate Professor (Career Track). Primarily teaches but directs student applied NLP and multimodal AI projects.",
+      "sources": [
+        "https://school.eecs.wsu.edu/academics/graduate-program/software-engineering-online-ms/",
+        "https://news.wsu.edu/announcements/wsu-eecs-faculty-parteek-kumar-recognized-by-nvidia-dli-as-gold%E2%80%91tier-campus-ambassador/"
+      ]
+    }
+  ]
+}

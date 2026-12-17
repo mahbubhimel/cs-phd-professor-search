@@ -1,0 +1,142 @@
+{
+  "university": "University of Prince Edward Island",
+  "short_name": "UPEI",
+  "country": "Canada",
+  "domain": "upei.ca",
+  "collected": "2026-07-03",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Paul Sheridan",
+      "department": "School of Mathematical and Computational Sciences",
+      "research_focus": "Language AI, Knowledge Representation, Large Language Models (LLM), Computational Text Analysis",
+      "email": "pasheridan@upei.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://paul-sheridan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=n4TnvgsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Green(er) NLP for Topic Classification (Investigating LLM energy demands and green NLP paradigms)",
+      "funding": "UPEI Internal Research Grant 6011874",
+      "sample_publications": [
+        "Heaps' Law in GPT-Neo Large Language Model Emulated Corpora (2023, EVIA / NTCIR)",
+        "A Fisher's Exact Test Justification of the TF-IDF Term-Weighting Scheme (2026, The American Statistician)",
+        "A Classification Benchmark Based on the Literary Theme Ontology (2026, Journal of Open Humanities Data)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary Natural Language Processing (NLP) researcher at UPEI. Actively investigates Large Language Models (LLM) behaviors (e.g., GPT-Neo text generation properties). Co-supervised an Honours thesis on fine-tuning Bidirectional Encoder Representations from Transformers (BERT) for inclusive disability language in 2025. Heaps' Law Research Context: Heaps' Law is an empirical principle in computational linguistics dictating that vocabulary size grows sublinearly with document length (Analogy: Like exploring a new city, you initially encounter many new sights, but over time, novel discoveries become rare as you mostly see variations of familiar structures). Sheridan applies this to evaluate GPT-Neo and generative AI text corpora, ensuring that AI-generated vocabulary diversity authentically mimics human linguistic scaling rather than mathematically repeating a narrow vocabulary.",
+      "sources": [
+        "https://www.upei.ca/directory/department/11905",
+        "https://paul-sheridan.github.io/",
+        "https://arxiv.org/abs/2311.06377"
+      ]
+    },
+    {
+      "name": "Kristina Kupferschmidt",
+      "department": "School of Mathematical and Computational Sciences",
+      "research_focus": "Human-Centered AI, Clinical Natural Language Processing (NLP), Large Language Models (LLM) in Healthcare, LLM Interpretability",
+      "email": "kkupferschmidt@upei.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "KidsAbility LLM project (Analyzing clinical documentation burden reduction via custom LLMs)",
+      "funding": null,
+      "sample_publications": [
+        "KidsAbility LLM Report: Creation of a Custom Language Model for Pediatric Occupational Therapy Documentation (2025, KidsAbility/UWaterloo)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong affiliation: Vector Institute for Artificial Intelligence. Co-chaired the Large Language Models (LLM) and Natural Language Processing (NLP) session at Canadian AI 2025. Co-leads an AI in Healthcare summer program at UPEI.",
+      "sources": [
+        "https://www.upei.ca/directory/faculty/11988",
+        "https://islandscholar.ca/people/kkupferschmidt",
+        "https://www.researchgate.net/profile/Kristina-Kupferschmidt-2"
+      ]
+    },
+    {
+      "name": "Christopher Power",
+      "department": "School of Mathematical and Computational Sciences",
+      "research_focus": "Human-Computer Interaction (HCI), Web Accessibility, Natural Language Processing (NLP) intersections (Toxic/Inclusive Language Detection)",
+      "email": "cdspower@upei.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly states \"Seeking Students: Master and Doctoral\"",
+      "lab_or_projects": "Toxic/Inclusive Language Detection using NLP (Supervised 2025 thesis on fine-tuning BERT models for academic writing)",
+      "funding": null,
+      "sample_publications": [
+        "Whose responsibility is accessibility in games anyway? Everyone. (2023, INTERACT)",
+        "Mapping virtual reality controls to inform design of accessible user experiences. (2023, INTERACT)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Joint/Administrative role: Associate Dean, Graduate Studies and Research. While his core focus is Human-Computer Interaction (HCI), he directly co-supervised recent Natural Language Processing (NLP) work involving Bidirectional Encoder Representations from Transformers (BERT) and language models.",
+      "sources": [
+        "https://islandscholar.ca/people/cdspower",
+        "https://www.upei.ca/directory/department/11951",
+        "https://orcid.org/0000-0001-9486-8043"
+      ]
+    },
+    {
+      "name": "Pouya Faroughi",
+      "department": "School of Mathematical and Computational Sciences",
+      "research_focus": "Predictive Analytics, Statistical Modeling, Natural Language Processing (NLP) Intersections (Heaps' Law and Generative AI)",
+      "email": "pfaroughi@upei.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recently advertised for student research assistants with machine learning expertise (May 2025)",
+      "lab_or_projects": "Heaps' law in computational linguistics and generative AI (Co-supervised student projects)",
+      "funding": null,
+      "sample_publications": [
+        "Generalized Poisson regression model: properties, residual analysis, and machine learning (2024, Quality & Quantity)",
+        "Generalized Poisson random variable: its distributional properties and actuarial applications (2024, Cambridge University Press)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Primarily works in applied statistics, but co-supervises computational linguistics and Natural Language Processing (NLP) projects with Dr. Paul Sheridan. Heaps' Law Research Context: Heaps' Law is an empirical principle in computational linguistics dictating that vocabulary size grows sublinearly with document length (Analogy: Like exploring a new city, you initially encounter many new sights, but over time, novel discoveries become rare as you mostly see variations of familiar structures). Faroughi applies this statistical model to evaluate GPT-Neo and generative AI text corpora, ensuring that AI-generated vocabulary diversity authentically mimics human linguistic scaling.",
+      "sources": [
+        "https://www.upei.ca/directory/department/11905",
+        "https://scienceatlantic.ca/wp-content/uploads/2024-2025-Yearbook.pdf",
+        "https://www.researchgate.net/publication/398742483_Generalized_Poisson_regression_model_properties_residual_analysis_and_machine_learning"
+      ]
+    },
+    {
+      "name": "David LeBlanc",
+      "department": "School of Mathematical and Computational Sciences",
+      "research_focus": "Computational Linguistics, Natural Language Processing (NLP), First Language Acquisition",
+      "email": "dcleblanc@upei.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.csit.upei.ca/~dleblanc/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cross-cultural interface design (Translating interfaces via cultural-based designs)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Profile explicitly lists Natural Language Processing (NLP) and Computational Linguistics as primary interests, but recent publication activity could not be independently verified.",
+      "sources": [
+        "https://islandscholar.ca/people/dcleblanc",
+        "http://www.csit.upei.ca/~dleblanc/",
+        "https://www.upei.ca/directory/department/11905"
+      ]
+    }
+  ]
+}

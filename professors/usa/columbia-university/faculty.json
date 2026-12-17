@@ -1,0 +1,565 @@
+{
+  "university": "Columbia University",
+  "short_name": "Columbia",
+  "country": "United States",
+  "domain": "columbia.edu",
+  "us_news_cs_rank": 13,
+  "collected": "2026-06-27",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "John Hewitt",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, RAG (Retrieval-Augmented Generation—an AI framework that improves the quality of LLM responses by grounding the model on external sources of knowledge), Interpretability",
+      "email": "jh5020@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.columbia.edu/~johnhew/",
+      "google_scholar": "https://scholar.google.com/citations?user=7C27kVMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I plan to admit roughly two students in the upcoming cycle (for students starting Fall 2026)",
+      "lab_or_projects": "John's As-Yet Unnamed Lab - developing neural language systems, deeply understanding them, and precisely controlling them",
+      "funding": null,
+      "sample_publications": [
+        "Neologism Learning for Controllability and Self-Verbalization (2026, ICLR)",
+        "Instruction Following without Instruction Tuning (2025, Preprint)",
+        "Backpack Language Models (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~johnhew/",
+        "https://scholar.google.com/citations?user=7C27kVMAAAAJ"
+      ]
+    },
+    {
+      "name": "Kathleen McKeown",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Summarization, Natural Language Generation, Social Media Analysis",
+      "email": "kathy@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.columbia.edu/~kathy/",
+      "google_scholar": "https://scholar.google.com/citations?user=ujDhg2sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DETAiLS: A project for predicting scientific impact",
+      "funding": "NSF (Historical CAREER / Presidential Young Investigator)",
+      "sample_publications": [
+        "Exploring Chain-of-Thought Reasoning for Steerable Pluralistic Alignment (2025, EMNLP)",
+        "LiveNewsBench: Evaluating LLM Web Search Capabilities with Freshly Curated News (2026, ICLR Submission)",
+        "Forecasting Communication Derailments Through Conversation Generation (2025, ACL INLG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "http://www.cs.columbia.edu/~kathy/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/kathleen-mckeown"
+      ]
+    },
+    {
+      "name": "Smaranda Muresan",
+      "department": "Computer Science (Barnard College, Columbia Affiliate)",
+      "research_focus": "Human-centric NLP, Argument Mining, Figurative Language Processing, Text Generation",
+      "email": "smuresan@barnard.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.cs.columbia.edu/~smara/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Smaranda_Muresan1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-centric NLP for social good, explainable models, human-AI collaboration",
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "Exploring Chain-of-Thought Reasoning for Steerable Pluralistic Alignment (2025, EMNLP)",
+        "Forecasting Communication Derailments Through Conversation Generation (2025, ACL INLG)",
+        "Death of the Novel(ty): Beyond N-Gram Novelty as a Metric for Textual Creativity (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: Barnard College and Columbia CS Affiliate.",
+      "sources": [
+        "https://www.cs.columbia.edu/~smara/",
+        "https://datascience.columbia.edu/people/smaranda-muresan/"
+      ]
+    },
+    {
+      "name": "Zhou Yu",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Spoken Dialogue Systems, Multimodal Machine Learning",
+      "email": "zy2461@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.columbia.edu/~zhouyu/",
+      "google_scholar": "https://scholar.google.com/citations?user=jee2Dy0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DAPlab - Real-time interactive intelligent systems; Arklex.ai",
+      "funding": "Amazon Alexa Prize (2018)",
+      "sample_publications": [
+        "Task-oriented asking with fact-level masking (2023, arXiv)",
+        "Towards next-generation intelligent assistants leveraging llm techniques (2023, ACM SIGKDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~zhouyu/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/zhou-yu"
+      ]
+    },
+    {
+      "name": "David M. Blei",
+      "department": "Statistics / Computer Science",
+      "research_focus": "Topic Modeling, Language Models, Causal Inference, Bayesian Methods",
+      "email": "david.blei@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.columbia.edu/~blei/",
+      "google_scholar": "https://scholar.google.com/citations?user=8OYE6iEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Blei Lab - probabilistic topic modeling and robust text classifiers",
+      "funding": "ONR Young Investigator, Sloan Fellowship (Historical)",
+      "sample_publications": [
+        "Estimating the hallucination rate of generative AI (2024, NeurIPS)",
+        "Data Augmentations for Improved (Large) Language Model Generalization (2023, NeurIPS)",
+        "Revisiting topic-guided language models (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Stats and CS.",
+      "sources": [
+        "http://www.cs.columbia.edu/~blei/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/david-m-blei"
+      ]
+    },
+    {
+      "name": "Richard Zemel",
+      "department": "Computer Science",
+      "research_focus": "LLMs, Fairness, Vision-Language-Action Models, Representation Learning",
+      "email": "zemel@cs.columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.columbia.edu/~zemel/",
+      "website": "https://www.cs.columbia.edu/~zemel/",
+      "google_scholar": "https://scholar.google.com/citations?user=iBeDoRAAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Richard_S._Zemel1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I typically recruit one or two PhD students to join Zgroup each year. Prospective PhD students should apply to the PhD program.",
+      "lab_or_projects": "Zgroup - A Framework for Responsible LLM Deployment in a Changing World",
+      "funding": "NSF AI Institute for Artificial and Natural Intelligence (ARNI)",
+      "sample_publications": [
+        "Whom to Query for What: Adaptive Group Elicitation via Multi-Turn LLM Interactions (2026, ICLR)",
+        "Confidence Calibration in Vision-Language-Action Models (2025, CoRR)",
+        "Differentially Private Decoding in Large Language Models (2022, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~zemel/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/richard-zemel"
+      ]
+    },
+    {
+      "name": "Elias Bareinboim",
+      "department": "Computer Science",
+      "research_focus": "Causal Inference, LLMs, AI Safety",
+      "email": "eb@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://causalai.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=r5U-D7YAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Elias_Bareinboim2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Causal Artificial Intelligence Lab",
+      "funding": "DARPA Young Faculty Award, ONR Young Investigator Award",
+      "sample_publications": [
+        "Epidemiology of Large Language Models: A Benchmark for Observational Distribution Knowledge (2025, ICLR)",
+        "Causal Chain of Prompting (2024, arXiv)",
+        "Causal Fairness Analysis (2024, ECAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://causalai.net/",
+        "https://scholar.google.com/citations?user=r5U-D7YAAAAJ"
+      ]
+    },
+    {
+      "name": "Yunzhu Li",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models, Robotics, Embodied Intelligence, Language-Conditioned Control",
+      "email": "yunzhu.li@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yunzhuli.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yunzhu_Li1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD Applicants: Please submit your application to the CS PhD program, and mention me as one of your Faculty of Interest.",
+      "lab_or_projects": "Robotic Perception, Interaction, and Learning Lab (RoboPIL) - CodeDiffuser",
+      "funding": "Amazon Research Award (2024), Toyota Research Institute (TRI)",
+      "sample_publications": [
+        "CodeDiffuser: Attention-Enhanced Diffusion Policy via VLM-Generated Code for Instruction Ambiguity (2025, Preprint)",
+        "Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations (2024, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://yunzhuli.github.io/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/yunzhu-li"
+      ]
+    },
+    {
+      "name": "Micah Goldblum",
+      "department": "Electrical Engineering",
+      "research_focus": "Deep Learning, LLM Safety, Reasoning, Training Strategies for Large-Scale Models",
+      "email": "micah.g@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://goldblum.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=pGDKzuUAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Micah_Goldblum1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Foundations of AI models, mathematical understanding of complex AI systems",
+      "funding": "CAIT Research Project - Reinforcement Learning for Training LLMs",
+      "sample_publications": [
+        "Zebra-CoT: A Dataset for Interleaved Vision-Language Reasoning (2026, ICLR)",
+        "Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence (2025, NeurIPS)",
+        "Detecting text generated by modern large language models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://goldblum.github.io/",
+        "https://www.ee.columbia.edu/content/micah-goldblum"
+      ]
+    },
+    {
+      "name": "Baishakhi Ray",
+      "department": "Computer Science",
+      "research_focus": "Code Generation, LLMs for Code, AI for Software Engineering, Vulnerability Detection",
+      "email": "rayb@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://baishakhir.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=VaAEb5YAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/74/1969",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ARiSE Lab - AI and Software Engineering",
+      "funding": "IBM Faculty Award, NSF CAREER",
+      "sample_publications": [
+        "CWEval: Outcome-driven Evaluation on Functionality and Security of LLM Code Generation (2025, CoRR)",
+        "Vulnerability detection with code language models: How far are we? (2025, ICSE)",
+        "Semcoder: Training code language models with comprehensive semantics reasoning (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://baishakhir.github.io/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/baishakhi-ray"
+      ]
+    },
+    {
+      "name": "Suman Jana",
+      "department": "Computer Science",
+      "research_focus": "Security of Machine Learning, LLM Safety, Code Generation Vulnerabilities",
+      "email": "suman@cs.columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.engineering.columbia.edu/faculty-staff/directory/suman-jana",
+      "website": "https://www.cs.columbia.edu/~suman/",
+      "google_scholar": "https://scholar.google.com/citations?user=SDY9FwUAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Suman_Jana1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intersection of computer security and machine learning",
+      "funding": "Google Faculty Fellowship, NSF CAREER",
+      "sample_publications": [
+        "TrustLLM: Trustworthiness in Large Language Models (2024, ICML)",
+        "Neutaint: Efficient Dynamic Taint Analysis with Neural Networks (2020, S&P)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email absent from direct sources, but advised student is nihal.jain@columbia.edu",
+      "sources": [
+        "https://www.cs.columbia.edu/~suman/",
+        "https://scholar.google.com/citations?user=SDY9FwUAAAAJ"
+      ]
+    },
+    {
+      "name": "Carl Vondrick",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models, Video-Language Understanding",
+      "email": "vondrick@cs.columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.columbia.edu/~vondrick/",
+      "website": "https://www.cs.columbia.edu/~vondrick/",
+      "google_scholar": "https://scholar.google.com/citations?user=3MzhkFIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vondrick Lab - Learning neuro-symbolic methods for computer vision via language",
+      "funding": "NSF CAREER, DARPA, Amazon, Toyota",
+      "sample_publications": [
+        "Visual Classification via Description from Large Language Models (2022, Preprint)",
+        "Zero-1-to-3: Zero-shot One Image to 3D Object (2023, ICCV)",
+        "VideoBERT: A Joint Model for Video and Language Representation Learning (2019, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~vondrick/",
+        "https://scholar.google.com/citations?user=3MzhkFIAAAAJ"
+      ]
+    },
+    {
+      "name": "Luis Gravano",
+      "department": "Computer Science",
+      "research_focus": "Information Extraction, Web Search, Applied NLP for Public Health, Task-Oriented Dialogue",
+      "email": "gravano@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.columbia.edu/~gravano/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ff6era8AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/g/LuisGravano",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Columbia University Database Research Group",
+      "funding": "NSF CAREER (Historical)",
+      "sample_publications": [
+        "Interactive Machine Teaching by Labeling Rules and Instances (2024, TACL)",
+        "Task-oriented asking with fact-level masking (2023, arXiv)",
+        "Quantifying the Effects of COVID-19 on Restaurant Reviews (2021, SocialNLP@NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "http://www.cs.columbia.edu/~gravano/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/luis-gravano"
+      ]
+    },
+    {
+      "name": "Julia B. Hirschberg",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Spoken Language Processing, Deceptive/Trusted Speech, Code-Switching",
+      "email": "julia@cs.columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.engineering.columbia.edu/faculty-staff/directory/julia-b-hirschberg",
+      "website": "https://www.cs.columbia.edu/~julia/",
+      "google_scholar": "https://scholar.google.com/citations?user=Qrd7FCoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Spoken Language Processing Group (Speech Lab)",
+      "funding": "NSF, DARPA, AFOSR",
+      "sample_publications": [
+        "Detecting Empathy in Speech (2024, Interspeech)",
+        "Switching Tongues, Sharing Hearts: Identifying the Relationship between Empathy and Code-switching in Speech (2024, Interspeech)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~julia/",
+        "https://www.cs.columbia.edu/speech/index.cgi"
+      ]
+    },
+    {
+      "name": "Noémie Elhadad",
+      "department": "Biomedical Informatics; Computer Science",
+      "research_focus": "Medical NLP, EHR (Electronic Health Record—a digital version of a patient's medical history) Analysis, LLM Summarization in Clinical Contexts",
+      "email": "noemie.elhadad@columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://people.dbmi.columbia.edu/noemie/",
+      "website": "https://www.dbmi.columbia.edu/profile/noemie-elhadad/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Eve_n - Columbia University's research initiative on data-powered women's health",
+      "funding": null,
+      "sample_publications": [
+        "From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting (2023, EMNLP)",
+        "AI as an intervention: improving clinical outcomes relies on a causal approach to AI development and validation (2025, JAMIA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.dbmi.columbia.edu/profile/noemie-elhadad/",
+        "https://systemsbiology.columbia.edu/faculty/no%C3%A9mie-elhadad"
+      ]
+    },
+    {
+      "name": "Kostis Kaffes",
+      "department": "Computer Science",
+      "research_focus": "LLM Agents, Systems for ML, Cloud Infrastructure",
+      "email": "kkaffes@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.columbia.edu/~kkaffes/",
+      "google_scholar": "https://scholar.google.com/citations?user=swf47vcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data, Agents, and Processes Lab (DAPLab) - building systems scaffolding for LLM agents",
+      "funding": "Google Machine Learning & Systems Junior Faculty Award 2025, NSF, Meta, Amazon",
+      "sample_publications": [
+        "A Progress Report on DBOS: A Database-oriented Operating System (2023, CIDR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~kkaffes/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/konstantinos-kaffes"
+      ]
+    },
+    {
+      "name": "Lydia Chilton",
+      "department": "Computer Science",
+      "research_focus": "HCI (Human-Computer Interaction—a multidisciplinary field focusing on the design of computer technology and the interaction between humans and software), AI+Design, Generative AI, LLM Agents for Content Creation",
+      "email": "lc3251@columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.columbia.edu/~chilton/chilton.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Design Lab; DoubleAgents: Using AI Agents for Task Completion",
+      "funding": "Sloan Fellowship (2025)",
+      "sample_publications": [
+        "ReelFramer: Human-AI Co-Creation for News-to-Video Translation (2024, CHI)",
+        "VisiFit: Structuring Iterative Improvement for Novice Designers (2021, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/~chilton/chilton.html",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/lydia-chilton"
+      ]
+    },
+    {
+      "name": "Augustin Chaintreau",
+      "department": "Computer Science",
+      "research_focus": "Fairness, Social Networks, LLM Bias and Recommendation Fairness",
+      "email": "augustin@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Fairness and explainability of complex machine learning systems",
+      "funding": null,
+      "sample_publications": [
+        "Fairness Matters: A look at LLM-generated group recommendations (2024)",
+        "Evaluating LLM on Misleading Headlines (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Empty",
+      "sources": [
+        "https://www.cs.columbia.edu/people/faculty/",
+        "https://www.cs.columbia.edu/tag/phd-students/"
+      ]
+    },
+    {
+      "name": "Daniel Bauer",
+      "department": "Computer Science",
+      "research_focus": "NLP, Computational Semantics, Multimodal Language Understanding",
+      "email": "bauer@cs.columbia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.columbia.edu/~bauer/",
+      "google_scholar": "https://scholar.google.com/citations?user=vHd2qAkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Exploring what LLMs know about natural language semantics",
+      "funding": null,
+      "sample_publications": [
+        "Episodic Memory Verbalization using Hierarchical Representations of Life-Long Robot Experience (2024, arXiv)",
+        "In search of the embgram: forming episodic representations in a deep learning model (2024, CCN)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Profile states 'please do not contact me about research oportunities or internships' for non-Columbia students.",
+      "sources": [
+        "http://www.cs.columbia.edu/~bauer/",
+        "https://www.engineering.columbia.edu/faculty-staff/directory/daniel-bauer"
+      ]
+    },
+    {
+      "name": "Jeannette M. Wing",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, LLM-based Generative AI for Education",
+      "email": "wing@columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.columbia.edu/~wing/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI initiatives",
+      "funding": null,
+      "sample_publications": [
+        "From programming to prompting: Developing computational thinking through large language model-based generative artificial intelligence (2025, TechTrends)",
+        "Towards guaranteed safe ai: A framework for ensuring robust and reliable ai systems (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Senior administrative role as Executive Vice President for Research.",
+      "sources": [
+        "https://www.cs.columbia.edu/people/faculty/",
+        "https://arxiv.org/html/2511.03727v1"
+      ]
+    },
+    {
+      "name": "Nakul Verma",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Representation Learning for NLP",
+      "email": "verma@cs.columbia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.columbia.edu/~verma/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://aclanthology.org/people/nakul-verma/",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Contrastive Loss is All You Need to Recover Analogies as Parallel Lines (2023, RepL4NLP)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.cs.columbia.edu/people/faculty/",
+        "https://aclanthology.org/people/nakul-verma/unverified/"
+      ]
+    }
+  ]
+}

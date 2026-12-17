@@ -1,0 +1,551 @@
+{
+  "university": "University of New South Wales",
+  "short_name": "UNSW",
+  "country": "Australia",
+  "domain": "unsw.edu.au",
+  "collected": "2026-07-20",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Aditya Joshi",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Sentiment Analysis, Sarcasm Detection, LLM bias, Applied NLP for epidemic intelligence",
+      "email": "aditya.joshi@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://unswnlp.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=SbYRrvgAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Aditya-Joshi/145714972",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Head of the NLP research group, explicitly mentoring and recruiting HDR students",
+      "lab_or_projects": "UNSW NLP Group (Lead) — SENTIWATCH: Developing real-time sentiment analysis and disinformation warning using AI within the EPIWATCH epidemic alert system",
+      "funding": "Defence Trailblazer 2025, Google exploreCSR, NHMRC (National Health and Medical Research Council Ideas Grant), DSTG (Defence Science and Technology Group) (ASCA - Advanced Strategic Capabilities Accelerator)",
+      "sample_publications": [
+        "RACCOON: A Retrieval-Augmented Generation Approach for Location Coordinate Capture from News Articles (2025, WWW (The Web Conference))",
+        "A survey of classification tasks and approaches for legal contracts (2025, Artificial Intelligence Review)",
+        "Nek Minit: Harnessing Pragmatic Metacognitive Prompting for Explainable Sarcasm Detection (2025, ALTA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/aditya-joshi",
+        "https://research.unsw.edu.au/people/dr-aditya-joshi",
+        "https://unswnlp.github.io/"
+      ]
+    },
+    {
+      "name": "Flora Salim",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Multimodal machine learning, foundation models for time-series and spatio-temporal data, LLMs for smart and sustainable cities",
+      "email": "flora.salim@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fsalim.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Managing large-scale research projects via ARC and ADF ASCA",
+      "lab_or_projects": "UNSW AI Institute (Deputy Director) — New generation of multimodal foundation models (MFMs)",
+      "funding": "ARC Centre of Excellence (ADM+S), CISCO Chair, ADF ASCA (Australian Defence Force Advanced Strategic Capabilities Accelerator) ($3.2M)",
+      "sample_publications": [
+        "Large Language Models for Next Point-of-Interest Recommendation (2024, SIGIR)",
+        "SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization (2026, ACL)",
+        "What am I missing here?: Evaluating Large Language Models for Masked Sentence Prediction (2025, ALTA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Director (Engagement) of the UNSW AI Institute",
+      "sources": [
+        "https://www.unsw.edu.au/staff/flora-salim",
+        "https://research.unsw.edu.au/people/professor-flora-salim",
+        "https://fsalim.github.io/"
+      ]
+    },
+    {
+      "name": "Yang Song",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Vision-language models, Truthfulness and explainability in LLMs, Neuro-symbolic learning, Biomedical Image Analysis",
+      "email": "yang.song1@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.unsw.edu.au/~ysong/",
+      "google_scholar": "https://scholar.google.com/citations?user=7u3M9hMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Leads active lab with ARC funding",
+      "lab_or_projects": "Neuro-Reasoning Research Lab (Director) — Development of multimodal and human-centred AI methodologies",
+      "funding": "ARC Future Fellowship (2020-2024), ARC Discovery Project (2026-2029), ARC Linkage Project",
+      "sample_publications": [
+        "Concept Control for LLM Safety Using Radial Basis Function Representations (2026, Springer LNCS)",
+        "Principles2Plan: LLM-Guided System for Operationalising Ethical Principles into Plans (2026, AAAI)",
+        "Location-Aware Parameter Fine-Tuning for Multimodal Image Segmentation (2026, Springer LNCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/yang-song",
+        "https://www.cse.unsw.edu.au/~ysong/",
+        "https://scholar.google.com/citations?user=7u3M9hMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Hye-young (Helen) Paik",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "LLM ambiguity resolution, Legal NLP, Prompt Engineering",
+      "email": "h.paik@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=JyyY5xw6AxgC",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/20/11",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UNSW NLP Group — Legal contract classification and multi-jurisdictional contract review",
+      "funding": "Trustworthy Digital Society initiative",
+      "sample_publications": [
+        "Ambiguity in LLMs is a concept missing problem (2025, arXiv)",
+        "Concept based Ambiguity Resolution in LLMs (2026, Conference on Parsimony and Learning)",
+        "A survey of classification tasks and approaches for legal contracts (2025, Artificial Intelligence Review)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/engineering/our-schools/computer-science-and-engineering/our-research/research-groups/software-data-services-engineering",
+        "https://scholar.google.com/citations?user=JyyY5xw6AxgC&hl=en",
+        "https://arxiv.org/abs/2505.11679"
+      ]
+    },
+    {
+      "name": "Devin Yuncheng Hua",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Large Language Models, Knowledge Graphs, Dialogue Systems, Generative AI",
+      "email": "devin.hua@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=yPwnJCkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GenAISim: Generative AI Simulation for Multi-Stakeholder Interactions with Generative Agents",
+      "funding": "UNSW Founders Engineering Spinout Fellowship, ARC ADM+S (Australian Research Council Centre of Excellence for Automated Decision-Making and Society)",
+      "sample_publications": [
+        "SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization (2026, ACL)",
+        "SOCIA: Simulation Orchestration for Computational Intelligence with Agents (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Postdoctoral Research Fellow who actively supervises and holds commercialisation fellowships.",
+      "sources": [
+        "https://www.unsw.edu.au/staff/devin-yuncheng-hua",
+        "https://research.unsw.edu.au/people/mr-devin-yuncheng-hua",
+        "https://www.admscentre.org.au/dr-yuncheng-devin-hua/"
+      ]
+    },
+    {
+      "name": "Hammond Pearce",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Hardware/software cybersecurity, AI/LLMs for automated code writing and bug repair, LLMs for hardware design",
+      "email": "hammond.pearce@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cyberhammond.com",
+      "google_scholar": "https://scholar.google.com/citations?user=pRILQ5MAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervises students on Cybersecurity risks by AI technologies including Large Language Models",
+      "lab_or_projects": "Chip Chat (LLM hardware design) and Capture the Narrative (LLM spam bot educational game)",
+      "funding": null,
+      "sample_publications": [
+        "Dcc--help: Generating Context-Aware Compiler Error Explanations with Large Language Models (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/hammond-pearce",
+        "https://research.unsw.edu.au/people/dr-hammond-pearce",
+        "https://www.cyberhammond.com"
+      ]
+    },
+    {
+      "name": "Yuekang Li",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Software engineering, Software testing/quality assurance, LLM jailbreaking, Benchmarking Large Language Models",
+      "email": "yuekang.li@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thepatrickstar.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly states \"I'm currently looking for self-motivated Ph.D. or Master students!\"",
+      "lab_or_projects": "Fuzz testing and dynamic program analysis with LLM integration",
+      "funding": "ARC DECRA Fellowship",
+      "sample_publications": [
+        "MASTERKEY: Automated Jailbreaking of Large Language Model Chatbots (2024, NDSS (Network and Distributed System Security Symposium))",
+        "CSTutorBench: Benchmarking Large Language Models for Realistic Computer Science Tutoring (2026, SIGCSE (Special Interest Group on Computer Science Education))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/yuekang-li",
+        "https://research.unsw.edu.au/people/mr-yuekang-li",
+        "https://thepatrickstar.github.io/"
+      ]
+    },
+    {
+      "name": "Jake Renzella",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Pedagogical Generative AI, Education Technology, LLM-powered compiler feedback",
+      "email": "jake.renzella@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.jakerenzella.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I currently supervise many MPhil and PhD students in Pedagogical Generative AI\"",
+      "lab_or_projects": "Computing and Education research group (Co-Head) — Debugging C Compiler (DCC) generative AI debugger",
+      "funding": "Google.org Generative AI Accelerator ($1.5M), AEA Ignite Program ($480K)",
+      "sample_publications": [
+        "Compiler-integrated, conversational AI for debugging CS1 programs (2025, SIGCSE (Special Interest Group on Computer Science Education))",
+        "Fine-Tuning Open-Source Models as a Viable Alternative to Proprietary LLMs for Explaining Compiler Messages (2026, SIGCSE (Special Interest Group on Computer Science Education))",
+        "Integrating large language models into the debugging c compiler for generating contextual error explanations (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/jake-renzella",
+        "https://research.unsw.edu.au/people/dr-jake-renzella",
+        "https://www.jakerenzella.com/"
+      ]
+    },
+    {
+      "name": "Sasha Vassar",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Artificial intelligence and education, integrating LLMs into educational tools for programming feedback",
+      "email": "a.vassar@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8B4mKi236XMC",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I currently supervise a number MPhil and PhD students in the areas of Pedagogical Generative AI\"",
+      "lab_or_projects": "Day of AI collaboration — Investigating AI literacy outcomes in school education",
+      "funding": "AEA Ignite Program ($480k), Google Award for Inclusion Research ($100k)",
+      "sample_publications": [
+        "CS Teaching Assistant Perceptions on LLM-Generated Faded Worked Examples for Feedback Training (2026, SIGCSE (Special Interest Group on Computer Science Education))",
+        "Compiler-integrated, conversational AI for debugging CS1 programs (2025, SIGCSE (Special Interest Group on Computer Science Education))",
+        "Dcc--help: Generating Context-Aware Compiler Error Explanations with Large Language Models (2023, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/sasha-vassar",
+        "https://research.unsw.edu.au/people/dr-sasha-vassar",
+        "https://scholar.google.com/citations?user=8B4mKi236XMC&hl=en"
+      ]
+    },
+    {
+      "name": "Andrew Taylor",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Conversational AI for programming education, LLM-powered compiler feedback",
+      "email": "andrewt@cse.unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.unsw.edu.au/~andrewt/",
+      "google_scholar": "https://scholar.google.com/citations?user=SUaRi68AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Debugging C Compiler (DCC) generative AI debugger",
+      "funding": null,
+      "sample_publications": [
+        "Compiler-integrated, conversational AI for debugging CS1 programs (2025, SIGCSE (Special Interest Group on Computer Science Education))",
+        "Integrating large language models into the debugging c compiler for generating contextual error explanations (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cse.unsw.edu.au/~andrewt/",
+        "https://scholar.google.com/citations?user=SUaRi68AAAAJ&hl=en",
+        "https://www.unsw.edu.au/news/2024/04/teach-them-how-to-fish-unsw-researchers-develop-educational-large-language-model"
+      ]
+    },
+    {
+      "name": "Maurice Pagnucco",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Knowledge Representation and Reasoning, Truthfulness in Large Language Models, Neurosymbolic Machine Learning",
+      "email": "morri@cse.unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.unsw.edu.au/~morri/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/p/MauricePagnucco",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am actively recruiting PhD, Masters by Research, Postgraduate Coursework Masters research project\"",
+      "lab_or_projects": "Intelligent Environments Lab (Co-Director)",
+      "funding": null,
+      "sample_publications": [
+        "Principles2Plan: LLM-Guided System for Operationalising Ethical Principles into Plans (2026, AAAI)",
+        "Concept Control for LLM Safety Using Radial Basis Function Representations (2026, Springer LNCS)",
+        "LoRA: A Logical Reasoning Augmented Dataset for Visual Question Answering (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also Deputy Dean (Education) of the Faculty of Engineering",
+      "sources": [
+        "https://www.unsw.edu.au/staff/maurice-pagnucco",
+        "https://www.cse.unsw.edu.au/~morri/",
+        "https://dblp.org/pid/p/MauricePagnucco"
+      ]
+    },
+    {
+      "name": "Wenjie Zhang",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Graph data processing, Multimodal Multi-hop Question Answering, Adaptive Planning Graphs",
+      "email": "wenjie.zhang@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://riis.org.au/people/wenjie-zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"Multiple PhD scholarships... available. Send me an email... if you would like to pursue PhD\"",
+      "lab_or_projects": "Data and Knowledge Research Group (Head)",
+      "funding": "ARC Future Fellowship (FT21)",
+      "sample_publications": [
+        "MMAPG: A Training-Free Framework for Multimodal Multi-hop Question Answering via Adaptive Planning Graphs (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/wenjie-zhang",
+        "https://research.unsw.edu.au/people/professor-wenjie-zhang",
+        "https://arxiv.org/html/2508.16051v2"
+      ]
+    },
+    {
+      "name": "Xiaoyang Wang",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Graph processing, Multimodal Multi-hop Question Answering",
+      "email": "xiaoyang.wang1@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/81/1832-2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"We are recruiting self-motivated PhD students. Send me an email with your CV\"",
+      "lab_or_projects": "Data-driven machine learning and knowledge extraction",
+      "funding": null,
+      "sample_publications": [
+        "MMAPG: A Training-Free Framework for Multimodal Multi-hop Question Answering via Adaptive Planning Graphs (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/xiaoyang-wang",
+        "https://research.unsw.edu.au/people/dr-xiaoyang-wang",
+        "https://arxiv.org/html/2508.16051v2"
+      ]
+    },
+    {
+      "name": "Sonit Singh",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Computer Vision, NLP, Visual Question Answering, Image Captioning, Multimodal Machine Learning for Medical Imaging",
+      "email": "sonit.singh@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://myeducationportfolio.unsw.edu.au/profile/1005",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical imaging analysis using Vision Transformers",
+      "funding": "UNSW Engineering Deans Early Career Academic Fellowship",
+      "sample_publications": [
+        "Robust Automated Tumour Segmentation Network Using 3D Direction-Wise Convolution and Transformer (2024, Journal of Digital Imaging)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/sonit-singh",
+        "https://research.unsw.edu.au/people/dr-sonit-singh",
+        "https://pubmed.ncbi.nlm.nih.gov/38724760/"
+      ]
+    },
+    {
+      "name": "Alan Blair",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Language processing, Visual Question Answering, Deep Learning, Co-evolutionary learning",
+      "email": "blair@cse.unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cgi.cse.unsw.edu.au/~blair/pub/research.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hybrid Neural-Logical Reasoning for VQA (Visual Question Answering)",
+      "funding": null,
+      "sample_publications": [
+        "Explainable Visual Question Answering via Hybrid Neural-Logical Reasoning (2024, IJCNN (International Joint Conference on Neural Networks))",
+        "LoRA: A Logical Reasoning Augmented Dataset for Visual Question Answering (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.unsw.edu.au/staff/alan-blair",
+        "https://cgi.cse.unsw.edu.au/~blair/pub/research.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/617ff5271b2b41dfb217a3b0f1b3d1be-Abstract-Datasets_and_Benchmarks.html"
+      ]
+    },
+    {
+      "name": "Rohitash Chandra",
+      "department": "School of Mathematics and Statistics",
+      "research_focus": "Bayesian deep learning, LLMs, NLP, digital humanities, evaluation of LLMs for machine translation and mathematical problem solving",
+      "email": "rohitash.chandra@unsw.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://www.unsw.edu.au/staff/rohitash-chandra",
+      "website": "https://rohitash-chandra.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Listed as Principal Supervisor for ongoing PhDs on LLM Ethics and Human-Centred AI",
+      "lab_or_projects": "Transitional Artificial Intelligence Research Group (t-AI) — Director",
+      "funding": "ARC ITTC Training Centre for Data Analytics, NHMRC MRFF",
+      "sample_publications": [
+        "An evaluation of LLMs for generating movie reviews: GPT-4o, Gemini-2.0 and DeepSeek-V3 (2026, Neural Computing and Applications)",
+        "Longitudinal abuse and sentiment analysis of Hollywood movie dialogues using language models (2025, Machine Learning with Applications)",
+        "Evaluation of google translate for Mandarin Chinese translation using sentiment and semantic analysis (2025, Nat. Lang. Process. J.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Department is eligible because research is highly CS/AI-facing with active LLM focus.",
+      "sources": [
+        "https://research.unsw.edu.au/people/associate-professor-rohitash-chandra",
+        "https://rohitash-chandra.github.io/",
+        "https://arxiv.org/html/2507.10177v1"
+      ]
+    },
+    {
+      "name": "Fethi Rabhi",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Prompt engineering, LLM analytics pipelines, LLM-assisted capability modelling",
+      "email": "f.rabhi@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/63/1104",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Engineering research group — Business architecture abstraction using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "LLM Driven Approach for Capability Modelling with Context-enriched Prompt Engineering (2024, ACIS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. LLMs used for software/business architectures.",
+      "sources": [
+        "https://www.unsw.edu.au/staff/fethi-rabhi",
+        "https://aisel.aisnet.org/acis2024/38/",
+        "https://dblp.org/pid/63/1104"
+      ]
+    },
+    {
+      "name": "Michael Thielscher",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Knowledge Representation, Agentic AI with LLM, Autoformalizing game-theoretic scenarios using LLMs",
+      "email": "m.thielscher@unsw.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://www.unsw.edu.au/staff/michael-thielscher",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Practical Epistemic Belief Revision for Skilled Digital AI Companions",
+      "funding": null,
+      "sample_publications": [
+        "Autoformalizing and Simulating Game-Theoretic Scenarios using LLM-augmented Agents (2025, arXiv)",
+        "A Study of Belief Revision Postulates in Multi-Agent Systems (2026, KR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. General AI/Game playing augmented with LLM agents.",
+      "sources": [
+        "https://www.unsw.edu.au/staff/michael-thielscher",
+        "https://arxiv.org/html/2412.08805v2",
+        "https://kr.org/KR2026/schedule.html"
+      ]
+    },
+    {
+      "name": "Stephen Doherty",
+      "department": "School of Humanities and Languages",
+      "research_focus": "Computational linguistics, Natural language processing techniques for psychological analysis, Misinformation detection",
+      "email": "s.doherty@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Language-Processing-Lab-HAL-LAPL-UNSW-Stephen-Doherty",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ADA Language Processing Research Lab (Lead) — Forensic analysis of psychological and language data",
+      "funding": "Defence NISDRG (National Intelligence and Security Discovery Research Grants) for misinformation detection",
+      "sample_publications": [
+        "The impact of translation technologies on the process and product of translation (2016, International Journal of Communication)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible through computational language focus (NLP methods for misinformation).",
+      "sources": [
+        "https://www.unsw.edu.au/staff/stephen-doherty",
+        "https://research.unsw.edu.au/people/professor-stephen-doherty",
+        "https://www.researchgate.net/lab/Language-Processing-Lab-HAL-LAPL-UNSW-Stephen-Doherty"
+      ]
+    },
+    {
+      "name": "Wayne Wobcke",
+      "department": "School of Computer Science and Engineering",
+      "research_focus": "Explainable NLP, NLP for recommender systems, Bias in legal language using LLMs, Computational argumentation",
+      "email": "w.wobcke@unsw.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Editorial: Natural language processing for recommender systems (2025, Frontiers in Big Data)",
+        "Diversity on the bench: An analysis of gendered biases in the language of Australian Family Law Court judgments (2025, PLOS ONE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2025.1573072/full",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0331841"
+      ]
+    }
+  ]
+}

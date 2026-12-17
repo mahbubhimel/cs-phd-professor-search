@@ -1,0 +1,329 @@
+{
+  "university": "Université Laval",
+  "short_name": "Laval",
+  "country": "Canada",
+  "domain": "ulaval.ca",
+  "collected": "2026-07-02",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Jiayi Hong",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Human-AI Teaming, Large Language Models (LLMs) visualization literacy, Human-LLM interaction, Multimodal image generation",
+      "email": "jiayi.hong@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiayi-hong.fsg.ulaval.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=Pi2dqXoAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/271/7791",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Master's/PhD funding advertised ($25,000/yr) for human-LLM interaction projects",
+      "lab_or_projects": "Merging Visual Perspectives: Designing Human-AI Interaction for Multimodal Image Generation",
+      "funding": "Internal/External Grant Funding for Human-LLM projects",
+      "sample_publications": [
+        "LLMs have Visualization Literacy: Now What? Experiments Exploring LLM Visualization Evaluation Capabilities (2026, arXiv / IEEE TVCG [IEEE Transactions on Visualization and Computer Graphics])",
+        "Do LLMs Have Visualization Literacy? An Evaluation on Modified Visualizations to Test Generalization in Data Interpretation (2025, IEEE TVCG [IEEE Transactions on Visualization and Computer Graphics])",
+        "Review and Analysis of Scientific Paper Embellishments (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core area researcher in Human-LLM interaction and VLM (Vision-Language Model) evaluation. Member of IID (Institut intelligence et données / Institute Intelligence and Data) and GRAAL (Groupe de recherche en apprentissage automatique de l'Université Laval).",
+      "sources": [
+        "https://jiayi-hong.fsg.ulaval.ca/",
+        "https://www.projets-recherche.ulaval.ca/en/project?id=482231"
+      ]
+    },
+    {
+      "name": "Christian Gagné",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Deep Learning, Large Language Models and Foundation Models, Multimodal Learning, Out-of-Distribution Learning",
+      "email": "christian.gagne@gel.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://christiangagne.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=egixsbEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'PhD project available in my team: Methods for Learning Interpretable, Reliable and Robust Deep Models'",
+      "lab_or_projects": "Director of Institute Intelligence and Data (IID); Methods for Learning Interpretable, Reliable and Robust Deep Models",
+      "funding": "Canada-CIFAR AI Chair; Mila (Quebec AI Institute); IID",
+      "sample_publications": [
+        "Reproducibility Study on Adversarial Attacks Against Robust Transformer Trackers (2024, TMLR [Transactions on Machine Learning Research])",
+        "Task-Assisted GAN [Generative Adversarial Network] for Resolution Enhancement and Modality Translation in Fluorescence Microscopy (2021, bioRxiv)",
+        "Domain Agnostic Image-to-image Translation using Low-Resolution Conditioning (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds a Canada CIFAR AI Chair. Associate Member at Mila. Director of IID.",
+      "sources": [
+        "https://christiangagne.net/",
+        "https://mila.quebec/en/directory/christian-gagne"
+      ]
+    },
+    {
+      "name": "Jonathan Gaudreault",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "LLMs for Combinatorial Optimization, RAG (Retrieval-Augmented Generation) for Supply Chain, Natural Language Processing",
+      "email": "jonathan.gaudreault@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.forac.ulaval.ca/en/team/professors/",
+      "google_scholar": "https://scholar.google.com/citations?user=g7YxejsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/03/5646",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab-Usine (Director); FORAC consortium; LogiOpt framework integrating RAG with LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Fine-tuning Large Language Models for Combinatorial Optimization (2025, NeurIPS [Conference on Neural Information Processing Systems])",
+        "Integrating Retrieval-Augmented Generation with Large Language Models for Supply Chain Strategy Optimization (2025, arXiv)",
+        "Large Language Model Assisted Experiment Design with Generative Human-Behavior Agents (2024, WSC [Winter Simulation Conference])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent high-impact work adapting LLMs as end-to-end combinatorial optimization solvers. Verified official email via FORAC directory.",
+      "sources": [
+        "https://www.ulaval.ca/la-recherche/repertoire-corps-professoral/professeur/jonathan-gaudreault",
+        "https://arxiv.org/html/2509.16865v1"
+      ]
+    },
+    {
+      "name": "Richard Khoury",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Natural Language Processing, Large-Language Model-Assisted Knowledge Syntheses, Legal text simplification, Data mining",
+      "email": "richard.khoury@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://richard-khoury.fsg.ulaval.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=9MrPtC0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/03/5646",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Recrutement aux cycles supérieurs' via IID",
+      "lab_or_projects": "Large-Language Model-Assisted Knowledge Syntheses to Inform Health Policy and Practices",
+      "funding": "CIHR (Canadian Institutes of Health Research) Project Grant (2025-2029): Large-Language Model-Assisted Knowledge Syntheses; Obvia (International Observatory on the Societal Impacts of AI and Digital Technology)",
+      "sample_publications": [
+        "Simplifying text while preserving its meaning: French corpus of insurance legal meaning (2025, EMNLP [Empirical Methods in Natural Language Processing])",
+        "Neural Machine Translation for Coptic-French: Strategies for Low-Resource Ancient Languages (2025, arXiv)",
+        "Causal Parametric Drift Simulation: A Digital Twin Framework for Classifier Robustness Evaluation (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Former president of CAIAC (Canadian Artificial Intelligence Association). High activity in NLP and text simplification.",
+      "sources": [
+        "https://richard-khoury.fsg.ulaval.ca/",
+        "https://www.obvia.ca/communaute/richard-khoury"
+      ]
+    },
+    {
+      "name": "Cem Subakan",
+      "department": "Department of Computer Science and Software Engineering; Joint with Concordia University",
+      "research_focus": "Multimodal Learning, Speech and Audio Machine Learning, Discrete Audio Tokens, Speech Separation",
+      "email": "cem.subakan@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ycemsubakan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=zXzV-0UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SpeechBrain project core contributor",
+      "funding": "Mila Associate Academic Member",
+      "sample_publications": [
+        "How Should We Extract Discrete Audio Tokens from Self-Supervised Models? (2024, arXiv)",
+        "SpeechBrain: A general-purpose speech toolkit (2021, arXiv)",
+        "Attention is all you need in speech separation (2021, ICASSP [International Conference on Acoustics, Speech, and Signal Processing])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with Mila. Notes state: 'We currently do not have open calls. But shoot me an email if you have experience in speech and audio, or methodological machine learning research.'",
+      "sources": [
+        "https://ycemsubakan.github.io/",
+        "https://mila.quebec/en/directory/cem-subakan"
+      ]
+    },
+    {
+      "name": "Jean-François Lalonde",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Computer Vision, Generative Models, Multimodal Machine Learning, DeepFakes/CheapFakes detection",
+      "email": "jflalonde@gel.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jean-francois-lalonde.fsg.ulaval.ca/en",
+      "google_scholar": "https://scholar.google.com/citations?user=hW9fwNYAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/22/5526",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for a 4-year PhD project on Gaussian models/multi-robot (contact: hanqing.zhao@gel.ulaval.ca cc jflalonde@gel.ulaval.ca)",
+      "lab_or_projects": "Computer Vision and Systems Laboratory (LVSN)",
+      "funding": "Deputy Scientific Director of IID; Mila",
+      "sample_publications": [
+        "Reproducibility Study on Adversarial Attacks Against Robust Transformer Trackers (2024, TMLR)",
+        "Domain Agnostic Image-to-image Translation using Low-Resolution Conditioning (2023, arXiv)",
+        "Learning to Predict Indoor Illumination from a Single Image (2017, ACM Transactions on Graphics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Associate Academic Member. Heavy focus on generative imaging and multimodal ML.",
+      "sources": [
+        "https://jean-francois-lalonde.fsg.ulaval.ca/en",
+        "https://mila.quebec/en/directory/jean-francois-lalonde"
+      ]
+    },
+    {
+      "name": "Audrey Durand",
+      "department": "Department of Computer Science and Software Engineering; Joint with Department of Electrical and Computer Engineering",
+      "research_focus": "Reinforcement Learning, LLMs as world models of user preferences, Multi-agent communication and LLMs, Health-related AI",
+      "email": "audrey.durand@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mila.quebec/en/directory/audrey-durand",
+      "google_scholar": "https://scholar.google.com/citations?user=Qdm6sEwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mila profile indicates she accepts supervision requests for Research Master's and PhD.",
+      "lab_or_projects": "IVADO (Institute for Data Valorization) Regroupement 2 Axis 3: Multi-agent communication and LLMs",
+      "funding": "Canada CIFAR AI Chair; Mila; NSERC (Natural Sciences and Engineering Research Council of Canada)",
+      "sample_publications": [
+        "Modeling user preferences across domains using Large Language Models as world models (2024, arXiv)",
+        "Identifying core domains and items of mobility among individuals with ABI [Acquired Brain Injury] using Natural Language Processing (2022, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair. Affiliated with Mila. Active in LLM applications for recommender systems and multi-agent coordination.",
+      "sources": [
+        "https://mila.quebec/en/directory/audrey-durand",
+        "https://www.brilliant-cfi.ca/about/our-team/audrey-durand-2/"
+      ]
+    },
+    {
+      "name": "Pascal Germain",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Statistical Machine Learning, PAC-Bayesian (Probably Approximately Correct-Bayesian) theory, Protein Language Models, Unsupervised Domain Adaptation",
+      "email": "pascal.germain@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.pascalgermain.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=mgOIj_4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Groupe de recherche en apprentissage automatique de l'Université Laval (GRAAL)",
+      "funding": "IID, IVADO, CRDM (Centre de recherches mathématiques)",
+      "sample_publications": [
+        "QMAP: A Benchmark for Standardized Evaluation of Antimicrobial Peptide MIC [Minimum Inhibitory Concentration] and Hemolytic Activity Regression (2026, bioRxiv)",
+        "A PAC-Bayesian Approach for Domain Adaptation with Specialization to Linear Classifiers (2014, AISTATS [International Conference on Artificial Intelligence and Statistics])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Uses foundational protein language models (e.g., ESM2-650M) for bioNLP/cheminformatics. Predominantly a PAC-Bayesian learning theorist.",
+      "sources": [
+        "https://www.pascalgermain.info/",
+        "https://www.biorxiv.org/content/10.64898/2026.02.03.703041v1"
+      ]
+    },
+    {
+      "name": "Talal Halabi",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Smart Contract Vulnerability Detection using Large Language Models, Multi-agent LLM frameworks for Intelligent Transportation Systems",
+      "email": "talal.halabi@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://talal-halabi.fsg.ulaval.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=3KJuq4IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/196/3827",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DeepDesc framework integrating RAG with LLMs for vulnerability detection",
+      "funding": null,
+      "sample_publications": [
+        "Advanced Smart Contract Vulnerability Detection Using Large Language Models (2024, CSNet [Cyber Security in Networking Conference])",
+        "Fine-Tuned Large Language Model for Securing Ethereum Smart Contracts with Real-Time VSCode Auditing (2026, Blockchain: Research and Applications)",
+        "Chatsumo: Large language model for automating traffic scenario generation (2024, IEEE Transactions on Intelligent Vehicles)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain security researcher heavily utilizing LLMs and multi-agent systems.",
+      "sources": [
+        "https://talal-halabi.fsg.ulaval.ca/",
+        "https://sciprofiles.com/profile/250754"
+      ]
+    },
+    {
+      "name": "Luc Lamontagne",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Natural Language Processing, Language Models, CBR (Case-Based Reasoning), Legal NLP",
+      "email": "luc.lamontagne@ift.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luc-lamontagne.fsg.ulaval.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=mCsuyb0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/45/3111.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Recrutement aux cycles supérieurs' is indicated on his IID profile.",
+      "lab_or_projects": "Question answering systems, textual case-based reasoning",
+      "funding": "IID",
+      "sample_publications": [
+        "Criminelbart: a French Canadian legal language model specialized in criminal law (2021, AAAI [Association for the Advancement of Artificial Intelligence])",
+        "Generating Intelligible Plumitifs Descriptions: Use Case Application with Ethical Considerations (2020, INLG [International Conference on Natural Language Generation])"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline / active applied NLP. Older but highly cited textual CBR work, plus recent BERT adaptations for French Canadian law.",
+      "sources": [
+        "https://luc-lamontagne.fsg.ulaval.ca/",
+        "https://scholar.google.com/citations?user=mCsuyb0AAAAJ"
+      ]
+    },
+    {
+      "name": "Lynne Bowker",
+      "department": "Département de langues, linguistique et traduction",
+      "research_focus": "Machine Translation Literacy, Translation Technologies, Artificial Intelligence in Scholarly Communication",
+      "email": "lynne.bowker@lli.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/machinetranslationliteracy/home/about-us",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Translation Literacy Project",
+      "funding": "Canada Research Chair in Translation, Technologies, and Society; SSHRC (Social Sciences and Humanities Research Council)",
+      "sample_publications": [
+        "Machine Translation and Global Research: Towards Improved Machine Translation Literacy in the Scholarly Community (2019, Emerald Publishing)",
+        "De-mystifying Translation: Introducing Translation to Non-translators (2023, Routledge)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Holds Canada Research Chair. Fellow of the Royal Society of Canada. Department is Linguistics/Translation, eligible due to strictly computational focus on machine translation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lynne_Bowker",
+        "https://www.researchgate.net/profile/Lynne-Bowker"
+      ]
+    },
+    {
+      "name": "Denis Laurendeau",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Computer Vision, 3D Object Tracking, Virtual Reality, Multimodal Interfaces",
+      "email": "denis.laurendeau@gel.ulaval.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cirris.ulaval.ca/en/denis",
+      "google_scholar": "https://scholar.google.hr/citations?user=_ZatdTYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — listed as accepting international PhD students",
+      "lab_or_projects": "Computer Vision and Systems Laboratory (LVSN)",
+      "funding": null,
+      "sample_publications": [
+        "Highly Accurate and Fully Automatic 3D Head Pose Estimation and Eye Gaze Estimation Using RGB-D Sensors and 3D Morphable Models (2018, Sensors)",
+        "A Framework for Evaluating 6-DOF [Degrees of Freedom] Object Trackers (2018, ECCV [European Conference on Computer Vision])"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Heavy focus on standard CV/3D tracking; recent direct LLM/VLM alignment is less prominent.",
+      "sources": [
+        "https://www.ulaval.ca/en/ulaval-experience/international-applicants/academic-equivalence/applicants-from-china/electrical-engineering-phd",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6308695/"
+      ]
+    }
+  ]
+}

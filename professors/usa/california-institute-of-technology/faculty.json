@@ -1,0 +1,380 @@
+{
+  "university": "California Institute of Technology",
+  "short_name": "Caltech",
+  "country": "United States",
+  "domain": "caltech.edu",
+  "us_news_cs_rank": 12,
+  "collected": "2026-06-27",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Simran Arora",
+      "department": "Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Large Language Model (LLM) efficiency, long-context representations, systems for Machine Learning (ML), linear attention language models",
+      "email": "simran@cs.stanford.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://arorasimran.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — hiring for both (Caltech and Together AI)",
+      "lab_or_projects": "Frontier Performance research team at Together AI / Cartesia AI advisor",
+      "funding": null,
+      "sample_publications": [
+        "ThunderKittens: Simple, Fast, and Adorable AI Kernels (2025, International Conference on Learning Representations (ICLR))",
+        "Cartridges: Lightweight and general-purpose long context representations via self-study (2026, International Conference on Learning Representations (ICLR))",
+        "Simple linear attention language models balance the recall-throughput tradeoff (2024, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor explicitly active in 2026. | email added manually; verify (off-domain)",
+      "sources": [
+        "https://arorasimran.com/",
+        "https://www.cms.caltech.edu/people/faculty"
+      ]
+    },
+    {
+      "name": "Anima Anandkumar",
+      "department": "Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Large Language Model (LLM) agents, secure and trustworthy LLMs, foundation models, AI for science",
+      "email": "anima@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=bEcLezcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4Science / Neural Operators",
+      "funding": null,
+      "sample_publications": [
+        "Voyager: An open-ended embodied agent with large language models (2023, Conference on Neural Information Processing Systems (NeurIPS))",
+        "Secure and Trustworthy Large Language Models (2024, International Conference on Learning Representations (ICLR) Workshop)",
+        "GaLore: Memory-Efficient LLM Training by Gradient Projection (2024, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.eas.caltech.edu/people/anima",
+        "https://arxiv.org/html/2411.10919v1",
+        "https://openreview.net/profile?id=~Anima_Anandkumar1"
+      ]
+    },
+    {
+      "name": "Yang Song",
+      "department": "Computing and Mathematical Sciences (CMS), Electrical Engineering",
+      "research_focus": "Generative AI, diffusion models, AI safety, consistency models",
+      "email": "yangsong@caltech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://openreview.net/pdf?id=4yUMLkI6Ok",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Score-Based Generative Modeling through Stochastic Differential Equations (2021, International Conference on Learning Representations (ICLR))",
+        "Consistency Models (2023, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming/recent faculty as of 2023-2026 context, holds position at OpenAI simultaneously.",
+      "sources": [
+        "https://www.cms.caltech.edu/cms-spotlight",
+        "https://www.youtube.com/watch?v=y8q3gh61OY0"
+      ]
+    },
+    {
+      "name": "Kewen Wu",
+      "department": "Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Multimodal language models, video-language models, text-to-visual generation",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": "https://shlw.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=GBnFh6EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "MovieSeq: Learning Video Context as Interleaved Multimodal Sequences (2024, arXiv)",
+        "Evaluating and improving compositional text-to-visual generation (2024, Conference on Computer Vision and Pattern Recognition Workshop (CVPRW))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Caltech CMS as Assistant Professor in Summer 2026. | email added manually; verify (off-domain)",
+      "sources": [
+        "https://shlw.github.io/",
+        "https://www.cms.caltech.edu/cms-spotlight"
+      ]
+    },
+    {
+      "name": "Yisong Yue",
+      "department": "Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Large Language Model (LLM) benchmarking, agentic optimization on codebases, vision-action foundation models for generalist gaming agents",
+      "email": "yyue@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yisong_Yue1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Asari AI advisor",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Agentic Optimization on Large Codebases (2026, International Conference on Machine Learning (ICML))",
+        "DataSciBench: A Comprehensive Benchmark for Evaluating Large Language Model Capabilities in Data Science (2025, International Conference on Learning Representations (ICLR))",
+        "NitroGen: An Open Foundation Model for Generalist Gaming Agents (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cms.caltech.edu/people/yyue",
+        "https://openreview.net/forum?id=BltaWJZMeR"
+      ]
+    },
+    {
+      "name": "Adam Wierman",
+      "department": "Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Large Language Model (LLM)-based multi-agent systems scaling, offline energy-optimal LLM serving, sustainability of AI data centers",
+      "email": "adamw@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://adamwierman.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=4OvOdSgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for new graduate students and postdocs every year",
+      "lab_or_projects": "Wierman Lab - SustainGym / RobustGym",
+      "funding": null,
+      "sample_publications": [
+        "Understanding Agent Scaling in LLM-Based Multi-Agent Systems via Diversity (2026, International Conference on Learning Representations (ICLR))",
+        "Offline Energy-Optimal LLM Serving: Workload-Based Energy Models for LLM Inference on Heterogeneous Systems (2024, HotCarbon)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://adamwierman.com/",
+        "https://www.cms.caltech.edu/people/adamw"
+      ]
+    },
+    {
+      "name": "Georgia Gkioxari",
+      "department": "Computing and Mathematical Sciences (CMS), Electrical Engineering",
+      "research_focus": "Vision-Language Models (VLM), visual representation learning, Large Language Model (LLM) evaluation and multimodal benchmarking",
+      "email": "georgia@caltech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/html/2506.08002v1",
+      "website": "https://georgiagkioxari.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Large Language Model (LLM) Evaluation Research Grant (2025)",
+      "sample_publications": [
+        "Same or Not? Enhancing Visual Perception in Vision-Language Models (2026, Conference on Computer Vision and Pattern Recognition (CVPR))",
+        "Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Instructs CS148: Large Language & Vision Models at Caltech.",
+      "sources": [
+        "https://georgiagkioxari.com/teaching/cs148/",
+        "https://www.eas.caltech.edu/news/georgia-gkioxari-receives-llm-evaluation-research-grant"
+      ]
+    },
+    {
+      "name": "Pietro Perona",
+      "department": "Electrical Engineering; Information Science and Technology",
+      "research_focus": "Vision-Language Models (VLM), bias and social perception in VLMs, linear mechanisms for spatiotemporal reasoning in VLMs",
+      "email": "perona@caltech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://elifesciences.org/reviewed-preprints/84141v1",
+      "website": "https://www.eas.caltech.edu/people/perona",
+      "google_scholar": "https://scholar.google.com/citations?user=j29kMCwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/p/PietroPerona",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models (2026, arXiv)",
+        "Social Perception of Faces in a Vision-Language Model (2024, Conference on Fairness, Accountability, and Transparency (FAccT) 2025)",
+        "Evaluating LLM Robustness to Inquiry Personas in Factual Question Answering (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Administrative assistant email listed as caroline@caltech.edu; exact official personal email not cleanly exposed.",
+      "sources": [
+        "https://www.eas.caltech.edu/people/perona",
+        "https://arxiv.org/abs/2601.12626"
+      ]
+    },
+    {
+      "name": "Babak Hassibi",
+      "department": "Electrical Engineering, Computing and Mathematical Sciences (CMS)",
+      "research_focus": "1-bit Large Language Models (LLMs), model compression, mathematically efficient neural networks",
+      "email": "hassibi@caltech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://s2i.caltech.edu/people/babak-hassibi",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PrismML (CEO and Founder) - 1-bit LLMs",
+      "funding": "Khosla Ventures, Cerberus Capital, Caltech (PrismML Spin-off)",
+      "sample_publications": [
+        "Bonsai 8B / PrismML 1-bit Large Language Models (2026, Industry/arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Led the development of 1-bit Large Language Models (LLMs) in 2026 through his Caltech spin-off PrismML. While recent outputs are primarily commercial press releases regarding the Bonsai 8B model, the core compression mathematics and intellectual property were developed over several years by his academic team at Caltech, making his academic lab highly relevant for prospective PhD students interested in model compression.",
+      "sources": [
+        "https://startupfortune.com/caltechs-prismml-shrinks-ai-models-to-fit-your-phone-without-losing-their-mind/",
+        "https://prismml.com/news/prismml-launches-worlds-first-1-bit-ai-model"
+      ]
+    },
+    {
+      "name": "Eric Mazumdar",
+      "department": "Computing and Mathematical Sciences (CMS); Economics",
+      "research_focus": "Multi-agent reinforcement learning with Large Language Models (LLMs), strategic learning, algorithmic collective action on platforms with LLMs",
+      "email": "mazumdar@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ericmazumdar.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=FZOxxvcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective PhD students: Apply directly to the CMS department and mention my name",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Learning with Coupled Uncertainty (2026, International Conference on Learning Representations (ICLR))",
+        "Training Generalizable Collaborative Agents via Strategic Risk Aversion (2026, arXiv)",
+        "Algorithmic Collective Action in Machine Learning (2023, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Computing and Mathematical Sciences (CMS) and Economics.",
+      "sources": [
+        "https://www.ericmazumdar.com/",
+        "https://www.hss.caltech.edu/people/eric-mazumdar"
+      ]
+    },
+    {
+      "name": "Lior Pachter",
+      "department": "Computing and Mathematical Sciences (CMS); Biology and Biological Engineering (BBE)",
+      "research_focus": "Large Language Model (LLM) token space theory, machine-readable science using LLMs, single-cell genomics foundation models",
+      "email": "lpachter@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pachterlab.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pachter Lab - OpenEval Benchmark (LLMs for peer review)",
+      "funding": null,
+      "sample_publications": [
+        "Science should be machine-readable (2026, preprint)",
+        "A full understanding of the behavior of a large language model (LLM) requires our grasp of its input token space (2025, Conference on Neural Information Processing Systems (NeurIPS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Biology and Biological Engineering (BBE) and Computing and Mathematical Sciences (CMS).",
+      "sources": [
+        "https://pachterlab.github.io/contact.html",
+        "https://beckmaninstitute.caltech.edu/resource-centers/bioinformatics-resource-center"
+      ]
+    },
+    {
+      "name": "Soon-Jo Chung",
+      "department": "Aerospace; Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Vision-Language-Action (VLA) models, Large Language Model (LLM)-based drone control, natural language navigation instructions",
+      "email": "sjchung@caltech.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://robot.caltech.edu/faculty/soon-jo-chung",
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/scientific-contributions/Soon-Jo-Chung-2229244383",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "See, Point, Fly: A Learning-Free VLM Framework for Universal Unmanned Aerial Navigation (2025, arXiv)",
+        "Vision-Language-Action (VLA) Models for Unmanned Aerial Robotics and Bimanual Manipulation: A Review (2026, arXiv)",
+        "A lightweight Vision-Language-Action (VLA) framework for drones (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint/Adjacent: Control and Dynamical Systems Option Representative within Computing and Mathematical Sciences (CMS).",
+      "sources": [
+        "https://arxiv.org/html/2506.14009v2",
+        "https://www.cms.caltech.edu/contact"
+      ]
+    },
+    {
+      "name": "Frederick Eberhardt",
+      "department": "Philosophy (HSS); Computing and Mathematical Sciences (CMS)",
+      "research_focus": "Large Language Models (LLMs) for causal discovery, Large Language Model Guided Intervention Targeting (LeGIT), ethics of AI",
+      "email": "fde@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.its.caltech.edu/~fehardt/",
+      "google_scholar": "https://scholar.google.com/citations?user=4X-UHXoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Model Guided Intervention Targeting (2025, International Conference on Learning Representations (ICLR))",
+        "RealTCD: Temporal Causal Discovery from Interventional Data with Large Language Model (2024, CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Courtesy appointment in Computing and Mathematical Sciences (CMS).",
+      "sources": [
+        "https://www.its.caltech.edu/~fehardt/",
+        "https://openreview.net/pdf/b5fef29e2df3720f2a608ce239d4c975ef73e865.pdf"
+      ]
+    },
+    {
+      "name": "Katherine L. (Katie) Bouman",
+      "department": "Computing and Mathematical Sciences (CMS), Electrical Engineering and Astronomy",
+      "research_focus": "Computational imaging, text-to-visual generation, integrating physics with machine learning",
+      "email": "klbouman@caltech.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://users.cms.caltech.edu/~klbouman",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Cameras group",
+      "funding": "NSF, Heritage Medical Research Institute",
+      "sample_publications": [
+        "Evaluating and improving compositional text-to-visual generation (2024, Conference on Computer Vision and Pattern Recognition Workshop (CVPRW))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Core focus is computational imaging, but actively incorporates generative AI and text-to-visual concepts.",
+      "sources": [
+        "http://users.cms.caltech.edu/~klbouman/pw/cv/cv.pdf",
+        "https://www.cms.caltech.edu/people/faculty"
+      ]
+    }
+  ]
+}

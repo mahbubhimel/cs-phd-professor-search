@@ -1,0 +1,562 @@
+{
+  "university": "Griffith University",
+  "short_name": "Griffith",
+  "country": "Australia",
+  "domain": "griffith.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "Shirui Pan",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Graph Neural Networks (GNN), Large Language Models, Time-Series Forecasting, Trustworthy AI",
+      "email": "s.pan@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shiruipan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=frWRJN4AAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Shirui_Pan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'PhD positions are open! I am looking for self-motivated Ph.D students.'",
+      "lab_or_projects": "TrustAGI Lab — Focuses on AI safety, graph machine learning, and LLM reasoning.",
+      "funding": "ARC Future Fellow (2022-2025, $821,000); ARC Discovery Projects (2024-2026); Amazon Research Award (2022)",
+      "sample_publications": [
+        "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning (2024, ICLR)",
+        "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models (2024, ICLR)",
+        "Unifying Large Language Models and Knowledge Graphs: A Roadmap (2024, IEEE TKDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited researcher; core faculty in LLM/GNN integration.",
+      "sources": [
+        "https://experts.griffith.edu.au/37935-shirui-pan",
+        "https://shiruipan.github.io/"
+      ]
+    },
+    {
+      "name": "Yixin Liu",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Agentic AI, LLM-based Multi-Agent Systems, Graph Anomaly Detection",
+      "email": "yixin.liu@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yixinliu233.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=auBZ-HsAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Yixin-Liu-56",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am looking for self-motivated PhD students and interns!'",
+      "lab_or_projects": "TrustAGI Lab (Core Member) — LLM multi-agent system design and anomaly detection.",
+      "funding": "ARC DECRA Fellow (2026, AU$500,386)",
+      "sample_publications": [
+        "Explainable and Fine-Grained Safeguarding of LLM Multi-Agent Systems via Bi-Level Graph Anomaly Detection (2025, ICLR)",
+        "Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems (2025, EMNLP)",
+        "Blindguard: Safeguarding LLM-based multi-agent systems under unknown attacks (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Promoted to Lecturer (Assistant Professor) in 2026.",
+      "sources": [
+        "https://experts.griffith.edu.au/47943-yixin-liu",
+        "https://yixinliu233.github.io/"
+      ]
+    },
+    {
+      "name": "Ming Jin",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Time Series Intelligence, LLMs for Time Series, Spatio-temporal Data Mining",
+      "email": "ming.jin@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mingjin.dev/",
+      "google_scholar": "https://scholar.google.com/citations?user=60rVqqcAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Ming_Jin3",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Long-term recruitment: PhD students & research interns. Scholarships may be available in 2027.'",
+      "lab_or_projects": "TrustAGI Lab — Edge-facing time series intelligence and foundation models.",
+      "funding": "NVIDIA Academic Grant Award (2026)",
+      "sample_publications": [
+        "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models (2024, ICLR)",
+        "TimeOmni-VL: Unified Models for Time Series Understanding and Generation (2026, ICML)",
+        "STReasoner (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in time-series LLMs.",
+      "sources": [
+        "https://experts.griffith.edu.au/47674-ming-jin",
+        "https://mingjin.dev/"
+      ]
+    },
+    {
+      "name": "Yue Tan",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Trustworthy Machine Learning, Multimodal LLMs, Agentic AI, Hallucination Detection",
+      "email": "yue.tan@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuetan031.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=WOtb3AcAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-8369-2521",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am always actively looking for self-motivated students.'",
+      "lab_or_projects": "Trustworthy AI / Federated Learning / Agentic AI",
+      "funding": null,
+      "sample_publications": [
+        "DynHD: Hallucination Detection for Diffusion Large Language Models via Denoising Dynamics Deviation Learning (2026, Preprint)",
+        "Blindguard: Safeguarding LLM-based multi-agent systems under unknown attacks (2026, ACL)",
+        "Multi-Stage Verification-Centric Framework for Mitigating Hallucination in Multi-Modal Retrieval-Augmented Generation (RAG) (2025, KDD Cup Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Griffith recently from UNSW; strong publication record in top AI/NLP venues.",
+      "sources": [
+        "https://experts.griffith.edu.au/56398-yue-tan",
+        "https://yuetan031.github.io/"
+      ]
+    },
+    {
+      "name": "Zhe Hou",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Neural-Symbolic Reasoning, LLMs + Formal Methods, Autonomous Agents",
+      "email": "z.hou@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhehou.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-3759-2041",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for CSIRO Industry PhD on Humanoid Robots and AI models.",
+      "lab_or_projects": "Neural-Symbolic Reasoning Group (NeurSymb) — Integrating LLMs with Formal Methods.",
+      "funding": "ARC-funded projects; CSIRO Industry PhD (Training Humanoid Robots)",
+      "sample_publications": [
+        "Automated Program Refinement: Guide and Verify Code Large Language Model with Refinement Calculus (2025, POPL)",
+        "A CNN Based Encrypted Network Traffic Classifier (2022, AISC/ACSW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on code generation/verification using LLMs and neuro-symbolic AI. Google Scholar URL verified as 'Not found' due to incomplete scraping indicators.",
+      "sources": [
+        "https://experts.griffith.edu.au/9817-zhe-hou",
+        "https://zhehou.github.io/"
+      ]
+    },
+    {
+      "name": "Thanh Tam Nguyen",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Text2SQL, Machine Unlearning for LLMs, Information Retrieval",
+      "email": "t.nguyen19@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=NeJMcjYAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0003-3338-888X",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for Industry PhD 'Building Deep Debate Evidence Systems for Youth Crime Policy Reform'.",
+      "lab_or_projects": "Responsible Big Data Lab — Text2SQL and machine unlearning.",
+      "funding": "ARC DECRA Fellow (2026); CSIRO-DFAT Aus4Innovation grant (A4I129) 'Empowering Smallholder Farmers Through AI-powered Certification and Traceability for Sustainable Agriculture in Vietnam' ($1.45M overall program, $727,914 project value); 'Building Deep Debate Evidence Systems for Youth Crime Policy Reform'",
+      "sample_publications": [
+        "An Efficient and Effective Evaluator for Text2SQL Models on Unseen and Unlabeled Data (2026, Preprint)",
+        "MATS: A Novel Text2SQL Framework Designed Specifically for Small Language Models (SLMs) (2025, Preprint)",
+        "A Survey of Machine Unlearning (2024, ACM TIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on LLMs applied to SQL generation and privacy (machine unlearning).",
+      "sources": [
+        "https://experts.griffith.edu.au/33388-thanh-tam-nguyen",
+        "https://staffdirectory.griffith.edu.au/phone-details.php?type=B&id=23437592"
+      ]
+    },
+    {
+      "name": "Leo Yu Zhang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Trustworthy AI, LLM Watermarking, Adversarial Attacks, Privacy",
+      "email": "leo.zhang@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://leozhangcs.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=JK21OM0AAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Leo_Yu_Zhang1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am always actively looking for self-motivated students.'",
+      "lab_or_projects": "TrustAGI Lab (Core Member) — Security Risks in Large Language Models.",
+      "funding": "Australian Research Council, Cyber CRC, Bosch, Nvidia",
+      "sample_publications": [
+        "Character-Level Perturbations Disrupt LLM Watermarks (2026, NDSS)",
+        "Stealing Watermarks of Large Language Models via Mixed Integer Programming (2024, ACSAC)",
+        "Exploring Gradient-Guided Masked Language Model to Detect Textual Adversarial Attacks (2023, ASIACCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Key researcher in LLM security and adversarial NLP.",
+      "sources": [
+        "https://leozhangcs.github.io/",
+        "https://experts.griffith.edu.au/41503-leo-zhang"
+      ]
+    },
+    {
+      "name": "Can Wang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "LLM-based Recommenders, Data Mining, Context Bias in LLMs",
+      "email": "can.wang@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/canwangresearch/home",
+      "google_scholar": "https://scholar.google.com/citations?user=tfYKmm4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/71/4716-4",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Discovery Project (DP 0988016)",
+      "sample_publications": [
+        "Does LLM Focus on the Right Words? Mitigating Context Bias in LLM-based Recommenders (2026, WWW)",
+        "LLM4DSR: Leveraging Large Language Model for Denoising Sequential Recommendation (2026, ACM TOIS)",
+        "Evaluating large language models for evidence-based clinical question answering (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar identifier successfully resolved.",
+      "sources": [
+        "https://experts.griffith.edu.au/7760-can-wang",
+        "https://dblp.org/pid/71/4716-4"
+      ]
+    },
+    {
+      "name": "Junliang Yu",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Agentic AI, Generative AI, LLM-based Recommender Systems, LLM Reasoning",
+      "email": "junliang.yu@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://junliang-yu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=JGuWOUIAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Junliang-Yu",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am looking for highly motivated PhD students to join my group... particularly those interested in recommender systems, agentic AI, trustworthy AI, and LLM reasoning.'",
+      "lab_or_projects": null,
+      "funding": "ARC DECRA Fellow",
+      "sample_publications": [
+        "LLM-powered reasoning-aware recommender systems (2024, Survey)",
+        "SimGCL: Contrastive learning for recommendation (2022, SIGIR)",
+        "Security of LLM-based recommender systems (2026, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official university email retrieved directly from Griffith directory. Google Scholar identifier mapped and resolved.",
+      "sources": [
+        "https://experts.griffith.edu.au/56536-junliang-yu",
+        "https://junliang-yu.github.io/"
+      ]
+    },
+    {
+      "name": "Zhe Wang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Knowledge Graphs, Automated Reasoning, Knowledge-Empowered NLP, QA Models",
+      "email": "zhe.wang@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=mIUGVLoAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/75/3158-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neural-Symbolic Reasoning Group",
+      "funding": null,
+      "sample_publications": [
+        "Differentiating Choices via Commonality for MCQA (DCQA) (2024, NLP/ArXiv)",
+        "Learning Temporal Rules from Knowledge Graph Streams (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.griffith.edu.au/9818-zhe-wang",
+        "https://arxiv.org/html/2408.11554v1"
+      ]
+    },
+    {
+      "name": "Kewen Wang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Knowledge Representation, Explainable AI, Knowledge Graphs + LLMs for QA",
+      "email": "k.wang@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=NdtjLKoAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Kewen_Wang1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neural-Symbolic Reasoning Group",
+      "funding": "7 ARC Grants (5 Discoveries and 2 Linkages, e.g., ARC Discovery Project 0666107 on disjunctive logic programs)",
+      "sample_publications": [
+        "Differentiating Choices via Commonality for Multiple-choice question answering (MCQA) (2024, ArXiv)",
+        "Large Language Models-guided Dynamic Adaptation for Temporal Knowledge Graph Reasoning (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active senior researcher shaping logical frameworks and MCQA processes.",
+      "sources": [
+        "https://experts.griffith.edu.au/18814-kewen-wang",
+        "https://arxiv.org/html/2408.11554v1"
+      ]
+    },
+    {
+      "name": "Quoc Viet Hung Nguyen",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Large Language Models, Agentic AI, Text2SQL, NLP",
+      "email": "henry.nguyen@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ntkO_bEAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Quoc_Viet_Hung_Nguyen1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible Big Data Lab (Director)",
+      "funding": "ARC DECRA (2020), $3.5M overall competitive funding",
+      "sample_publications": [
+        "An Efficient and Effective Evaluator for Text2SQL Models on Unseen and Unlabeled Data (2026)",
+        "MATS: A Novel Text2SQL Framework Designed Specifically for SLMs (2025)",
+        "Scalable and effective negative sample generation for hyperedge prediction (2026, Neural Networks)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also goes by Henry Nguyen. Google Scholar identifier successfully resolved.",
+      "sources": [
+        "https://experts.griffith.edu.au/9203-henry-nguyen",
+        "https://openreview.net/profile?id=~Quoc_Viet_Hung_Nguyen1"
+      ]
+    },
+    {
+      "name": "Alan Wee-Chung Liew",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Conversational Recommender Systems (LLM/NLP), Computer Vision, Medical AI",
+      "email": "a.liew@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=CNgJ3LYAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Alan_Wee-Chung_Liew1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4Health Lab / TrustAGI Lab",
+      "funding": "TrustAGI lab co-lead",
+      "sample_publications": [
+        "Explainable and Fine-Grained Safeguarding of LLM Multi-Agent Systems via Bi-Level Graph Anomaly Detection (2025, ICLR)",
+        "Knowledge Graphs and Pre-trained Language Models enhanced Representation Learning for Conversational Recommender Systems (2021)",
+        "A Survey of Machine Unlearning (2025, ACM TIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Head of School; deeply involved as co-author on LLM and NLP Agent projects.",
+      "sources": [
+        "https://experts.griffith.edu.au/7401-alan-weechung-liew",
+        "https://openreview.net/profile?id=~Alan_Wee-Chung_Liew1"
+      ]
+    },
+    {
+      "name": "Yanjun Zhang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Trustworthy AI, Security of LLMs, Adversarial ML, Machine Unlearning",
+      "email": "yanjun.zhang@griffith.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://experts.griffith.edu.au/56029-yanjun-zhang",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=HKq2LkwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI security",
+      "funding": null,
+      "sample_publications": [
+        "Dual-View Inference Attack: Machine Unlearning Amplifies Privacy Exposure (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Griffith recently from UTS; official Griffith email address obscured online. Removed unverified ORCID format previously hallucinated.",
+      "sources": [
+        "https://experts.griffith.edu.au/56029-yanjun-zhang",
+        "https://scholar.google.com/citations?user=HKq2LkwAAAAJ"
+      ]
+    },
+    {
+      "name": "Qinyi Li",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Cryptography, ML for NLP, LLMs for Sentiment Analysis and Cultural Translation",
+      "email": "qinyi.li@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Qinyi-Li-2088757877",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'looking for self-motivated students interested in cryptography and information/network security.'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Lost in Cultural Translation: Do LLMs Struggle with Math Across Cultural Contexts (2025)",
+        "Evaluating the Rationale Understanding of Critical Reasoning in Logical Reading Comprehension (2025, Digital Scholarship in the Humanities)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary focus is security/cryptography but has recent cross-disciplinary applications of LLMs.",
+      "sources": [
+        "https://experts.griffith.edu.au/9201-qinyi-li",
+        "https://academic.oup.com/dsh/article/40/2/639/8096527"
+      ]
+    },
+    {
+      "name": "Bela Stantic",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Big Data, Sentiment Analysis, Natural Language Processing, LLMs",
+      "email": "b.stantic@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=m9USllMAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Bela-Stantic-14206357",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Big Data and Smart Analytics Lab (Director) — DORIS (Digital Oracle for Research in Sciences, a fine-tuned LLM).",
+      "funding": "NESP TWQ Hub funding",
+      "sample_publications": [
+        "A fine-tuned tourism-specific generative AI concept (2024)",
+        "Tweets Topic Classification and Sentiment Analysis Based on Transformer-Based Language Models (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.griffith.edu.au/18556-bela-stantic",
+        "https://www.youtube.com/watch?v=tCSkbCXA5bw"
+      ]
+    },
+    {
+      "name": "Sebastian Binnewies",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Fair and Responsible AI, NLP, Text Analytics, Generative AI for Abuse Detection",
+      "email": "s.binnewies@griffith.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://experts.griffith.edu.au/9399-sebastian-binnewies",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Sebastian-Binnewies-2222523934",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Griffith App Factory (Director)",
+      "funding": "Wellcome (UK) ETHOS Project ($2.4M)",
+      "sample_publications": [
+        "Personalised abusive language detection using LLMs and retrieval-augmented generation (2024, ICNLSP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.griffith.edu.au/9399-sebastian-binnewies",
+        "https://aclanthology.org/2024.icnlsp-1.11.pdf"
+      ]
+    },
+    {
+      "name": "Ernest Foo",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Cybersecurity, NLP for Threat Intelligence",
+      "email": "e.foo@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=DKj8OTQAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Ernest-Foo-2169941416",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Co-supervising CSIRO Industry PhD on Humanoid Robots with large/small AI models.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Personalised abusive language detection using LLMs and retrieval-augmented generation (2024, ICNLSP)",
+        "Automation of Cyber Threat Intelligence phases using Machine Learning (NLP methods) (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is cybersecurity, but co-authors LLM/NLP work.",
+      "sources": [
+        "https://experts.griffith.edu.au/8080-ernest-foo",
+        "https://aclanthology.org/2024.icnlsp-1.11.pdf"
+      ]
+    },
+    {
+      "name": "Abdul Sattar",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Bioinformatics, Machine Learning, Protein Language Models",
+      "email": "a.sattar@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=NgPmzMsAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Abdul-Sattar-5",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Integrated and Intelligent Systems (IIIS)",
+      "funding": null,
+      "sample_publications": [
+        "An ensemble-based model comprising deep learning for predicting peptide-binding residues in proteins (2025, leverages pre-trained protein language models)",
+        "Deep Learning for Protein-peptide binding Prediction: Incorporating Sequence, Structural and Language Model Features (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses protein language models for bioinformatics.",
+      "sources": [
+        "https://experts.griffith.edu.au/18511-abdul-sattar",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12541375/"
+      ]
+    },
+    {
+      "name": "Kuldip Paliwal",
+      "department": "School of Engineering (Electrical & Electronic Engineering)",
+      "research_focus": "Speech Processing, Machine Learning, Protein Language Models",
+      "email": "k.paliwal@griffith.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://experts.griffith.edu.au/18821-kuldip-paliwal",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Kuldip-K-Paliwal-17756481",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Deep Learning for Protein-peptide binding Prediction: Incorporating Sequence, Structural and Language Model Features (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Electrical engineering primary but CS-facing ML/bio-language models.",
+      "sources": [
+        "https://experts.griffith.edu.au/18821-kuldip-paliwal",
+        "https://www.biorxiv.org/content/10.1101/2023.09.02.556055v1"
+      ]
+    },
+    {
+      "name": "Mohammad Awrangjeb",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Computer Vision, Applied NLP for Fake News Detection",
+      "email": "m.awrangjeb@griffith.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Mohammad-Awrangjeb",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Cross-modal augmentation for few-shot multimodal fake news detection (2025, EAAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is remote sensing/vision, with minor applied NLP.",
+      "sources": [
+        "https://experts.griffith.edu.au/8866-mohammad-awrangjeb",
+        "https://www.researchgate.net/publication/341482999_Flower_Classification_with_Modified_Multimodal_Convolutional_Neural_Networks"
+      ]
+    }
+  ]
+}

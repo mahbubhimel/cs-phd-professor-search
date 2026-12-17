@@ -1,0 +1,195 @@
+{
+  "university": "University of Alabama, Huntsville",
+  "short_name": "UAH",
+  "country": "United States",
+  "domain": "uah.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Chaity Banerjee Mukherjee",
+      "department": "Computer Science",
+      "research_focus": "Deep Learning, LLM Reasoning, Structured Data Augmentation for LLMs, Natural Language Processing",
+      "email": "chaity.banerjee.mukherjee@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=59BcCZMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/172/9911",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Struct-X Framework — a read-model-fill-reflect-reason framework for structured data LLM reasoning.",
+      "funding": "Air Force Research Laboratory (AFRL) — $1M grant for combating RF spoofing attacks using AI/neural networks",
+      "sample_publications": [
+        "Struct-X: effective LLM inference (2024, ArXiv)",
+        "Generative AI Voting Fair Collective Choice is Resilient to LLM (2025)",
+        "Query augmentation for information retrieval (IR) using large language model (LLM) (2024, UAH Thesis Co-Advisor)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core LLM reasoning mechanisms as of 2024/2025.",
+      "sources": [
+        "https://www.uah.edu/science/departments/computer-science/faculty-staff",
+        "https://arxiv.org/html/2407.12522v1"
+      ]
+    },
+    {
+      "name": "Tathagata Mukherjee",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, LLM Reliability, Information Retrieval with Retrieval-Augmented Generation (RAG), Cyber Security",
+      "email": "tathagata.mukherjee@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dscslab.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ayk2lrgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/384/2766",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — lab currently has over eighteen funded students working on specific topics",
+      "lab_or_projects": "Data Science and Cyber Security Lab (DSCS) / AI & Remote Sensing Laboratory",
+      "funding": "Air Force Research Laboratory (AFRL); NASA; National Science Foundation (NSF); Department of Defense (DoD) / Army Research Laboratory",
+      "sample_publications": [
+        "Assessing LLM Reliability on Temporally Recent Open-Domain Questions (2026, ArXiv)",
+        "Query augmentation for information retrieval (IR) using large language model (LLM) (2024, UAH Thesis Advisor)",
+        "Toward measurable explainable ethical AI: an LLM-driven data analytics study (2025, UAH Dissertation Committee)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary advisor for recent (2024, 2025) theses explicitly involving RAG and LLM query augmentation.",
+      "sources": [
+        "https://dscslab.github.io/",
+        "https://arxiv.org/html/2606.19218v1"
+      ]
+    },
+    {
+      "name": "Huaming Zhang",
+      "department": "Computer Science",
+      "research_focus": "LLM Agents, Automated Data Science, Graph LLM Representation, Semantic Data Management",
+      "email": "huaming.zhang@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uah.edu/science/faculty-staff/huaming-zhang",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/87/3123",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DatawiseAgent — a notebook-centric LLM agent framework with Depth-First Search (DFS)-like planning",
+      "funding": null,
+      "sample_publications": [
+        "DatawiseAgent: A Notebook-Centric LLM Agent Framework for Automated Data Science (2025, CoRR)",
+        "Path-llm: A shortest-path-based llm learning for unified graph representation (2024, ArXiv)",
+        "Longest Increasing Subsequence Computation over Streaming Sequences (2018, IEEE TKDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Interim Chair of CS. Strongly active in LLM agents (2024/2025).",
+      "sources": [
+        "https://dblp.org/pid/87/3123",
+        "https://www.uah.edu/science/departments/computer-science/faculty-staff"
+      ]
+    },
+    {
+      "name": "Jingshu Chen",
+      "department": "Computer Science",
+      "research_focus": "Software Security, LLM-based Vulnerability Analysis, Code Generation AI, Formal Methods",
+      "email": "jc1540@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jingshuchen.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=M28WTgUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — noted 'My lab moves to UAH!' in late 2024 and lists active students presenting LLM research",
+      "lab_or_projects": "LLM-based vulnerabilities analysis & Medical Software Fuzzing",
+      "funding": "National Science Foundation (NSF) (#2347409 and #2344344) — Smart Opioid Sensor and EM Side-Channel IoT",
+      "sample_publications": [
+        "Fuzzing for Command Injections in Medical Software with Large Language Models (2024, IEEE MOST)",
+        "Assessment of ChatGPT's Proficiency in Software Development (2023, IEEE SERP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined UAH in Fall 2024. Active in applied LLMs for software engineering and cybersecurity.",
+      "sources": [
+        "https://jingshuchen.github.io/",
+        "https://www.uah.edu/science/departments/computer-science/faculty-staff"
+      ]
+    },
+    {
+      "name": "Vineetha Menon",
+      "department": "Computer Science",
+      "research_focus": "Explainable AI, Big Data Analytics, LLM Embeddings for Information Retrieval, AI Ethics",
+      "email": "vineetha.menon@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uah.edu/science/faculty-staff/vineetha-menon",
+      "google_scholar": "https://scholar.google.com/citations?user=_EPnI74AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Big Data Analytics Lab (Director)",
+      "funding": "U.S. Army — Explainable AI for assessing the efficacy of AI in human agent teams",
+      "sample_publications": [
+        "Exploring Transparency and AI Assessment in LLM-Assisted Research Applications (2025, SoutheastCon)",
+        "Toward measurable explainable ethical AI: an LLM-driven data analytics study (2025, UAH Dissertation Advisor)",
+        "Use of Large Language Model Embeddings to Predict Research Topic Suitability Based on Organizational Capabilities (2024, SoutheastCon)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on quantifying alignment of LLM results with user intent.",
+      "sources": [
+        "https://www.researchgate.net/scientific-contributions/Vineetha-Menon-2279982831",
+        "https://www.uah.edu/science/departments/computer-science/faculty-staff"
+      ]
+    },
+    {
+      "name": "Jeremy Davis",
+      "department": "Center for Cybersecurity Research and Education (CCRE)",
+      "research_focus": "Computer Vision, Natural Language Processing, Generative AI, Applied AI for Cybersecurity",
+      "email": "jeremy.e.davis@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CCRE applied AI to bolster cybersecurity applications",
+      "funding": "Department of the Army — AI solutions for inter-coastal waterway shipping lanes",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Principal Research Engineer at an eligible AI/Cybersecurity research center.",
+      "sources": [
+        "https://www.uah.edu/ccre/faculty-staff",
+        "https://www.ache.edu/wp-content/AI-Conf/Ai%20Conf%20bios_022824.pdf"
+      ]
+    },
+    {
+      "name": "Derek Koehl",
+      "department": "Psychology / Interdisciplinary Studies",
+      "research_focus": "Human-AI Teaming, Trust in LLMs, AI Psychometrics, Latent Psychological Constructs in LLM Embeddings",
+      "email": "derek.koehl@uah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uah.edu/ahs/departments/psychology/programs/graduate/graduate-students/derek-koehl",
+      "google_scholar": "https://scholar.google.com/citations?user=mEB4d34AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Linguistic Fingerprint™ — isolating psychological constructs from LLM embeddings",
+      "funding": "Charger Innovation Fund ($24,928)",
+      "sample_publications": [
+        "Toward a Linguistic Fingerprint™ of trust (2024, Human Factors and Ergonomics Society (HFES))",
+        "Measuring latent trust patterns in large language models in the context of human-AI teaming (2023, HFES)",
+        "AI chatbot personality and perceptions of social intelligence (2026, Southeastern Psychological Association (SEPA))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Clinical Assistant Professor in Psychology and Lecturer in Interdisciplinary Studies.",
+      "sources": [
+        "https://www.uah.edu/images/fsdir/cv/2844/CV_Koehl.pdf",
+        "https://www.uah.edu/ahs/departments/psychology/faculty-staff/shauna-bowes"
+      ]
+    }
+  ]
+}

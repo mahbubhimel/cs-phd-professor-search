@@ -1,0 +1,91 @@
+{
+  "university": "Royal Military College of Canada",
+  "short_name": "RMC",
+  "country": "Canada",
+  "domain": "rmc-cmr.ca",
+  "collected": "2026-07-02",
+  "professor_count": 3,
+  "professors": [
+    {
+      "name": "Mariam El Mezouar",
+      "department": "Department of Mathematics and Computer Science",
+      "research_focus": "Natural Language Processing, Empirical Software Engineering, Large Language Models, LLM-based Named Entity Recognition, LLM-RL Integration",
+      "email": "mariam.el-mezouar@rmc.ca",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://2026.aiwareconf.org/profile/mariamelmezouar",
+      "google_scholar": "https://scholar.google.com/citations?user=1fZifg0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "NeoBERT: A Next-Generation BERT (2025, TMLR)",
+        "Towards Refining Developer Questions using LLM-Based Named Entity Recognition for Developer Chatroom Conversations (2026, IEEE Transactions on Software Engineering)",
+        "Large Language Model Integration with Reinforcement Learning to Augment Decision-Making in Autonomous Cyber Operations (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Demonstrates high activity in the Large Language Model space with at least 3 explicit LLM-focused publications since 2023. She is a co-author of 'NeoBERT' (2025, a 250M parameter encoder boasting 4096 token context length, yielding 11 citations shortly after release) and heavily applies LLMs to software engineering data. Contributes to a total of 15 research works with 103 citations overall.",
+      "sources": [
+        "https://www.rmc-cmr.ca/en/mathematics-and-computer-science/dr-mariam-el-mezouar",
+        "https://openreview.net/profile?id=~Mariam_El_Mezouar1",
+        "https://huggingface.co/papers/2502.19587"
+      ]
+    },
+    {
+      "name": "Abdellah Chehri",
+      "department": "Department of Mathematics and Computer Science",
+      "research_focus": "Applied NLP, Intent Detection, Conversational Agents, Transformers, Public Safety AI",
+      "email": "abdellah.chehri@rmc-cmr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.chehri.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/09/955",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Abdellah Chehri's Lab",
+      "funding": "Canada Research Chair (Tier 2) in Internet of Everything (IoE) and Artificial Intelligence (AI) for Public Safety",
+      "sample_publications": [
+        "Intent detection for task-oriented conversational agents: A comparative study of recurrent neural networks and transformer models (2025, Expert Systems)",
+        "NLP Combined with Bi-LSTM Classifier Based Intent Detection Algorithm for Smart House Control Using WhatsApp Message (2024, ICSOC Workshops)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies Natural Language Processing (NLP) and Transformer architectures to intent detection, evidenced by at least 2 dedicated NLP publications in 2024 and 2025 (including a comparative study generating 495 views and 251 downloads). He integrates NLP into the Internet of Things (IoT—networks of interconnected physical devices). Affiliated with University of Quebec (UQO, UQAC) and University of Ottawa; civilian students may leverage these cross-appointments to enroll in external programs while maintaining RMC supervision.",
+      "sources": [
+        "https://www.rmc-cmr.ca/en/mathematics-and-computer-science/dr-abdellah-chehri",
+        "https://www.chehri.com/",
+        "https://www.researchgate.net/profile/Abdellah-Chehri"
+      ]
+    },
+    {
+      "name": "François Rivest",
+      "department": "Department of Mathematics and Computer Science",
+      "research_focus": "Reinforcement Learning, Autonomous Cyber Operations, LLM-RL Integration",
+      "email": "Francois.Rivest@rmc-cmr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NAAIS-SIANA: Natural and Artificial Adaptive Intelligent Systems Laboratory — Focuses on representation-construction algorithms and RL.",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Model Integration with Reinforcement Learning to Augment Decision-Making in Autonomous Cyber Operations (2025, arXiv / RMC Thesis)",
+        "Training Environments for Reinforcement Learning Cybersecurity Agents (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Primarily works on Reinforcement Learning (RL—a machine learning paradigm where agents learn to make decisions by performing actions to maximize rewards) and Computational Neuroscience. Included due to recent co-authorship on a 2025 paper integrating Large Language Models with Reinforcement Learning for cyber operations. Cross-appointed at Queen's University, providing flexible degree and supervision pipelines for incoming PhD applicants.",
+      "sources": [
+        "https://www.rmc-cmr.ca/en/mathematics-and-computer-science/dr-francois-rivest",
+        "https://sciprofiles.com/profile/1882125"
+      ]
+    }
+  ]
+}

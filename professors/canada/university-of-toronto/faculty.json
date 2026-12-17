@@ -1,0 +1,459 @@
+{
+  "university": "University of Toronto",
+  "short_name": "UofT",
+  "country": "Canada",
+  "domain": "utoronto.ca",
+  "collected": "2026-07-02",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Zhijing Jin",
+      "department": "Department of Computer Science",
+      "research_focus": "Causal reasoning with LLMs, AI safety in multi-agent LLMs, NLP, causal inference",
+      "email": "zjin.admin@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhijing-jin.com/home/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Jinesis AI Lab actively soliciting applications",
+      "lab_or_projects": "Jinesis AI Lab - Frontier research on LLMs, Causality, Multi-Agent Systems, and AI Safety",
+      "funding": "CIFAR AI Chair at Vector Institute; Postdoctoral Fellowship by the Future of Life Institute",
+      "sample_publications": [
+        "Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents (2024, NeurIPS)",
+        "Can Large Language Models Infer Causation from Correlation? (2024, ICLR)",
+        "A Causal Framework to Quantify the Robustness of Mathematical Reasoning with Language Models (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (July 2025); CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://www.artsci.utoronto.ca/about/glance/new-faculty/2025-26/zhijing-jin",
+        "https://zhijing-jin.com/home/"
+      ]
+    },
+    {
+      "name": "Colin Raffel",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine learning, natural language processing, LLMs, decentralizing and democratizing large-scale AI, transfer learning",
+      "email": "craffel@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://colinraffel.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Fill out lab form online",
+      "lab_or_projects": "Decentralizing, democratizing, and de-risking large-scale AI lab",
+      "funding": "NSF CAREER award; Vector Institute",
+      "sample_publications": [
+        "The fineweb datasets: Decanting the web for the finest text data at scale (2024, NeurIPS)",
+        "A survey on model merging: Recycling and routing among specialized experts for collaborative learning (2024, arXiv)",
+        "TIES-Merging: Resolving interference when merging models (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Research Director at Vector Institute; Faculty Researcher at Hugging Face.",
+      "sources": [
+        "https://colinraffel.com/",
+        "https://vectorinstitute.ai/team/colin-raffel/"
+      ]
+    },
+    {
+      "name": "Jimmy Ba",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep learning, neural networks, optimization, RL for LLMs, learning algorithms",
+      "email": "jba@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jimmylba.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ymzxRhAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Please apply through the department admission",
+      "lab_or_projects": "Machine Learning Group",
+      "funding": "CIFAR AI Chair at Vector Institute",
+      "sample_publications": [
+        "EMA (Exponential Moving Average) Policy Gradient: Taming Reinforcement Learning for LLMs with EMA Anchor and Top-k KL (Kullback-Leibler) (2026, ICML)",
+        "Understanding the variance collapse of svgd (Stein Variational Gradient Descent) in high dimensions (2021, ICLR)",
+        "OpenWebMath: An Open Dataset of High-Quality Mathematical Web Text (2023, NeurIPS MATH-AI Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CIFAR AI Chair at Vector Institute; Co-founder of xAI (departed early 2026).",
+      "sources": [
+        "https://jimmylba.github.io/",
+        "https://web.cs.toronto.edu/people/faculty-directory"
+      ]
+    },
+    {
+      "name": "Chris J. Maddison",
+      "department": "Department of Computer Science; Department of Statistical Sciences",
+      "research_focus": "Machine learning methodology, scaling laws, LLMs in data-constrained scenarios, gradient estimation",
+      "email": "cmaddis@cs.toronto.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.toronto.edu/~cmaddis/",
+      "website": "https://www.cs.toronto.edu/~cmaddis/bio.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Founding member of the AlphaGo project",
+      "funding": "Canada CIFAR AI Chair; Open Philanthropy AI Fellow",
+      "sample_publications": [
+        "Reasoning to Learn from Latent Thoughts (2025, arXiv)",
+        "Observational Scaling Laws and the Predictability of Language Model Performance (2024, NeurIPS)",
+        "End-To-End Causal Effect Estimation from Unstructured Natural Language Data (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://www.cs.toronto.edu/~cmaddis/bio.html",
+        "https://vectorinstitute.ai/team/chris-maddison/"
+      ]
+    },
+    {
+      "name": "Nicolas Papernot",
+      "department": "Department of Electrical and Computer Engineering; Department of Computer Science",
+      "research_focus": "Security and privacy in machine learning, LLM adversarial attacks, differential privacy, LLM unlearning",
+      "email": "nicolas.papernot@utoronto.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.papernot.fr/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-Director of the Canadian AI Safety Institute (CAISI) Research Program at CIFAR",
+      "funding": "Canada CIFAR AI Chair; AI2050 Early Career Fellow By Schmidt Sciences",
+      "sample_publications": [
+        "Bad characters: Imperceptible nlp attacks (2022, IEEE S&P)",
+        "Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://www.papernot.fr/",
+        "https://vectorinstitute.ai/team/nicolas-papernot/"
+      ]
+    },
+    {
+      "name": "Frank Rudzicz",
+      "department": "Department of Computer Science (status-only); Primary: Dalhousie University",
+      "research_focus": "Machine learning in healthcare, NLP, speech recognition, LLMs for mental health, responsible AI",
+      "email": "frank@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.utoronto.ca/~frank/Home.html",
+      "google_scholar": "https://scholar.google.com/citations?user=elXOB1sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Signal Processing and Oral Communication lab (SPOClab)",
+      "funding": "NSERC Discovery ($345,000); Killam Memorial Chair; Responsible AI Amazon Research Award",
+      "sample_publications": [
+        "Assessing the Quality of Mental Health Support in LLM Responses through Multi-Attribute Human Evaluation (2026, AAAI)",
+        "A Straightforward Approach to Construct 'Lightweight' Token Graphs from Transformers (2026, Computational Linguistics)",
+        "Comparing pre-trained and feature-based models for prediction of Alzheimer's disease based on speech (2021, Frontiers in Aging Neuroscience)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Status-only appointment at UofT since Dec 2025; Primary appointment is at Dalhousie University. CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://www.cs.utoronto.ca/~frank/Home.html",
+        "https://vectorinstitute.ai/team/frank-rudzicz/"
+      ]
+    },
+    {
+      "name": "Yang Xu",
+      "department": "Department of Computer Science; Cognitive Science Program",
+      "research_focus": "Computational linguistics, semantic change, NLP for social science, moral norms in LLMs, cognitive lexicon",
+      "email": "yangxu@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.toronto.edu/~yangxu/",
+      "google_scholar": "https://scholar.google.com/citations?user=bbfGi6sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Lexicon Laboratory",
+      "funding": "Amazon Research Award; Ontario Early Researcher Award",
+      "sample_publications": [
+        "The discordance between embedded ethics and cultural inference in large language models (2025, EMNLP)",
+        "Stealthy Jailbreak Attacks on Large Language Models via Benign Data Mirroring (2025, NAACL)",
+        "Knowledge of cultural moral norms in large language models (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Faculty Affiliate at Vector Institute.",
+      "sources": [
+        "https://www.cs.toronto.edu/~yangxu/",
+        "https://vectorinstitute.ai/team/yang-xu/"
+      ]
+    },
+    {
+      "name": "Bo Wang",
+      "department": "Department of Computer Science; Department of Laboratory Medicine & Pathobiology",
+      "research_focus": "Machine learning, computational biology, foundational models, BioReason (DNA foundation model + LM), scGPT (single-cell Generative Pre-trained Transformer)",
+      "email": "bo.wang@uhn.ca",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://bowang87.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI team for Peter Munk Cardiac Centre",
+      "funding": "Canada CIFAR AI Chair at Vector Institute",
+      "sample_publications": [
+        "Genomic language model (2025, Nature Machine Intelligence)",
+        "scGPT (single-cell Generative Pre-trained Transformer): toward building a foundation model for single-cell multi-omics using generative AI (2024, Nature Methods)",
+        "Language model-guided anticipation and discovery of unknown metabolites (2024, bioRxiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. CIFAR AI Chair at Vector Institute. Chief AI Scientist at UHN.",
+      "sources": [
+        "https://medbio.utoronto.ca/faculty/wang",
+        "https://bowang87.github.io/"
+      ]
+    },
+    {
+      "name": "Rahul G. Krishnan",
+      "department": "Department of Computer Science; Department of Laboratory Medicine & Pathobiology",
+      "research_focus": "Machine learning in healthcare, deep generative modeling, LLMs in medicine, causal inference, time-series models",
+      "email": "rahulgk@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Temerty Centre for AI Research and Education in Medicine (T-CAIREM)",
+      "funding": "Canada CIFAR AI Chair; Tier II Canada Research Chair; Amazon Research Award",
+      "sample_publications": [
+        "Logical Equivariance in Diffusion Language Models (2026, ICML)",
+        "End-To-End Causal Effect Estimation from Unstructured Natural Language Data (2024, NeurIPS)",
+        "Structured Neural Networks for Density Estimation and Causal Inference (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://lmp.utoronto.ca/faculty/rahul-krishnan",
+        "https://cifar.ca/bios/rahul-g-krishnan/"
+      ]
+    },
+    {
+      "name": "Ashton Anderson",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational social science, human-centered AI, sycophancy in LLMs, LLM evaluation and alignment",
+      "email": "ashton.anderson@utoronto.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.utsc.utoronto.ca/cms/ashton-anderson",
+      "website": "https://www.cs.toronto.edu/~ashton/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Science Lab",
+      "funding": "Vector Institute Affiliation",
+      "sample_publications": [
+        "Invisible Saboteurs: Sycophantic LLMs Mislead Novices in Problem-Solving Tasks (2026, CHI)",
+        "Tandem Training for Language Models (2026, EACL)",
+        "ChatBench: From Static Benchmarks to Human-AI Evaluation (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate with the Vector Institute.",
+      "sources": [
+        "https://www.cs.toronto.edu/~ashton/",
+        "https://discover.research.utoronto.ca/16476-ashton-anderson"
+      ]
+    },
+    {
+      "name": "Xujie Si",
+      "department": "Department of Computer Science",
+      "research_focus": "Intersection of programming languages and AI, learning-based reasoning, LLMs for code generation and type error diagnosis",
+      "email": "six@cs.toronto.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.toronto.edu/~six/",
+      "website": "https://www.cs.toronto.edu/~six/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ru-jrx4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mila AI Policy Fellowship (affiliate)",
+      "funding": "Canada CIFAR AI Chair (2021-2025)",
+      "sample_publications": [
+        "Can chatgpt pass an introductory level functional language programming course? (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate member at Vector Institute and Mila.",
+      "sources": [
+        "https://www.cs.toronto.edu/~six/",
+        "https://mila.quebec/en/directory/xujie-si"
+      ]
+    },
+    {
+      "name": "Suzanne Stevenson",
+      "department": "Department of Computer Science; Cognitive Science",
+      "research_focus": "Computational linguistics, cognitive modeling of language learning, word meaning/semantics, bias in LLMs, social media text",
+      "email": "suzanne@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.toronto.edu/~suzanne/",
+      "google_scholar": "https://scholar.google.com/citations?user=HM_8xZYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Science Research Community (CoRC)",
+      "funding": "NSERC",
+      "sample_publications": [
+        "What social attitudes about gender does BERT encode? Leveraging insights from psycholinguistics (2023, ACL)",
+        "The emergence of gender associations in child language development (2022, Cognitive Science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://www.cs.toronto.edu/~suzanne/",
+        "https://vectorinstitute.ai/team/suzanne-stevenson/"
+      ]
+    },
+    {
+      "name": "Barend Beekhuizen",
+      "department": "Department of Language Studies; Department of Linguistics; Department of Computer Science",
+      "research_focus": "Computational linguistics, semantic typology, word meaning in use, computational sociolinguistics",
+      "email": "barend.beekhuizen@utoronto.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dnrb.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BIGDataAIHUB",
+      "funding": "NSERC Discovery Grant (2019-2025); DSI Catalyst Grant",
+      "sample_publications": [
+        "Token-level semantic typology without a massively parallel corpus (2025, Workshop on Research in Computational Linguistic Typology)",
+        "What social attitudes about gender does BERT encode? Leveraging insights from psycholinguistics (2023, ACL)",
+        "Truth be told: a corpus-based study of adjectives of truth and reality across languages (2023, Corpus Linguistics and Linguistic Theory)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Cross-appointed in Computer Science.",
+      "sources": [
+        "https://dnrb.github.io/",
+        "https://www.utm.utoronto.ca/language-studies/people/barend-beekhuizen"
+      ]
+    },
+    {
+      "name": "Shohini Bhattasali",
+      "department": "Department of Language Studies; Department of Linguistics",
+      "research_focus": "Computational neurolinguistics, computational social science, LLMs for minimizing bias and misinformation",
+      "email": "shohini.bhattasali@utoronto.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sbhattasali.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0FouzrcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Neurolinguistics and Computational Social Science lab",
+      "funding": null,
+      "sample_publications": [
+        "Le Petit Prince multilingual naturalistic fMRI corpus (2022, Scientific Data)",
+        "Modeling incremental language comprehension in the brain with Combinatory Categorial Grammar (2021, CMCL)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointments in Language Studies and Linguistics.",
+      "sources": [
+        "https://www.utsc.utoronto.ca/dls/shohini-bhattasali",
+        "https://sbhattasali.github.io/"
+      ]
+    },
+    {
+      "name": "Ewan Dunbar",
+      "department": "Department of French; Department of Linguistics; Department of Computer Science",
+      "research_focus": "Computational linguistics, speech perception, automatic speech recognition, self-supervised speech models",
+      "email": "ewan.dunbar@utoronto.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://individual.utoronto.ca/ewan_dunbar/",
+      "google_scholar": "https://scholar.google.com/citations?user=yz1tOxgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Perceptimat Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Toward a realistic model of speech processing in the brain with self-supervised learning (2022, NeurIPS)",
+        "The Zero Resource Speech Benchmark 2021: Metrics and baselines for unsupervised spoken language modeling (2020, NeurIPS Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in French, Linguistics, and Computer Science.",
+      "sources": [
+        "https://discover.research.utoronto.ca/8168-ewan-dunbar",
+        "http://individual.utoronto.ca/ewan_dunbar/"
+      ]
+    },
+    {
+      "name": "Anastasia Kuzminykh",
+      "department": "Faculty of Information; Department of Computer Science",
+      "research_focus": "Human-AI Communication, Conversational AI, LLMs, AI Agent Design, Explainable AI, HCI (Human-Computer Interaction)",
+      "email": "anastasia.kuzminykh@utoronto.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://ischool.utoronto.ca/faculty-profile/anastasia-kuzminykh/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=P3x30gIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Masters Research or PhD student supervision",
+      "lab_or_projects": "Director of the COoKIE AI research group and THAI RS",
+      "funding": "SSHRC Insight Development Grant",
+      "sample_publications": [
+        "Psychological Ownership in HCI (Human-Computer Interaction): Dimensions and Development of an Instrument (2026, International Journal of Human-Computer Interaction)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Cross-appointed with Computer Science.",
+      "sources": [
+        "https://discover.research.utoronto.ca/25499-anastasia-kuzminykh",
+        "https://www.tandfonline.com/doi/abs/10.1080/10447318.2026.2620644"
+      ]
+    },
+    {
+      "name": "Gerald Penn",
+      "department": "Department of Computer Science",
+      "research_focus": "Mathematical linguistics, spoken language processing, natural language processing",
+      "email": "gpenn@cs.toronto.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.toronto.edu/~gpenn/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZnKtf4YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics group",
+      "funding": null,
+      "sample_publications": [
+        "Does BERT rediscover a classical NLP pipeline? (2022, COLING)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "http://www.cs.toronto.edu/~gpenn/",
+        "https://media.utoronto.ca/bluebook/gerald-penn/"
+      ]
+    }
+  ]
+}

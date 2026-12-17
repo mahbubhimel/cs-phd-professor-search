@@ -1,0 +1,272 @@
+{
+  "university": "University of Idaho",
+  "short_name": "UIdaho",
+  "country": "United States",
+  "domain": "uidaho.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Boyu Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, Medical Imaging, Natural Language Processing, Machine Learning",
+      "email": "boyuz@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://boyu-zhang-25.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=kKSAlW4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/10/10956-4.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Post-Hoc Understanding of Metaphor Processing in Decoder-Only Language Models via Conditional Scale Entropy (2026, Preprint)",
+        "Automated Skin Cancer Report Generation via a Knowledge-Distilled Vision-Language Model (2025, IEEE Access)",
+        "Domain-Specific Vision-Language Model for Automated Skin Cancer Report Generation (2024, Colloquium Talk)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uidaho.edu/people/boyuz",
+        "https://verso.uidaho.edu/esploro/profile/boyu_zhang"
+      ]
+    },
+    {
+      "name": "Min Xian",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, Deep Learning, Biomedical Image Analysis, Vision-Language Models",
+      "email": "mxian@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://midalab.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=n87o4MAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Intelligence and Data Analytics (MIDA) lab — impels interdisciplinary research in biomedical data analytics and AI",
+      "funding": "NIH (AI-enhanced cancer detection), DOE (Material characterization and development)",
+      "sample_publications": [
+        "Automated Skin Cancer Report Generation via a Knowledge-Distilled Vision-Language Model (2025, IEEE Access)",
+        "SERPENT-VLM: Self-Refining Radiology Report Generation Using Vision Language Models (2024, Clinical NLP Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uidaho.edu/people/mxian",
+        "https://midalab.net/"
+      ]
+    },
+    {
+      "name": "Johnny (Liujun) Li",
+      "department": "Department of Computer Science; Department of Soil and Water Systems",
+      "research_focus": "Agentic AI, Autonomous Robots, Large Language Models, Precision Agriculture",
+      "email": "liujunl@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=nFBC2C4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/42/469.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Precision Agriculture and Intelligent Robotics Laboratory (PAIR) — advance next generation robotics sensing, control and computing for smart agriculture",
+      "funding": null,
+      "sample_publications": [
+        "Urban Planning in the Age of Agentic AI: Emerging Paradigms and Prospects (2025, SIGKDD Explorations)",
+        "Banishing LLM hallucinations requires rethinking generalization (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CALS (Soil and Water Systems) and Engineering (Computer Science/Mechanical Engineering).",
+      "sources": [
+        "https://www.uidaho.edu/people/liujunl",
+        "https://openreview.net/profile?id=~Johnny_Li1"
+      ]
+    },
+    {
+      "name": "Xiaogang (Marshall) Ma",
+      "department": "Department of Computer Science",
+      "research_focus": "Semantics, Knowledge Graphs, LLMs for Geoscience, Data Interoperability",
+      "email": "max@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/IDEA-Lab-UIdaho-Xiaogang-Ma",
+      "google_scholar": "https://scholar.google.com/citations?user=o4v-pvoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IDEA Lab — Laboratory for Interdisciplinary Data Exploration and Analytics",
+      "funding": "NSF (OpenMindat project), NASA (Deep-time data science)",
+      "sample_publications": [
+        "Streamlining geoscience data analysis with an LLM-driven workflow (2025, Applied Computing and Geosciences)",
+        "An Approach to Trustworthy Article Ranking by NLP and Multi-Layered Analysis and Optimization (2025, Algorithms)",
+        "Text Mining to Facilitate Domain Knowledge Discovery (2020, Book Chapter)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uidaho.edu/people/max",
+        "https://verso.uidaho.edu/esploro/profile/marshall_xiaogang_ma"
+      ]
+    },
+    {
+      "name": "Rakin Muhammad Shadab",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware Security, Reconfigurable Computing, LLMs for RTL (Register-Transfer Level) Design",
+      "email": "rshadab@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=-xtgYZAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Insights from Rights and Wrongs: A Large Language Model for Solving Assertion Failures in RTL Design (2025, DAC)",
+        "TensorTEE (Trusted Execution Environment): Unifying Heterogeneous TEE Granularity for Efficient Secure Collaborative Tensor Computing (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uidaho.edu/people/rshadab",
+        "https://verso.uidaho.edu/esploro/profile/rakin_muhammad_shadab"
+      ]
+    },
+    {
+      "name": "Aleksandar Vakanski",
+      "department": "Department of Nuclear Engineering and Industrial Management; Affiliate Faculty in Computer Science",
+      "research_focus": "Machine Learning, Vision-Language Models, Computer Vision, Robotics",
+      "email": "vakanski@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/avakanski",
+      "google_scholar": "https://scholar.google.com/citations?user=N6z9evUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Post-Hoc Understanding of Metaphor Processing in Decoder-Only Language Models via Conditional Scale Entropy (2026, Preprint)",
+        "Automated Skin Cancer Report Generation via a Knowledge-Distilled Vision-Language Model (2025, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment — Primary in Nuclear Engineering and Industrial Management, Affiliate in Computer Science.",
+      "sources": [
+        "https://www.uidaho.edu/people/vakanski",
+        "https://verso.uidaho.edu/esploro/profile/aleksandar_vakanski"
+      ]
+    },
+    {
+      "name": "Zain Ul Abideen",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware Security, ML/AI-assisted Chip Design, Post-quantum Cryptography, NLP Applications",
+      "email": "zabideen@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zainulabideen-portfolio.netlify.app/",
+      "google_scholar": "https://scholar.google.com/citations?user=jEDkpaUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A hybrid model combining GCN (Graph Convolutional Network) transformer and Word2Vec for Chinese sequence labeling (2025, Int. J. Speech Tech.)",
+        "A novel nlp-based stock market price prediction and risk analysis framework (2024, J. Comput. Sci. Technol.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uidaho.edu/people/z/a/zabideen",
+        "https://verso.uidaho.edu/esploro/profile/zain_ul_abideen"
+      ]
+    },
+    {
+      "name": "Hasan Jamil",
+      "department": "Department of Computer Science",
+      "research_focus": "Databases, Knowledge Representation, Conversational AI, Large Language Models",
+      "email": "jamil@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/hasans-home-page/home",
+      "google_scholar": "https://scholar.google.com/citations?user=3x4_nY4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SmartDB Lab — intelligent systems, bioinformatics workflows, and complex data",
+      "funding": "NSF, NIH (General lab support noted on profile)",
+      "sample_publications": [
+        "Smart Science Needs Linked Open Data with a Dash of Large Language Models and Extended Relations (2024, aiDM Workshop)",
+        "ConSQL: A Database Language for Contex-aware Conversational Cooperative Query Answering (2023, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies LLMs heavily toward natural language interfaces for databases.",
+      "sources": [
+        "https://www.uidaho.edu/people/jamil",
+        "https://sites.google.com/view/hasans-home-page/home"
+      ]
+    },
+    {
+      "name": "Bhaskar Rimal",
+      "department": "Department of Computer Science",
+      "research_focus": "IoT (Internet of Things) Security, Cyber-Physical Systems Security, NLP Sentiment Analysis",
+      "email": "brimal@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Data augmentation and generative machine learning on the cloud platform (2024, Int. J. Info. Tech.)",
+        "Automated Classification of Societal Sentiments on Twitter with Machine Learning (2021, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Machine learning and NLP used peripherally for security/analytics.",
+      "sources": [
+        "https://www.uidaho.edu/people/brimal",
+        "https://verso.uidaho.edu/esploro/profile/bhaskar_rimal"
+      ]
+    },
+    {
+      "name": "Terry Soule",
+      "department": "Department of Computer Science",
+      "research_focus": "Evolutionary Computation, Machine Learning, Connectionist NLP",
+      "email": "tsoule@uidaho.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Applications of Evolutionary Computation (2016)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Only older work in connectionist natural language processing found.",
+      "sources": [
+        "https://www.uidaho.edu/people/tsoule",
+        "https://verso.uidaho.edu/esploro/profile/terry_soule"
+      ]
+    }
+  ]
+}

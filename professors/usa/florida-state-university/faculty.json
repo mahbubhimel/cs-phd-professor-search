@@ -1,0 +1,291 @@
+{
+  "university": "Florida State University",
+  "short_name": "FSU",
+  "country": "United States",
+  "domain": "fsu.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Shangqian Gao",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models (LLMs), Model Compression, Structural Pruning, Memorization, Self-improvement and alignment",
+      "email": "sgao@cs.fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gaosh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=9mNI83oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Shangqian_Gao1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for highly self-motivated PhD students to work in areas related to improving training/inference efficiency for LLMs/diffusion models",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unlocking Memorization in Large Language Models with Dynamic Soft Prompting (2024, EMNLP)",
+        "DISP-LLM: Dimension-Independent Structural Pruning for Large Language Models (2024, NeurIPS)",
+        "Dynamic Noise Preference Optimization: Self-Improvement of Large Language Models with Self-Synthetic Data (2026, ICLR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (sgao [ at fsu dot edu ] to sgao@fsu.edu, but lab page explicitly lists sgao@cs.fsu.edu)",
+      "sources": [
+        "https://www.cs.fsu.edu/department/faculty/sgao/",
+        "https://gaosh.github.io/"
+      ]
+    },
+    {
+      "name": "Yushun Dong",
+      "department": "Department of Computer Science",
+      "research_focus": "Responsible AI, AI Security, LLMs, Graph Machine Learning, Privacy and Value Alignment",
+      "email": "yushun.dong@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yushundong.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_QUhuOMAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yushun_Dong1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively seeking 4-5 ambitious students for Ph.D. or research intern roles for 2026 & 2027",
+      "lab_or_projects": "RAI (Responsible AI) Lab - Focuses on trustworthy AI, security, and LLMs",
+      "funding": "NSF (Lead PI on multiple research grants)",
+      "sample_publications": [
+        "LLM-Empowered Patient-Provider Communication: A Data-Centric Survey From a Clinical Perspective (2025, IJCNLP/AACL)",
+        "Political-llm: Large language models in political science (2024, arXiv)",
+        "SOMA: Efficient Multi-turn LLM Serving via Small Language Model (2026, ICLR submission)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://www.cs.fsu.edu/department/faculty/dong/",
+        "https://yushundong.github.io/"
+      ]
+    },
+    {
+      "name": "Michael Gubanov",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Science, Scalable ML/Deep Learning, Knowledge Graphs, Web-scale LLMs, NLP",
+      "email": "mgubanov@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.mgubanov.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/10/5842.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BigLab! / CancerAIKG - Web-scale Trustworthy AI-Knowledge Graph-LLM hybrid on Cancer",
+      "funding": "NSF CAREER Award (PI, $430,800, 2026-2031); Florida Department of Health Casey DeSantis Florida Cancer Innovation Fund (PI, $1.2M)",
+      "sample_publications": [
+        "CancerAIKG: a Web-scale Trustworthy AI-Knowledge Graph-LLM hybrid on Cancer, Constructed and Interrogated for Bias using Deep-Learning (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile. Publications (Tier A standing) and NSF CAREER funding verified via his official personal website (http://www.mgubanov.com/papers.php and http://www.mgubanov.com/funding.php) and his newly located DBLP profile.",
+      "sources": [
+        "https://www.cs.fsu.edu/department/faculty/gubanov/",
+        "http://www.mgubanov.com/"
+      ]
+    },
+    {
+      "name": "Thomas Stephan Juzek",
+      "department": "Department of Modern Languages and Linguistics; Joint appointment: Scientific Computing",
+      "research_focus": "Computational Linguistics, LLM alignment, RLHF (Reinforcement Learning from Human Feedback), AI-associated language change, Lexical over-representation in ChatGPT",
+      "email": "tjuzek@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tjuzek.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ETFTr6sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Thomas_Stephan_Juzek1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Advisor for Computational Linguistics track; welcomes students interested in researching language and AI",
+      "lab_or_projects": "AI Word Explorer / SC Artificial Intelligence and Machine Learning Seminar",
+      "funding": null,
+      "sample_publications": [
+        "AI-Associated Lexical Shifts Across 34 Languages (2026, LREC)",
+        "Model Misalignment & Language Change (2025, AIES)",
+        "Why Does ChatGPT Delve So Much? Exploring the Sources of Lexical Overrepresentation in Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary department is Linguistics (eligible because explicitly computational linguistics focus).",
+      "sources": [
+        "https://mll.fsu.edu/person/thomas-stephan-juzek",
+        "https://tjuzek.com/"
+      ]
+    },
+    {
+      "name": "Zhe He",
+      "department": "School of Information; Joint appointments: Computer Science, College of Medicine, Statistics",
+      "research_focus": "Biomedical and Health Informatics, Clinical NLP, Medical Large Language Models, Knowledge Representation",
+      "email": "zhe@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/henryhezhe2003",
+      "google_scholar": "https://scholar.google.com/citations?user=soAYl14AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "eHealth Lab - Focuses on AI-driven health technologies",
+      "funding": "NIH (Contact PI for APPT Project, 1R01AG064529, $2.9M), National Library of Medicine (NLM)/NIH, AHRQ (Agency for Healthcare Research and Quality)",
+      "sample_publications": [
+        "Entry-level guide to the use of large language models for medical research (2026, Nature Protocols)",
+        "Quality of Answers of Generative Large Language Models Versus Peer Users for Interpreting Laboratory Test Results for Lay Patients (2026, JMIR)",
+        "Preliminary analysis of the impact of lab results on large language model generated differential diagnoses (2025, npj Digital Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment confirmed. Promoted to Full Professor in 2025.",
+      "sources": [
+        "https://directory.cci.fsu.edu/zhe-he/",
+        "https://sites.google.com/site/henryhezhe2003"
+      ]
+    },
+    {
+      "name": "Shayok Chakraborty",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models (VLM), Machine Learning, Active Learning",
+      "email": "schakraborty2@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.fsu.edu/department/faculty/shayok/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "APPT Project (Co-PI)",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "MediVLM: A Vision Language Model for Radiology Report Generation from Medical Images (2025, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://www.cs.fsu.edu/department/faculty/shayok/",
+        "https://www.cs.fsu.edu/dr-shayok-chakraborty-has-a-paper-accepted-at-emnlp-2025/"
+      ]
+    },
+    {
+      "name": "Balu Bhasuran",
+      "department": "School of Information",
+      "research_focus": "Clinical NLP, Generative AI, Medical LLMs, Causal Inference, Knowledge Graphs",
+      "email": "bb23u@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://balubhasuran.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=1onUbxYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "eHealth Lab Researcher",
+      "funding": null,
+      "sample_publications": [
+        "Preliminary analysis of the impact of lab results on large language model generated differential diagnoses (2025, npj Digital Medicine)",
+        "Evaluation of causal reasoning for large language models in contextualized clinical scenarios (2026, NPJ Digit Med)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently transitioned from Postdoc to Research Faculty I (Dec 2025).",
+      "sources": [
+        "https://directory.cci.fsu.edu/balu-bhasuran/",
+        "https://balubhasuran.github.io/"
+      ]
+    },
+    {
+      "name": "Aokun Chen",
+      "department": "College of Nursing; FSU Artificial Intelligence Affiliate",
+      "research_focus": "Clinical NLP, Vision-Language Models (VLM), Generative AI for Medical Records, Sequence Modeling",
+      "email": "ac25cv@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nursing.fsu.edu/faculty-staff/steve-aokun-chen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute on Digital Health and Innovation",
+      "funding": null,
+      "sample_publications": [
+        "From image to report: automating lung cancer screening interpretation and reporting with vision-language models (2025, J Biomed Inform)",
+        "Generative large language models are all-purpose text analytics engines: text-to-text learning is all your need (2024, JAMIA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary department is College of Nursing (ineligible), but retained as he is a listed faculty affiliate of the FSU Artificial Intelligence group.",
+      "sources": [
+        "https://nursing.fsu.edu/faculty-staff/steve-aokun-chen",
+        "https://ai.fsu.edu/taxonomy/term/53"
+      ]
+    },
+    {
+      "name": "Sonia Haiduc",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering, Natural Language Processing for Program Comprehension, Source Code Search",
+      "email": "shaiduc@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.fsu.edu/department/faculty/shaiduc/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Confirmed via single source. Borderline: uses NLP applied to Software Engineering, but recent explicit LLM/VLM engagement cannot be verified.",
+      "sources": [
+        "https://www.cs.fsu.edu/department/faculty/"
+      ]
+    },
+    {
+      "name": "Allan Jeong",
+      "department": "Department of Educational Psychology and Learning Systems; FSU Artificial Intelligence Affiliate",
+      "research_focus": "NLP for Conversation Analysis, Cognitive Modeling, Online Argumentation",
+      "email": "ajeong@fsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://annescollege.fsu.edu/faculty-staff/dr-allan-jeong",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "jMap / DAT tool development",
+      "funding": null,
+      "sample_publications": [
+        "Harnessing Natural Language Processing and Machine Learning to Unveil Social Dynamics in Group Interactions (2026)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Primary department is Education (ineligible), but retained due to FSU AI affiliation. Borderline domain (Education/Learning Analytics).",
+      "sources": [
+        "https://ai.fsu.edu/research/allan-jeong",
+        "https://www.researchgate.net/profile/Allan-Jeong"
+      ]
+    },
+    {
+      "name": "Bret Staudt Willet",
+      "department": "Instructional Systems & Learning Technologies; FSU Artificial Intelligence Affiliate",
+      "research_focus": "Educational Data Science, NLP, Self-Directed Learning with AI",
+      "email": "bret.staudtwillet@fsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://annescollege.fsu.edu/faculty-staff/dr-bret-staudt-willet",
+      "website": "https://bretsw.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RECAST (Research & Exploration of Context-Aware Self-Teaching) team",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Primary department is Education (ineligible), but retained due to FSU AI affiliation. Borderline applied domain.",
+      "sources": [
+        "https://bretsw.com/",
+        "https://ai.fsu.edu/research"
+      ]
+    }
+  ]
+}

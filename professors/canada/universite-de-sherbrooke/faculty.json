@@ -1,0 +1,322 @@
+{
+  "university": "Université de Sherbrooke",
+  "short_name": "Sherbrooke",
+  "country": "Canada",
+  "domain": "usherbrooke.ca",
+  "collected": "2026-07-02",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Amine Trabelsi",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Stance Detection, Emotion Recognition and Generation in Conversational Text, Automatic Contention Analysis",
+      "email": "Amine.Trabelsi@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://amine-trabelsi.netlify.app/",
+      "google_scholar": "https://scholar.google.com/citations?user=YSrvU5AAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicit recruitment call on website for M.Sc. and Ph.D. students in NLP (references 2023 cycle, likely ongoing)",
+      "lab_or_projects": "AMI-Lab - Unsupervised automatic analysis and summarization of viewpoints in unstructured text",
+      "funding": "Amii (Alberta Machine Intelligence Institute) - Postdoctoral Fellow (Past)",
+      "sample_publications": [
+        "Can Large Language Models Address Open-Target Stance Detection? (2025, Findings of the Association for Computational Linguistics: ACL)",
+        "Seq2Emo: A Sequence to Multi-Label Emotion Classification Model (2021, NAACL-HLT (North American Chapter of the Association for Computational Linguistics - Human Language Technologies))",
+        "Self-Attentional Models Application in Task-Oriented Dialogue Generation Systems (2019, RANLP (Recent Advances in Natural Language Processing))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong NLP alignment; previously affiliated with Amii.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/amine-trabelsi",
+        "https://amine-trabelsi.netlify.app/"
+      ]
+    },
+    {
+      "name": "Afaf Taïk",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Responsible AI, Algorithmic Fairness, Privacy, Federated Learning",
+      "email": "afaf.taik@usherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://afaf-taik.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=NcQKeqsAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website states \"always happy to discuss potential projects with researchers, students, and practitioners\"",
+      "lab_or_projects": "Responsible AI and Exploring the limits of current auditing and evaluation practices in ML",
+      "funding": "Mila - Quebec AI Institute (Associate Academic Member)",
+      "sample_publications": [
+        "Promoting Fair Vaccination Strategies through Influence Maximization: A Case Study on COVID-19 Spread (2024, AAAI)",
+        "Data-Aware Device Scheduling for Federated Edge Learning (2021, IEEE TCCN)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('afaf dot taik at usherbrooke dot ca'). Mila Associate Academic Member.",
+      "sources": [
+        "https://afaf-taik.github.io/",
+        "https://mila.quebec/en/directory/afaf-taik"
+      ]
+    },
+    {
+      "name": "Ahmed Khoumsi",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Natural Language Processing, Bilingual Lexicon Induction via Language Model Prompting, Arabic Sentiment Analysis, Dialect Identification",
+      "email": "Ahmed.Khoumsi@USherbrooke.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.usherbrooke.ca/recherche/fr/specialistes/details/ahmed.khoumsi",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=iONpz-EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/247/4927",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ProMap: Effective Bilingual Lexicon Induction via Language Model Prompting (2023, IJCNLP (International Joint Conference on Natural Language Processing))",
+        "AdaSL: An Unsupervised Domain Adaptation framework for Arabic multi-dialectal Sequence Labeling (2022, Information Processing & Management)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "No official email found on provided pages. Multi-dialectal LLM adaptation.",
+      "sources": [
+        "https://scholar.google.com/citations?user=iONpz-EAAAAJ&hl=en",
+        "https://dblp.org/pid/247/4927",
+        "https://arxiv.org/abs/2310.18778"
+      ]
+    },
+    {
+      "name": "Toby Dylan Hocking",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Optimization, LLMs for Code Vulnerability Detection, Ensembles of Large Language Models",
+      "email": "toby.dylan.hocking@usherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tdhock.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=c83d8tgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly says \"My lab is recruiting masters and PhD students...\"",
+      "lab_or_projects": "LASSO research lab (Learning Algorithms, Statistical Software, Optimization)",
+      "funding": "Mila - Quebec AI Institute (Associate Academic Member), IVADO (Institute for Data Valorization / Institut de valorisation des données) researcher",
+      "sample_publications": [
+        "EnStack: An Ensemble Stacking Framework of Large Language Models for Enhanced Vulnerability Detection (2024, TransAI)",
+        "Interpretable linear models for predicting security vulnerabilities in source code (2022, TransAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Mila Associate Academic Member. Recent turn toward LLMs for security analysis.",
+      "sources": [
+        "https://tdhock.github.io/",
+        "https://mila.quebec/en/directory/toby-dylan-hocking"
+      ]
+    },
+    {
+      "name": "Pierre-Marc Jodoin",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep Learning, Medical Imaging, Multimodal Clinical AI, Medical Generative Models, Uncertainty Quantification",
+      "email": "Pierre-Marc.Jodoin@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jodoin.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=JM9-OOsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "VITALab (Video & Images Theory and Analytics Laboratory) - Multimodal Clinical AI",
+      "funding": "FRQS (Fonds de recherche du Québec – Santé) Senior Researcher, Tier 1 Canadian Research Chair in Medical AI (past/current affiliations)",
+      "sample_publications": [
+        "Deep learning techniques for automatic MRI cardiac multi-structures segmentation and diagnosis: is the problem solved? (2018, IEEE Transactions on Medical Imaging, 2,231 citations)",
+        "The MYOSAIQ Challenge: Myocardial Segmentation with Automated Infarct Quantification (2025, IEEE Transactions on Medical Imaging)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in Multimodal/VLM models applied to clinical contexts.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/pierre-marc-jodoin",
+        "https://jodoin.github.io/"
+      ]
+    },
+    {
+      "name": "Marc Frappier",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity, Large Language Models (LLMs) in Cyber Defense, Jailbreak Prompts, Intrusion Detection",
+      "email": "Marc.Frappier@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://marcfrappierudes.github.io/english.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intact Cybersecurity Expertise Hub",
+      "funding": "Research Chair in Post-Quantum Cybersecurity",
+      "sample_publications": [
+        "Preventing jailbreak prompts as malicious tools for cybercriminals: A cyber defense perspective (2024, ArXiv)",
+        "Extended Abstract: Assessing Language Models for Semantic Textual Similarity in Cybersecurity (2024, Lecture Notes in Computer Science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research highly pivoted toward LLM safety and jailbreak prompts recently.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/marc-frappier",
+        "https://arxiv.org/html/2411.16642v1"
+      ]
+    },
+    {
+      "name": "Froduald Kabanza",
+      "department": "Department of Computer Science",
+      "research_focus": "Artificial Intelligence, Planning and Reasoning, Evaluating LLMs for Semantic Textual Similarity, Cybersecurity NLP",
+      "email": "Froduald.Kabanza@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=h7z0lEoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Groupe de recherche interdisciplinaire en cybersécurité (GRIC)",
+      "funding": null,
+      "sample_publications": [
+        "Preventing jailbreak prompts as malicious tools for cybercriminals: A cyber defense perspective (2024, ArXiv)",
+        "Assessing Language Models for Semantic Textual Similarity in Cybersecurity (2024, Lecture Notes in Computer Science)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Collaborates tightly with Marc Frappier on LLMs in Cybersecurity.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/froduald-kabanza",
+        "https://arxiv.org/html/2411.16642v1"
+      ]
+    },
+    {
+      "name": "Shengrui Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Mining, Time Series Forecasting with LLMs, Machine Learning, Jailbreak Prompts",
+      "email": "Shengrui.Wang@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LrUajaoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada), Mitacs, Laplace Insights",
+      "sample_publications": [
+        "CAARL: In-Context Learning for Interpretable Co-Evolving Time Series Forecasting using an LLM approach (2026, Preprint)",
+        "Preventing jailbreak prompts as malicious tools for cybercriminals: A cyber defense perspective (2024, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent preprints explicitly tackle LLM approaches (CAARL) and cyber defense with LLMs.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/shengrui-wang",
+        "https://arxiv.org/html/2411.16642v1"
+      ]
+    },
+    {
+      "name": "François Michaud",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Human-Robot Interaction, Virtual Agents, LLM-Driven Agents for Speech-Enabled Control of Industrial Robots",
+      "email": "Francois.Michaud@USherbrooke.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.usherbrooke.ca/recherche/fr/specialistes/details/francois.michaud",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interdisciplinary Institute of Technological Innovation - 3IT",
+      "funding": null,
+      "sample_publications": [
+        "LLM-driven agent for speech-enabled control of industrial robots: A case study in snow-crab quality inspection (2025, RINENG)",
+        "AVAGENT: Bridging Asynchronous Communication Through AI-Powered Virtual Avatars (2025, IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "No official email explicit in extracted profile links, but actively publishing applied LLM works in robotics.",
+      "sources": [
+        "https://www.researchgate.net/publication/401057954_Lend_me_an_Ear_Speech_Enhancement_Using_a_Robotic_Arm_with_a_Microphone_Array",
+        "https://arxiv.org/html/2404.17922v2"
+      ]
+    },
+    {
+      "name": "François Grondin",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Speech Enhancement, Multichannel Audio Processing, LLM-Driven Agents for Industrial Robots",
+      "email": "francois.grondin2@usherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://regroupementinter.com/en/membre/grondin-francois/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Regroupement INTER",
+      "funding": null,
+      "sample_publications": [
+        "LLM-driven agent for speech-enabled control of industrial robots: A case study in snow-crab quality inspection (2025, RINENG)",
+        "Lend me an Ear: Speech Enhancement Using a Robotic Arm with a Microphone Array (2026, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works on the intersection of speech audio processing and LLM-driven agents.",
+      "sources": [
+        "https://arxiv.org/pdf/2602.17818",
+        "https://regroupementinter.com/en/membre/grondin-francois/"
+      ]
+    },
+    {
+      "name": "Jean-François Éthier",
+      "department": "Department of Medicine / Department of Computer Science",
+      "research_focus": "Clinical NLP, Medical Ontologies, Learning Health Systems",
+      "email": "Jean-Francois.Ethier2@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.usherbrooke.ca/recherche/fr/udes/regroupements/chaires/institutionnelle/informatique-sante",
+      "google_scholar": "https://scholar.google.com/citations?user=KmcsVREAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Groupe de recherche interdisciplinaire en informatique de la santé (GRIIS.ca)",
+      "funding": "Chaire de recherche en informatique de la santé",
+      "sample_publications": [
+        "Generating Relational Database using Ontology Review : Issues, Challenges and trends (2018, Int J Adv Comput Sci Appl)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment. Flag: Borderline — applied domain. Heavy focus on Ontologies and Clinical NLP integration.",
+      "sources": [
+        "https://www.cdrv.ca/admin/chercheurs/fiche/jean-francois-ethier",
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral"
+      ]
+    },
+    {
+      "name": "Aïda Ouangraoua",
+      "department": "Department of Computer Science",
+      "research_focus": "Bioinformatics, Genomics, Protein Language Models, DNA Language Models",
+      "email": "Aida.Ouangraoua@USherbrooke.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chercheurs.lille.inria.fr/~ouangrao/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair in Computational and Biological Complexity",
+      "sample_publications": [
+        "MULAN: Multimodal Protein Language Model for Sequence and Structure Encoding (2025, Bioinformatics Advances)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Flag: Borderline — applied domain. Research applies LLM architectures to protein and sequence encodings.",
+      "sources": [
+        "https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/aida-ouangraoua",
+        "https://scispace.com/journals/bioinformatics-advances-2k9twqcp/2025"
+      ]
+    }
+  ]
+}

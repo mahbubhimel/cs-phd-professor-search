@@ -1,0 +1,358 @@
+{
+  "university": "Oregon Health and Science University",
+  "short_name": "OHSU",
+  "country": "United States",
+  "domain": "ohsu.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Steven Bedrick",
+      "department": "Department of Medical Informatics and Clinical Epidemiology; Joint: Computer Science / Electrical Engineering",
+      "research_focus": "Natural Language Processing, Information Retrieval, LLM Evaluation in Biomedicine, Computational Analysis of Discourse, Aphasia and Autism Speech Processing",
+      "email": "bedricks@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.bedrick.org/about/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Steven-Bedrick",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bridge2AI: Voice as a Biomarker for Health - Inter-disciplinary voice AI training summer school",
+      "funding": "NIH/NSF Voice AI Training Summer School (Co-Investigator)",
+      "sample_publications": [
+        "Context matching is not reasoning when performing generalized clinical evaluation of generative language models (2024, npj Digital Medicine)",
+        "A Language Model-Powered Simulated Patient With Automated Feedback for History Taking (2025, JMIR Medical Education)",
+        "Consensus recommendations for usability and acceptability of mobile health autism screening tools (2025, Autism)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in clinical NLP and recent generative AI/LLM evaluation.",
+      "sources": [
+        "https://www.ohsu.edu/people/steven-d-bedrick-phd",
+        "https://www.bedrick.org/about/",
+        "https://arxiv.org/html/2505.03025v1"
+      ]
+    },
+    {
+      "name": "Aaron Cohen",
+      "department": "Department of Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Text Mining, Machine Learning, Clinical NLP, Cohort Discovery, Rare Disease Detection via EHR",
+      "email": "cohenaa@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dmice.ohsu.edu/cohenaa/",
+      "google_scholar": "https://scholar.google.com/citations?user=XBpRLvYAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-4610-9912",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DMICE Informatics Discovery Lab (IDL) - Applying Machine Learning and NLP to EHR Data",
+      "funding": "National Library of Medicine (NLM) R01LM011934: Semi-structured Information Retrieval in Clinical Text for Cohort Identification",
+      "sample_publications": [
+        "Can Large Language Models Reduce the Cost of Extracting Data from Electronic Health Records for Research? (2026, medRxiv)",
+        "Automatically pre-screening patients for the rare disease aromatic l-amino acid decarboxylase deficiency using knowledge engineering, natural language processing, and machine learning on a large EHR population (2024, JAMIA)",
+        "Clinical study applying machine learning to detect a rare disease: results and lessons learned (2022, JAMIA Open)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Lead investigator on significant recent LLM extraction from EHR study (Jan 2026).",
+      "sources": [
+        "https://dmice.ohsu.edu/cohenaa/cv.html",
+        "https://orcid.org/0000-0002-4610-9912"
+      ]
+    },
+    {
+      "name": "William Hersh",
+      "department": "Department of Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Information Retrieval, NLP Cohort Discovery, Generative AI & LLMs in Medical Education",
+      "email": "hersh@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.billhersh.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=9GA_8uMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruits for Biomedical Informatics Graduate Program (T15 funded)",
+      "lab_or_projects": "Information retrieval and cohort discovery for research studies from electronic health records",
+      "funding": "National Library of Medicine (NLM) T15 Training Grant; Fogarty International Center DSI-Africa (1U2RTW012131)",
+      "sample_publications": [
+        "Generative Artificial Intelligence: Implications for Biomedical and Health Professions Education (2025, Annual Review of Biomedical Data Science)",
+        "Results and implications for generative AI in a large introductory biomedical and health informatics course (2024, npj Digital Medicine)",
+        "A Quarter-Century of Online Informatics Education: Learners Served and Lessons Learned (2024, JMIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Prominent thought leader in medical informatics; actively evaluating LLMs (ChatGPT) in educational settings.",
+      "sources": [
+        "https://dmice.ohsu.edu/hersh/",
+        "http://informaticsprofessor.blogspot.com/2024/"
+      ]
+    },
+    {
+      "name": "Meysam Asgari",
+      "department": "Center for Spoken Language Understanding; Joint: Computer Science and Engineering Graduate Program",
+      "research_focus": "Speech & Language Processing, Machine Learning, Deep Neural Networks, Automated Assessment of Cognitive/Language Disorders",
+      "email": "asgari@ohsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4710861/",
+      "website": "https://cslu.ohsu.edu/~asgari/",
+      "google_scholar": "https://scholar.google.com/citations?user=",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Meysam-Asgari/2254871",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AVALA Lab: Automated Voice-based Assessment of Language",
+      "funding": null,
+      "sample_publications": [
+        "Internet-Based Conversational Engagement Randomized Controlled Clinical Trial Among Socially Isolated Adults (2024, Gerontologist)",
+        "Combining voice and language features improves automated autism detection (2022, Autism Research)",
+        "Automated Scoring of Tablet-Administered Expressive Language Tests (2021, Frontiers in Psychology)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "No official email visible on public profiles accessed; confirmed primary role in CSLU.",
+      "sources": [
+        "https://www.ohsu.edu/people/meysam-asgari",
+        "https://www.researchgate.net/profile/Meysam-Asgari"
+      ]
+    },
+    {
+      "name": "David A. Dorr",
+      "department": "Department of Medical Informatics and Clinical Epidemiology; Joint: General Internal Medicine",
+      "research_focus": "Generative AI LLM Chart Summarization, Clinical NLP for Psychosocial Factors, Care Management, Predictive Analytics",
+      "email": "dorrd@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/david-a-dorr-md-ms",
+      "google_scholar": "https://scholar.google.com/citations?user=-8FDNSIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Care Management Plus Team - Integrating NLP/OCR for electronic care plans and LLM chart summarization (evaluating open-source AI systems)",
+      "funding": "Office of the National Coordinator (ONC) funded initiatives",
+      "sample_publications": [
+        "Can Electronic care planning using AI Summarization Yield equal Documentation Quality? (EASY eDocQ) (2025, medRxiv Preprint)",
+        "Natural Language Processing to Extract Psychosocial Factors from EHR Notes (2020, Thesis Co-author)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Chief Research Information Officer at OHSU. Deeply integrated in recent 2025 GenAI/LLM care transition evaluations.",
+      "sources": [
+        "https://www.ohsu.edu/people/david-a-dorr-md-ms",
+        "https://www.researchgate.net/publication/388367173_Can_Electronic_care_planning_using_AI_Summarization_Yield_equal_Documentation_Quality_EASY_eDocQ"
+      ]
+    },
+    {
+      "name": "Guanming Wu",
+      "department": "Department of Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Biological Pathway Databases (Reactome), Bioinformatics, LLM for Knowledgebase Curation",
+      "email": "wug@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/guanming-wu-phd",
+      "google_scholar": "https://scholar.google.com/citations?user=SMgThaMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reactome-IDG Web Portal / Reactome Database - integrating Large language model (LLM)-driven artificial intelligence (utilizing RAG technology and models such as GPT-3.5) for Reactome manual curation",
+      "funding": "National Institutes of Health (NIH) U24HG012198",
+      "sample_publications": [
+        "Large language model (LLM)-driven artificial intelligence (AI) technologies for Reactome manual curation (2025, bioRxiv)",
+        "Biology-inspired graph neural network encodes reactome and reveals biochemical reactions of disease (2023, Patterns)",
+        "The Reactome Knowledgebase 2026 (2023, Nucleic Acids Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent shift to direct LLM integration into bioinformatics workflow tools as of late 2025.",
+      "sources": [
+        "https://www.ohsu.edu/people/guanming-wu-phd",
+        "https://www.biorxiv.org/content/10.64898/2025.12.20.695723v1.full.pdf"
+      ]
+    },
+    {
+      "name": "Shannon McWeeney",
+      "department": "Division of Oncological Sciences; Joint: Department of Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Computational Biology, AI/ML in Precision Medicine, LLM-based Feature Selection (LLM-Least Absolute Shrinkage and Selection Operator [Lasso]), Federated LLMs",
+      "email": "mcweeney@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/shannon-mcweeney-phd",
+      "google_scholar": "https://scholar.google.com/citations?user=9GA_8uMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Knight Data Enhancement Program - NLP for unstructured data in oncology",
+      "funding": "NIH Bridge2AI AI-READi Salutogenesis Data Generation Project (MPI); NCI Acquired Resistance to Therapy Network (ARTNet)",
+      "sample_publications": [
+        "LLM-Lasso (Least Absolute Shrinkage and Selection Operator) outperforms standard Lasso and existing feature selection baselines (2025, Stat4Onc Keynote)",
+        "Leveraging federated learning techniques to train a shared large language model (LLM) on internal scientific documents (2025, NVIDIA FLARE Day)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strongly pushing federated LLM research and LLM-driven feature selection; Chief Data Officer for OHSU Knight Cancer Institute.",
+      "sources": [
+        "https://www.ohsu.edu/people/shannon-mcweeney-phd",
+        "https://stat4onc.org/events/stat4onc2025/keynote.html"
+      ]
+    },
+    {
+      "name": "Xubo Song",
+      "department": "Department of Medical Informatics and Clinical Epidemiology; Joint: Biomedical Engineering, Computer Science and Engineering",
+      "research_focus": "Machine Learning, Deep Learning, Biomedical Image Computing, Multimodal EHR Models (NLP + Images)",
+      "email": "songx@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/xubo-song-phd",
+      "google_scholar": "https://scholar.google.com/citations?user=fHdVdqwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Biomedical Data Science (Co-Director)",
+      "funding": "Mary and Tim Boyle Gift (Center for Biomedical Data Science)",
+      "sample_publications": [
+        "Biology-inspired graph neural network encodes reactome and reveals biochemical reactions of disease (2023, Patterns)",
+        "Prediction of multiclass surgical outcomes in glaucoma using multimodal deep learning based on free-text operative notes and structured EHR data (2023, JAMIA Open)",
+        "Learning-based Image Registration with Meta-regularization (2021, CVPR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works at intersection of CV and clinical NLP for multimodal deep learning.",
+      "sources": [
+        "https://www.ohsu.edu/people/xubo-song-phd",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10797280/"
+      ]
+    },
+    {
+      "name": "Wei-Chun Lin",
+      "department": "Department of Medical Informatics and Clinical Epidemiology; Joint: Casey Eye Institute",
+      "research_focus": "Clinical NLP, Multimodal Deep Learning, Named Entity Recognition, Predictive Modeling in Ophthalmology",
+      "email": "linw@ohsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://digitalcollections.ohsu.edu/record/9225",
+      "website": "https://www.ohsu.edu/people/wei-chun-lin",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Glaucoma Informatics Group at Casey Eye Institute",
+      "funding": null,
+      "sample_publications": [
+        "High Prevalence of Artifacts in Optical Coherence Tomography With Adequate Signal Strength (2024, Translational Vision Science & Technology)",
+        "Prediction of multiclass surgical outcomes in glaucoma using multimodal deep learning based on free-text operative notes and structured EHR data (2023, JAMIA Open)",
+        "Medication List Extraction Using Natural Language Processing for Glaucoma Patients (2021, IOVS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Senior data scientist / Clinical Informatics PhD student acting in faculty/investigator capacity in multimodal clinical ML.",
+      "sources": [
+        "https://www.ohsu.edu/people/wei-chun-lin",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10797280/"
+      ]
+    },
+    {
+      "name": "Michelle R. Hribar",
+      "department": "Department of Medical Informatics and Clinical Epidemiology; Joint: Ophthalmology",
+      "research_focus": "Clinical NLP, EHR Data Quality, Information Extraction, Secondary use of EHR data",
+      "email": "hribarm@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/michelle-r-hribar-phd-ms",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Observational Health Data Sciences and Informatics (OHDSI) Eye Care and Vision Research Workgroup",
+      "funding": "National Institutes of Health (NIH) P30 EY010572; Research to Prevent Blindness",
+      "sample_publications": [
+        "Development of a computable phenotype for normal tension glaucoma (2025, Ophthalmology Science)",
+        "Prediction of multiclass surgical outcomes in glaucoma using multimodal deep learning based on free-text operative notes and structured EHR data (2023, JAMIA Open)",
+        "Medication List Extraction Using Natural Language Processing for Glaucoma Patients (2021, IOVS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong focus on applying NLP to unstructured ophthalmic clinical notes.",
+      "sources": [
+        "https://www.ohsu.edu/people/michelle-r-hribar-phd-ms",
+        "https://www.nei.nih.gov/research-and-training/vision-research-events/ohdsi-research-opportunities-harnessing-healthcare-databases-improved-outcomes"
+      ]
+    },
+    {
+      "name": "Eilis Boudreau",
+      "department": "Department of Neurology; Joint: Department of Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Sleep Medicine, Neurology, NLP for Sleep Apnea Complications",
+      "email": "boudreau@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ohsu.edu/people/eilis-boudreau-md-phd",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Improving prediction of cardiovascular and metabolic complications from sleep apnea using machine learning and NLP",
+      "funding": "VA/VISN 20 Telesleep information project (Co-Investigator)",
+      "sample_publications": [
+        "Immune Priming and the Risk of COVID-19, Influenza, and Other Acute Respiratory Infections (2026, Influenza and Other Respiratory Viruses)",
+        "A Case Demonstration of the Open Health Natural Language Processing Toolkit From the National COVID-19 Cohort Collaborative (2024, JMIR Medical Informatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment in DMICE qualifies her, but NLP use is incidental to sleep neurology research.",
+      "sources": [
+        "https://www.ohsu.edu/people/eilis-boudreau-md-phd",
+        "https://sleepresearchsociety.org/meet-the-sleep-research-network-srn-team-eilis-boudreau/"
+      ]
+    },
+    {
+      "name": "Melanie Fried-Oken",
+      "department": "Institute on Development & Disability / Pediatrics; Joint: Biomedical Engineering, Neurology",
+      "research_focus": "Brain-Computer Interfaces (BCI), Augmentative and Alternative Communication (AAC), Language Models for BCI",
+      "email": "friedm@ohsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Rapid Serial Visual Presentation (RSVP) Keyboard BCI integrating n-gram language models",
+      "funding": null,
+      "sample_publications": [
+        "Methodology and preliminary data on feasibility of a neurofeedback protocol to improve visual attention to letters in mild Alzheimer's disease (2022, Contemporary Clinical Trials Communications)",
+        "A clinical screening protocol for the Rapid Serial Visual Presentation (RSVP) Keyboard brain-computer interface (2015, Disability and Rehabilitation: Assistive Technology)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Legacy/borderline. Uses statistical language models in BCI context, but little modern deep learning NLP.",
+      "sources": [
+        "https://www.aucd.org/directory-center?id=13",
+        "https://arxiv.org/pdf/2111.12153"
+      ]
+    },
+    {
+      "name": "Kemal Sonmez",
+      "department": "Computational Biology / OHSU Knight Cancer Institute; Joint: Medical Informatics and Clinical Epidemiology",
+      "research_focus": "Computational Biology, Machine Learning, Early Cancer Detection, Speech Recognition (Historical)",
+      "email": "sonmezk@ohsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/pdf/1612.02965",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=fqq5R14AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cancer Early Detection Advanced Research Center (CEDAR)",
+      "funding": null,
+      "sample_publications": [
+        "A Network-Based Model of Oncogenic Collaboration for Prediction of Drug Sensitivity (2015, Frontiers in Genetics)",
+        "Modeling dynamic prosodic variation for speaker verification (Older, IEEE)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy speech recognition/NLP researcher who transitioned to cancer computational biology.",
+      "sources": [
+        "https://scholar.google.com/citations?user=fqq5R14AAAAJ",
+        "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2015.00341/full"
+      ]
+    }
+  ]
+}

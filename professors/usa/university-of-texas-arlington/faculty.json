@@ -1,0 +1,402 @@
+{
+  "university": "University of Texas, Arlington",
+  "short_name": "UTA",
+  "country": "United States",
+  "domain": "uta.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Kenny Q. Zhu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Animal Language Processing, NLP for Mental Health, Knowledge Engineering, Light-weight NLP",
+      "email": "kenny.zhu@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uta-acl2.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZIRJ6lIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD and Masters students for the Spring/Fall 2027 admission",
+      "lab_or_projects": "Arlington Computational Linguistics Lab (ACL2) — transcribing animal vocalizations to discover phonetic alphabets",
+      "funding": "National Science Foundation (NSF) + NSF Research Experiences for Undergraduates (REU) Site \"Animal Language Processing and Understanding\"",
+      "sample_publications": [
+        "Toward Automatic Discovery of a Canine Phonetic Alphabet (2025, ACL)",
+        "Phonetic and Lexical Discovery of Canine Vocalization (2024, EMNLP)",
+        "Opinion Summarization by Weak-Supervision from Mix-structured Data (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of ACL2 Lab. Highly active in core NLP and unique interdisciplinary LLM applications, evidenced by over 417 citations since 2021 and an h-index of 8 based on recent Google Scholar metrics.",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=kenny.zhu",
+        "https://kenzhu2000.github.io/",
+        "https://uta-acl2.github.io/"
+      ]
+    },
+    {
+      "name": "Chengkai Li",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Data-Driven Fact-Checking, Computational Journalism, Knowledge Graphs",
+      "email": "cli@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://ranger.uta.edu/~cli",
+      "google_scholar": "https://scholar.google.com/citations?user=v8ZQDf8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Innovative Database and Information Systems Research Laboratory (IDIR) — data-driven fact-checking and ClaimBuster",
+      "funding": "National Science Foundation — Pathways to Enable Open-Source Ecosystems (POSE): Open-Source Ecosystem of Machine Learning Models That Select Texts for Research Purposes; Proto-Open Knowledge Network (OKN) Theme 1: Knowledge Graph",
+      "sample_publications": [
+        "A Benchmark Dataset of Check-Worthy Factual Claims (2020, ICWSM)",
+        "Toward Automated Fact-Checking: Detecting Check-worthy Factual Claims by ClaimBuster (2017, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate Faculty of the Multi-Interprofessional Center for Health Informatics (MICHI).",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=cli",
+        "https://cahsi.utep.edu/expert/chengkai-li/"
+      ]
+    },
+    {
+      "name": "Shirin Nilizadeh",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Security and Privacy, NLP for Mental Health, Attacks on Abstractive Text Summarization Models, LLM-generated phishing",
+      "email": "shirin.nilizadeh@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://crystal.uta.edu/~shirin/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI to Prevent Phishing, Scams, and Online Hate — researching security/privacy in ML/NLP",
+      "funding": "National Science Foundation (NSF) CAREER Award (2023); Comcast Innovation Award (2024)",
+      "sample_publications": [
+        "Attacks against Abstractive Text Summarization Models through Lead Bias and Influence Functions (2024, EMNLP)",
+        "Causal Insights into Parler's Content Moderation Shift: Effects on Toxicity and Factuality (2025, The Web Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (shirin dot nilizadeh at uta dot edu).",
+      "sources": [
+        "https://crystal.uta.edu/~shirin/"
+      ]
+    },
+    {
+      "name": "Peiran Yu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Large Language Models (LLMs), Federated Learning, Bilevel Optimization (e.g., simultaneously optimizing model weights and hyperparameters to maximize efficiency in LLM meta-training without catastrophic forgetting), LLM Fine-Tuning, Diffusion Models",
+      "email": "peiran.yu@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yupeiran/",
+      "google_scholar": "https://scholar.google.cat/citations?user=n8MPzxEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently recruiting PhD students with a background in Computer Science, Statistics, or Data Science",
+      "lab_or_projects": "Optimization and Foundation Models — researching scalable learning algorithms and LLMs",
+      "funding": null,
+      "sample_publications": [
+        "New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework (2026, ICLR)",
+        "Bilevel Zeroth-Order Fine-Tuning/Optimization (ZOFO): Efficient LLM Fine-Tuning and Meta-Training (2025, NeurIPS)",
+        "Cost-Aware Contrastive Routing for LLMs (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UTA as Assistant Professor in 2025. Highly active in core LLM algorithmic foundations.",
+      "sources": [
+        "https://sites.google.com/view/yupeiran/",
+        "https://openreview.net/profile?id=~Peiran_Yu1",
+        "https://cahsi.utep.edu/expert/peiran-yu/"
+      ]
+    },
+    {
+      "name": "Miao Yin",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Efficient AI, Tensor Decomposition, AI for High-Performance Computing (HPC), LLM/VLM compression",
+      "email": "miao.yin@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://miaoyin390.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ILDdu98AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Miao-Yin/1471722186",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Efficient AI Systems Lab — software/hardware co-design to democratize AI",
+      "funding": "National Science Foundation (NSF) CAREER Award; UT System Rising STARs award",
+      "sample_publications": [
+        "Mixture of Experts (MoE)-I²: Compressing Mixture of Experts (MoE) Models through Inter-Expert Pruning and Intra-Expert Low-Rank Decomposition (2024, Unknown)",
+        "Towards Efficient Tensor Decomposition-Based DNN Model Compression with Optimization Framework (2021, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong publications in compressing foundational/LLM models, evidenced by over 340 total citations, an h-index of 19, and 20+ recent articles.",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=miao.yin",
+        "https://cahsi.utep.edu/expert/miao-yin/"
+      ]
+    },
+    {
+      "name": "Yingying Zhu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Large Language Models (MLLM) for Medical Imaging, Chest X-ray diagnosis",
+      "email": "yingying.zhu@uta.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://zyy123jy.github.io/My-Web-Sites/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yingying_Zhu6",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CLARITY — a novel Multimodal Large Language Model (MLLM) for chest X-ray diagnosis",
+      "funding": null,
+      "sample_publications": [
+        "MULTI-MODAL GRAPH LEARNING FOR VISION LANGUAGE MODEL IN GENERAL AND MEDICAL DOMAINS (2025, Ph.D. Dissertation)",
+        "Defender of privacy and fairness: tiny but reversible generative model via mutually collaborative knowledge distillation (2024, ICLR submission)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Verified via UTA MAVMatrix dissertation records showing her as primary advisor in CSE for VLM/medical domain thesis.",
+      "sources": [
+        "https://openreview.net/profile?id=~Yingying_Zhu6",
+        "https://mavmatrix.uta.edu/cse_dissertations/417/"
+      ]
+    },
+    {
+      "name": "Junzhou Huang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine Learning, Computer Vision, Graph Neural Networks, Medical Image Analysis, Biomedical LLMs",
+      "email": "jzhuang@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ranger.uta.edu/~huang/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=X7KrguAAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Junzhou_Huang2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RAP/Postdoc and Graduate Assistantships Available",
+      "lab_or_projects": "Machine Learning Center — developing efficient machine learning algorithms for large scale graph and multi-modal data",
+      "funding": "NIH R01 grant ($3.13M); Microsoft Accelerate Foundation Models Research Award; NSF CAREER",
+      "sample_publications": [
+        "Vision-Language Pre-Training with Triple Contrastive Learning (2022, CVPR)",
+        "scBERT as a large-scale pretrained deep language model for cell type annotation of single-cell RNA-seq data (2022, Nature Machine Intelligence)",
+        "Self-Supervised Graph Transformer on Large-Scale Molecular Data (2020, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Former director of the machine learning center at Tencent AI Lab.",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=jzhuang",
+        "https://ranger.uta.edu/~huang/"
+      ]
+    },
+    {
+      "name": "Sihong He",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Reinforcement Learning, Multi-agent RL, LLM/Foundation models for decision making, Cyber-Physical Systems",
+      "email": "sihong.he@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sihonghe.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated Ph.D. students; email with 'Future-Maverick' in subject",
+      "lab_or_projects": "General Embodied AI — LLM/Foundation models for explainable and safe decision-making",
+      "funding": null,
+      "sample_publications": [
+        "Robust electric vehicle balancing of autonomous mobility-on-demand system: A multi-agent reinforcement learning approach (2023, IROS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UTA Fall 2024. Explicitly lists LLM/Foundation models for decision making in research interests.",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=sihong.he",
+        "https://sihonghe.com/"
+      ]
+    },
+    {
+      "name": "Harry Shomer",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Graph Neural Networks, Graph Foundation Models (e.g., deploying large-scale models across complex knowledge graphs to predict missing biological links or social interactions), Graph Retrieval-Augmented Generation (RAG), Link Prediction",
+      "email": "harry.shomer@uta.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uta.edu/academics/faculty/profile?user=harry.shomer",
+      "website": "https://harryshomer.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_6eE2vsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data mining and machine learning on graphs (Graph RAG and Graph Foundation Models)",
+      "funding": "UT Rising STARs award; NSF NRT-IMPACTS fellowship",
+      "sample_publications": [
+        "Towards Understanding Link Predictor Generalizability Under Distribution Shifts (2025, KDD)",
+        "LPFormer: An Adaptive Graph Transformer for Link Prediction (2024, KDD)",
+        "Evaluating Graph Neural Networks for Link Prediction: Current Pitfalls and New Benchmarking (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Verified via Github and CSE directory; highly active in emerging GNN/Transformer/RAG architectures, evidenced by concrete numerical metrics including 1,037 citations, an h-index of 12, and multiple high-impact KDD/NeurIPS publications.",
+      "sources": [
+        "https://harryshomer.github.io/",
+        "https://cse.uta.edu/phd_student_directory/"
+      ]
+    },
+    {
+      "name": "Meng Ye",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Medical Image Analysis, Unified Segmentation Frameworks, LLMs in Medical Imaging, In-Context Segmentation",
+      "email": "meng.ye@uta.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uta.edu/academics/faculty/profile?user=meng.ye",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=iYBbF7QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical image segmentation mirroring clinical flexibility via prompt-based Mixture-of-Experts (MoE) decoder",
+      "funding": null,
+      "sample_publications": [
+        "K-Prism: A Unified Segmentation Framework... dual-prompt representation... Mixture-of-Experts (MoE) decoder (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Conducts research intersecting computer vision, segmentation, and prompting/LLMs.",
+      "sources": [
+        "https://arxiv.org/html/2509.25594v1",
+        "https://www.gradnova.com/faculty/meng-ye-6bf849a"
+      ]
+    },
+    {
+      "name": "Sunghyun Kwon",
+      "department": "Information Systems",
+      "research_focus": "LLM Annotation and Data Quality, AI Unintended Consequences, Online Incivility Moderation",
+      "email": "sunghyun.kwon@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/umd.edu/sunghyunkwon",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Systems Lab — Improving human annotation and data quality for large language models (LLM)",
+      "funding": "TPU Research Cloud Program (Google)",
+      "sample_publications": [
+        "Labels created by... (2025, AIES)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Incoming Assistant Professor. Information Systems is an eligible department. Work heavily utilizes NLP and LLMs for unstructured data analysis.",
+      "sources": [
+        "https://sites.google.com/umd.edu/sunghyunkwon",
+        "https://decisionsciences.org/wp-content/uploads/2025-Conference-Program.pdf"
+      ]
+    },
+    {
+      "name": "Jacob Luber",
+      "department": "Computer Science and Engineering; Bioengineering",
+      "research_focus": "Health Informatics, Deep Learning, Multimodal Vision Language Models for Pathology Imaging, Metagenomics",
+      "email": "jacob.luber@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luberlab.org/allnews.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Health Data Science Lab (HDSL) — Liquid biopsy machine learning and VLM attacks for pathology",
+      "funding": "Cancer Prevention and Research Institute of Texas (CPRIT) — $2M grant to create a database of National Cancer Institute datasets; UT System Rising STARs Award",
+      "sample_publications": [
+        "Vulnerabilities Unveiled - Adversarially Attacking a Multimodal Vision Language Model for Pathology Imaging (2024, Preprint)",
+        "Predicting Future States with Spatial Point Processes in Single Molecule Resolution Spatial Transcriptomics (2024, Preprint)",
+        "Analyzing Lack of Concordance Between the Proteome and Transcriptome in Paired scRNA-Seq (2023, IEEE CIBCB)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Highly active in applying ML and Vision-Language Models to biomedical datasets, demonstrated by quantifiable project output such as the $2M CPRIT grant to create a National Cancer Institute database, and directing the Health Data Science Lab (HDSL).",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=jacob.luber",
+        "https://luberlab.org/allnews.html"
+      ]
+    },
+    {
+      "name": "William J. Beksi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Robotic Vision, Vision-Language-Action (VLA) Models, Conformal Prediction (e.g., statistically quantifying model uncertainty to prevent unsafe robotic grasping failures during deployment), Robot Perception",
+      "email": "william.beksi@uta.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uta.edu/academics/faculty/profile?user=william.beksi",
+      "website": "https://ranger.uta.edu/~wjbeksi/",
+      "google_scholar": "https://scholar.google.com/citations?user=lU2Z7MMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — apply directly to the PhD program and mention name in application",
+      "lab_or_projects": "Robotic Vision Laboratory (RVL) — sensing, planning, and vision-language-action control",
+      "funding": "USDA; Air Force Office of Scientific Research; Naval Surface Warfare Center",
+      "sample_publications": [
+        "An Uncertainty-Guided and Failure-Aware Vision-Language-Action Model Control Framework for Robotics (2025, MS Thesis Advisor)",
+        "Secrets of Edge-Informed Contrast Maximization for Event-Based Vision (2025, WACV)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explicitly supervises theses integrating Vision-Language-Action models in robotics.",
+      "sources": [
+        "https://ranger.uta.edu/~wjbeksi/",
+        "https://mavmatrix.uta.edu/materialscieng_theses/145/"
+      ]
+    },
+    {
+      "name": "Vassilis Athitsos",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computer Vision, Sign Language Recognition, Gesture Recognition, VLM in Medical Imaging",
+      "email": "athitsos@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://crystal.uta.edu/~athitsos/",
+      "google_scholar": "https://scholar.google.com/citations?user=RRmQyu8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-Learning-Mining (VLM) research lab",
+      "funding": "National Science Foundation (NSF) CAREER Award",
+      "sample_publications": [
+        "MULTI-MODAL GRAPH LEARNING FOR VISION LANGUAGE MODEL IN GENERAL AND MEDICAL DOMAINS (2025, Ph.D. Dissertation Co-Advisor)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — primarily CV/Gestures, but co-advised a recent dissertation on VLMs and teaches CSE 6324 (Programming with Neural Networks and Large Language Models).",
+      "sources": [
+        "https://www.uta.edu/academics/faculty/profile?user=athitsos",
+        "https://crystal.uta.edu/~athitsos/"
+      ]
+    },
+    {
+      "name": "Habeeb Olufowobi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Cyber-Physical Systems Security, Connected Autonomous Vehicles, Trustworthy AI, LLM Fine-Tuning",
+      "email": "habeeb.olufowobi@uta.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dipupo.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber-physical System Security Lab — security, resilience, and adversarial AI",
+      "funding": "NSF CAREER Award (2025–2030); NIH AIM-AHEAD Award",
+      "sample_publications": [
+        "LLM Fine-tuning System Approach (2024, ResearchGate)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core is CPS Security but actively researches LLM fine-tuning approaches.",
+      "sources": [
+        "https://dipupo.github.io/",
+        "https://www.uta.edu/news/news-releases/2022/01/12/luber-cprit-cancer-database"
+      ]
+    }
+  ]
+}

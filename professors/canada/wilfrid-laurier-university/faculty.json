@@ -1,0 +1,329 @@
+{
+  "university": "Wilfrid Laurier University",
+  "short_name": "Laurier",
+  "country": "Canada",
+  "domain": "wlu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Jiashu (Jessie) Zhao",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models (LLM Enhanced Retrieval), Semantic Search, Information Retrieval",
+      "email": "jzhao@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/04/4871",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Systems for Predictive Information Retrieval and Data Modeling (INSPIRE) Lab — Large Language Model Enhanced Retrieval",
+      "funding": "NSERC Discovery Grant; NSERC Discovery Early Career Supplement Grant",
+      "sample_publications": [
+        "FlexSpec: Frozen Drafts Meet Evolving Targets in Edge-Cloud Collaborative LLM Speculative Decoding (2026, CoRR)",
+        "A Dynamic Product-aware Learning Model for E-commerce Query Intent Understanding (2019, ACM CIKM)",
+        "Fine-Grained Product Categorization in E-commerce (2019, ACM CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the INSPIRE Lab focusing explicitly on LLMs and ML for retrieval systems.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/jiashu-zhao/index.html",
+        "https://www.comp.hkbu.edu.hk/~cib/2024/Profile.pdf"
+      ]
+    },
+    {
+      "name": "Abdul-Rahman Mawlood-Yunis",
+      "department": "Department of Computer Science and Physics",
+      "research_focus": "Natural Language Processing (NLP), Conversational AI (Chatbots), Retrieval-Augmented Generation (RAG) Systems, Text Mining",
+      "email": "amawloodyunis@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=pokpmw0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"I have research opportunities for undergraduate, master's, and PhD students interested in mobile applications, NLP, text mining, machine learning, software engineering, and optimization.\"",
+      "lab_or_projects": "NLP and Language Applications; Agent-oriented Mobile Development",
+      "funding": "Mitacs ($15,000); Industry Grant – HH Angus & Associates ($7,500); WLU Startup Research Fund ($50,000)",
+      "sample_publications": [
+        "Adaptive Knowledge Lifecycle Management for Academic Advising RAG Systems (2026, ACL)",
+        "Optimizing RAG for Academic Advising: A Hybrid Routing and Metadata Filtering Approach for Enhanced Accuracy and Efficiency (2026, Canadian AI)",
+        "Sentiment Analysis of Twitter Posts on Global Conflicts (2023, CSCI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently serves as Chair and Associate Professor for the Department of Computer Science and Physics.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/abdul-rahman-mawlood-yunis/index.html",
+        "https://experts.wlu.ca/abdul-rahman-mawlood-yunis"
+      ]
+    },
+    {
+      "name": "Somayeh Fatahi",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Applied AI and Large Language Models, Human-Computer Interaction, Conversational AI (ChatGPT), User Modeling",
+      "email": "sfatahi@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"If you are interested in User Modeling, Human-Centered AI, Applied AI, Large Language Models... please send your CV and a brief statement of interest to sfatahi@wlu.ca\"",
+      "lab_or_projects": "Human-Centered AI applications in education, business, and health",
+      "funding": null,
+      "sample_publications": [
+        "A Comparative Analysis of ChatGPT-generated Responses and Human Answers (2023, Project/Report)",
+        "Investigating the effectiveness of persuasive justification messages in fair music recommender systems for users with different personality traits (2023, Conference)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Official WLU profile uses sfatahi@wlu.ca, while an experts.wlu.ca page lists sfatahi@wlu.com. The primary WLU email domain is adopted.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/somayeh-fatahi/index.html",
+        "https://experts.wlu.ca/somayeh-fatahi"
+      ]
+    },
+    {
+      "name": "Sukhjit Singh Sehra",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models (LLMs), Federated LLMs, Code Bug Detection",
+      "email": "ssehra@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for geographical text analysis; Federated Learning architectures",
+      "funding": null,
+      "sample_publications": [
+        "FedLLM: A Privacy-Preserving Federated Large Language Model for Explainable Traffic Flow Prediction (2026, arXiv)",
+        "Amalgamation of Classical and Large Language Models for Duplicate Bug Detection: A Comparative Study (2025, CMC)",
+        "Federated Forecasting of Urban Traffic Congestion with Simple GNNs (Graph Neural Networks) and Attention-Based RNNs (Recurrent Neural Networks) (2026, FLCA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research frequently bridges spatial analytics and NLP, most recently deploying federated LLMs for ITS and Bug Detection.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/sukhjit-sehra/index.html",
+        "https://arxiv.org/abs/2604.16612",
+        "https://www.techscience.com/cmc/v83n1/60067"
+      ]
+    },
+    {
+      "name": "Kaiyu Li",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "LLM-powered Data Acquisition, AI Agents, Data Governance for ML, AI for Database",
+      "email": "kli@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Kaiyu-Li/2087802",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"I am offering research assistantship opportunities for undergraduate and graduate students. I am also searching for my own master's and PhD students\"",
+      "lab_or_projects": "Data federation and LLM agent pools (SoAgent, TabAgent collaborations)",
+      "funding": null,
+      "sample_publications": [
+        "DeepSearch: LLM-powered Data Acquisition for Machine Learning (2025, VLDB DATAI Workshop)",
+        "CleanAgent: Automating Data Standardization with LLM-based Agents (2025, VLDB DATAI Workshop)",
+        "Contributions Estimation in Federated Learning: A Comprehensive Experimental Evaluation (2024, Proc. VLDB Endowment)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Actively using LLM-powered multi-agent architectures to solve database and data-lake search tasks.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/kaiyu-li/index.html",
+        "https://www.vldb.org/2025/Workshops/VLDB-Workshops-2025/DATAI/DATAI25_11.pdf"
+      ]
+    },
+    {
+      "name": "Md Asif Khan",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Large Language Models, Software Testing AI, Code Quality, Cybersecurity",
+      "email": "asikhan@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=QaBJnTAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automated test case prioritization and software quality optimization using LLMs/ML",
+      "funding": null,
+      "sample_publications": [
+        "Machine Learning-Based Test Case Prioritization Using Hyperparameter Optimization (2024, ACM/IEEE AST)",
+        "Dynamic Kalman Filter-Based Velocity Tracker for Intelligent Vehicle (2021, IECON)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research explicitly names Large Language Models and prompt engineering applied to CI/CD (Continuous Integration/Continuous Deployment) pipeline code testing.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/md-asif-khan/index.html",
+        "https://experts.wlu.ca/md-asif-khan"
+      ]
+    },
+    {
+      "name": "Mustafa Daraghmeh",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Large Language Models, Multi-agent Systems, Cloud Computing, Cybersecurity",
+      "email": "mdaraghmeh@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=7GtI928AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Advancing resource management and intelligent decision-making using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "An ensemble clustering approach for modeling hidden categorization for scheduling workloads in cloud data centers (2020, Cluster Computing)",
+        "A power management approach to reduce energy consumption for edge computing servers (2019, FMEC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Profile officially states focus on LLMs and Multi-agent systems as of his recent PhD completion (2024).",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/mustafa-daraghmeh/index.html",
+        "https://www.researchgate.net/profile/Mustafa-Daraghmeh-2"
+      ]
+    },
+    {
+      "name": "Haytham Qushtom",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models, Multi-agent AI Systems, AI-assisted Educational Technologies, Blockchain",
+      "email": "qushtom@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=m2F9yf0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Long-context modelling and memory-efficient AI architectures; Multi-agent AI systems (cooperation, negotiation, debate)",
+      "funding": null,
+      "sample_publications": [
+        "Enhancing the QoS (Quality of Service) of IoT (Internet of Things) Networks with Lightweight Security Protocol using Contiki OS (2017, IJCNIS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Active profile indicates LLMs and Multi-agent AI systems. Completed PhD in 2023.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/haytham-qushtom/index.html",
+        "https://www.researchgate.net/profile/Haytham-Qushtom"
+      ]
+    },
+    {
+      "name": "Yang Liu",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Natural Language Processing, Text Mining, Deep Learning, Recommender Systems",
+      "email": "yangliu@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GQjohNEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/51/3710-8",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"seeks students and postdoctoral candidates to investigate underlying theory and algorithms in big data analytics, social networks, deep learning, and recommender systems\"",
+      "lab_or_projects": "Designing new models and algorithms for managing and mining social and urban spatio-temporal data",
+      "funding": "NSERC Individual Discovery Grant (2023-2028); NSERC USRA (2020-2023); MITACS Accelerate Grant (2022)",
+      "sample_publications": [
+        "NLI-based Filtering for Data Augmentation in Topic Classification (2022, Web Intelligence)",
+        "A Novel Hybrid Framework to Enhance Zero-shot Classification (2022, TSD)",
+        "MPE: a mobility pattern embedding model for predicting next locations (2019, World Wide Web)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP and ML researcher; distinct from several other Yang Lius globally.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/yang-liu/index.html",
+        "https://students.wlu.ca/programs/science/physics-and-computer-science/research.html"
+      ]
+    },
+    {
+      "name": "Lei Gao",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Multi-modal Representation Learning, Interpretable Machine Learning, Green Learning",
+      "email": "legao@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=tI5FLy0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"I have research assistantships opportunities for undergraduate and graduate students interested in machine learning, artificial intelligence, and intelligent signal computing.\"",
+      "lab_or_projects": "Multi-modal generative AI based learning and computing",
+      "funding": null,
+      "sample_publications": [
+        "A Discriminative Multi-modal Adaptation Model for Heterogeneous Network-based Video Action Recognition (Neural Networks)",
+        "ODMTCNet: An Interpretable Multi-view Deep Neural Network Architecture for Image Feature Representation (IEEE Trans)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works in generative AI and VLM/multimodal intersections.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/lei-gao/index.html",
+        "https://experts.wlu.ca/lei-gao"
+      ]
+    },
+    {
+      "name": "Dariush Ebrahimi",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "LLMs for Intelligent Transportation Systems (ITS), Federated LLMs, Internet of Things (IoT)",
+      "email": "debrahimi@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://debrahimi.ca",
+      "google_scholar": "https://scholar.google.com/citations?user=VE7ROkQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Transportation Systems (ITS) communication and routing optimizations using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "FedLLM: A Privacy-Preserving Federated Large Language Model for Explainable Traffic Flow Prediction (2026, arXiv)",
+        "Harnessing Large Language Models for Intelligent Transportation Systems: A Systematic Review (2026, IEEE)",
+        "Minimizing Age of Information in Multiaccess-Edge-Computing-Assisted IoT (Internet of Things) Networks (2021, IEEE Internet of Things Journal)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Applied domain researcher leveraging federated LLMs for ITS.",
+      "sources": [
+        "https://www.wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/dariush-ebrahimi/index.html",
+        "https://arxiv.org/abs/2604.16612",
+        "https://experts.wlu.ca/dariush-ebrahimi"
+      ]
+    },
+    {
+      "name": "Emad Mohammed",
+      "department": "Department of Physics and Computer Science",
+      "research_focus": "Medical NLP, Big Data Analytics, Biomedical/Clinical Machine Learning",
+      "email": "emohammed@wlu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"I have research assistantships opportunities for undergraduate and graduate students interested in Artificial Intelligence, Machine Learning... natural language processing for healthcare... Currently, I have several opening in my research team\"",
+      "lab_or_projects": "Biomedical image analysis, data mining, and machine learning",
+      "funding": "NSERC Discovery Grant (2023-2028); NFRF Exploration Grant (2022-2024); MITACS Accelerate (2023-2024)",
+      "sample_publications": [
+        "An ensemble learning approach to digital coronavirus preliminary screening from cough sounds (2021, Scientific Reports)",
+        "Applications of MapReduce Programming Model in Clinical Big Data Analysis (2014, Journal of BioData Mining)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Applied domain ML researcher actively recruiting for healthcare NLP and Computer Vision projects.",
+      "sources": [
+        "https://wlu.ca/academics/faculties/faculty-of-science/faculty-profiles/emad-mohammed/index.html",
+        "https://experts.wlu.ca/emad-mohammed"
+      ]
+    }
+  ]
+}

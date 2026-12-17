@@ -1,0 +1,456 @@
+{
+  "university": "University of Arizona",
+  "short_name": "UArizona",
+  "country": "United States",
+  "domain": "arizona.edu",
+  "us_news_cs_rank": 61,
+  "collected": "2026-06-29",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Mihai Surdeanu",
+      "department": "Computer Science (Joint: Linguistics, Cognitive Science)",
+      "research_focus": "Natural Language Processing (NLP), Question Answering, Information Extraction, Interpretable Machine Learning Models",
+      "email": "msurdeanu@email.arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://surdeanu.cs.arizona.edu/mihai/",
+      "google_scholar": "https://scholar.google.com/citations?user=a3133-8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CLU Lab (Computational Language Understanding) — developing systems for semantic role labeling and extracting structured knowledge from text. His work on Interpretable Machine Learning Models is grounded in real-world applications, such as extracting actionable timelines and causal networks from biomedical literature and defense intelligence data, allowing human analysts to trace exactly how the model reached its conclusions rather than relying on black-box predictions.",
+      "funding": "Fulbright U.S. Scholar (2026); DARPA (Defense Advanced Research Projects Agency) ASIST (Artificial Social Intelligence for Successful Teams) ToMCAT (Theory of Mind-based Cognitive Architecture for Teams) ($7.5M)",
+      "sample_publications": [
+        "Scienceworld: Is your agent smarter than a 5th grader? (2022, EMNLP)",
+        "Overview of the TAC2013 Knowledge Base Population Evaluation: English Slot Filling and Temporal Slot Filling (2013, TAC (Text Analysis Conference))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.arizona.edu/person/mihai-surdeanu",
+        "https://surdeanu.cs.arizona.edu/mihai/"
+      ]
+    },
+    {
+      "name": "Ellen Riloff",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Information Extraction, Affective Text Analysis, Commonsense Knowledge Acquisition",
+      "email": "riloff@cs.arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www2.cs.arizona.edu/~riloff/",
+      "google_scholar": "https://scholar.google.com/citations?user=M1pa3_gAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Recognizing Contextual Polarity in Phrase-Level Sentiment Analysis (2005, HLT-EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (MyLastName@cs.arizona.edu)",
+      "sources": [
+        "https://cs.arizona.edu/news/ellen-riloff-joining-ua-department-computer-science",
+        "http://www2.cs.arizona.edu/~riloff/contact-info.html"
+      ]
+    },
+    {
+      "name": "Eduardo Blanco",
+      "department": "Computer Science (Joint: Applied Mathematics, Cognitive Science)",
+      "research_focus": "Natural Language Processing, Computational Semantics, Relation Extraction and Inference",
+      "email": "eduardoblanco@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eduardoblanco.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Language Understanding (CLU) Lab",
+      "funding": "NSF CAREER Award: 'Understanding Negation in Positive Terms' ($515,950, Feb 2019-Feb 2024); Bloomberg Data Science Research Grant (2019; Precise monetary amount is unavailable in current research notes); NGA 'Mining Spatiotemporal Knowledge from Language and Images' ($388,214, 2020-2022); ONR ($199,285, 2022-2025); DARPA (Defense Advanced Research Projects Agency) CONNECT ($89,831, 2024-2025)",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serving as Senior Area Chair for ACL 2026, EMNLP 2025, NAACL 2025",
+      "sources": [
+        "https://cs.arizona.edu/person/eduardo-blanco",
+        "https://eduardoblanco.github.io/"
+      ]
+    },
+    {
+      "name": "Xiaolong Ma",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Large Language Models (LLMs), Computer Vision, Scalable AI Systems, Trustworthy Machine Learning",
+      "email": "xiaolongma@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xiaolongma2016.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ryKbiHsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF 'Adversarial Robust Wireless Systems' ($400,000, 2025); NSF 'Harmonious Federated Intelligence' ($900,000, 2023); NASA 'AI-Enabled Drone Swarms' ($600,000 base in 2023 + $640,000 additional in 2024); NSF 'Sustainable Computing' ($300,000, 2024).",
+      "sample_publications": [
+        "Data Overfitting for On-device Super-Resolution with Dynamic Algorithm and Compiler Co-design (2024, ECCV)",
+        "Adversarial Robust ViT-Based Automatic Modulation Recognition in Practical Deep Learning-Based Wireless Systems (2025, IEEE SP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Area Chair for NeurIPS 2026 and CPAL 2026",
+      "sources": [
+        "https://ece.engineering.arizona.edu/faculty-staff/faculty/xiaolong-ma",
+        "https://xiaolongma2016.com/"
+      ]
+    },
+    {
+      "name": "Peter Jansen",
+      "department": "Information Science",
+      "research_focus": "Natural Language Processing, Automated Scientific Discovery, Cognitive AI, Virtual World Simulators (ScienceWorld), LLM Agents",
+      "email": "pajansen@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cognitiveai.org/",
+      "google_scholar": "https://scholar.google.lu/citations?user=wc1Hbl8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently looking for student(s) with demonstrated interest in automated scientific discovery (available immediately). Specific U of A application procedures and exact deadlines are unavailable in current research data; however, prospective students must typically apply through the University of Arizona Graduate College portal. Applications generally require a statement of purpose, CV, transcripts, 3 letters of recommendation, and English proficiency scores (TOEFL/IELTS). For Fall 2027 entry, expect deadlines to fall in early-to-mid December 2026.",
+      "lab_or_projects": "ScienceWorld, TextWorldExpress, DiscoveryWorld, CodeScientist, Theorizer — benchmarking AI agents on scientific discovery. These simulators ground AI research in reality by providing interactive text-based environments where LLM agents must perform concrete actions (e.g., using a thermometer, boiling water, or conducting basic chemistry experiments) to achieve a goal, rather than just generating text, exposing the limitations of current models in multi-step logical reasoning.",
+      "funding": "DARPA (Defense Advanced Research Projects Agency) HAILMEIER-C ($949,484)",
+      "sample_publications": [
+        "Scienceworld: Is your agent smarter than a 5th grader? (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with the Allen Institute for Artificial Intelligence (Ai2)",
+      "sources": [
+        "https://infosci.arizona.edu/person/peter-jansen",
+        "https://cognitiveai.org/"
+      ]
+    },
+    {
+      "name": "Steven Bethard",
+      "department": "Information Science (Joint: Linguistics, Cognitive Science, Computer Science, Applied Mathematics)",
+      "research_focus": "Natural Language Processing, Medical and Clinical NLP, Modeling the Language of Time, Information Extraction",
+      "email": "bethard@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bethard.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=sXM8J5EAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (2024, NAACL)",
+        "Consumer Cynicism Identification for Spanish Reviews using a Spanish Transformer Model (2021, Procesamiento del Lenguaje Natural)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in clinical NLP and SemEval (Semantic Evaluation) chairing",
+      "sources": [
+        "https://profiles.arizona.edu/person/bethard",
+        "https://bethard.github.io/"
+      ]
+    },
+    {
+      "name": "Gus Hahn-Powell",
+      "department": "Linguistics (Joint: Information Science, Cognitive Science)",
+      "research_focus": "Machine Reading for Scientific Discovery, Information Assembly, Rule Learning, Natural Language Processing",
+      "email": "hahnpowell@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Founding director of the online MS in HLT (Human Language Technology)",
+      "funding": null,
+      "sample_publications": [
+        "Exploring Interpretability in Event Extraction: Multitask Learning of a Neural Event Classifier and an Explanation Decoder (2020, ACL Student Research Workshop)",
+        "Odinson: A Fast Rule-based Information Extraction Framework (2020, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://infosci.arizona.edu/person/gus-hahn-powell",
+        "https://linguistics.arizona.edu/person/gus-hahn-powell"
+      ]
+    },
+    {
+      "name": "Jialu Li",
+      "department": "Information Science",
+      "research_focus": "Speech and Audio Processing, Children's Speech Analysis, Audio/Multimodal Language Learning Models, Autism Screening NLP",
+      "email": "jialuli@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/jialuli/",
+      "google_scholar": "https://scholar.google.com/citations?user=rL5EqsMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting self-motivated PhD, M.S, undergraduate students to join my group. Specific U of A application procedures and exact deadlines are unavailable in current research data; however, prospective students must typically apply through the University of Arizona Graduate College portal. Applications generally require a statement of purpose, CV, transcripts, 3 letters of recommendation, and English proficiency scores (TOEFL/IELTS). For Fall 2027 entry, expect deadlines to fall in early-to-mid December 2026.",
+      "lab_or_projects": "CRISP Lab (Conversational Research in Interdisciplinary Speech Processing)",
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Child Vocalization Classification with Phonetically-Tuned Embeddings for Assisting Autism Diagnosis (2024, Interspeech)",
+        "Towards Robust Family-Infant Audio Analysis Based on Unsupervised Pretraining of Wav2vec 2.0 (2023, Interspeech)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined U of A Information Science in Fall 2025",
+      "sources": [
+        "https://infosci.arizona.edu/person/jialu-li",
+        "https://sites.google.com/view/jialuli/"
+      ]
+    },
+    {
+      "name": "Kwang-Sung Jun",
+      "department": "Computer Science (Joint: Statistics & Data Science, Applied Mathematics)",
+      "research_focus": "Interactive Machine Learning, Reinforcement Learning, Multi-Armed Bandits, GenAIs and LLMs",
+      "email": "kjun@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kwangsungjun.github.io/",
+      "google_scholar": "https://scholar.google.com.bo/citations?user=VgvC7o8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Efficient low-rank matrix estimation, experimental design, and arm-set-dependent low-rank bandits (2024, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile notes recent pivot toward interactive ML problems arising from GenAIs including LLMs",
+      "sources": [
+        "https://tap.arizona.edu/person/kwang-sung-jun",
+        "https://cs.arizona.edu/news/2019/08/welcome-new-department-computer-science-faculty"
+      ]
+    },
+    {
+      "name": "Adarsh Pyarelal",
+      "department": "Information Science",
+      "research_focus": "Machine Learning, Artificial Intelligence, Applied NLP, Socially-Aware AI Teammates, Dialog Understanding",
+      "email": "adarsh@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://adarsh.cc/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=fnYTdG0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — explicitly stated 'not currently taking on new PhD students'",
+      "lab_or_projects": "Next-Generation Teams / ToMCAT",
+      "funding": "DARPA (Defense Advanced Research Projects Agency) ASIST (Artificial Social Intelligence for Successful Teams) ToMCAT (Theory of Mind-based Cognitive Architecture for Teams) ($7.5M); SKEMA",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://infosci.arizona.edu/person/adarsh-pyarelal",
+        "https://adarsh.cc/"
+      ]
+    },
+    {
+      "name": "Clayton Morrison",
+      "department": "Information Science (Joint: Computer Science, Statistics)",
+      "research_focus": "Machine Learning, Artificial Intelligence, Causal Inference, Knowledge Representation, Automated Planning, NLP",
+      "email": "claytonm@email.arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DARPA (Defense Advanced Research Projects Agency) ASIST (Artificial Social Intelligence for Successful Teams) ToMCAT (Theory of Mind-based Cognitive Architecture for Teams) ($7.5M); DASS: A Framework for Smart Contract Wills",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://infosci.arizona.edu/sbs-research-areas/machine-learning",
+        "https://cs.arizona.edu/person-categories/affiliated-faculty"
+      ]
+    },
+    {
+      "name": "Xinchen Yu",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Computational Social Science",
+      "email": "xinchenyu@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xinchenyu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Professor of Practice; primarily teaching but retains an active research focus on NLP",
+      "sources": [
+        "https://cs.arizona.edu/person/xinchen-yu",
+        "https://xinchenyu.github.io/csc110/"
+      ]
+    },
+    {
+      "name": "Jyotikrishna Dass",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Distributed Machine Learning, Edge Computing, Systems for AI, Parallel Computing",
+      "email": "jdass@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=dobDj4AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF Core Programs ($1.2 million); META Network for AI",
+      "sample_publications": [
+        "Vitality: Unifying low-rank and sparse approximation for vision transformer acceleration with a linear taylor attention (2022, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research heavily leans toward hardware acceleration and edge systems for Vision Transformers/AI.",
+      "sources": [
+        "https://ece.engineering.arizona.edu/faculty-staff/faculty/jyotikrishna-dass",
+        "https://news.engineering.arizona.edu/news/2024-2025-faculty-hires-support-engineering-growth-and-new-initiatives"
+      ]
+    },
+    {
+      "name": "John Chen",
+      "department": "Information Science",
+      "research_focus": "Human-AI and Human-Computer Interaction, Generative AI for Games and Playful Learning, NLP",
+      "email": "johnchen@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ZqCqzX8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://infosci.arizona.edu/person-categories/faculty",
+        "https://infosci.arizona.edu/research-areas/human-computer-interaction"
+      ]
+    },
+    {
+      "name": "Eric Jackson",
+      "department": "Linguistics",
+      "research_focus": "Natural Language Processing Tools for Low-Resource Languages, Computational Linguistics",
+      "email": "ejackson1@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://euangeleo.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the online MS in HLT (Human Language Technology) program",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Professor of Practice; deeply involved in low-resource computational linguistics.",
+      "sources": [
+        "https://linguistics.arizona.edu/person/eric-jackson",
+        "https://profiles.arizona.edu/person/ejackson1"
+      ]
+    },
+    {
+      "name": "Sandiway Fong",
+      "department": "Linguistics (Joint: Computer Science, Cognitive Science)",
+      "research_focus": "Computational Modeling of Linguistic Theory, Syntax and Computation, Natural Language Processing",
+      "email": "sandiway@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sandiway.arizona.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of in-person Master's Program in HLT (Human Language Technology)",
+      "funding": null,
+      "sample_publications": [
+        "Pronoun-Antecedent Relations from Last Resort Movement (2010, WECOL)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Research leans toward older computational syntax rather than modern LLM/NLP paradigms.",
+      "sources": [
+        "https://sandiway.arizona.edu/",
+        "https://profiles.arizona.edu/person/sandiway"
+      ]
+    },
+    {
+      "name": "Kobus Barnard",
+      "department": "Computer Science (Joint: Electrical and Computer Engineering, Cognitive Science, Statistics)",
+      "research_focus": "Computer Vision, Machine Learning, Multimodal Data, Physics-Based Vision",
+      "email": "kobus@cs.arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://kobus.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=fKESO6sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interdisciplinary Visual Intelligence (IVILAB)",
+      "funding": "DARPA (Defense Advanced Research Projects Agency) ASIST (Artificial Social Intelligence for Successful Teams) ToMCAT (Theory of Mind-based Cognitive Architecture for Teams) ($7.5M)",
+      "sample_publications": [
+        "Branching Gaussian Processes with Applications to Spatiotemporal Reconstruction of 3D Trees (2016, ECCV)",
+        "NowCasting-Nets: Representation Learning to Mitigate Latency Gap of Satellite Precipitation Products Using Convolutional and Recurrent Neural Networks (2022, IEEE Transactions on Geoscience and Remote Sensing)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Historically a CV/multimodal researcher. Retained due to large recent DARPA ToMCAT AI grant involving NLP/ML.",
+      "sources": [
+        "https://cs.arizona.edu/person/kobus-barnard",
+        "http://kobus.ca/"
+      ]
+    },
+    {
+      "name": "Sudha Ram",
+      "department": "Management Information Systems (Joint: Computer Science)",
+      "research_focus": "Big Data Analytics, Machine Learning, AI Interpretability, Explainable AI (XAI), Large Scale Network Science",
+      "email": "sram@arizona.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=cxxGur8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "INSITE: Center for Business Intelligence and Analytics",
+      "funding": "NSF 'A Data Synthesis and Knowledge Discovery System for Long Term Interdisciplinary Research on Southwest Social Change' ($1,685,090, 2018-2020); NSF iPlant Collaborative / CyVerse ($50,000,000, 2009-present); I3FOR 'Development of Smart Cities using Big Data' ($224,995, 2015-2016); UA 'Big Data Analytics to Spur Health Care Innovations' ($150,000, 2016). (Historically received over $70M total from IBM, SAP, Ford, US ARMY, NASA).",
+      "sample_publications": [
+        "ROLEX: A Novel Method for Interpretable Machine Learning Using Robust Local Explanations (2023, MIS Quarterly)",
+        "Deep Learning of Spatiotemporal Patterns for Urban Mobility Prediction Using Big Data (2022, Information Systems Research)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint CS appointment qualifies her. Uses ML/Deep Learning heavily for analytics and explainability.",
+      "sources": [
+        "https://eller.arizona.edu/people/sudha-ram",
+        "https://profiles.arizona.edu/person/sram"
+      ]
+    }
+  ]
+}

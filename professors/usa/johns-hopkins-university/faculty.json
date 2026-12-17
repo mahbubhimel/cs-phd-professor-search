@@ -1,0 +1,685 @@
+{
+  "university": "Johns Hopkins University",
+  "short_name": "JHU",
+  "country": "United States",
+  "domain": "jhu.edu",
+  "us_news_cs_rank": 21,
+  "collected": "2026-06-27",
+  "professor_count": 26,
+  "professors": [
+    {
+      "name": "Mark Dredze",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Clinical NLP, Computational Epidemiology, LLM Evaluation",
+      "email": "mdredze@cs.jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.jhu.edu/~mdredze/",
+      "google_scholar": "https://scholar.google.com/citations?user=7jNkTbYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Please contact me if you are a JHU student",
+      "lab_or_projects": "JHU Data Science and AI Institute — Inaugural Director",
+      "funding": null,
+      "sample_publications": [
+        "Do LLMs Plan Like Human Writers? (2024, EMNLP)",
+        "RAG (Retrieval-Augmented Generation) LLMs are Not Safer (2025)",
+        "Characterizing Services Advertised on Crisis Pregnancy Center Websites (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/mark-dredze/",
+        "https://www.cs.jhu.edu/~mdredze/"
+      ]
+    },
+    {
+      "name": "Daniel Khashabi",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Scientific Reasoning, LLM Safety",
+      "email": "danielk@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://danielkhashabi.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=pK2kQvgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Daniel_Khashabi2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Making language-driven AI systems more helpful, reliable, and efficient",
+      "funding": "NSF — CAREER Award (2026)",
+      "sample_publications": [
+        "BiomedSQL: Text-to-SQL for Scientific Reasoning on Biomedical Knowledge Bases (2026, Gen²)",
+        "Controlling the Risk of Corrupted Contexts for Language Models via Early-Exiting (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/daniel-khashabi/",
+        "https://danielkhashabi.com/"
+      ]
+    },
+    {
+      "name": "Benjamin Van Durme",
+      "department": "Department of Computer Science; Cognitive Science",
+      "research_focus": "Natural Language Processing, Language Modeling, Semantics, AI Reasoning and Safety",
+      "email": "vandurme@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.jhu.edu/~vandurme/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=wIujAJoAAAAJ&hl=th",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Microsoft Frontier Tuning — Research Team Lead",
+      "funding": null,
+      "sample_publications": [
+        "Few-Shot Semantic Parsing with Language Models Trained on Code (2022, NAACL)",
+        "Constrained Language Models Yield Few-Shot Semantic Parsers (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Cognitive Science",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/benjamin-van-durme/",
+        "https://www.cs.jhu.edu/~vandurme/"
+      ]
+    },
+    {
+      "name": "Jason Eisner",
+      "department": "Department of Computer Science; Cognitive Science",
+      "research_focus": "Natural Language Processing, Structured Prediction, Declarative Programming, Semantics",
+      "email": "eisner@jhu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.jhu.edu/faculty/jason-eisner/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=tjb2UccAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jason_Eisner1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Microsoft Semantic Machines — Director of Research",
+      "funding": "NSF",
+      "sample_publications": [
+        "Fast Controlled Generation from Language Models with Adaptive Weighted Rejection Sampling (2025, COLM)",
+        "Decision-Oriented Dialogue for Human-AI Collaboration (2024, TACL)",
+        "Constrained Language Models Yield Few-Shot Semantic Parsers (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Cognitive Science",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/jason-eisner/",
+        "https://openreview.net/profile?id=~Jason_Eisner1"
+      ]
+    },
+    {
+      "name": "Philipp Koehn",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Translation, Neural Machine Translation, Natural Language Processing",
+      "email": "phi@jhu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.jhu.edu/faculty/philipp-koehn/",
+      "website": "https://www.cs.jhu.edu/~phi/",
+      "google_scholar": "https://scholar.google.com/citations?user=OsIZgIYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Translation in the Era of Large Language Models",
+      "funding": null,
+      "sample_publications": [
+        "Learn and Unlearn: Addressing Misinformation in Multilingual LLMs (2025, EMNLP)",
+        "Speech Vecalign: an Embedding-based Method for Aligning Parallel Speech Documents (2025, EMNLP)",
+        "Scaling neural machine translation to 200 languages (2024, Nature)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/philipp-koehn/",
+        "https://www.cs.jhu.edu/~phi/"
+      ]
+    },
+    {
+      "name": "David Yarowsky",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Low-Resource NLP, Machine Translation, Word Sense Disambiguation",
+      "email": "yarowsky@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yarowsky.cs.jhu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=gaO-vS4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — seeking talented undergraduate, PhD, and master's students interested in linguistics, machine learning, and NLP",
+      "lab_or_projects": "Low-Resource Languages Lab — Universal Morphology (UniMorph) project",
+      "funding": null,
+      "sample_publications": [
+        "When Your Cousin Has the Right Connections: Unsupervised Bilingual Lexicon Induction for Related Data-Imbalanced Languages (2024, COLING)",
+        "Deciphering and Characterizing Out-of-Vocabulary Words for Morphologically Rich Languages (2022, COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/david-yarowsky/",
+        "https://yarowsky.cs.jhu.edu/"
+      ]
+    },
+    {
+      "name": "Chaowei Xiao",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "AI System Security, Trustworthy Machine Learning, LLM Safety, Alignment",
+      "email": "chaoweixiao@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xiaocw11.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Juoqtj8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Chaowei_Xiao2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Our group plans to recruit multiple PhD students sponsored by Schmidt Sciences and Open Philanthropy",
+      "lab_or_projects": "Developing cutting-edge red-teaming tools to automatically discover vulnerabilities in AI systems",
+      "funding": "Schmidt Sciences — AI2050 Early Career Fellow (2024)",
+      "sample_publications": [
+        "ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning (2026, ICLR)",
+        "Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses (2026)",
+        "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://xiaocw11.github.io/",
+        "https://ai2050.schmidtsciences.org/fellow/chaowei-xiao/"
+      ]
+    },
+    {
+      "name": "Anjalie Field",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Social Science, AI Ethics, Fairness",
+      "email": "afield6@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://anjalief.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=WQO8DHQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Anjalie_Elena_Field1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for motivated students",
+      "lab_or_projects": "Developing language processing models to address societal issues like discrimination and propaganda",
+      "funding": "Wikimedia Foundation — Research Award of the Year (2023)",
+      "sample_publications": [
+        "Does Local News Stay Local?: Online Content Shifts in Sinclair-Acquired Stations (2026, ACL)",
+        "Unrequited Emotions: Investigating the Gaps in Motivation and Practice in Speech Emotion Recognition Research (2026, LREC)",
+        "Gendered Mental Health Stigma in Masked Language Models (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/anjalie-field/",
+        "https://anjalief.github.io/"
+      ]
+    },
+    {
+      "name": "Jennifer Hu",
+      "department": "Cognitive Science; Department of Computer Science",
+      "research_focus": "Computational Cognitive Science, NLP, Pragmatics, AI Interpretability",
+      "email": "jennhu@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.jenniferhu.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=Yn59qc4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting graduate students as primary mentor for Academic Year 2026-27",
+      "lab_or_projects": "Group for Language and Intelligence — Understanding computational principles underlying human language",
+      "funding": null,
+      "sample_publications": [
+        "Interpreting Cognition in Deep Learning Models (2025, NeurIPS)",
+        "A rate–distortion view of human pragmatic reasoning? (2021, SCiL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Cognitive Science, joint in CS",
+      "sources": [
+        "https://cogsci.jhu.edu/directory/jennifer-hu/",
+        "https://www.jenniferhu.org/",
+        "https://www.glintlab.org/people/"
+      ]
+    },
+    {
+      "name": "Kristina Gligorić",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Social Science, LLMs for Human Behavior",
+      "email": "gligoric@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gligoric.cs.jhu.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applying large language model methods to understand, simulate, and change human behavior",
+      "funding": "Swiss National Science Foundation Fellow",
+      "sample_publications": [
+        "Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification (2026, ACL)",
+        "SWAY: A Counterfactual Computational Linguistic Approach to Measuring and Mitigating Sycophancy (2026)",
+        "Cooking Up Risks: Benchmarking and Reducing Food Safety Risks in Large Language Models (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/kristina-gligoric/",
+        "https://gligoric.cs.jhu.edu/"
+      ]
+    },
+    {
+      "name": "Anqi Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Safety, Uncertainty Quantification, Large Language Models, Distribution Shift",
+      "email": "aliu@cs.jhu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.jhu.edu/faculty/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=18W7cXkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Anqi_Liu2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Steered LLM Activations are Non-Surjective (2026, Sci4DL)",
+        "Genomic Next-Token Predictors are In-Context Learners (2026, Sci4DL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://openreview.net/profile?id=~Anqi_Liu2"
+      ]
+    },
+    {
+      "name": "Tianmin Shu",
+      "department": "Department of Computer Science; Cognitive Science",
+      "research_focus": "Theory of Mind Reasoning, Social Cognitive AI, Embodied Agents, Multimodal NLP",
+      "email": "tianmin.shu@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tshu.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=YT_ffdwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Tianmin_Shu1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Cognitive AI (SCAI) Lab — Engineering machine social intelligence",
+      "funding": null,
+      "sample_publications": [
+        "MMToM-QA: Multimodal Theory of Mind Question Answering (2024, ACL)",
+        "Building Cooperative Embodied Agents Modularly with LLMs (2024, ICLR)",
+        "World-In-World: World Models in a Closed-Loop World (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile",
+      "sources": [
+        "https://www.tshu.io/",
+        "https://engineering.jhu.edu/faculty/tianmin-shu/"
+      ]
+    },
+    {
+      "name": "Krishna Murthy Jatavallabhula",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, Robotics, Multisensory Learning, Physical Reasoning",
+      "email": "kmj@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://krrish94.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=kcr8134AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for Fall 2026",
+      "lab_or_projects": "SciPhy Lab — Building full-stack robotic systems with multimodal models",
+      "funding": null,
+      "sample_publications": [
+        "ConceptFusion: Open-set Multimodal 3D Mapping (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming assistant professor",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/krishna-murthy-jatavallabhula/",
+        "https://krrish94.github.io/"
+      ]
+    },
+    {
+      "name": "Sanjeev Khudanpur",
+      "department": "Department of Electrical and Computer Engineering; Department of Computer Science",
+      "research_focus": "Automatic Speech Recognition, Natural Language Processing, Information Theory",
+      "email": "khudanpur@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=K-BdgNwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Application of information-theoretic methods to human language technologies",
+      "funding": null,
+      "sample_publications": [
+        "Escape the Language Prior: Mitigating Late-Stage Modality Collapse in Audio Reasoning via Modality-Aware Policy Optimization (2024)",
+        "Recurrent neural network based language model (2010, INTERSPEECH)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/sanjeev-khudanpur/",
+        "https://scholar.google.com/citations?user=K-BdgNwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Najim Dehak",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Speech Processing, Speaker Recognition, Audio LLMs, Emotion Recognition",
+      "email": "ndehak3@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.jhu.edu/najim/faculty.html",
+      "google_scholar": "https://scholar.google.com/citations?user=G43gXjIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Najim_Dehak1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine learning approaches applied to speech processing and audio classification",
+      "funding": null,
+      "sample_publications": [
+        "Backdoor Attacks Against Speech Language Models (2023)",
+        "SPARQ: Outlier-free SpeechLM with Fast Adaptation and Robust Quantization (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/najim-dehak/",
+        "https://engineering.jhu.edu/najim/faculty.html"
+      ]
+    },
+    {
+      "name": "Berrak Sisman",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Speech Synthesis, Voice Conversion, Expressive Speech Modeling, Deepfake Detection",
+      "email": "sisman@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/jhusmile/",
+      "google_scholar": "https://scholar.google.com/citations?user=inTpYLkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Smile Lab — AI/ML for speech and language, Expressive TTS (Text-to-Speech), Voice Conversion",
+      "funding": "NSF — CAREER Award (2024); Amazon Faculty Award (2022)",
+      "sample_publications": [
+        "An overview of voice conversion and its challenges: From statistical modeling to deep learning (2021, IEEE/ACM TASLP)",
+        "Seen and unseen emotional style transfer for voice conversion with a new emotional speech dataset (2021, ICASSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/berrak-sisman/",
+        "https://huggingface.co/JHU-SmileLab"
+      ]
+    },
+    {
+      "name": "Matt Post",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Translation, Natural Language Processing, Language Learning",
+      "email": "post@cs.jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=4w7LhxsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the ACL Anthology, HLTCOE Senior Research Scientist",
+      "funding": null,
+      "sample_publications": [
+        "Sentential Paraphrasing as Black-Box Machine Translation (2016, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.clsp.jhu.edu/faculty/matt-post/",
+        "https://hltcoe.jhu.edu/researcher/matt-post/"
+      ]
+    },
+    {
+      "name": "Thomas Thebaud",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Speech Systems Vulnerabilities, Audio LLMs, Conversation Summarization",
+      "email": "tthebau1@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thomasthebaud.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5wgj-vYAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Designing novel threats and defenses against adversarial and backdoor attacks on speech systems",
+      "funding": null,
+      "sample_publications": [
+        "Segmental SpeechCLIP: Utilizing Pretrained Image-text Models for Audio-Visual Learning (2023, INTERSPEECH)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.jhu.edu/faculty/thomas-thebaud/",
+        "https://thomasthebaud.github.io/"
+      ]
+    },
+    {
+      "name": "Laureano Moro-Velazquez",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Machine Learning for Medical Applications, Speech Recognition, NLP",
+      "email": "lmorove1@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.jh.edu/lmorove1/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automatic speech recognition in under-resourced languages",
+      "funding": null,
+      "sample_publications": [
+        "Analysis of speaker recognition methodologies and the influence of kinetic changes to automatically detect Parkinson's Disease (2018, Applied Soft Computing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email derived from official JHU personal page URL",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/laureano-moro-velazquez/",
+        "https://pages.jh.edu/lmorove1/"
+      ]
+    },
+    {
+      "name": "Gillian Hadfield",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Alignment, Cooperative AI, Normativity, AI Governance",
+      "email": "ghadfield@jhu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.jhu.edu/faculty/",
+      "website": "https://gillianhadfield.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Normativity Lab at Johns Hopkins — Building AI that understands human systems",
+      "funding": "Schmidt Sciences — AI2050 Senior Fellow",
+      "sample_publications": [
+        "Rules for a Flat World: Why Humans Invented Law and How to Reinvent It for a Complex Global Economy (2017, Oxford University Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment spans Public Policy and Engineering",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/gillian-hadfield/",
+        "https://gillianhadfield.org/"
+      ]
+    },
+    {
+      "name": "Anand Bhattad",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Generative Models, Physical Reasoning",
+      "email": "bhattad@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://anandbhattad.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=XUsauXIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pixels, Perception, and Physics (3P) Vision Group — perception-driven and physics-aware visual models",
+      "funding": null,
+      "sample_publications": [
+        "Generative Models: What do they know? Do they know things? Let's find out! (2024, CVPR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied generative AI",
+      "sources": [
+        "https://anandbhattad.github.io/",
+        "https://scholar.google.com/citations?user=XUsauXIAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Tiziano Piccardi",
+      "department": "Department of Computer Science",
+      "research_focus": "Social Computing, HCI (Human-Computer Interaction), LLMs for Content Reranking",
+      "email": "piccardi@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://piccardi.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=hj-gvXIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I'm looking for PhD students, master, and undergraduate students",
+      "lab_or_projects": "Evaluating and reordering posts using large language model-based classifiers",
+      "funding": "Swiss National Science Foundation Fellow",
+      "sample_publications": [
+        "Reranking partisan animosity in algorithmic social media feeds alters affective polarization (2025, Science)",
+        "Reranking Social Media Feeds: A Practical Guide for Field Experiments (2026, ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/tiziano-piccardi/",
+        "https://piccardi.me/"
+      ]
+    },
+    {
+      "name": "Chien-Ming Huang",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Robot Interaction, Human-Computer Interaction, LLM-Aided Robot Applications",
+      "email": "chienming.huang@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.jhu.edu/~cmhuang/",
+      "google_scholar": "https://scholar.google.com/citations?user=0kTel90AAAAJ&hl=ja",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students interested in joining my group please read the notes at the end of this page",
+      "lab_or_projects": "Intuitive Computing Laboratory",
+      "funding": "NSF — CAREER Award (2022)",
+      "sample_publications": [
+        "Alchemist: LLM-Aided End-User Development of Robot Applications (2024, HRI)",
+        "What If It Is Wrong: Effects of Power Dynamics and Trust Repair Strategy on Trust and Compliance in HRI (2023, HRI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/chien-ming-huang/",
+        "https://www.cs.jhu.edu/~cmhuang/"
+      ]
+    },
+    {
+      "name": "Peirong Liu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Medical Image Computing, AI for Healthcare, Foundation Models",
+      "email": "peirong@jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://peirong26.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting 2–3 PhD students for Fall 2026",
+      "lab_or_projects": "FOMO — the first foundation model challenge for Brain MRI",
+      "funding": null,
+      "sample_publications": [
+        "Brain-ID: Learning Contrast-agnostic Anatomical Representations for Brain Imaging (2024, MICCAI)",
+        "PEPSI: Pathology-Enhanced Pulse-Sequence-Invariant Representations for Brain MRI (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile/recruitment listing",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/peirong-liu/",
+        "https://peirong26.github.io/"
+      ]
+    },
+    {
+      "name": "Raman Arora",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Robust Adversarial Learning, Representation Learning",
+      "email": "arora@cs.jhu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.jhu.edu/~raman/Home.html",
+      "google_scholar": "https://scholar.google.com/citations?user=Spe0xdkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — seeking highly motivated and self-driven M.S./Ph.D. students",
+      "lab_or_projects": "Mathematical Institute for Data Science (MINDS), CLSP",
+      "funding": "NSF — CAREER award; DARPA award on Robust Adversarial Learning",
+      "sample_publications": [
+        "Kernel CCA (Canonical Correlation Analysis) for multi-view learning of acoustic features using articulatory measurements (2012, MLSLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — broad ML/Representation learning with some speech processing applications, but minimal recent core NLP/LLM focus",
+      "sources": [
+        "https://engineering.jhu.edu/faculty/raman-arora/",
+        "https://www.cs.jhu.edu/~raman/Home.html"
+      ]
+    },
+    {
+      "name": "Tal Linzen",
+      "department": "Department of Computer Science; Cognitive Science",
+      "research_focus": "Computational Psycholinguistics, NLP, Syntactic Generalization",
+      "email": "tal.linzen@jhu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://caplabjhu.org/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computation and Psycholinguistics Lab",
+      "funding": null,
+      "sample_publications": [
+        "Syntactic Generalization in Natural Language Inference (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — Only older verification sources available in current context. Verify manually if still active at JHU.",
+      "sources": [
+        "https://www.ischool.berkeley.edu/events/2020/syntactic-generalization-natural-language-inference"
+      ]
+    }
+  ]
+}

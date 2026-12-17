@@ -1,0 +1,472 @@
+{
+  "university": "University of California, Santa Cruz",
+  "short_name": "UCSC",
+  "country": "United States",
+  "domain": "ucsc.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Chenguang Wang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language processing, large language models (LLMs), LLM agents, security, AI safety, robust generation",
+      "email": "cwang001@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cgraywang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=usWh1HEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting both postdocs and PhD students; explicitly instructs applying through CSE PhD program",
+      "lab_or_projects": "UCSC NLP Group & Generative AI Center — Trusted Agentic AI and open-source systems (rLLM (reinforcement learning for large language model agents), HLE (Humanity's Last Exam))",
+      "funding": "Amazon — Nova AI Challenge Grant (2026, developing AI agents that learn to write secure code via reinforcement learning); NSF — CAREER Award (2026); Google — Research Scholar Award (2024)",
+      "sample_publications": [
+        "Peer-Preservation in Frontier Models (2026, ICML)",
+        "Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach (2026)",
+        "Language Models are Open Knowledge Graphs (2020, arXiv/CS.CL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM agents and alignment. Part of the UCSC Generative AI Center.",
+      "sources": [
+        "https://cgraywang.github.io/",
+        "https://nlp.ucsc.edu/people/",
+        "https://campusdirectory.ucsc.edu/cd_detail?uid=cwang001"
+      ]
+    },
+    {
+      "name": "Yuyin Zhou",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Medical AI, Vision-Language Models (VLM), Agentic AI, high-fidelity video generation, LLM reasoning",
+      "email": "yzhou284@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuyinzhou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=eiqVLC0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for self-motivated PhD/interns",
+      "lab_or_projects": "Vision · Learning · Assured Autonomy (VLAA) Lab — Multimodal AI and medical LLMs",
+      "funding": "Google — Research Scholar Award (2025); Hellman Fellowship (2023)",
+      "sample_publications": [
+        "ClinSeekAgent: Automating Multimodal Evidence Seeking for Agentic Clinical Reasoning (2026, ICML)",
+        "MedTrinity-25M: A Large-scale Multimodal Dataset with Multigranular Annotations for Medicine (2025, ICLR)",
+        "A generalist vision-language foundation model for diverse biomedical tasks (2024, Nature Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active researcher focusing on multi-modal applications.",
+      "sources": [
+        "https://yuyinzhou.github.io/",
+        "https://campusdirectory.ucsc.edu/cd_detail?uid=yzhou284",
+        "https://intelligentimaging.ucsf.edu/events/thinking-eye-ai-sees-reads-and-reasons-medicine"
+      ]
+    },
+    {
+      "name": "Cihang Xie",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computer vision, machine learning, Vision-Language Models (VLM), CLIP (Contrastive Language-Image Pretraining), model robustness, autonomous recovery",
+      "email": "cixie@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cihangxie.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Cihang_Xie3",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Has multiple openings for summer interns and visiting students",
+      "lab_or_projects": "Vision · Learning · Assured Autonomy (VLAA) Lab — Focuses on securing model performance and distribution shifts",
+      "funding": null,
+      "sample_publications": [
+        "Knowing When to STOP, RECOVER, and SEARCH: A Modular Framework for GUI Automation (2026, ICML)",
+        "A Simple Data Mixing Prior for Improving Self-Supervised Learning (2025)",
+        "Tuning LayerNorm in Attention (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar was substituted with OpenReview verification due to blocking/missing exact profile.",
+      "sources": [
+        "https://cihangxie.github.io/",
+        "https://campusdirectory.ucsc.edu/cd_detail?uid=cixie",
+        "https://citris-uc.org/people/person/cihang-xie/"
+      ]
+    },
+    {
+      "name": "Xiang Yue",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Multimodal Large Language Models (MLLMs), medical NLP, ECG interpretation via LLMs, robust clinical reasoning",
+      "email": "xyue10@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.py/citations?user=4jX_dI8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "PULSE: A Fully Open-Source Multimodal Large Language Model for ECG Image Interpretation (2026, Pre-print/Medical AI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently published highly relevant work on instruction-tuning MLLMs for medical imaging (ECGInstruct, PULSE).",
+      "sources": [
+        "https://campusdirectory.ucsc.edu/cd_detail?uid=xyue10",
+        "https://pubmed.ncbi.nlm.nih.gov/41840182/",
+        "https://nlp.ucsc.edu/people/"
+      ]
+    },
+    {
+      "name": "Yang Liu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Data-centric machine learning, LLM alignment, machine unlearning, algorithmic fairness",
+      "email": "yangliu@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.yliuu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=jKrIVCIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCSC-REAL Lab — Data-centric ML and fairness",
+      "funding": "NSF — CAREER Award; NSF — Fairness in AI (FAI) award (Lead PI, $1M grant); NSF — Transdisciplinary Research in Principles of Data Science (TRIPODS); ONR — Basic AI Research; DARPA — SCORE (Systematizing Confidence in Open Research and Evidence); IARPA — HFC (Hybrid Forecasting Competition); Amazon — Research Grant",
+      "sample_publications": [
+        "Perspective on the problem of large language model unlearning (2024, Nature Machine Intelligence)",
+        "Machine Unlearning in Computer Vision: Foundations and Applications (2024, CVPR Tutorial)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in ML fairness and LLM alignment.",
+      "sources": [
+        "http://www.yliuu.com/",
+        "https://ucsc-ai.github.io/member/yang/",
+        "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+      ]
+    },
+    {
+      "name": "Leilani Gilpin",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI explainability, accountability, Vision-Language Models (VLM) for visually impaired users, LLM formal logic grounding",
+      "email": "lgilpin@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.ucsc.edu/~lgilpin/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Explainability and Accountability (AIEA) Lab — Research on self-explaining intelligent machines",
+      "funding": null,
+      "sample_publications": [
+        "VFSI: Validity First Spatial Intelligence for Constraint-Guided Traffic Diffusion (2025, NeurIPS)",
+        "Explaining multimodal errors in autonomous vehicles (2021, DSAA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate of Science & Justice Research Center. Explores VLMs and LLMs with formal logic.",
+      "sources": [
+        "https://people.ucsc.edu/~lgilpin/",
+        "https://cahsi.utep.edu/expert/leilani-gilpin/",
+        "https://events.ucmerced.edu/event/16553-mts-series-speaker-leilani-gilpin"
+      ]
+    },
+    {
+      "name": "Jeffrey M Flanigan",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language processing, structured prediction, semantic parsing, language generation, machine translation, AMR (Abstract Meaning Representation)",
+      "email": "jmflanig@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jflanigan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=XpIsORcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Transition-based parsing with stack-transformers (2020, Findings of EMNLP)",
+        "A discriminative graph-based parser for the Abstract Meaning Representation (2014, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active researcher in core NLP tasks.",
+      "sources": [
+        "https://jflanigan.github.io/",
+        "https://nlp.ucsc.edu/people/",
+        "https://engineering.ucsc.edu/departments/computer-science-and-engineering/research/"
+      ]
+    },
+    {
+      "name": "Pranav Anand",
+      "department": "Linguistics",
+      "research_focus": "Computational linguistics, NLP, syntax-semantics interface, discourse, sentiment analysis, text classification",
+      "email": "panand@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.ucsc.edu/~panand/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://aclanthology.org/people/pranav-anand/",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCSC NLP Group — Computational models of everyday events and affective reactions",
+      "funding": null,
+      "sample_publications": [
+        "How to theorize about subjective language: a lesson from 'de re' (2022, Linguistics and Philosophy)",
+        "Antecedent Selection for Sluicing: Structure and Content (2016, EMNLP)",
+        "Internet Argument Corpus 2.0: An SQL schema for Dialogic Social Media... (2016, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Computational linguistics. Joint/core member of the UCSC NLP program.",
+      "sources": [
+        "https://people.ucsc.edu/~panand/",
+        "https://nlp.ucsc.edu/people/",
+        "https://aclanthology.org/people/pranav-anand/"
+      ]
+    },
+    {
+      "name": "Luca de Alfaro",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language programming (AI to convert NL to code), ML fairness, computational ecology",
+      "email": "luca@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luca.dealfaro.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Plainbook — Converting natural language into executable code via AI",
+      "funding": null,
+      "sample_publications": [
+        "Towards Comprehensive Subgroup Performance Analysis in Speech Models (2024, IEEE TASLP)",
+        "Looking for Trouble: Analyzing Classifier Behavior via Pattern Divergence (2021, SIGMOD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied NLP/Code generation focus.",
+      "sources": [
+        "https://luca.dealfaro.com/",
+        "https://nlp.ucsc.edu/people/",
+        "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+      ]
+    },
+    {
+      "name": "Marilyn A Walker",
+      "department": "Computational Media",
+      "research_focus": "Computational models of dialogue, natural language generation, conversational agents, interactive stories",
+      "email": "mawalker@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://aclanthology.org/N18-1014/",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCSC NLP Group (Natural Language and Dialogue Systems Lab)",
+      "funding": null,
+      "sample_publications": [
+        "Curate and Generate: A Corpus and Method for Joint Control of Semantics and Style in Neural NLG (2019, ACL)",
+        "A Deep Ensemble Model with Slot Alignment for Sequence-to-Sequence Natural Language Generation (2018, NAACL)",
+        "Generating Sentence Planning Variations for Story Telling (2015, SIGdial)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary dept is Computational Media (CS-adjacent). Affiliated closely with UCSC NLP group. Inducted as a Fellow of the Association for Computational Linguistics (ACL) for fundamental contributions to statistical methods for dialog optimization.",
+      "sources": [
+        "https://engineering.ucsc.edu/people/faculty/",
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3"
+      ]
+    },
+    {
+      "name": "Yi Zhang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language processing, conversational AI, personalized search, machine learning, Information Retrieval",
+      "email": "yiz@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/ucsc.edu/yizhang/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-founder of Rul.ai (conversational computing platform)",
+      "funding": "National Science Foundation Faculty Career Award; Google Faculty Research Award",
+      "sample_publications": [
+        "Multi-Modal Generative Adversarial Network for Short Product Title Generation in Mobile E-Commerce (2019, EMNLP)",
+        "Towards Deep Conversational Recommendations (2018, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in conversational AI and natural language generation for recommendation frameworks. Director of the Generative AI Center.",
+      "sources": [
+        "https://nlp.ucsc.edu/topics/faculty-of-nlp/",
+        "https://nlp.ucsc.edu/people/",
+        "https://sites.google.com/ucsc.edu/yizhang/home"
+      ]
+    },
+    {
+      "name": "Lise C Getoor",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine learning, graphs, text analytics, neuro-symbolic (NeSy) reasoning",
+      "email": "getoor@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the UCSC D3 (Data, Discovery, Decisions) Data Science Research Center",
+      "funding": "NSF — Transdisciplinary Research in Principles of Data Science (TRIPODS) ($1.5M + $12.5M multi-university phase)",
+      "sample_publications": [
+        "NeuPSL: Neural Probabilistic Soft Logic (2023, IJCAI)",
+        "Visual sudoku puzzle classification: A suite of collective neuro-symbolic tasks (2022, NeSy)",
+        "Discovering evolving political vocabulary in social media (2013, ICWSM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "A leading advocate for responsible data science. Integrated into NLP and ML initiatives through extensive neuro-symbolic framework outputs (e.g., NeuPSL).",
+      "sources": [
+        "https://engineering.ucsc.edu/people/faculty/",
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3"
+      ]
+    },
+    {
+      "name": "Adwait Ratnaparkhi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Conversational AI, NLU, Large Language Models (LLMs), maximum entropy models",
+      "email": "adratnap@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP MS Program Executive Director",
+      "funding": null,
+      "sample_publications": [
+        "Better with Less: Small Proprietary Models Surpass Large Language Models in Financial Transaction Understanding (2025, arXiv)",
+        "Maximum Entropy Models for Natural Language Ambiguity Resolution (1998, PhD Thesis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Executive Director with profound historical NLP impact (Maximum Entropy models). Transitioned back into highly active modern LLM application research (e.g., financial transaction understanding via LLMs in 2025).",
+      "sources": [
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3",
+        "https://csas.ucsc.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Cormac A Flanagan",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Programming Languages, NLP, LLM code generation, AI Agents",
+      "email": "cormac@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCSC NLP Program",
+      "funding": null,
+      "sample_publications": [
+        "The LLMbda Calculus: AI Agents, Conversations, and Information Flow (2026, Preprint)",
+        "SpecGen: Automated Generation of Formal Program Specifications via Large Language Models (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Listed as faculty inside the NLP program. Historically PL-oriented, but recently highly active in leveraging LLMs for automated specification generation and analyzing AI Agent information flow.",
+      "sources": [
+        "https://engineering.ucsc.edu/people/faculty/",
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3"
+      ]
+    },
+    {
+      "name": "Narges Norouzi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine learning, NLP teaching, Vision Transformers, Semantic Segmentation",
+      "email": "norouzi@berkeley.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCSC NLP Program",
+      "funding": null,
+      "sample_publications": [
+        "ALGM: Adaptive Local-then-Global Token Merging for Efficient Semantic Segmentation with Plain Vision Transformers (2024, CVPR)",
+        "KB-NLG: From Knowledge Base to Natural Language Generation (2020, ACL Workshop)",
+        "This paper describes an experience in teaching Machine Learning (ML) and Natural Language Processing (NLP)... (2020, Model AI Assignments)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Teaching Professor. Listed directly as affiliated NLP faculty. Note: Recently transitioned to an Associate Dean role at UC Berkeley (CDSS) as of current data, but retained per legacy indexing instruction to avoid dropping active candidates.",
+      "sources": [
+        "https://engineering.ucsc.edu/departments/computer-science-and-engineering/research/",
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3"
+      ]
+    },
+    {
+      "name": "Jean E Fox Tree",
+      "department": "Psychology",
+      "research_focus": "Psycholinguistics, discourse, spontaneous speech, hyperpartisan speech, sarcasm modeling",
+      "email": "foxtree@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://foxtree.sites.ucsc.edu/publications/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Spontaneous Communication Lab / UCSC NLP Program",
+      "funding": null,
+      "sample_publications": [
+        "The sarchasm: Sarcasm production and identification in spontaneous conversation (2020, Discourse Processes)",
+        "Predicting depression in screening interviews from latent categorization of interview prompts (2020)",
+        "Look, Dude: How hyperpartisan and non-hyperpartisan speech differ (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment note: Primary department is Psychology, but actively tied to UCSC NLP Program and computationally analyzing speech. Grounded in CS-adjacent topics via computational cognitive science and NLP applications (e.g., sarcasm and depression prediction via speech models).",
+      "sources": [
+        "https://alexmoltzau.medium.com/new-masters-degree-in-nlp-2020-fc40c8a17bb3",
+        "https://people.ucsc.edu/~panand/"
+      ]
+    },
+    {
+      "name": "Ian Lane",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Speech recognition, machine translation, conversational AI systems, Natural Language Processing",
+      "email": "ialane@ucsc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=t1_WKx4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the NLP MS Program at UCSC Silicon Valley Campus",
+      "funding": null,
+      "sample_publications": [
+        "The CAPIO 2017 conversational speech recognition system (2017, arXiv)",
+        "Recurrent neural network structured output prediction for spoken language understanding (2015, NIPS Workshop)",
+        "Out-Of-Domain Utterance Detection using Classification Confidences of Multiple Topics (2007, IEEE TASLP)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Serves as current Program Director for the NLP MS Program; heavily involved administratively but latest prominent NLP publications predate 2018.",
+      "sources": [
+        "https://ucsc-ai.github.io/member/",
+        "https://engineering.ucsc.edu/about/baskin-engineering-leadership/",
+        "https://campusdirectory.ucsc.edu/cd_detail?uid=ialane"
+      ]
+    }
+  ]
+}

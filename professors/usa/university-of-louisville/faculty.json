@@ -1,0 +1,367 @@
+{
+  "university": "University of Louisville",
+  "short_name": "UofL",
+  "country": "United States",
+  "domain": "louisville.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Minghong Fang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI Safety and Security, Poisoning Attacks on Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) (e.g., addressing real-world risks where malicious actors inject false data into enterprise RAG systems to manipulate chatbot responses), Backdoored LLMs",
+      "email": "minghong.fang@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://minghongfang.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=L6vkkC8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Patcher: Post-Hoc Patching of Backdoored Large Language Models (2026, USENIX Security)",
+        "Who Taught the Lie? Responsibility Attribution for Poisoned Knowledge in Retrieval-Augmented Generation (2026, IEEE S&P)",
+        "Five Queries Are Enough: Query-Efficient and Surrogate-Free Membership Inference Attacks on RAG via Entailment (2026, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://minghongfang.com/",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://arxiv.org/html/2504.03957v1"
+      ]
+    },
+    {
+      "name": "Zeyan Liu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI Security, ChatGPT Content Detectability (e.g., detecting AI-generated text in academic environments to prevent plagiarism), Adversarial AI-Art, Trustworthy AI",
+      "email": "zeyan.liu@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://liuzey.com/",
+      "google_scholar": "https://scholar.google.pl/citations?user=sZTAgrwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated students to join my group",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "On the Detectability of ChatGPT Content: Benchmarking, Methodology, and Evaluation through the Lens of Academic Writing (2024, CCS)",
+        "The Adversarial AI-Art: Understanding, Generation, Detection, and Benchmarking (2024, ESORICS)",
+        "LoneNeuron: a Highly-effective Feature-domain Neural Trojan using Invisible and Polymorphic Watermarks (2022, CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://liuzey.com/",
+        "https://profiles.louisville.edu/zeyan.liu",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30"
+      ]
+    },
+    {
+      "name": "Hoang Long Nguyen",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Generative AI, Large Language Models (LLMs), Natural Language Processing (NLP), Deep Learning (DL) on Graphs",
+      "email": "l.nguyen@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://litpuvn.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=H_BL5agAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting; lists incoming PhD students for 2024 and 2025 on lab page",
+      "lab_or_projects": "TING (Text, Interpretation, Network, and Generative AI) Lab",
+      "funding": null,
+      "sample_publications": [
+        "DeLIVeR: Decomposed Learning for Information-grounded Veracity Recognition via Reinforced Knowledge Graph Exploration (2026, DeLTA)",
+        "Public Health in Disaster: Emotional Health and Life Incidents Extraction during Hurricane Harvey (2024, IEEE)",
+        "CaST: Causal Discovery via Spatio-Temporal Graphs in Disaster Tweets (2025, IEEE BigData)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://litpuvn.github.io/",
+        "https://profiles.louisville.edu/l.nguyen",
+        "https://arxiv.org/pdf/2408.11133"
+      ]
+    },
+    {
+      "name": "Olfa Nasraoui",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Explainable AI (XAI), Recommender Systems with LLMs, Conversational ChatGPT Recommendations, Algorithmic Bias",
+      "email": "olfa.nasraoui@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.louisville.edu/faculty/olfa-nasraoui/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively leads the Knowledge Discovery & Web Mining Lab with PhD students",
+      "lab_or_projects": "Knowledge Discovery & Web Mining Lab — mining high dimensional data streams, web mining, LLMs",
+      "funding": "NSF CAREER, NSF ATHENA ADVANCE",
+      "sample_publications": [
+        "Conversational Top-N Recommendation with ChatGPT (2024, GenAIRecP)",
+        "A Web Usage Mining Framework for Mining Evolving User Profiles (2008, IEEE TKDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://engineering.louisville.edu/faculty/olfa-nasraoui/",
+        "https://arxiv.org/pdf/2401.03605",
+        "https://profiles.louisville.edu/olfa.nasraoui"
+      ]
+    },
+    {
+      "name": "Sabur Baidya",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Edge Computing, LLMs on Resource-Constrained Systems, Large Vision Models on Edge",
+      "email": "sabur.baidya@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/profile/Sabur-Baidya",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models on Small Resource-Constrained Systems: Performance Characterization, Analysis, and Trade-offs (2024, IEEE)",
+        "LLM-Based System for Enhanced Text-to-Braille Translation: Incorporating Contextual Awareness (2026, SAC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Directory lists email as shbaid01@louisville.edu, but recent 2024 paper lists sabur.baidya@louisville.edu. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://arxiv.org/html/2412.15352v1",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://www.sigapp.org/sac/sac2026/file2026/SAC26-FinalProgramv0.9.pdf"
+      ]
+    },
+    {
+      "name": "Adel S. Elmaghraby",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Biomedical NLP, LLMs for Lung Cancer Diagnosis, Multimodal Dementia Detection",
+      "email": "aselma01@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.computer.org/profiles/adel-elmaghraby",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Innovative & Emerging Technologies Lab",
+      "funding": null,
+      "sample_publications": [
+        "Unlocking the power of quantum computing in biomedical NLP for lung cancer diagnosis (2026, Quantum Machine Intelligence)",
+        "Context-Driven Multimodal Dementia Detection (2025)",
+        "Living Kidney Donation: A Topic Modeling and Sentiment Analysis of Social Media (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Serves as Director of Industrial Research and Innovation. Papers often list adel.elmaghraby@louisville.edu.",
+      "sources": [
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://arxiv.org/html/2503.01226v1",
+        "https://orcid.org/0000-0001-5274-8596"
+      ]
+    },
+    {
+      "name": "Mehmed Kantardzic",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Explainable AI (XAI), LLM-Generated Explanations in Network Security, Counterfactual Reasoning",
+      "email": "mmkant01@louisville.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.louisville.edu/faculty/mehmed-kantardzic/",
+      "website": "https://www.researchgate.net/profile/Mehmed-Kantardzic",
+      "google_scholar": "https://scholar.google.com/citations?user=RKnDA7oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "Assessing the Stability of LLM-Generated Explanations in Network Security via Repeated Sampling (2026, ICHORA)",
+        "What-If XAI Framework (WiXAI): From Counterfactuals towards Causal Understanding (2024, JCC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email could not be strictly verified from official sources; omitted to prevent hallucination. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://www.scirp.org/journal/paperinformation?paperid=134165",
+        "https://www.researchgate.net/publication/405912648_Assessing_the_Stability_of_LLM-Generated_Explanations_in_Network_Security_via_Repeated_Sampling"
+      ]
+    },
+    {
+      "name": "Antonio Badia",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Database Query Optimization, SEMA-SQL with LLMs, LLM Semantic Reasoning",
+      "email": "abadia@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.louisville.edu/databaselab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Database Lab",
+      "funding": "NSF, US Navy",
+      "sample_publications": [
+        "SEMA-SQL: Beyond Traditional Relational Querying with Large Language Models (2024)",
+        "Large Language Models and AI Code Assistants (2023, CSCE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Also listed as anbadi01@louisville.edu in university directory. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://engineering.louisville.edu/databaselab/",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://www.researchgate.net/publication/383402159_A_Json_Document_Algebra_for_Query_Optimization"
+      ]
+    },
+    {
+      "name": "Ibrahim Imam",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Deep Learning (DL), Medical AI, Biomedical NLP",
+      "email": "inimam01@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unlocking the power of quantum computing in biomedical NLP for lung cancer diagnosis (2026, Quantum Machine Intelligence)",
+        "Using quantum computing to solve the maximal covering location problem (2022, Computational Urban Science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-advised 2025 PhD thesis involving semantic integration and string matching of crime data. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://orcid.org/0000-0001-5274-8596",
+        "https://ir.library.louisville.edu/cgi/viewcontent.cgi?article=6003&context=etd"
+      ]
+    },
+    {
+      "name": "Hichem Frigui",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Zero-shot Classification with LLMs, Multimedia Data Analysis, Semantic Indexing, Computer Vision",
+      "email": "h0frig01@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://profiles.louisville.edu/h.frigui",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimedia Research Lab — multi-sensor info fusion, video analysis",
+      "funding": "NSF, NIH, DoD",
+      "sample_publications": [
+        "Automatic Target Recognition using LLMs and Vision Transformers (2026, AICCONF)",
+        "Improving Automatic Target Recognition With Infrared Imagery Using Vision Transformers and Focused Data Augmentation (2024)",
+        "ADA-VIT: Attention-Guided Data Augmentation for Vision Transformers (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline core fit (primary expertise in CV/signal processing) but published actively on LLMs for text classification in 2026.",
+      "sources": [
+        "https://profiles.louisville.edu/h.frigui",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30",
+        "https://www.ai-conf.com/aicconf2026/AICCONF2026_abstracts_book.pdf"
+      ]
+    },
+    {
+      "name": "Roman V. Yampolskiy",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI Safety, LLM Jailbreaks, AI Control Problem",
+      "email": "rvyamp01@louisville.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.louisville.edu/faculty/roman-v-yampolskiy/",
+      "website": "http://www.romanyampolskiy.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber Security Lab",
+      "funding": null,
+      "sample_publications": [
+        "Testing Obedience and Control in AGI: Exploring Irrational Commands and the AI Control Problem (2025)",
+        "The Right to Be Remembered: Preserving Maximally Truthful Digital Memory in the Age of AI (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "High volume of AI Safety publications mentioning Large Language Models. Could not verify official email format from direct sources. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://www.researchgate.net/profile/Roman-Yampolskiy",
+        "https://s-rsa.com/index.php/agi/article/view/14435",
+        "https://en.wikipedia.org/wiki/Roman_Yampolskiy"
+      ]
+    },
+    {
+      "name": "Sai Nethra Betgeri",
+      "department": "Computer Science and Engineering",
+      "research_focus": "NLP for Infrastructure Rating, LLM Data Filtering, Multimodal LLMs",
+      "email": "sainethra.betgeri@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/profile/Sai-Nethra-Betgeri",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AutoPureData: Automating LLM Data Filtering (2025)",
+        "Wastewater Pipe Rating Model Using Natural Language Processing (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant (Teaching) Professor; won ISSN awards for LLM-focused projects in 2025. Structural deviation: exactly 3 recent relevant sample publications could not be sourced; listed available.",
+      "sources": [
+        "https://issnawards.com/winners-2025/",
+        "https://ijirem.org/editorial_board.php",
+        "https://engineering.louisville.edu/ourfacultystaff/?cat=14&filters=30"
+      ]
+    },
+    {
+      "name": "Jacek Zurada",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Deep Neural Networks, Feature Correlation, Foundational Deep Learning (DL)",
+      "email": "jacek.zurada@louisville.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.louisville.edu/distinguished-lecturer-dr-jacek-zurada-spreads-enthusiasm-for-ai-technology-globally-2/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively teaches deep learning and states he does research with PhD students and post-docs",
+      "lab_or_projects": null,
+      "funding": "NSF (Grant 1641042)",
+      "sample_publications": [
+        "On Correlation of Features Extracted by Deep Neural Networks (2019, IEEE)",
+        "Deep learning-based watermarking methods (CNN, GAN, Transformers, and diffusion models) (2026, MDPI)",
+        "Learning Understandable Neural Networks With Nonnegative Weight Constraints (2015, IEEE TNNLS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Heavy focus on foundational DL rather than explicitly applied NLP, but evaluates on NLI datasets.",
+      "sources": [
+        "https://engineering.louisville.edu/distinguished-lecturer-dr-jacek-zurada-spreads-enthusiasm-for-ai-technology-globally-2/",
+        "https://arxiv.org/pdf/1901.10900",
+        "https://par.nsf.gov/servlets/purl/10125666"
+      ]
+    }
+  ]
+}

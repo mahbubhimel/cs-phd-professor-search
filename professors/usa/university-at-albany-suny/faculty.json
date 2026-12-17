@@ -1,0 +1,508 @@
+{
+  "university": "University at Albany, SUNY",
+  "short_name": "UAlbany",
+  "country": "United States",
+  "domain": "albany.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Haoyu Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models, PEFT (Parameter-Efficient Fine-Tuning), RAG (Retrieval-Augmented Generation), LLM Knowledge Editing, Natural Language Processing",
+      "email": "hwang28@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wanghaoyu0408.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5Lw9_jcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/50/8499-5",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am seeking students for Ph.D. in 26 Spring/Fall or research intern roles.",
+      "lab_or_projects": "Parameter-efficient Learning and Data-efficient Deep Learning with LLMs",
+      "funding": null,
+      "sample_publications": [
+        "BlendFilter: Advancing Retrieval-Augmented Large Language Models via Query Generation Blending and Knowledge Filtering (2024, EMNLP)",
+        "RoseLoRA: Row and Column-wise Sparse Low-rank Adaptation of Pre-trained Language Model for Knowledge Editing and Fine-tuning (2024, EMNLP)",
+        "Mitigating Heterogeneous Token Overfitting in LLM Knowledge Editing (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty/haoyu-wang",
+        "https://wanghaoyu0408.github.io/"
+      ]
+    },
+    {
+      "name": "Chong Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Math reasoning with LLMs/SLMs (Small Language Models), Bayesian optimization, AI for science",
+      "email": "cliu24@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chong-l.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Professor Liu is actively hiring PhD students.",
+      "lab_or_projects": "MLopt Lab — developing machine learning algorithms for scientific discovery and math reasoning",
+      "funding": null,
+      "sample_publications": [
+        "HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models (2026, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty/chong-liu",
+        "https://chong-l.github.io/"
+      ]
+    },
+    {
+      "name": "Penghang Yin",
+      "department": "Department of Mathematics and Statistics; AI Plus Institute",
+      "research_focus": "Post-training algorithms for LLMs, neural network quantization, efficient deployment of modern AI models",
+      "email": "pyin@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yin-penghang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Post-training algorithms for efficient deployment of large language models",
+      "funding": "NSF (Algorithms and Theory for Compressing Deep Neural Networks; DMS-2208126, IIS-2110546), SUNY-IBM AI Research Alliance Grant, Qualcomm Faculty Gift Award, Center for Emerging Artificial Intelligence Systems (CEAIS)",
+      "sample_publications": [
+        "Frayed RoPE and Long Inputs: A Geometric Perspective (2026, ICLR)",
+        "DiaBlo: Diagonal Blocks are Suffcient for Fine-tuning (2026, ICLR)",
+        "MagR: Weight Magnitude Reduction for Enhancing Post-Training Quantization (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department is Mathematics/Statistics but strongly CS-facing with ICLR/NeurIPS publications; member of AI Plus Institute.",
+      "sources": [
+        "https://yin-penghang.github.io/",
+        "https://www.albany.edu/math/faculty/penghang-yin"
+      ]
+    },
+    {
+      "name": "Xin Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal AI, Computer Vision, Language Model Compression, Multimodal Chain-of-Thought",
+      "email": "xli48@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.albany.edu/computer-science/faculty/xin-li",
+      "google_scholar": "https://scholar.google.com/citations?user=gMBvzGoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/09/1365-56",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently Seeking: 1-2 openings for PhD students in the above research areas to begin Fall 2024.",
+      "lab_or_projects": "Computer Vision and Machine Learning (CVML) Lab",
+      "funding": "NSF (CCSS-2348046)",
+      "sample_publications": [
+        "Multimodal chain-of-thought reasoning with large language models to protect children from age-inappropriate apps (2026, Information & Management)",
+        "Uncertainty-Driven Knowledge Distillation for Language Model Compression (2023, IEEE TASLP)",
+        "Knowledge-prompted ChatGPT: Enhancing drug trafficking detection on social media (2024, CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recruiting note is from previous cycle but profile and publications remain active.",
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty/xin-li",
+        "https://www.albany.edu/sites/default/files/resumes/CV_xinli_2023.pdf"
+      ]
+    },
+    {
+      "name": "Ming-Ching Chang",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, Multimodal Semantic Consistency, Video Moment Retrieval",
+      "email": "mchang2@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CVML Lab — leveraging multimodal MLLMs for precise moment retrieval",
+      "funding": "DARPA SemaFor Program (Semantic Information Defender), NIJ (Practitioner Centric Video Analysis), IARPA DIVA Program (Data and Algorithms for Technical Assessment of DIVA), GE Global Research (Yard Locomotive Detection System Development)",
+      "sample_publications": [
+        "LLaVA-MR: Large Language-and-Vision Assistant for Video Moment Retrieval (2024, CoRR)",
+        "The Surprising Effectiveness of Multimodal Large Language Models for Video Moment Retrieval (2024, arXiv)",
+        "Towards Multimodal Semantic Consistency Analysis of Long Form Articles (2022, MIPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/faculty/mchang2/files/2022-08_MIPR_Article_Consistency.pdf",
+        "https://openreview.net/revisions?id=Qi3INWd6sh"
+      ]
+    },
+    {
+      "name": "M. Abdullah Canbaz",
+      "department": "Department of Information Sciences and Technology",
+      "research_focus": "LLMs for Crisis Management, Mental Health Assessment LLMs, Legal NLP, AI Agents",
+      "email": "mcanbaz@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://drcanbaz.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=_OIZi_IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI in Complex Systems Lab — building creative, responsible AI for law, mental health, and emergencies",
+      "funding": null,
+      "sample_publications": [
+        "Validate Your Authority: Benchmarking LLMs on Multi-Label Precedent Treatment Classification (2025, NLLP Workshop)",
+        "Large language model enabled synthetic dataset generation for human-AI teaming in mental health assessment (2025, NPJ Digit. Med)",
+        "AI-Powered Crisis Response: Streamlining Emergency Management with LLMs (2024, IEEE WFPST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/cehc/information-sciences-and-technology",
+        "https://drcanbaz.com/"
+      ]
+    },
+    {
+      "name": "Charalampos Chelmis",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP for Cyberbullying Detection, Small Language Models for RAG, Network Science",
+      "email": "cchelmis@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.albany.edu/~cchelmis/tutorials/websci/2021/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Big Data Analytics, Applications, and Systems group",
+      "funding": null,
+      "sample_publications": [
+        "Specialization of a small language model for closed-domain Retrieval-Augmented Generation using text data derived from PetroKGraph (2026, Propor)",
+        "Dynamic Incremental and Continuous Detection of Cyberbullying in Online Social Media (2021, Springer)",
+        "XBully: Cyberbullying Detection within a Multi-Modal Context (2020, WSDM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email verified from department faculty directories and lab pages.",
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty-staff",
+        "https://aclanthology.org/2026.propor-1.28.pdf"
+      ]
+    },
+    {
+      "name": "Xin Wang",
+      "department": "Department of Epidemiology & Biostatistics; AI Plus Institute",
+      "research_focus": "Medical Image Computing, Large Language Models (LLM), Generative AI in Healthcare, Trustworthy AI",
+      "email": "xwang56@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/xwang264/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/10/5630-45",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Biomedical AI and Multimedia Computing",
+      "funding": null,
+      "sample_publications": [
+        "Spotting the Fakes: A Deep Dive into GAN (Generative Adversarial Network)-Generated Face Detection (2025, TOMM)",
+        "AI-Face: A Million-Scale Demographically Annotated AI-Generated Face Dataset and Fairness Benchmark (2025, CVPR)",
+        "RLMiniStyler: Light-weight RL (Reinforcement Learning) Style Agent for Arbitrary Sequential Neural Style Generation (2025, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment / AI Plus Institute member. Primary dept is Epidemiology, but holds a CS PhD and publishes in core CS venues (CVPR, ICML, IJCAI, AAAI).",
+      "sources": [
+        "https://www.albany.edu/cihs/faculty/xin-wang",
+        "https://sites.google.com/view/xwang264/home"
+      ]
+    },
+    {
+      "name": "Shaghayegh (Sherry) Sahebi",
+      "department": "Department of Computer Science",
+      "research_focus": "Educational Data Mining, Multimodal Recommendation Systems, NLP features in student arguments",
+      "email": "ssahebi@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.albany.edu/computer-science/faculty/sherry-sahebi",
+      "google_scholar": "https://scholar.google.com/citations?user=qxHat3oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Personalized AI and Recommender Systems in Education",
+      "funding": "NSF (Cyberlearning: Detecting and Predicting Procrastination in Online and Social Learning, Grant No. 1917949; Grant No. 2047500)",
+      "sample_publications": [
+        "Adversarial Pairwise Multimodal Recommendation (2024, Data Mining)",
+        "Continuous Personalized Knowledge Tracing: Modeling Long-Term Learning in Online Environments (2023, CIKM)",
+        "Automated claim identification using NLP features in student arguments (2021, EDM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty/sherry-sahebi",
+        "https://scholar.google.com/citations?user=qxHat3oAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pradeep K. Atrey",
+      "department": "Department of Computer Science",
+      "research_focus": "Fake News Detection using NLP, Cyberbullying Detection using Social and Textual Analysis",
+      "email": "patrey@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimedia Security and Fake News Detection",
+      "funding": null,
+      "sample_publications": [
+        "Fake News Detection Using Natural Language Processing (NLP) Technology on Recent Famous Indian News (2025, The Voice of Creative Research)",
+        "LLMv2: A Language Model with Holistic Hidden Markov Models and Machine Learning for Fake News Detection (2024, IJSREM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/ai-plus/experts",
+        "https://www.researchgate.net/publication/398422303_Fake_News_Detection_Using_Natural_Language_Processing_NLP_Technology_on_Recent_Famous_Indian_News"
+      ]
+    },
+    {
+      "name": "Amir Masoumzadeh",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Agents for Tutoring, Information Security and Privacy",
+      "email": "amasoumzadeh@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information security and privacy-enhancing technologies",
+      "funding": null,
+      "sample_publications": [
+        "Simulating guided inquiry-based tutoring leveraging large language model agents (2026, SIDIM)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty-staff",
+        "http://www.sidim.org/proc2026.pdf"
+      ]
+    },
+    {
+      "name": "Abdulhamit Subasi",
+      "department": "Department of Information Sciences and Technology",
+      "research_focus": "LLMs in Healthcare, Generative AI, Multimodal AI, Biomedical Signal Processing",
+      "email": "asubasi@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.albany.edu/cehc/faculty/abdulhamit-subasi",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of AI4HEALTH Research Lab",
+      "funding": "Horizon Europe (AI4HOPE)",
+      "sample_publications": [
+        "Artificial Intelligence Applications for Brain-Computer Interfaces (2024, Elsevier)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email verified from department faculty directories.",
+      "sources": [
+        "https://www.albany.edu/cehc/faculty/abdulhamit-subasi",
+        "https://orcid.org/0000-0001-7630-4084"
+      ]
+    },
+    {
+      "name": "Md Nour Hossain",
+      "department": "Department of Information Sciences and Technology",
+      "research_focus": "NLP in Education, Machine Learning, Medical Imaging representation learning",
+      "email": "mhossain6@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Md-Nour-Hossain-Lab-3",
+      "google_scholar": "https://scholar.google.com/citations?user=q7E6jnMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Md Nour Hossain's lab",
+      "funding": null,
+      "sample_publications": [
+        "From Text to Structure: Towards an Intelligent Framework for Evaluating Course Syllabus Completeness Leveraging NLP-Based Approach (2025, ResearchGate)",
+        "CourseForge: The Interactive Learning Management System to Detect and Visualize Course Bottlenecks (2024, NTIR)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Email successfully de-obfuscated and verified from CEHC department directories.",
+      "sources": [
+        "https://www.albany.edu/cehc/information-sciences-and-technology",
+        "https://scholar.google.com/citations?user=q7E6jnMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Cheng Ren",
+      "department": "School of Social Welfare; AI Plus Institute",
+      "research_focus": "NLP and LLMs (GPT-4) for Social Welfare, Eviction Research, Computer Vision",
+      "email": "cren@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chengren.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=HqZ6tL4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Utilizing LLMs and CV to promote housing justice and eviction analysis",
+      "funding": null,
+      "sample_publications": [
+        "Using Large Language Models to explore tenant concerns geographically and temporally (2024, arXiv)",
+        "Human-AI Collaboration Increases Skill Tagging Speed but Degrades Accuracy (2021, LAK)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline/Flag: Primary department is Social Welfare (Ineligible), but retained as he holds an appointment in the AI Plus Institute and directly utilizes LLMs.",
+      "sources": [
+        "https://www.albany.edu/cihs/faculty/cheng-ren",
+        "https://chengren.github.io/"
+      ]
+    },
+    {
+      "name": "Daphney-Stavroula Zois",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Multimodal Cyberbullying Detection, NLP Text Classification, Machine Learning",
+      "email": "dzois@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://imagine9lab.github.io/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IMAgINE Lab — Decision Making for Ambient INtelligence Environments",
+      "funding": "NSF CAREER (Towards Optimized Operation of Cost-Constrained Complex Cyber-Physical-Human Systems, Award 1942330), NIH, AFRL, Google Research",
+      "sample_publications": [
+        "Multimodal Cyberbullying Detection using Hybrid Deep Learning Algorithms (2026)",
+        "Cyberbullying ends here: Towards robust detection of cyberbullying in social media (2019, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: ML and signal processing applied to multimodal/NLP text classification tasks like cyberbullying.",
+      "sources": [
+        "https://www.albany.edu/ece/faculty/daphney-stavroula-zois",
+        "https://imagine9lab.github.io/index.html"
+      ]
+    },
+    {
+      "name": "Dakota Murray",
+      "department": "Department of Information Sciences and Technology",
+      "research_focus": "Computational Social Science, NLP applied to Scientometrics and Science of Science",
+      "email": "dsmurray@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dakotamurray.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=sgTiLBUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am actively recruiting students at all levels to join my lab. Please reach out if interested!",
+      "lab_or_projects": "Information Ecosystems Lab",
+      "funding": null,
+      "sample_publications": [
+        "Examining disagreement in science using data-driven NLP approaches (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain: uses NLP and computational methods heavily for scientometrics. Email verified from lab and department pages.",
+      "sources": [
+        "https://www.albany.edu/cehc/faculty/dakota-murray",
+        "https://dakotamurray.me/"
+      ]
+    },
+    {
+      "name": "Mariya Zheleva",
+      "department": "Department of Computer Science",
+      "research_focus": "Wireless Networks, Spectrum Monitoring, LLM-Assisted Systematic Reviews",
+      "email": "mzheleva@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER (Automating the Measurement and Management of the Radio Spectrum for Future Spectrum-Sharing Applications)",
+      "sample_publications": [
+        "The Emergence of Large Language Models as Tools in Literature Reviews: A Large Language Model-Assisted Systematic Review (2025, JAMIA)",
+        "Data-driven spectrum policy (2024, DySPAN)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain: Wireless networking researcher exploring LLMs for literature reviews and spectrum metadata parsing.",
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty-staff",
+        "https://arxiv.org/pdf/2605.30543"
+      ]
+    },
+    {
+      "name": "Xiaojun (Jenny) Yuan",
+      "department": "Department of Information Sciences and Technology",
+      "research_focus": "Spoken Language Systems, Human Information Behavior, HCI (Human-Computer Interaction), AI Ethics in Emergency Management",
+      "email": "xyuan@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Review of Ethical Challenges in AI for Emergency Management (2025)",
+        "Spoken language interface vs. textual input interface in task-based search (2017)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually: Mostly does HCI and ethical AI, but published early papers evaluating spoken language interfaces.",
+      "sources": [
+        "https://www.albany.edu/cehc/information-sciences-and-technology",
+        "https://publicera.kb.se/ir/article/view/62019/53002"
+      ]
+    },
+    {
+      "name": "Petko Bogdanov",
+      "department": "Department of Computer Science",
+      "research_focus": "Topic Modeling, Data Mining, Semantic Network Analysis",
+      "email": "pbogdanov@albany.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Introduction—Topic models: What they are and why they matter (2013, Poetics)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually: Highly cited foundational work in Topic Modeling (2013), but no recent LLM/NLP publications found. Email verified from lab portal and directory.",
+      "sources": [
+        "https://www.albany.edu/computer-science/faculty-staff",
+        "https://www.researchgate.net/publication/259125817_Introduction-Topic_Models_What_They_Are_and_Why_They_Matter"
+      ]
+    }
+  ]
+}

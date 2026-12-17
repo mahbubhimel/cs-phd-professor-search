@@ -1,0 +1,284 @@
+{
+  "university": "McMaster University",
+  "short_name": "McMaster",
+  "country": "Canada",
+  "domain": "mcmaster.ca",
+  "collected": "2026-07-02",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Allison Lahnala",
+      "department": "Computing and Software",
+      "research_focus": "NLP, Computational Social Science, conversational modeling, empathy, goal-oriented conversation, large language models",
+      "email": "lahnalaa@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://allielahnala.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=hm4EdRIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Plans to build a research program in language technology, health communication, and digital mental health",
+      "lab_or_projects": "Language-Based Assessments and Social NLP",
+      "funding": null,
+      "sample_publications": [
+        "A Critical Reflection and Forward Perspective on Empathy and Natural Language Processing (2022, Findings of EMNLP)",
+        "Exploring self-identified counseling expertise in online support forums (2021, Findings of ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined McMaster in July 2025. Closely collaborates with the Conversational AI and Social Analytics (CAISA) Lab.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/cas/faculty/allison-lahnala/",
+        "https://allielahnala.com/"
+      ]
+    },
+    {
+      "name": "Charles Welch",
+      "department": "Computing and Software",
+      "research_focus": "NLP, Conversational Agents, LLM Reasoning, Retrieval Augmented Generation (RAG)",
+      "email": "cwelch@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cfwelch.com",
+      "google_scholar": "https://scholar.google.com/citations?user=yotA3JYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting a postdoctoral researcher for perspectivist NLP (deadline February 2026), indicating active hiring in his lab",
+      "lab_or_projects": "Conversational AI and Social Analytics (CAISA) Lab, Perspectivist NLP, and Demographic-Aware RoBERTa",
+      "funding": null,
+      "sample_publications": [
+        "Do Multilingual Large Language Models Mitigate Stereotype Bias? (2024, Workshop on Cross-Cultural Considerations in NLP)",
+        "Targeted Sentiment to Understand Student Comments (2021, Findings of ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Instructs CAS 732 Natural Language Processing, focusing on LLM reasoning and RAG. Co-authored multiple recent NLP papers focusing on demographics and bias.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/cas/faculty/dr-charles-welch/",
+        "https://experts.mcmaster.ca/people/welchc9"
+      ]
+    },
+    {
+      "name": "Jun Chen",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Information Theory, Machine Learning, Compression of Large Language Models, Vision-Language Models",
+      "email": "chenjun@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ece.mcmaster.ca/~junchen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly listed as 'Accepting graduate students'",
+      "lab_or_projects": "Compression of large language models, learned image/video compression, and quantum information theory",
+      "funding": "NSERC Discovery Grant (Learning-Oriented Data Compression with Applications); NSERC Alliance International Catalyst Quantum Grant",
+      "sample_publications": [
+        "Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector (2025, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Supervises PhD students working on Generative AI and Vision-Language Models (e.g., Han Zhou, RBC Borealis Fellow).",
+      "sources": [
+        "https://www.eng.mcmaster.ca/ece/faculty/dr-jun-chen/",
+        "https://www.ece.mcmaster.ca/~junchen/"
+      ]
+    },
+    {
+      "name": "Hamidreza Mahyar",
+      "department": "W Booth School of Engineering Practice and Technology; Joint: Computing and Software",
+      "research_focus": "Machine Learning, Graph Neural Networks, Graph NLP, Large Language Models, Generative AI",
+      "email": "mahyarh@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mahyarh.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=mbme0d0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Group Openings mentioned on personal website",
+      "lab_or_projects": "Iterative Retrieval-Augmented Generation (RAG)",
+      "funding": "Industrial fund from BASF SE to enable Deep Learning on Graphs for Natural Language Understanding",
+      "sample_publications": [
+        "When Iterative RAG Beats Ideal Evidence: A Diagnostic Study in Scientific Multi-hop Question Answering (2026, arXiv)",
+        "A Novel Method for Community Detection in Bipartite Networks (2025, Information)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Computing and Software. CTO of Mind Lab 56 building GenAI/LLM solutions.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/sept/faculty/dr-hamidreza-mahyar/",
+        "https://mahyarh.com/"
+      ]
+    },
+    {
+      "name": "Hassan Ashtiani",
+      "department": "Computing and Software",
+      "research_focus": "Trustworthy ML, Differential Privacy, Deep Learning Theory, Privacy-preserving NLP",
+      "email": "zokaeiam@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cas.mcmaster.ca/ashtiani/",
+      "google_scholar": "https://scholar.google.com/citations?user=T4DF6CAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Prospective students are encouraged to consult Dr. Ashtiani's personal homepage about open positions'",
+      "lab_or_projects": "Artificial Intelligence for Chemical Sciences; Differentially Private Machine Learning; Unsupervised Domain Alignment",
+      "funding": "Vector Institute Faculty Member",
+      "sample_publications": [
+        "Agnostic private density estimation for GMMs via list global stability (2025, ALT)",
+        "Near-optimal Sample Complexity Bounds for Robust Learning of Gaussian Mixtures via Compression Schemes (2020, JACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Member. Recent work includes Canonicalized Stable-List Replay for Federated continual learning in NLP tasks under differential privacy.",
+      "sources": [
+        "https://www.cas.mcmaster.ca/ashtiani/",
+        "https://vectorinstitute.ai/team/hassan-ashtiani/"
+      ]
+    },
+    {
+      "name": "Sivan Sabato",
+      "department": "Computing and Software",
+      "research_focus": "Interactive Machine Learning, Machine Learning Theory, Fairness in ML, Pruning Large Transformer Models",
+      "email": "sabatos@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cas.mcmaster.ca/sivansabato/",
+      "google_scholar": "https://scholar.google.com/citations?user=1zu2Oh0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am currently hiring Computer Science PhD and MSc students... for Fall 2026 and Winter 2027'",
+      "lab_or_projects": "Machine learning theory, active and interactive learning algorithms, and fairness in machine learning",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Platon: Pruning large transformer models with upper confidence bound of weight importance (2022, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Vector Institute Faculty Member.",
+      "sources": [
+        "https://www.cas.mcmaster.ca/sivansabato/",
+        "https://vectorinstitute.ai/team/sivan-sabato/"
+      ]
+    },
+    {
+      "name": "Lingyang Chu",
+      "department": "Computing and Software",
+      "research_focus": "Trustworthy AI, Graph-based Machine Learning, NLP classification models",
+      "email": "chul9@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lingyangchu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=VfSFLR0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am recruiting highly motivated students to conduct cutting-edge research'",
+      "lab_or_projects": "Applying Ensembling Methods to BERT to Boost Model Performance",
+      "funding": null,
+      "sample_publications": [
+        "Blind Watermarking for Tabular Datasets in Machine Learning (2026, TKDD)",
+        "Deep Learning Based Biomedical Literature Classification Using Criteria of Scientific Rigor (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies BERT iterations for biomedical literature classification.",
+      "sources": [
+        "https://lingyangchu.github.io/",
+        "https://www.eng.mcmaster.ca/cas/faculty/dr-lingyang-chu/"
+      ]
+    },
+    {
+      "name": "Swati Mishra",
+      "department": "Computing and Software",
+      "research_focus": "Human-Centered AI, NLP, Machine Teaching, Explainable AI",
+      "email": "mishrs23@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Leveraging Machine Teaching to improve teacher efficiency in computational journalism",
+      "funding": "Bloomberg AI Data Science Fellowship (prior)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joined July 2023. Was on leave until March 31, 2026. Instructs CAS 783 Human-Centered Artificial Intelligence.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/cas/faculty/dr-swati-mishra/"
+      ]
+    },
+    {
+      "name": "Fei Chiang",
+      "department": "Computing and Software",
+      "research_focus": "Data management, Data quality, Data Preparation and SQL Understanding in LLMs",
+      "email": "fchiang@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cas.mcmaster.ca/~fchiang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/66/2556",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science Research Lab",
+      "funding": "Ontario Early Researcher Award (2018)",
+      "sample_publications": [
+        "Privacy aware web services in the cloud (2017, CNS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Explicitly states active research interest in 'Data preparation in LLMs' and 'SQL Understanding in LLMs'.",
+      "sources": [
+        "https://www.cas.mcmaster.ca/~fchiang/",
+        "https://dblp.org/pid/66/2556"
+      ]
+    },
+    {
+      "name": "Shahram Shirani",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Image and video processing, Multimedia signal compression, Multimodal LLMs",
+      "email": "shirani@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sshirani.com/",
+      "google_scholar": "https://experts.mcmaster.ca/people/shirani",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimedia Signal Processing Lab",
+      "funding": "L.R. Wilson/Bell Canada Chair in Data Communications",
+      "sample_publications": [
+        "HistoFusionNet: Histogram-Guided Fusion and Frequency-Adaptive Refinement for Nighttime Image Dehazing (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Supervises PhD students currently working on Multimodal Large Language Models (LLMs) and RAG for speech processing/similarity matrix generation.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/ece/faculty/dr-shahram-shirani/",
+        "https://sshirani.com/"
+      ]
+    },
+    {
+      "name": "Shahab Asoodeh",
+      "department": "Computing and Software",
+      "research_focus": "Responsible Machine Learning, Differential Privacy, Information Theory",
+      "email": "asoodehs@mcmaster.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eng.mcmaster.ca/cas/faculty/dr-shahab-asoodeh/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Interested candidates should contact Prof. Asoodeh at asoodeh@mcmaster.ca with a CV'",
+      "lab_or_projects": null,
+      "funding": "Vector Institute Faculty Affiliate",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Vector Institute Faculty Affiliate. Trustworthy ML; borderline alignment with core NLP/LLM but highly relevant for AI safety/privacy.",
+      "sources": [
+        "https://www.eng.mcmaster.ca/cas/faculty/dr-shahab-asoodeh/"
+      ]
+    }
+  ]
+}

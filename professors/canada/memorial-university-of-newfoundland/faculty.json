@@ -1,0 +1,274 @@
+{
+  "university": "Memorial University of Newfoundland",
+  "short_name": "MUN",
+  "country": "Canada",
+  "domain": "mun.ca",
+  "collected": "2026-07-03",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Trung Q. Duong",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Agentic AI, Large Language Models (LLMs) in 6G/Next-Gen Communications, Quantum Machine Learning",
+      "email": "tduong@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mun.ca/engineering/about/our-people/trung-q-duong/",
+      "google_scholar": "https://scholar.google.com/citations?user=PwsDdmEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Quantum Communications and Computing Center (QC3) - Founding Director",
+      "funding": "Canada Excellence Research Chair (CERC) in Next Generation Communications Technologies; Royal Academy of Engineering Research Chair",
+      "sample_publications": [
+        "Unleashing Tool Engineering and Intelligence for Agentic AI in Next-Generation Communication Networks (2026, IEEE)",
+        "Generative AI for Communications Systems: Fundamentals, Applications, and Prospects (2026, Wiley-IEEE Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Fellow, CAE Fellow, AAIA Fellow. Precise real-time figures are unavailable; the exact citation count is not provided beyond the estimate of 20,000+ citations based on recent data.",
+      "sources": [
+        "https://www.mun.ca/engineering/about/our-people/trung-q-duong/",
+        "https://arxiv.org/pdf/2601.08259"
+      ]
+    },
+    {
+      "name": "Xianta Jiang",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, Multimodal Generative AI, Facial Editing, Human-Machine Interaction",
+      "email": "xiantaj@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/dr-xianta-jiang",
+      "google_scholar": "https://scholar.google.com/citations?user=c51nPBwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Ubiquitous Computing and Machine Learning Research Lab (UCML) - building natural interfaces between humans and machines",
+      "funding": "ACENET (Atlantic Canada's advanced research computing consortium)",
+      "sample_publications": [
+        "FACEMUG: A Multimodal Generative and Fusion Framework for Local Facial Editing (2024, IEEE Transactions on Visualization and Computer Graphics)",
+        "LLM-Based Pose Normalization and Multimodal Fusion for Facial Expression Recognition in Extreme Poses (2026, Article)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Senior Member.",
+      "sources": [
+        "https://sites.google.com/view/dr-xianta-jiang",
+        "https://arxiv.org/html/2506.08795v2"
+      ]
+    },
+    {
+      "name": "Jay Henderson",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal LLM-Assisted Interfaces, Generative AI for UI, Human-Computer Interaction",
+      "email": "jayhend@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jayhenderson.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=Htc_2BcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising 7 students (1 PhD, 4 MSc, 2 BSc) explicitly researching interactions with Gen AI and LLMs in context",
+      "lab_or_projects": "Human-Computer Interaction (HCI) Lab - exploring interactions with generative AI and Mixed Reality",
+      "funding": null,
+      "sample_publications": [
+        "AutoCue: Multimodal LLM-Assisted Externalization of Implicit Inputs as Instructional Visual Cues in Screencast Tutorials (2026, CHI (Conference on Human Factors in Computing Systems)/Graphics Interface)",
+        "Thinking Inside the Box: Building User Interfaces with Question-Guided Inputs (2026, Graphics Interface)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (jayhend [at] mun.ca)",
+      "sources": [
+        "https://jayhenderson.ca/",
+        "https://munhci.ca/",
+        "https://conferences.graphicsinterface.org/2026/papers/"
+      ]
+    },
+    {
+      "name": "Lourdes Peña-Castillo",
+      "department": "Department of Computer Science; Joint appointment in Department of Biology",
+      "research_focus": "Bioinformatics, Generative RNA Language Models, Multimodal LLMs for VR/Education, Geospatial LLM Agents",
+      "email": "lourdes.pena@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.mun.ca/~lourdes",
+      "google_scholar": "https://scholar.google.com/citations?user=4MmWOFMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bioinformatics Lab",
+      "funding": "ACENET (Atlantic Canada's advanced research computing consortium) Researcher",
+      "sample_publications": [
+        "GenerRNA: A generative pre-trained language model for de novo RNA generation (2024, bioRxiv)",
+        "Is ChatGPT a Good Geospatial Data Analyst: Exploring the Integration of Natural Language into Structured Query Language within a Spatial Database (2024, ISPRS International Journal of Geo-Information)",
+        "bestie: An immersive, interactive, intelligent storytelling companion (2025, EI (Electronic Imaging))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in Biology and Computer Science. Broad application of LLMs across several interdisciplinary domains including spatial data and RNA generation.",
+      "sources": [
+        "https://www.mun.ca/biology/our-people/faculty/",
+        "https://www.imaging.org/IST/IST/0_DRAFTS/EI2026_DRAFT/Conference/C_ERVR.aspx",
+        "https://www.biorxiv.org/content/10.1101/2024.02.01.578496v2.full.pdf"
+      ]
+    },
+    {
+      "name": "Mahzabeen Emu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "LLM-based Combinatorial Optimization (LLM-QUBO - Quadratic Unconstrained Binary Optimization), Hybrid Quantum-Classical Methods, Autonomous Agents",
+      "email": "memu@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Quantum Communications and Computing Research Center",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Based Simulation-Driven Open-Pit Mine Scheduling (2026, arXiv)",
+        "LLM-QUBO: An End-to-End Framework for Automating Quantum Optimization Formulation (2025, AAAI-SS)",
+        "Hybrid Classical-Quantum Long Short Term Memory for Vehicle Platooning (2025, IEEE OJ)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (memu[at]mun.ca)",
+      "sources": [
+        "https://www.mun.ca/engineering/ece/about-us/our-people/",
+        "https://arxiv.org/html/2606.10286v1",
+        "https://ojs.aaai.org/index.php/AAAI-SS/article/view/36913"
+      ]
+    },
+    {
+      "name": "Alex Bihlo",
+      "department": "Department of Mathematics and Statistics; Joint appointment in Department of Computer Science",
+      "research_focus": "LLMs for Citation Prediction, Generative Deep Learning, Physics-Informed Neural Networks",
+      "email": "abihlo@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.math.mun.ca/~abihlo/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ForeCite framework for LLM-based citation forecasting",
+      "funding": "Tier II Canada Research Chair in Numerical Analysis and Scientific Computing",
+      "sample_publications": [
+        "ForeCite: Adapting Pre-Trained Language Models to Predict Future Citation Rates of Academic Papers (2025, arXiv)",
+        "Mapping galaxy images across ultraviolet, visible, and infrared bands using generative deep learning (2025, Astrophys. J.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in Computer Science. Focuses on modifying Causal Language Models for complex regression and forecasting tasks.",
+      "sources": [
+        "https://www.math.mun.ca/~abihlo/",
+        "https://arxiv.org/pdf/2505.08941"
+      ]
+    },
+    {
+      "name": "Masoud Mahdianpari",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Vision-Language Models (VLM) in Remote Sensing, Segment Anything Model (SAM)",
+      "email": "m.mahdianpari@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4Science project (Principal Investigator)",
+      "funding": "NSERC Discovery Grant (RGPIN-2020-05003)",
+      "sample_publications": [
+        "SAM4CH4: Zero-Shot Methane Plume Mapping With Segment Anything and Vision-Language Models (2026, IEEE JSTARS)",
+        "RS-LLaVA: A Large Vision-Language Model for Joint Captioning and Question Answering in Remote Sensing Imagery (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Cross-appointed professor at MUN and Remote Sensing Technical Lead with C-CORE. Strong integration of Vision-Language Models for geospatial/remote sensing analytics.",
+      "sources": [
+        "https://www.mun.ca/engineering/ece/about-us/our-people/",
+        "https://sciprofiles.com/profile/624110",
+        "https://www.researchgate.net/publication/398522485_SAM4CH4_Zero-Shot_Methane_Plume_Mapping_with_Segment_Anything_and_Vision-Language_Models"
+      ]
+    },
+    {
+      "name": "Reza Shahidi",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Small Large Language Models (LLMs) for Task-Oriented Dialogue, Prompt Engineering",
+      "email": "rshahidi@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.rezashahidi.net/",
+      "google_scholar": "http://scholar.google.com/citations?user=t58PQA8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automated Dialogue Order Processing using Small Large Language Models (2024, NECEC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research explicitly targets prompt engineering and system design for small Large Language Models to extract entities in task-oriented dialogues.",
+      "sources": [
+        "https://www.rezashahidi.net/",
+        "https://www.researchgate.net/publication/391999220_Automated_Dialogue_Order_Processing_using_Small_Large_Language_Models"
+      ]
+    },
+    {
+      "name": "Terrence Tricco",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep Generative Models, Transformers for Synthetic Time Series/Transaction Sequences",
+      "email": "tstricco@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.mun.ca/~tstricco/",
+      "google_scholar": "https://scholar.google.com/citations?user=CaQ9mSsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting a PhD student for Fall 2026 to work on machine learning with computational fluid dynamics",
+      "lab_or_projects": "Computational astrophysics and AI lab",
+      "funding": null,
+      "sample_publications": [
+        "Banksformer: A Deep Generative Model for Synthetic Transaction Sequences (2022, ECML PKDD)",
+        "Synthetic generation of multi-modal discrete time series using transformers (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on deep generative models and Transformers adapted to complex synthetic data generation and astrophysics.",
+      "sources": [
+        "https://www.mun.ca/computerscience/graduate-students/info-for-applicants/current-recruitment/",
+        "https://scholar.google.com/citations?user=CaQ9mSsAAAAJ"
+      ]
+    },
+    {
+      "name": "Harold Todd Wareham",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Phonology, Parameterized Complexity",
+      "email": "harold@mun.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.mun.ca/~harold/CV.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Systematic Parameterized Complexity Analysis in Computational Phonology (1998)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — primarily teaches the undergraduate NLP course (COMP 4750: Introduction to Natural Language Processing); no recent NLP publications found post-2000s.",
+      "sources": [
+        "http://www.cs.mun.ca/~harold/CV.html",
+        "https://www.mun.ca/computerscience/undergraduates/courses/comp-4750-introduction-to-natural-language-proces/"
+      ]
+    }
+  ]
+}

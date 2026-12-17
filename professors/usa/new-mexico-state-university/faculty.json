@@ -1,0 +1,303 @@
+{
+  "university": "New Mexico State University",
+  "short_name": "NMSU",
+  "country": "United States",
+  "domain": "nmsu.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Stylianos (Stelios) Vasileiou",
+      "department": "Computer Science",
+      "research_focus": "Explainable AI, Human-Aware AI, Neurosymbolic AI, combining LLMs with symbolic reasoning",
+      "email": "stelios@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thestlucas.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TRACE-cs (Hybrid neurosymbolic LLM scheduling system)",
+      "funding": null,
+      "sample_publications": [
+        "TRACE-cs: A Hybrid System that Combines Symbolic Reasoning with Large Language Models (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined NMSU as Assistant Professor in Fall 2025.",
+      "sources": [
+        "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/stylianos-vasileiou.html",
+        "https://engineering.washu.edu/news/2025/AI-tool-helps-make-trustworthy-explainable-scheduling-decisions.html"
+      ]
+    },
+    {
+      "name": "Christabel Wayllace",
+      "department": "Computer Science",
+      "research_focus": "Human-AI Interaction, Intelligent Tutoring Systems, LLM-Guided Tutoring, Goal Recognition",
+      "email": "cwayllac@nmsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/christabel-wayllace.html",
+      "website": "https://www.cwayllace.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=b3vUPN8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Wayllace's AI for Social Impact (WASI) Lab",
+      "funding": null,
+      "sample_publications": [
+        "An LLM-Guided Tutoring System for Social Skills Training (2025, AAAI)",
+        "Cold start problem: An experimental study of knowledge tracing models with new students (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email verified at nmsu.edu but exact prefix not found on profile.",
+      "sources": [
+        "https://www.cwayllace.com/",
+        "https://www.researchgate.net/lab/Wayllaces-AI-for-Social-Impact-WASI-Lab-Christabel-Wayllace",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/35353"
+      ]
+    },
+    {
+      "name": "Huiping Cao",
+      "department": "Computer Science",
+      "research_focus": "Data Mining, Natural Language Processing, Joint Entity-Relation Extraction with LLMs, LLM-based reasoning, Answer Set Programming (ASP)",
+      "email": "hcao@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/04/492",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iCREDITS Center",
+      "funding": "NSF CREST (Centers of Research Excellence in Science and Technology) grant for iCREDITS Center",
+      "sample_publications": [
+        "An LLM + ASP (Answer Set Programming) Workflow for Joint Entity-Relation Extraction (2026, Electronic Proceedings in Theoretical Computer Science)",
+        "LLM-ARC: Enhancing LLMs with an Automated Reasoning Critic (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2508.12611v2",
+        "https://dblp.org/pid/04/492",
+        "https://www.researchgate.net/publication/399773191_An_LLM_ASP_Workflow_for_Joint_Entity-Relation_Extraction"
+      ]
+    },
+    {
+      "name": "Tran Cao Son",
+      "department": "Computer Science",
+      "research_focus": "Logic Programming, Knowledge Representation, LLMs integrated with Answer Set Programming (ASP)",
+      "email": "stran@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iCREDITS Center",
+      "funding": "NSF CREST (Centers of Research Excellence in Science and Technology) grant for iCREDITS",
+      "sample_publications": [
+        "An LLM + ASP Workflow for Joint Entity-Relation Extraction (2026, Electronic Proceedings in Theoretical Computer Science)",
+        "LLM-ARC: Enhancing LLMs with an Automated Reasoning Critic (2024, CoRR)",
+        "Natural Language Generation from Ontologies (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2508.12611v2",
+        "https://www.semanticscholar.org/paper/Natural-language-generation-from-class-diagrams-Burden-Heldal/85e9ec5eb18c7b26e4f576fdf45bdf6b50d8af72"
+      ]
+    },
+    {
+      "name": "Enrico Pontelli",
+      "department": "Computer Science",
+      "research_focus": "Artificial Intelligence, LLM Agent Environments, Logic Programming, Neurosymbolic AI",
+      "email": "epontell@nmsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/enrico-pontelli.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Applied Practice in AI and Machine Learning",
+      "funding": "State of New Mexico $2M AI Grant; NSF CREST (Centers of Research Excellence in Science and Technology) grant",
+      "sample_publications": [
+        "Coordinating LLM Agents Benchmark (COLLAB) (2025, OpenReview)",
+        "ASP Chef: Integrating Answer Set Programming with Large Language Models (2024, ICLP)",
+        "LLM-ARC: Enhancing LLMs with an Automated Reasoning Critic (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dean of the College of Arts and Sciences; Head of the NMSU Institute for Applied Practice in AI and Machine Learning.",
+      "sources": [
+        "https://newsroom.nmsu.edu/news/nmsu-introduces-new-institute--degrees-in-artificial-intelligence/s/57adb5a5-de63-4659-8daa-fb7759372e5b",
+        "https://openreview.net/pdf?id=372FjQy1cF",
+        "https://www.ijcai.org/proceedings/2025/1247.pdf"
+      ]
+    },
+    {
+      "name": "Tuan Le",
+      "department": "Computer Science",
+      "research_focus": "Text Mining, Natural Language Processing, Visualization, Anomaly Detection",
+      "email": "tuanle@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/vmtuanle/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Semantic visualization for short texts with word embeddings (2017, IJCAI)",
+        "Multi-criteria and Review-based Overall Rating Prediction (2021, PAKDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "NLP is a stated primary research interest on his personal page and department directory.",
+      "sources": [
+        "https://cahsi.utep.edu/expert/tuan-le/",
+        "https://sites.google.com/site/vmtuanle/home",
+        "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/tuan-le.html",
+        "https://ink.library.smu.edu.sg/sis_research/3766/"
+      ]
+    },
+    {
+      "name": "Mai Abo Shakra",
+      "department": "Computer Science",
+      "research_focus": "Text Mining, Natural Language Processing, Text Generation, Sentiment Analysis",
+      "email": "shakram@nmsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/mai-abo-shakra.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joined Fall 2025. Teaches core curriculum on NLP and text generation.",
+      "sources": [
+        "https://catalogs.nmsu.edu/nmsu/arts-sciences/computer-science/",
+        "https://computerscience.nmsu.edu/news-events/2025/new-faculty-fall-2025.html"
+      ]
+    },
+    {
+      "name": "Roopa Vishwanathan",
+      "department": "Computer Science",
+      "research_focus": "Applied Cryptography, Blockchain Security, Smart Contract Vulnerability Detection using LLMs, Layer-2 Protocols",
+      "email": "roopav@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.nmsu.edu/~roopa/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for new PhD students and postdocs for Layer-2 protocols and decentralized finance projects.",
+      "lab_or_projects": "DREAM Research Center",
+      "funding": "NSF EPSCoR E-RISE RII (Established Program to Stimulate Competitive Research - EPSCoR Research Incubators for STEM Excellence Research Infrastructure Improvement) award (DREAM Research Center); FAA; Dept. of Energy",
+      "sample_publications": [
+        "Smart Contract Vulnerability Detection: The Role of Large Language Model (LLM) (2024)",
+        "Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems (2026, COMSNETS - International Conference on COMmunication Systems & NETworkS)",
+        "Leveraging LLMs for Front-Running Attack Detection in Ethereum (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Applied domain: Uses LLMs for blockchain security and smart contract vulnerability analysis.",
+      "sources": [
+        "https://www.cs.nmsu.edu/~roopa/",
+        "https://cahsi.utep.edu/expert/roopa-vishwanathan/",
+        "https://www.researchgate.net/publication/401945817_Leveraging_LLMs_for_Front-Running_Attack_Detection_in_Ethereum"
+      ]
+    },
+    {
+      "name": "Satyajayant Misra",
+      "department": "Computer Science; joint appointment in Electrical & Computer Engineering",
+      "research_focus": "Cybersecurity, Network Intrusion Detection, Applied Generative AI and LLMs for Security",
+      "email": "misra@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.nmsu.edu/~misra/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/rec/journals/corr/abs-2603-08901",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DREAM Research Center; iCREDITS Center",
+      "funding": "NSF EPSCoR E-RISE RII (Established Program to Stimulate Competitive Research - EPSCoR Research Incubators for STEM Excellence Research Infrastructure Improvement) award; NSF CREST (Centers of Research Excellence in Science and Technology)",
+      "sample_publications": [
+        "NetPrompt: Evaluation of LLMs as Network Intrusion Detection System (2025)",
+        "NetDiffuser: Deceiving DNN-Based Network Attack Detection Systems with Diffusion-Generated Adversarial Traffic (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Applied domain: Leverages LLMs and diffusion models to evaluate/attack network intrusion systems.",
+      "sources": [
+        "https://computerscience.nmsu.edu/facultydirectory/individual-bio-pages/satyajayant-misra.html",
+        "https://www.cs.nmsu.edu/~misra/"
+      ]
+    },
+    {
+      "name": "Efren Lopez Morales",
+      "department": "Computer Science",
+      "research_focus": "Computer Security, Cyber-Physical Systems, Cyber Deception, LLM-driven Honeypots, LLM Security Pitfalls",
+      "email": "elopezm@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://efrenlopez.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mapping the Evidence: A Taxonomy for Satellite Digital Forensics",
+      "funding": "NSF CPS Rising Star (2025)",
+      "sample_publications": [
+        "LLM-Pot: A High-Interaction Honeypot System Driven by Large Language Model (2025, GLOBECOM - IEEE Global Communications Conference)",
+        "Chasing Shadows: Pitfalls in LLM Security Research (2026, NDSS - Network and Distributed System Security Symposium)",
+        "Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias (2026, NDSS - Network and Distributed System Security Symposium)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Joined NMSU as Assistant Professor in Fall 2025. Applied domain: Using LLMs in cybersecurity/honeypots.",
+      "sources": [
+        "https://efrenlopez.org/",
+        "https://cispa.de/en/ndss-2026",
+        "https://cahsi.utep.edu/expert/efren-lopez-morales/"
+      ]
+    },
+    {
+      "name": "Inna Pivkina",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Computer Science Education, Data Mining",
+      "email": "inna@nmsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.nmsu.edu/~ipivkina",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "USING NLP TO CREATE INTERACTIVE TEXTBOOKS"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy interest in NLP; email de-obfuscated from profile.",
+      "sources": [
+        "https://www.cs.nmsu.edu/~ipivkina/",
+        "https://www.researchgate.net/profile/Inna-Pivkina"
+      ]
+    }
+  ]
+}

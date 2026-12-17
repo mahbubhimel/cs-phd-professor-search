@@ -1,0 +1,474 @@
+{
+  "university": "University of Pittsburgh",
+  "short_name": "Pitt",
+  "country": "United States",
+  "domain": "pitt.edu",
+  "us_news_cs_rank": 51,
+  "collected": "2026-06-28",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Lorraine (Xiang) Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Commonsense Reasoning, Large Language Models, Knowledge Representation",
+      "email": "xianglli@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lorraine333.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=SRgRwSoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly states on website for non-Pitt students to apply through Pitt CS or ISP PhD program and mention her name",
+      "lab_or_projects": "Pitt NLP Seminar — Co-organizer of NLP research seminar group",
+      "funding": "Pitt Cyber Grant; Pitt LRDC Funding (2025/2026)",
+      "sample_publications": [
+        "Neuron-Aware Active Few-Shot Learning for LLMs (2026, ACL)",
+        "In Search of the Long-Tail: Systematic Generation of Long-Tail Inferential Knowledge via Logical Rule Guided Search (2024, EMNLP)",
+        "Every Answer Matters: Evaluating Commonsense with Probabilistic Measures (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strongly aligned with LLM evaluation and commonsense reasoning.",
+      "sources": [
+        "https://www.cs.pitt.edu/people/full-time-faculty/lorraine-xiang-li",
+        "https://lorraine333.github.io/"
+      ]
+    },
+    {
+      "name": "Diane Litman",
+      "department": "Department of Computer Science, Intelligent Systems Program, Learning Research & Development Center (LRDC)",
+      "research_focus": "Natural Language Processing, Spoken Dialogue Systems, Argument Mining, Artificial Intelligence in Education",
+      "email": "litman@cs.pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.pitt.edu/people/full-time-faculty/diane-litman",
+      "google_scholar": "https://scholar.google.com/citations?user=8MFFVgEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Litman Lab — Speech and Language for Education and other applications",
+      "funding": "NSF (Institute of Education Sciences); Pitt Momentum Funds Scaling Grant",
+      "sample_publications": [
+        "Reflective ASPect-based summarization (2025, ACL)",
+        "Lessons Learned in Assessing Student Reflections with LLMs (2025, BEA Workshop)",
+        "Natural Language Processing for Enhancing Teaching and Learning (2016, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "ACL Fellow. Heavily involved in AI in Education using NLP.",
+      "sources": [
+        "https://www.cs.pitt.edu/people/full-time-faculty/diane-litman",
+        "https://scholar.google.com/citations?user=8MFFVgEAAAAJ"
+      ]
+    },
+    {
+      "name": "Yang Janet Liu",
+      "department": "Department of Linguistics (Computational Linguistics)",
+      "research_focus": "Computational Discourse, Large Language Models, Natural Language Generation, Summarization",
+      "email": "jal787@pitt.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.linguistics.pitt.edu/people/janet-liu",
+      "website": "https://janetlauyeung.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0MmpDBEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics @ Georgetown (GUCL) prior to Pitt; Co-organizer for Bridging NLP and Public Opinion Research (NLPOR)",
+      "funding": "GSAS-GradGov Research Project Award",
+      "sample_publications": [
+        "A Curious Class of Adpositional Multiword Expressions (MWE) in Korean (2026, MWE Conference)",
+        "Think Globally, Group Locally: Evaluating LLMs Using Multi-Lingual Word Grouping Games (2025, EMNLP)",
+        "Automatic summarization with pre-trained language models (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming/Assistant Professor of Computational Linguistics starting Fall 2025. Official email not explicitly posted yet.",
+      "sources": [
+        "https://janetlauyeung.github.io/",
+        "https://www.linguistics.pitt.edu/news/new-linguistics-faculty-dr-yang-janet-liu-co-organizes-first-workshop-bridging-nlp-and-public"
+      ]
+    },
+    {
+      "name": "Daqing He",
+      "department": "Department of Informatics and Networked Systems, Intelligent Systems Program (ISP)",
+      "research_focus": "Information Retrieval, Natural Language Processing, Adaptive Web Systems, Text Extraction and Generation",
+      "email": "dah44@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.pitt.edu/~dah44/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Retrieval, Integration and Synthesis (iRiS) Lab — Advancing access to relevant information using AI and NLP",
+      "funding": "NIH NLM ($1,480,406 for HELPeR project); Amazon Research Award",
+      "sample_publications": [
+        "RAG-RLRC-LaySum at BioLaySumm: Integrating Retrieval-Augmented Generation (RAG) and Readability Control for Layman Summarization of Biomedical Texts (2024, BioNLP Workshop / ACL)",
+        "An Empirical Study on Neural Keyphrase Generation (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently evaluating RAG (Retrieval-Augmented Generation) pipelines and knowledge distillation via LLMs.",
+      "sources": [
+        "https://sites.pitt.edu/~dah44/",
+        "https://www.dins.pitt.edu/people/daqing-he"
+      ]
+    },
+    {
+      "name": "Jingtong Hu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware/Software Co-design for Machine Learning, On-device AI, LLM Quantization, Efficient Multimodal Learning",
+      "email": "jthu@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.pitt.edu/~jthu/",
+      "google_scholar": "https://scholar.google.com/citations?user=OcWo8CYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF Fuse; NSF DESC; NIH NIBIB R01",
+      "sample_publications": [
+        "Towards Global Expert-Level Mixed-Precision Quantization for Mixture-of-Experts LLMs (2026, ICLR submission)",
+        "Two-Stage Voting for Robust and Efficient Suicide Risk Detection on Social Media (2026, ICLR submission)",
+        "DLF: Disentangled-Language-Focused Multimodal Sentiment Analysis (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying LLM agents for psychiatric risk detection and optimizing mixture-of-experts LLMs on embedded hardware.",
+      "sources": [
+        "https://sites.pitt.edu/~jthu/",
+        "https://www.engineering.pitt.edu/people/faculty/jingtong-hu/"
+      ]
+    },
+    {
+      "name": "Adriana Kovashka",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Multimodal Learning, Vision-Language Models, Visual Persuasion",
+      "email": "kovashka@cs.pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.pitt.edu/~kovashka/",
+      "google_scholar": "https://scholar.google.com/citations?user=Dl949GoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2021); NSF Grant for geographic diversity in language supervision",
+      "sample_publications": [
+        "Probing Logical Reasoning of MLLMs in Scientific Diagrams (2025, EMNLP)",
+        "Role Bias in Text-to-Image Diffusion Models: Diagnosing and Mitigating Compositional Failures (2025, NeurIPS)",
+        "Incorporating Geo-Diverse Knowledge into Prompting for Increased Geographical Robustness in Object Recognition (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strongly involved in Multimodal LLMs (MLLMs) and text-to-image diffusion models.",
+      "sources": [
+        "https://people.cs.pitt.edu/~kovashka/",
+        "https://www.cs.pitt.edu/people/full-time-faculty/adriana-kovashka"
+      ]
+    },
+    {
+      "name": "Xiaowei Jia",
+      "department": "Department of Computer Science",
+      "research_focus": "Spatio-temporal Data Mining, Physics-Guided Machine Learning, LLM Reasoning",
+      "email": "xiaowei@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.pitt.edu/~xiaowei/",
+      "google_scholar": "https://scholar.google.com/citations?user=_r0POMcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly on site: 'I am looking for self-motivated Ph.D. students who are interested in data mining and machine learning'",
+      "lab_or_projects": "Knowledge-Guided Machine Learning — Integrating scientific theory into ML models",
+      "funding": "Google AI for Social Good Impact Scholars program; NSF",
+      "sample_publications": [
+        "Unveiling Confirmation Bias in Chain-of-Thought Reasoning (2025, ACL Findings)",
+        "Physics-Guided Machine Learning for Scientific Discovery: An Application in Simulating Lake Temperature Profiles (2021, ACM/IMS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primarily physics-guided ML, but actively publishing on Chain-of-Thought reasoning biases.",
+      "sources": [
+        "https://sites.pitt.edu/~xiaowei/",
+        "https://www.sci.pitt.edu/people/xiaowei-jia"
+      ]
+    },
+    {
+      "name": "Michael Miller Yoder",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Social Science, Hate Speech Detection",
+      "email": "mmyoder@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://michaelmilleryoder.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=3XxF8EoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Measuring Dimensions of Self-Presentation in Twitter Bios and their Links to Misinformation Sharing (2025, ICWSM)",
+        "The “chanification” of white supremacist extremism (2024, CMOT)",
+        "How Hate Speech Varies by Target Identity: A Computational Analysis (2022, CoNLL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Teaching Assistant Professor; highly active in NLP applied to social science.",
+      "sources": [
+        "https://michaelmilleryoder.github.io/",
+        "https://www.cs.pitt.edu/people/full-time-faculty/michael-miller-yoder-0"
+      ]
+    },
+    {
+      "name": "Lingfei Wu",
+      "department": "Department of Informatics and Networked Systems",
+      "research_focus": "Large Language Models, Graph Neural Networks, Computational Social Science",
+      "email": "liw105@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lingfeiwu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Anytime.AI — Generative AI startup (CEO/Co-founder)",
+      "funding": "NSF CAREER Award; NIH R01 grant",
+      "sample_publications": [
+        "Graph Neural Networks: Foundations, Frontiers, and Applications (2022, Springer)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extensive industry background leading LLM teams at Pinterest and JD.com before joining Pitt.",
+      "sources": [
+        "https://lingfeiwu.github.io/",
+        "https://www.dins.pitt.edu/people/lingfei-wu"
+      ]
+    },
+    {
+      "name": "Liang Zhan",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Brain Network Analysis, Graph Neural Networks, Multimodal Medical Imaging",
+      "email": "liang.zhan@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=_r0POMcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Zeus: zero-shot LLM instruction for union segmentation in multimodal medical imaging (2025, Int J Mach Learn Cybern)",
+        "BrainGB: A Benchmark for Brain Network Analysis With Graph Neural Networks (2023, IEEE TMI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Leveraging zero-shot LLMs for medical imaging segmentation.",
+      "sources": [
+        "https://www.engineering.pitt.edu/people/faculty/liang-zhan/",
+        "https://openreview.net/profile?id=~Liang_Zhan1"
+      ]
+    },
+    {
+      "name": "Yanshan Wang",
+      "department": "Department of Health Information Management; Intelligent Systems Program",
+      "research_focus": "Clinical Natural Language Processing, Generative AI in Healthcare, Large Language Models",
+      "email": "yanshan.wang@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yanshan-wang",
+      "google_scholar": "https://scholar.google.com/citations?user=Ggy4_UcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab actively welcoming new PhD students",
+      "lab_or_projects": "PittNAIL (Clinical Natural Language Processing and Artificial Intelligence Innovation Laboratory) — Pioneering LLMs in clinical NLP",
+      "funding": "NIH/National Library of Medicine R01 (~$1.5m for ARISE-CARE)",
+      "sample_publications": [
+        "Mining Clinical Notes for Physical Rehabilitation Exercise Information: Natural Language Processing Algorithm Development and Validation Study (2024, JMIR)",
+        "Mitigating the risk of health inequity exacerbated by large language models (2025, NPJ Digital Medicine)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Highly active in clinical NLP and LLM ethics in healthcare.",
+      "sources": [
+        "https://www.shrs.pitt.edu/person/yanshan-wang/",
+        "https://pittnail.github.io/"
+      ]
+    },
+    {
+      "name": "Yu-Ru Lin",
+      "department": "Department of Informatics and Networked Systems",
+      "research_focus": "Computational Social Science, Text Mining, Political Networks, Social Media",
+      "email": "yurulin@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yurulin.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=9EeqDSEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PITT Computational Social Dynamics Lab (PICSO LAB)",
+      "funding": null,
+      "sample_publications": [
+        "GenAI vs. Human Fact-Checkers: Accurate Ratings, Flawed Rationales (2025, ACM TIST / Conference Paper)",
+        "The Dynamics of Political Narratives During the Russian Invasion of Ukraine (2023, Lecture Notes in Computer Science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on social media text analytics and recently Generative AI societal impacts.",
+      "sources": [
+        "https://www.dins.pitt.edu/people/yu-ru-lin",
+        "https://orcid.org/0000-0002-8497-3015"
+      ]
+    },
+    {
+      "name": "Ahmad P. Tafti",
+      "department": "Department of Health Information Management; Intelligent Systems Program",
+      "research_focus": "Health Informatics, Explainable AI, Medical Image Analysis, NLP for clinical texts",
+      "email": "tafti.ahmad@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aptafti.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pitt HexAI Research Laboratory",
+      "funding": "Oracle for Research Project; Mayo Clinic CDAs (Career Development Awards) Orthopedics Career Development awardee; CTSI",
+      "sample_publications": [
+        "Integrating word embedding neural networks with PubMed abstracts to extract keyword proximity of chronic diseases (2019, IEEE BHI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Borderline — applied domain. Primarily health informatics but actively uses word embeddings and NLP.",
+      "sources": [
+        "https://www.isp.pitt.edu/people/ahmad-p-tafti",
+        "https://aptafti.github.io/"
+      ]
+    },
+    {
+      "name": "Na-Rae Han",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Corpus Linguistics, NLP for Educational Assessment",
+      "email": "naraehan@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.pitt.edu/~naraehan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Robert Henderson Language Media Center (Director)",
+      "funding": "NCI grant (Twitter Mining for Nicotine/Tobacco Use)",
+      "sample_publications": [
+        "A Curious Class of Adpositional Multiword Expressions (MWE) in Korean (2026, MWE Conference)",
+        "The University of Pittsburgh English Language Institute Corpus (PELIC) (2022, IJLCR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Teaching Professor focusing heavily on applied computational linguistics.",
+      "sources": [
+        "https://sites.pitt.edu/~naraehan/",
+        "https://www.linguistics.pitt.edu/people/na-rae-han"
+      ]
+    },
+    {
+      "name": "Erin Walker",
+      "department": "Department of Computer Science",
+      "research_focus": "Artificial Intelligence, Human-Computer Interaction, Natural Language Processing",
+      "email": "eawalker@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "LRDC Grant ($900,000 to study robots in math classrooms)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment as Research Scientist in the Learning Research and Development Center.",
+      "sources": [
+        "https://www.cs.pitt.edu/people/full-time-faculty/erin-walker"
+      ]
+    },
+    {
+      "name": "Nils Murrugarra-Llerena",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing",
+      "email": "nem177@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Teaching Assistant Professor.",
+      "sources": [
+        "https://www.cs.pitt.edu/research/areas/natural-language-processing"
+      ]
+    },
+    {
+      "name": "Kevin Ashley",
+      "department": "School of Law; Department of Computer Science; Intelligent Systems Program",
+      "research_focus": "AI and Law, Computer Modeling of Legal Reasoning",
+      "email": "ashley@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Text Analytic Methods in Legal Studies (Co-founder)",
+      "funding": "NSF grants",
+      "sample_publications": [
+        "Artificial Intelligence and Legal Analytics: New Tools for Law Practice in the Digital Age (2017, Cambridge University Press)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Joint appointment. Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.sci.pitt.edu/people/kevin-ashley",
+        "https://www.law.pitt.edu/people/kevin-d-ashley"
+      ]
+    },
+    {
+      "name": "Alan Juffs",
+      "department": "Department of Linguistics",
+      "research_focus": "Second Language Acquisition, Corpus Linguistics",
+      "email": "juffs@pitt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ajuffs.github.io/",
+      "google_scholar": "https://scholar.google.nl/citations?user=BD2eE3YAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ELI Data Mining Group — Pitt ELI Corpus (PELIC)",
+      "funding": null,
+      "sample_publications": [
+        "Handle it in-house? Learner corpora frequency lists and lexical sophistication (2022, IJCL)",
+        "The University of Pittsburgh English Language Institute Corpus (PELIC) (2022, IJLCR)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Emeritus Professor, but active in publishing corpus linguistics research.",
+      "sources": [
+        "https://www.linguistics.pitt.edu/people/alan-juffs",
+        "https://ajuffs.github.io/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "university": "University of New Hampshire",
+  "short_name": "UNH",
+  "country": "United States",
+  "domain": "unh.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Laura Dietz",
+      "department": "Computer Science",
+      "research_focus": "Information Retrieval, Knowledge Graphs, Natural Language Processing, LLM-as-a-Judge, Retrieval-Augmented Generation (RAG)",
+      "email": "Laura.Dietz@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unh.edu/~dietz/",
+      "google_scholar": "https://scholar.google.com/citations?user=IIXpJ8oAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/85/5754",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TREMA (Text-based Retrieval, Evaluation, Machine-Learning and Analytics) Lab; TREC Auto-Judge 2026 Track",
+      "funding": "NSF CAREER: Utilizing Fine-grained Knowledge Annotations in Text Understanding and Retrieval",
+      "sample_publications": [
+        "Principles and Guidelines for the Use of LLM Judges (2025, ICTIR)",
+        "Auto-ARGUE: LLM-Based Report Generation Evaluation (2025, arXiv / 2026, SIGIR)",
+        "Talmud-IR: A Talmud-Inspired Interface for Discussing RAG Response Quality (2026, ECIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ceps.unh.edu/person/laura-dietz",
+        "https://www.cs.unh.edu/~dietz/",
+        "https://trec-auto-judge.cs.unh.edu/"
+      ]
+    },
+    {
+      "name": "Samuel Carton",
+      "department": "Computer Science",
+      "research_focus": "Human-centered NLP, Interpretability, Language Models, Human-AI Collaboration",
+      "email": "Samuel.Carton@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shcarton.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Zx7iVcUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "Preference Learning from Physics-Based Feedback: Tuning Language Models to Design BCC/B2 Superalloys (2025, NeurIPS)",
+        "Human-AI Collaboration via Conditional Delegation: A Case Study of Content Moderation (2024, CHI)",
+        "What to Learn, and How: Toward Effective Learning from Rationales (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ceps.unh.edu/person/samuel-carton",
+        "https://shcarton.github.io/"
+      ]
+    },
+    {
+      "name": "Wheeler Ruml",
+      "department": "Computer Science",
+      "research_focus": "AI, Heuristic Search, Automated Planning, LLM-based Path Planning, AI Tutoring Systems",
+      "email": "Wheeler.Ruml@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unh.edu/~ruml/",
+      "google_scholar": "https://scholar.google.com/citations?user=3idW4TkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "UNH AI Group",
+      "funding": null,
+      "sample_publications": [
+        "LLMTutorBench: A Benchmark for University-level TCS AI Tutoring Systems (2026, SIGCSE TS)",
+        "Is This a Good Decision? Action Optimality Checking in Classical Planning (2025, ECAI)",
+        "LLM-Advisor: An LLM Benchmark for Cost-efficient Path Planning across Multiple Terrains (2024, Unspecified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Notes on personal page indicate he is happy to work with admitted students interested in AI, though they must apply through the university",
+      "sources": [
+        "https://ceps.unh.edu/person/wheeler-ruml",
+        "https://www.cs.unh.edu/~ruml/"
+      ]
+    },
+    {
+      "name": "Marek Petrik",
+      "department": "Computer Science",
+      "research_focus": "Reinforcement Learning, Robust Optimization, Integration of Large Language Models with Contextual Bandits, RLHF",
+      "email": "Marek.Petrik@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://marek.petrik.us/",
+      "google_scholar": "https://scholar.google.com/citations?user=yT-xSLoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UNH AI Group",
+      "funding": null,
+      "sample_publications": [
+        "On the Impact of Fine-Tuning on Chain-of-Thought Reasoning in LLMs (2025, NAACL)",
+        "A Hierarchical Planning Framework for LLM-based Web Agents (2024, EMNLP / ICLR workshop)",
+        "Enabling Intelligent Interactions between an Agent and an LLM: A Reinforcement Learning Approach (2024, RLC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Personal page explicitly states currently unable to take on new PhD students",
+      "sources": [
+        "https://ceps.unh.edu/person/marek-petrik",
+        "https://marek.petrik.us/"
+      ]
+    },
+    {
+      "name": "Momotaz Begum",
+      "department": "Computer Science",
+      "research_focus": "Assistive Robotics, Human-Robot Interaction, Language-Guided Robot Motion, LLMs for PDDL Problem Generation",
+      "email": "Momotaz.Begum@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unh.edu/~mbegum/",
+      "google_scholar": "https://scholar.google.com/citations?user=YP9KtBQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Assistive Robotics Lab",
+      "funding": null,
+      "sample_publications": [
+        "BRIDGE: Bidirectional Communication System Using LLMs for Assistive Robots (2026, Unspecified/arXiv)",
+        "Integrating skill knowledge and multimodal information to enhance 3C assembly skills (2024, IEEE/Unspecified)",
+        "Using Large Language Models to Modify Robot Behavior in Response to Natural Language Prompts (2023, UNH Master's Thesis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directed research specifically leveraging LLMs (GPT-4) to dynamically alter robotic behavior via PDDL",
+      "sources": [
+        "https://ceps.unh.edu/person/momotaz-begum",
+        "https://www.cs.unh.edu/~mbegum/"
+      ]
+    },
+    {
+      "name": "Diliang Chen",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Smart Healthcare, Wearables, Multimodal LLMs for Gait Analysis, Clinical NLP",
+      "email": "Diliang.Chen@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.usnh.edu/diliangchen/people/",
+      "google_scholar": "https://scholar.google.com/citations?user=toPpz9kAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Smart Wearable and Sensing Systems Laboratory",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "Using Large Language Model to Generate ESG Report for Healthcare Organizations in Taiwan (2026, Springer Book Chapter)",
+        "Trigger-Finder: A Real-Time Freezing-of-Gait Trigger Detection System Using an Instruction-Tuned Multimodal Large Language Model (2025, CHASE)",
+        "DuetML: Human-LLM Collaborative Machine Learning Framework for Non-Expert (2024, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain focus; highly active in VLM/LLM usage within healthcare settings",
+      "sources": [
+        "https://ceps.unh.edu/person/diliang-chen",
+        "https://sites.usnh.edu/diliangchen/people/"
+      ]
+    },
+    {
+      "name": "MD Shaad Mahmud",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Bioengineering, NLP for Route Generation Analytics, Medical Text & Image Reasoning via LLMs",
+      "email": "MDShaad.Mahmud@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Md-Shaad-Mahmud-Lab-3",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Remote Sensing Lab",
+      "funding": null,
+      "sample_publications": [
+        "Medical Text and Image Reasoning for Radiation Oncology via Large Language Model (2025, ISBI)",
+        "Can Machine Learning Standardize Rock Climbing Route Difficulty? (2025, Frontiers in Sport and Active Living)",
+        "MambaVoiceCloning: Efficient and Expressive Text-to-Speech via State-Space Modeling and Diffusion Control (2026, ICLR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain focus; utilizes NLP and LLMs heavily for healthcare algorithms",
+      "sources": [
+        "https://ceps.unh.edu/person/md-shaad-mahmud",
+        "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1512010/full"
+      ]
+    },
+    {
+      "name": "Aleksey Charapko",
+      "department": "Computer Science",
+      "research_focus": "Distributed Systems, Agentic Data Systems, Large Language Model Inference Scaling",
+      "email": "Aleksey.Charapko@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://charap.co/",
+      "google_scholar": "https://scholar.google.com/citations?user=lZEtYhgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "A Case for Simulation-Driven Resilience in Agentic Data Systems (2026, SAO Workshop / CAIS)",
+        "Internevo: Efficient long-sequence large language model training via hybrid parallelism and redundant sharding (2024, arXiv)",
+        "Linearizable Low-latency Reads at the Edge (2023, SIGMOD)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core systems focus but heavily engaged in infrastructure supporting agentic LLMs",
+      "sources": [
+        "https://ceps.unh.edu/person/aleksey-charapko",
+        "https://charap.co/about-me/"
+      ]
+    },
+    {
+      "name": "Dongpeng Xu",
+      "department": "Computer Science",
+      "research_focus": "Software Security, Malware Analysis, Code Deobfuscation via LLMs",
+      "email": "Dongpeng.Xu@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unh.edu/~dxu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UNH SoftSec Group",
+      "funding": null,
+      "sample_publications": [
+        "Towards LLM-Based Analysis of Virtualization-Obfuscated Code through Automated Data Generation (2026, Unspecified)",
+        "ChatDEOB: An Effective Deobfuscation Method Based on Large Language Model (2024, arXiv)",
+        "Software Obfuscation with Non-Linear Mixed Boolean-Arithmetic Expressions (2021, ICICS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://ceps.unh.edu/person/dongpeng-xu",
+        "https://www.cs.unh.edu/~dxu/"
+      ]
+    },
+    {
+      "name": "Andrew Kun",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Human-Computer Interaction, In-Vehicle Interfaces, LLM-Assisted Group Ideation",
+      "email": "Andrew.Kun@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.andrewkun.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UNH Human-Computer Interaction Lab",
+      "funding": null,
+      "sample_publications": [
+        "AI-Augmented Brainwriting: Investigating the use of LLMs in group ideation (2024, CHI)",
+        "Toward Enhancing Ideation through Collaborative Group-AI Brainwriting (2024, IUI Workshops)",
+        "The Future of Work and Wellbeing: From Automated Vehicles to Working from Home (2022, Dagstuhl Seminar)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://ceps.unh.edu/person/andrew-kun",
+        "https://www.andrewkun.com/"
+      ]
+    },
+    {
+      "name": "Qiaoyan Yu",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Hardware Security, Virtualization Obfuscation Analysis via LLMs, Hardware Debugging",
+      "email": "Qiaoyan.Yu@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.usnh.edu/qyu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Reliable and Secure Circuits & Systems Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "Towards LLM-Based Analysis of Virtualization-Obfuscated Code through Automated Data Generation (2026, Unspecified)",
+        "WaferLLM: Large Language Model Inference at Wafer Scale (2025, arXiv)",
+        "LLM4SecHW: Leveraging Domain-Specific Large Language Model for Hardware Debugging (2023, AsianHOST)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://ceps.unh.edu/person/qiaoyan-yu",
+        "https://sites.usnh.edu/qyu/"
+      ]
+    },
+    {
+      "name": "Arezoo Hasankhani",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Power Systems, Smart Grids, LLM-based Grid Control, Predictive Diagnostics via NLP",
+      "email": "Arezoo.Hasankhani@unh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Smart Grid Data Analytics",
+      "funding": null,
+      "sample_publications": [
+        "LLMASC: Large Language Model-Guided Consensus Decision for Smart Grid (2026, Unspecified)",
+        "PowerGPT: Predictive diagnostics for power transformers leveraging NLP (2025, Unspecified)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://ceps.unh.edu/person/arezoo-hasankhani",
+        "https://www.fau.edu/engineering/research/fpl-center-intelligent-energy-technologies/people/"
+      ]
+    }
+  ]
+}

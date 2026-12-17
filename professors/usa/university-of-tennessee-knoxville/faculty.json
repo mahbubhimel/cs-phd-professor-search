@@ -1,0 +1,314 @@
+{
+  "university": "University of Tennessee, Knoxville",
+  "short_name": "UTK",
+  "country": "United States",
+  "domain": "utk.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-28",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Dongsheng Ding",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Constrained reinforcement learning, generative modeling, alignment and composition of diffusion and large language models (LLMs)",
+      "email": "dongshed@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dongshed.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=XEL5qN0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are interested, please email me your CV",
+      "lab_or_projects": null,
+      "funding": "Generative Artificial Intelligence (GenAI) Faculty Fellowship, UTK (2026)",
+      "sample_publications": [
+        "Composition and alignment of diffusion models using constrained learning (2026, NeurIPS)",
+        "Constrained diffusion models via dual training (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eecs.utk.edu/people/dongsheng-ding/",
+        "https://dongshed.github.io/"
+      ]
+    },
+    {
+      "name": "Mohamed Akrout",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Zero-knowledge LLM hallucination detection, dynamical systems prediction for LLMs, AI-driven healthcare",
+      "email": "makrout@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://makrout.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/217/2170",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC postdoctoral fellowship (2024)",
+      "sample_publications": [
+        "Zero-knowledge LLM hallucination detection and mitigation through fine-grained cross-model consistency (2025, EMNLP)",
+        "Low-Cost Black-Box Detection of LLM Hallucinations via Dynamical System Prediction (2026, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eecs.utk.edu/people/mohamed-akrout/",
+        "https://makrout.github.io/"
+      ]
+    },
+    {
+      "name": "Tirthankar Ghosal",
+      "department": "Bredesen Center for Interdisciplinary Research and Graduate Education; Joint appointment: Oak Ridge National Laboratory",
+      "research_focus": "LLMs for Science, Scientific Hypothesis Generation, Agentic AI, RAG, NLP for Peer Reviews",
+      "email": "tghosal@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tirthankarghosal.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Lbrvts4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Fully funded PhD Opportunities in AI (NLP) for Science at the Bredesen Center",
+      "lab_or_projects": "AI for Operations (AI4Ops) program at ORNL",
+      "funding": "DOE-EERE (Department of Energy - Energy Efficiency and Renewable Energy) grant (UT-ORII); PI of Agentic Software project for Quantum HPC (ORNL - Oak Ridge National Laboratory)",
+      "sample_publications": [
+        "Retrieval-Augmented Generation (RAG) systems: Progress, gaps, and future directions (2025, ArXiv)",
+        "Can Large Language Models Unlock Novel Scientific Research Ideas? (2026, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (t<last-name> at utk dot edu).",
+      "sources": [
+        "https://www.tirthankarghosal.com/",
+        "https://www.ornl.gov/staff-profile/tirthankar-ghosal"
+      ]
+    },
+    {
+      "name": "Fnu Suya",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Trustworthy Generative AI, adversarial machine learning, security-critical ML applications",
+      "email": "fsuya@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fsuya.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/211/7696",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for self-motivated students to work on trustworthy ML; fill out questionnaire",
+      "lab_or_projects": "Investigating custom hardware vulnerabilities interacting with AI models (HAMLOCKs)",
+      "funding": "AI TechX seed grant with Cisco ($60,000)",
+      "sample_publications": [
+        "What Distributions are Robust to Indiscriminate Poisoning Attacks for Linear Learners? (2023, NeurIPS)",
+        "SoK: Pitfalls in Evaluating Black-Box Attacks (2024, IEEE SaTML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from suya[at]utk[dot]edu on personal page, cross-checked with official profile.",
+      "sources": [
+        "https://eecs.utk.edu/people/fnu-suya/",
+        "https://fsuya.org/"
+      ]
+    },
+    {
+      "name": "Benjamin D. Horne",
+      "department": "School of Information Sciences; Joint appointment: Bredesen Center Data Science and Engineering",
+      "research_focus": "Computational social science, NLP, analyzing disinformation and malign influence in media, LLM representations in public discourse",
+      "email": "bhorne6@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://benjamindhorne.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=T47ya5QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CCI Information Integrity Institute",
+      "funding": "Minerva Research Initiative and Minerva Defense Education and Civilian University Research Partnership (ONR - Office of Naval Research)",
+      "sample_publications": [
+        "AI as We Describe It: How Large Language Models and Their Applications in Health are Represented Across Channels of Public Discourse (2026, CHI)",
+        "NELA-GT-2021: A Large Multi-Labelled News Dataset for the Study of Misinformation in News Articles (2022, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://faculty.utk.edu/Benjamin.Horne",
+        "https://benjamindhorne.github.io/"
+      ]
+    },
+    {
+      "name": "Arpan Biswas",
+      "department": "UT-Oak Ridge Innovation Institute",
+      "research_focus": "RAG systems, LLMs for crystalline materials discovery, physics-informed AI, Bayesian optimization",
+      "email": "abiswas5@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://utorii.com/arpan-biswas/",
+      "google_scholar": "https://scholar.google.com/citations?user=CGqi9FAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Arpan Biswas Lab — Application of AI in expensive systems",
+      "funding": "University of Tennessee startup funding",
+      "sample_publications": [
+        "Retrieval-Augmented Generation (RAG) represents a major advancement in natural language processing (NLP) (2025, ArXiv)",
+        "LLMs, RAG systems, and agents in crystalline materials discovery and characterization: A systematic review (2026, MRS Bulletin)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://utorii.com/arpan-biswas/",
+        "https://scholar.google.com/citations?user=CGqi9FAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Nasir Eisty",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Empirical Software Engineering, Scientific Software Quality, AI-Assisted Testing via LLMs, AI-driven Peer Code Review",
+      "email": "neisty@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nasireisty.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open to Collaborators, welcoming students",
+      "lab_or_projects": "SAIL — Software Analytics and Intelligence Lab (Director)",
+      "funding": "Better Scientific Software (BSSw) 2020 Fellow Award by U.S. DOE",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joined UTK in Fall 2025.",
+      "sources": [
+        "https://eecs.utk.edu/people/nasir-eisty/",
+        "https://nasireisty.com/"
+      ]
+    },
+    {
+      "name": "Fei Liu",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Embodied AI, perception-action coupling, visual learning, cross-embodiment skill generalization, surgical robotics",
+      "email": "fliu33@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lnnx2006.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=fbYyhmAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective PhD/Visiting students: Please contact me through my email",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "JIGGLE: An Active Sensing Framework for Boundary Parameters Estimation in Deformable Surgical Environments (2024, Robotics: Science and Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research primarily focuses on robotics and Embodied AI.",
+      "sources": [
+        "https://eecs.utk.edu/people/fei-liu/",
+        "https://lnnx2006.github.io/"
+      ]
+    },
+    {
+      "name": "Milan Parmar",
+      "department": "College of Emerging and Collaborative Studies; Joint appointment: Department of Electrical Engineering and Computer Science",
+      "research_focus": "Applied Artificial Intelligence, Data Science, Natural Language Processing (NLP)",
+      "email": "mparmar3@utk.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://directory.utk.edu/",
+      "website": "https://cecs.utk.edu/milan-parmar/",
+      "google_scholar": "https://scholar.google.com/citations?user=TV396CYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A review of convolutional neural networks in computer vision (2024, Artificial Intelligence Review)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Teaching Associate Professor, primarily focused on applied AI and data science education.",
+      "sources": [
+        "https://cecs.utk.edu/milan-parmar/",
+        "https://github.com/milaan9"
+      ]
+    },
+    {
+      "name": "Edmon Begoli",
+      "department": "Department of Electrical Engineering and Computer Science; Joint appointment: Oak Ridge National Laboratory",
+      "research_focus": "Resilient AI/ML systems, text data analysis, AI security, Clinical NLP, Synthetic mental health notes",
+      "email": "ebegoli@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.utk.edu/~ebegoli/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ORNL (Oak Ridge National Laboratory) Center for AI Security Research (CAISER) - Director",
+      "funding": "Google Cloud Research Innovator; DARPA SABER",
+      "sample_publications": [
+        "Rosetta Balcanica: Deriving a Gold Standard Neural Machine Translation (NMT) Parallel Dataset (2024, LoResMT - Low-Resource Machine Translation)",
+        "SynthNotes: A Generator Framework for High-volume, High fidelity Synthetic Mental Health Notes (2018, Big Data)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint Faculty Professor. Instructor for COSC 524 Natural Language Processing.",
+      "sources": [
+        "https://web.eecs.utk.edu/~ebegoli/",
+        "https://www.ornl.gov/staff-profile/edmon-begoli"
+      ]
+    },
+    {
+      "name": "Hector Santos-Villalobos",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Computational imaging, computer vision, multi-modal content understanding, AI-driven precision medicine",
+      "email": "hsantosv@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.utk.edu/people/hector-santos-villalobos/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "UT-Oak Ridge Innovation Institute's Science Alliance award",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research primarily focuses on computational imaging and medical vision.",
+      "sources": [
+        "https://eecs.utk.edu/people/hector-santos-villalobos/"
+      ]
+    },
+    {
+      "name": "Amir Sadovnik",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Computer Vision, Machine Learning, Natural Language Generation, Vision-Language multimodal understanding",
+      "email": "asadovnik@utk.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.utk.edu/~asadovni/about.html",
+      "google_scholar": "https://scholar.google.com/citations?user=OBuu9_YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unaligned Sequence Similarity Search Using Deep Learning (2019, BIBM - Bioinformatics and Biomedicine)",
+        "Spoken Attributes: Mixing Binary and Relative Attributes to Say the Right Thing (2013, ICCV - International Conference on Computer Vision)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most relevant NLP/Vision-Language work predates 2020.",
+      "sources": [
+        "https://eecs.utk.edu/people/amir-sadovnik/",
+        "https://web.eecs.utk.edu/~asadovni/"
+      ]
+    }
+  ]
+}

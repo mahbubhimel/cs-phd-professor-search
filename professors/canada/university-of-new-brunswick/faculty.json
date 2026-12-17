@@ -1,0 +1,325 @@
+{
+  "university": "University of New Brunswick",
+  "short_name": "UNB",
+  "country": "Canada",
+  "domain": "unb.ca",
+  "collected": "2026-07-03",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Paul Cook",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Lexical semantics, Multiword expressions, LLMs for stance detection, Applications of NLP in lexicography",
+      "email": "paul.cook@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cs.unb.ca/~ccook1/",
+      "google_scholar": "https://scholar.google.com/citations?user=lJzulN0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automatically Identifying Changes in the Semantic Orientation of Words (2015, CL)",
+        "Finetuning language models for stance detection (2023, SemEval)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Interim Director of the Research Institute in Data Science and Artificial Intelligence (RIDSAI). Featured in the New York Times for his work using computational techniques to find novel words by analyzing posts on Twitter.",
+      "sources": [
+        "https://www.cs.unb.ca/people/ccook1",
+        "https://scholar.google.com/citations?user=lJzulN0AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Mahtab Sarvmaili",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Explainable AI (XAI), LLM-powered systems, Agentic AI, Retrieval-Augmented Generation (RAG), Privacy and Safety, Security and Robustness",
+      "email": "mahtab.sarvmaili@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rai.cs.unb.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=U-El3YwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively lists 'Join the Lab' on RAI lab website. Prospective students should directly contact Dr. Sarvmaili before the official UNB application deadline (typically December/January for Fall entry), attaching their CV, transcripts, and a statement of interest focused on responsible/agentic AI.",
+      "lab_or_projects": "Responsible AI Research Lab (RAI) — Director",
+      "funding": null,
+      "sample_publications": [
+        "A modularized framework for explaining hierarchical attention networks on text classifiers (2022, arXiv)",
+        "Accepted paper at ICLR-2025 (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Transitioned to Assistant Professor at UNB recently (late 2025) from Dalhousie University's DAMLR. Directs the Responsible AI (RAI) Lab focusing heavily on LLMs and Agents.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/sarvmaili-mahtab.html",
+        "https://scholar.google.com/citations?user=U-El3YwAAAAJ&hl=en",
+        "https://rai.cs.unb.ca/"
+      ]
+    },
+    {
+      "name": "Saqib Hakak",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Natural Language Processing, LLM for Fact-Checking, RAG pipelines, Cybersecurity, Fake news detection",
+      "email": "saqib.hakak@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "IBM Project (past)",
+      "sample_publications": [
+        "Fathom: A Fast and Modular RAG Pipeline for Fact-Checking (2025, FEVER/ACL)",
+        "Larger-scale transformers for multilingual masked language modeling (2021, arXiv)",
+        "Approaches for preserving content integrity of sensitive online arabic content (2019, IPM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works within the Canadian Institute for Cybersecurity (CIC).",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/hakak-saqib.html",
+        "https://aclanthology.org/2025.fever-1.20/"
+      ]
+    },
+    {
+      "name": "Andrew Fisher",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Large language models, Community health AI, AI-driven construction intelligence, NLP-based surveillance systems, Lightweight and responsible AI, Interpretability",
+      "email": "andrew.fisher@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=MhVneNwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for a 'Fully Funded Master's Position in Applied AI, Machine Learning, and NLP' (December 2025 deadline for Fall 2026 entry). To apply, prospective students should email Dr. Fisher with a CV, unofficial transcripts, and a brief statement outlining their research interests alignment and proposed topic.",
+      "lab_or_projects": "PHAC - Substance Use Monitoring — developing an innovative NLP-based surveillance system to monitor substance-related harms in real-time across media channels",
+      "funding": "Public Health Agency of Canada (PHAC) Enhanced Surveillance for Chronic Disease Program",
+      "sample_publications": [
+        "Comparison of moderated and unmoderated remote usability sessions for web-based simulation software (2022, HCI)",
+        "Development of Simulation and Machine Learning Solutions for Social Issues (2020, PeerJ CS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong recent recruiting signal for NLP/LLM students. Collaborates on major public health NLP systems.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/fisher-andrew.html",
+        "https://scholar.google.com/citations?user=MhVneNwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Christopher J. O. Baker",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP) techniques for biomedical literature, Semantic data federation",
+      "email": "bakerc@unb.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.unb.ca/faculty-staff/directory/science-ase-cs/baker-christopher.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IPSNP Computing Inc. (Co-founder and CEO)",
+      "funding": null,
+      "sample_publications": [
+        "Linking DNA Metabarcoding and Text Mining to Create Network-Based Biomonitoring Tools",
+        "Automated workflow for mining mutation annotations from full-text biomedical literature using natural language processing (NLP) techniques"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Based at UNB Saint John campus. Focuses on BioNLP and data integration. Most active NLP work appears slightly older or enterprise-focused.",
+      "sources": [
+        "https://www.unb.ca/saintjohn/sase/dept/cs/people.html",
+        "https://www.researchgate.net/profile/Christopher-Baker-5"
+      ]
+    },
+    {
+      "name": "Roozbeh Razavi-Far",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Adversarial Machine Learning, Trustworthy AI, Large Language Models (LLMs) for software security, AI-driven malware analysis",
+      "email": "roozbeh.razavi-far@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GpKjdiwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/41/7578",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy and Secure AI (TSAI) Lab — Director",
+      "funding": "NSERC-DG (Natural Sciences and Engineering Research Council - Discovery Grant), NSERC-ECR (Early Career Researcher supplement), NBIF (New Brunswick Innovation Foundation), NCC R&D (National Cybersecurity Consortium Research and Development), MITACS (Mathematics of Information Technology and Complex Systems)",
+      "sample_publications": [
+        "Asm2SrcEval: Evaluating Large Language Models for Assembly to Source Code Translation (2025, NeurIPS)",
+        "Large language model (LLM) for software security: Code analysis, malware analysis, reverse engineering (2026, Journal of Information Security and Applications)",
+        "Divided We Fall: Defending against adversarial attacks via soft-gated fractional mixture-of-experts (2026, Information Sciences)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Stanford Top 2% cited researcher. Strong recent LLM focus in cybersecurity.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/razavi-far-roozbeh.html",
+        "https://scholar.google.com/citations?user=GpKjdiwAAAAJ&hl=en",
+        "https://dblp.org/pid/41/7578"
+      ]
+    },
+    {
+      "name": "Ali A. Ghorbani",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Cybersecurity, Machine Learning, LLMs for malware analysis, Graph-enhanced LLMs",
+      "email": "ghorbani@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unb.ca/~ghorbani/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Canadian Institute for Cybersecurity (CIC) — Founding Director",
+      "funding": "Tier 1 Canada Research Chair in Cybersecurity",
+      "sample_publications": [
+        "Integrating Graphs, Large Language Models, and Agents: Reasoning and Retrieval (2026, arXiv)",
+        "SBAN: A Framework & Multi-Dimensional Dataset for Large Language Model Pre-Training and Software Code Mining (2025, HF Papers)",
+        "Asm2SrcEval: Evaluating Large Language Models for Assembly to Source Code Translation (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly influential Tier 1 CRC. Frequent co-author on cutting-edge LLM security papers.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/ghorbani-ali.html",
+        "https://www.cs.unb.ca/~ghorbani/"
+      ]
+    },
+    {
+      "name": "Sajjad Dadkhah",
+      "department": "Faculty of Computer Science",
+      "research_focus": "AI-driven cybersecurity, Large Language Models (LLMs) for phishing detection, Agentic AI, Intrusion detection systems",
+      "email": "sdadkhah@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.unb.ca/people/sdadkhah",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mastercard IoT Research Lab",
+      "funding": "Canada Mastercard IoT Research Chair ($1.75M)",
+      "sample_publications": [
+        "A Lightweight Defense Mechanism against Next Generation of Phishing Emails using Distilled Attention-Augmented BiLSTM (2026, arXiv)",
+        "Triple-R Automatic Reasoning for Fact Verification Using Language Models (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "R&D Team Lead at CIC. Highly active in LLM-driven security defenses.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/computer-science/dadkhah-sajjad.html",
+        "http://www.cs.unb.ca/people/sdadkhah"
+      ]
+    },
+    {
+      "name": "Kalikinkar Mandal",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Privacy-preserving machine learning, Federated Learning, NLP for Intrusion Detection",
+      "email": "kmandal@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=kEx0lTsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/29/5044",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'looking for highly motivated PhD and Master's students who will work on cybersecurity and privacy in smart grid.' Applicants should reach out via email providing their CV, transcripts, and a targeted research proposal prior to the December-January Canadian graduate application deadlines.",
+      "lab_or_projects": null,
+      "funding": "NB Power Cybersecurity Research Chair",
+      "sample_publications": [
+        "CANLP: Intrusion Detection for Controller Area Networks Using Natural Language Processing and Embedded Machine Learning (2025, IEEE TDSC)",
+        "PrivFL: Practical Privacy-preserving Federated Regressions (2020, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is Cryptography, but recently published an IEEE TDSC paper utilizing NLP for CAN bus security.",
+      "sources": [
+        "http://www.cs.unb.ca/~kmandal/",
+        "https://dblp.org/pid/29/5044"
+      ]
+    },
+    {
+      "name": "Debasmita Mukherjee",
+      "department": "Department of Electrical and Computer Engineering & Dr. J. Herbert Smith Centre for Technology Management and Entrepreneurship",
+      "research_focus": "Safe Human-Robot Collaboration, Explainable AI, LLM Agent Personality, Affective Computing, Industry 5.0, Personalizing deep learning models to user behaviors",
+      "email": "debasmita.mukherjee@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=uYG3DZAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/17/2784",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Model Agent Personality and Response Appropriateness: Evaluation by Human Linguistic Experts, LLM-as-Judge, and Natural Language Processing Model (2025, arXiv)",
+        "Towards Inclusive Gendered Embodiment: Designing AI Agents Based on Sociological Gender Theories (2025, ACM Multimedia in Asia)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "PhD from UBC (2023). Jointly affiliated with Dr. J. Herbert Smith Centre for Technology Management and Entrepreneurship. Active in LLM-as-judge, affective computing, and NLP frameworks for real-world deployment.",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/j-herbert-smith-centre-tme/mukherjee-debasmita.html",
+        "https://scholar.google.com/citations?user=uYG3DZAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Francis Palma",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Source Code Analysis and Natural Language Processing (NLP), Empirical Software Engineering, Machine Learning",
+      "email": "francis.palma@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://francis-palma.net",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Pushing Feelings: Emotion and Sentiment in Software Commit Messages (2025, Preprint)",
+        "Specification and Detection of SOA Antipatterns in Web Services (2014, TSE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses NLP for Software Engineering analysis (commit sentiment, code analysis).",
+      "sources": [
+        "https://www.cs.unb.ca/people/x8kq8",
+        "https://www.unb.ca/faculty-staff/directory/computer-science/palma-francis.html"
+      ]
+    },
+    {
+      "name": "Hong Chen",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Generative AI and large language models (LLMs) for communications, Semantic communications, Edge intelligence",
+      "email": "hong.chen@unb.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Cisco Research Chair in IoT",
+      "sample_publications": [
+        "Joint Computation Offloading and Radio Resource Allocations in Wireless Cellular Networks (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explicitly lists 'Generative AI and large language models (LLMs)' as a stated research interest for 6G networking. Flag: Confirmed through only one source (department directory).",
+      "sources": [
+        "https://www.unb.ca/faculty-staff/directory/engineering-electrical-and-computer/chen-hong.html"
+      ]
+    }
+  ]
+}

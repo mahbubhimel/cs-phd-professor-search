@@ -1,0 +1,313 @@
+{
+  "university": "Air Force Institute of Technology",
+  "short_name": "AFIT",
+  "country": "United States",
+  "domain": "afit.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Phillip M. LaCasse",
+      "department": "Department of Operational Sciences (Data Science)",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Word Sense Disambiguation (WSD), Sentiment Analysis",
+      "email": "phillip.lacasse@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=_LZbQMAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "$229K in research funding for student research supporting the Army, Air Force, and DoD (Department of Defense)",
+      "sample_publications": [
+        "Leveraging large language models for word sense disambiguation (2024, Neural Computing & Applications)",
+        "Emotion classification of Indonesian tweets using bidirectional LSTM (Long Short-Term Memory) (2023, Neural Computing and Applications)",
+        "Social network analysis of Twitter interactions: a directed multilayer network approach (2023, Social Network Analysis and Mining)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Teaches/advises in the Data Science MS (Master of Science) program. Heavily involved in recent LLM/NLP applications for text mining and emotion classification. Teaches OPER 655 – Text Mining.",
+      "sources": [
+        "https://www.afit.edu/BIOS/bio.cfm?facID=615",
+        "https://scholar.google.com/citations?user=_LZbQMAAAAAJ",
+        "https://www.researchgate.net/publication/387225736_Leveraging_large_language_models_for_word_sense_disambiguation"
+      ]
+    },
+    {
+      "name": "Neil C. Ranly",
+      "department": "Department of Operational Sciences (Data Science)",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Generative AI (Artificial Intelligence), Information Extraction",
+      "email": "neil.ranly@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=lDHbMrAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Supervising thesis research on Contract Quality Feature Extraction Using LLM",
+      "funding": null,
+      "sample_publications": [
+        "Introduction to the Minitrack on Natural Language Processing and Large Language Models Supporting Data Analytics for System Sciences (2025, HICSS (Hawai'i International Conference on System Sciences))",
+        "Leveraging large language models for word sense disambiguation (2024, Neural Computing & Applications)",
+        "Evaluating Summarization Quality of Locally Hosted 3-Billion Parameter Large Language Models (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-chaired the HICSS minitrack on NLP and LLMs; actively publishes in LLM evaluation and NLP pipelines.",
+      "sources": [
+        "https://www.afit.edu/BIOS/bio.cfm?facID=813",
+        "https://scholarspace.manoa.hawaii.edu/bitstreams/edd4e373-3f14-4dad-ac07-92edece38cd7/download",
+        "https://scholar.google.com/citations?user=lDHbMrAAAAAJ"
+      ]
+    },
+    {
+      "name": "Torrey Wagner",
+      "department": "Department of Systems Engineering & Management (Data Analytics)",
+      "research_focus": "Predictive and Generative AI (Artificial Intelligence), Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP)",
+      "email": "torrey.wagner.2@us.af.mil",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Feasibility Evaluation of Secure Offline Large Language Models with Retrieval-Augmented Generation for CPU (Central Processing Unit)-Only Inference (2025, Information)",
+        "Impact of retrieval augmented generation and large language model complexity on undergraduate exams created and taken by AI agents (2025, Data & Policy)",
+        "AFIT Generative AI Teaching Guidebook (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Department is Systems Engineering & Management; eligibility justified via his role in the Data Analytics graduate certificate program and primary research in AI/LLMs.",
+      "sources": [
+        "https://www.afit.edu/bios/bio.cfm?facID=432",
+        "https://scholar.afit.edu/cgi/viewcontent.cgi?article=3582&context=facpub",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/498B8CB29AA37695AC5EACBE1B2089B4/S2632324925100242a.pdf/impact-of-retrieval-augmented-generation-and-large-language-model-complexity-on-undergraduate-exams-created-and-taken-by-ai-agents.pdf"
+      ]
+    },
+    {
+      "name": "William N. Caballero",
+      "department": "Department of Operational Sciences (Data Science)",
+      "research_focus": "Large Language Models (LLMs) in National Security, Adversarial Machine Learning, Bayesian Analysis",
+      "email": "william.caballero@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=vxe0gLYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "On Large Language Models in National Security Applications (2025, Stat)",
+        "Predicting success in United States Air Force pilot training using machine learning techniques (2022, Socio-Economic Planning Sciences)",
+        "Adversarial Machine Learning and Adversarial Risk Analysis in Multi-Source Command and Control (2021, SPIE (Society of Photo-Optical Instrumentation Engineers))"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Recent impactful publication specifically analyzing LLM use cases and vulnerabilities in national security. Official email verified via recent publications.",
+      "sources": [
+        "https://www.afit.edu/BIOS/bio.cfm?facID=803",
+        "https://arxiv.org/abs/2407.03453",
+        "https://openreview.net/profile?id=~William_N._Caballero1"
+      ]
+    },
+    {
+      "name": "Brett J. Borghetti",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Artificial Intelligence (AI), Machine Learning, Deep Learning, Generative AI Education, Natural Language Processing (NLP) applied to semantic matching",
+      "email": "brett.borghetti@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Z6vGQasAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AFIT Generative AI Teaching Guidebook Synopsis (2025)",
+        "Analysis and Requirement Generation for Defense Intelligence Search: Addressing Data Overload through Human–AI Agent System Design for Ambient Awareness (2023, Systems)",
+        "Evaluating Semantic Matching Techniques for Technical Documents (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-authored the university's Generative AI Teaching Guidebook and advises Masters/PhD theses involving NLP and text mining for intelligence search.",
+      "sources": [
+        "https://www.afit.edu/bios/bio.cfm?facID=18",
+        "https://apps.dtic.mil/sti/trecms/pdf/AD1166917.pdf",
+        "https://scholar.google.com/citations?user=Z6vGQasAAAAJ"
+      ]
+    },
+    {
+      "name": "Bruce A. Cox",
+      "department": "Department of Operational Sciences (Data Science)",
+      "research_focus": "Natural Language Processing (NLP), Generative Adversarial Networks (GANs), Emotion Classification",
+      "email": "bruce.cox@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Natural language processing analysis of online reviews for small business: extracting insight from small corpora (2024, Annals of Operations Research)",
+        "Emotion classification of Indonesian tweets using bidirectional LSTM (Long Short-Term Memory) (2023, Neural Computing and Applications)",
+        "Aircraft Detection from Satellite Imagery Using Synthetic Data (2025, Journal of Defense Modeling & Simulation)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Serves as chair of the Data Science Master's program. Active co-author on several NLP and sentiment analysis papers. Official email verified via recent publications.",
+      "sources": [
+        "https://www.afit.edu/BIOS/bio.cfm?facID=410",
+        "https://sciprofiles.com/profile/610278?utm_source=mdpi.com&utm_medium=website&utm_campaign=avatar_name",
+        "https://www.researchgate.net/scientific-contributions/Bruce-Cox-2239066329"
+      ]
+    },
+    {
+      "name": "Brent T. Langhals",
+      "department": "Department of Systems Engineering and Management (Information Resource Management)",
+      "research_focus": "Data Analytics, Secure Offline Large Language Models (LLMs), Retrieval-Augmented Generation (RAG)",
+      "email": "brent.langhals@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Feasibility Evaluation of Secure Offline Large Language Models with Retrieval-Augmented Generation for CPU (Central Processing Unit)-Only Inference (2025, Information)",
+        "Impact of retrieval augmented generation and large language model complexity on undergraduate exams created and taken by AI agents (2025, Data & Policy)",
+        "A Methodology for Storing Log Data with Changing Structure in a Relational Database (2021, Journal of DoD (Department of Defense) Research and Engineering)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Director of the AFIT Data Analytics Program. Recent shift into offline LLM and RAG evaluations.",
+      "sources": [
+        "https://www.afit.edu/bios/bio.cfm?facID=117",
+        "https://sciprofiles.com/profile/495302",
+        "https://scholar.afit.edu/cgi/viewcontent.cgi?article=3582&context=facpub"
+      ]
+    },
+    {
+      "name": "Gilbert L. Peterson",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Autonomous Agents, Machine Learning, Digital Forensics, Natural Language Processing (NLP) / Semantic Matching",
+      "email": "gilbert.peterson@afit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Cognitive Team Models in Press Diplomacy (2024)",
+        "Evaluating Semantic Matching Techniques for Technical Documents (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — supervised MS (Master of Science) theses relying heavily on NLP/semantic matching, but primary profile focuses on broader ML and digital forensics.",
+      "sources": [
+        "https://www.afit.edu/bios/bio.cfm?a=c&fm=036640&ct=l&facID=172",
+        "https://apps.dtic.mil/sti/pdfs/AD1166894.pdf",
+        "https://cdn.aaai.org/ocs/17678/17678-77728-1-PB.pdf"
+      ]
+    },
+    {
+      "name": "Mark G. Reith",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Artificial Intelligence (AI), Cyber, Game-based Education, Generative AI teaching guidelines",
+      "email": "mark.reith@afit.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.dtic.mil/sti/tr/pdf/AD1055982.pdf",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/28/1069",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AFIT Generative AI Teaching Guidebook Synopsis (2025)",
+        "Personalized Learning Path Problem Variations: Computational Complexity and AI Approaches (2025, IEEE Trans. Artif. Intell.)",
+        "Game-based Education: Theory (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — heavily involved in the AFIT Generative AI Teaching Guidebook initiative, indicating active integration of Gen AI in curriculum.",
+      "sources": [
+        "https://www.afit.edu/BIOS/bio.cfm?facID=297",
+        "https://dblp.org/pid/28/1069"
+      ]
+    },
+    {
+      "name": "Lance E. Champagne",
+      "department": "Department of Operational Sciences",
+      "research_focus": "Operations Research, Simulation, applied Natural Language Processing (NLP) (Emotion classification)",
+      "email": "lance.champagne@afit.edu",
+      "email_status": "double-check",
+      "email_source_url": "http://simulation.su/uploads/files/default/2023-reid-champagne-gaw.pdf",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=bzF5EiAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Emotion classification of Indonesian tweets using bidirectional LSTM (Long Short-Term Memory) (2023, Neural Computing and Applications)",
+        "A Comparison of Quaternion Neural Network Backpropagation Algorithms (2023, Expert Systems With Applications)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Co-authored recent NLP papers on emotion classification, but his core expertise leans toward operations research and combat simulations.",
+      "sources": [
+        "https://www.afit.edu/bios/bio.cfm?facID=499",
+        "https://scholar.google.com/citations?user=bzF5EiAAAAAJ",
+        "https://sciprofiles.com/profile/610278?utm_source=mdpi.com&utm_medium=website&utm_campaign=avatar_name"
+      ]
+    },
+    {
+      "name": "Mark Bateman",
+      "department": "Department of Systems Engineering",
+      "research_focus": "Generative AI (Artificial Intelligence) Teaching Guidelines, AI Curriculum Analysis, Scenario Planning",
+      "email": "mark.bateman.3@spaceforce.mil",
+      "email_status": "double-check",
+      "email_source_url": "https://auix.org/wp-content/uploads/2025/05/Dr-Jonathan-Zemmer-Maj-Mark-Bateman-Teaching-with-Gen-AI-at-AFIT-From-Guidebook-to-Practice.pdf",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI TREC (Artificial Intelligence Technology Research and Education Consortium) Curriculum Analysis - Identifying synergies and gaps in AI education",
+      "funding": null,
+      "sample_publications": [
+        "AFIT Generative AI Teaching Guidebook (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Assistant Professor of Systems Engineering. Leading efforts to explore 'What If?' scenarios for AFIT's AI strategy. Co-authored the AFIT Generative AI Teaching Guidebook.",
+      "sources": [
+        "https://www.afit.edu/AITREC/news.cfm?article=0363450B",
+        "https://scholar.afit.edu/context/docs/article/1139/viewcontent/AFIT_Gen_AI_Guidebook.pdf"
+      ]
+    }
+  ]
+}

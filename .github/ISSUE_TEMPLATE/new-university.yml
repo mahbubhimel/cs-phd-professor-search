@@ -1,0 +1,15 @@
+name: Request a university
+description: Ask for a university or country to be added
+title: "Add: "
+labels: [new university]
+body:
+  - type: input
+    id: university
+    attributes:
+      label: University and country
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Link to the computer science staff page

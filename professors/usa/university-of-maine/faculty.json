@@ -1,0 +1,278 @@
+{
+  "university": "University of Maine",
+  "short_name": "UMaine",
+  "country": "United States",
+  "domain": "umaine.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Sepideh Ghanavati",
+      "department": "School of Computing and Information Science",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM) compliance, Privacy Engineering, Regulatory Compliance Software Engineering",
+      "email": "sepideh.ghanavati@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sepidehghanavati.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=cZL5a0gAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Privacy Engineering - Regulatory Compliance Lab (PERC_Lab)",
+      "funding": "2023 National Science Foundation (NSF) CAREER Award (Exact monetary amount unavailable in provided research data), Google's Privacy-related Faculty Award (2021) (Exact monetary amount unavailable in provided research data)",
+      "sample_publications": [
+        "Knowledge Graph Representations for LLM-Based Policy Compliance Reasoning (2026, Preprint)",
+        "Mitigating Ethical Risks in AI Development (2026, Chapter)",
+        "Requirements Satisfiability with In-Context Learning (2024, RE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently not actively recruiting but accepts exceptional candidates (Exact metrics defining 'exceptional', e.g., GPA or prior publication thresholds, are unavailable in the provided data). Strong focus on NLP and LLMs for software engineering and privacy.",
+      "sources": [
+        "https://umaine.edu/scis/faculty-staff/",
+        "https://www.sepidehghanavati.com/"
+      ]
+    },
+    {
+      "name": "Chaofan Chen",
+      "department": "School of Computing and Information Science",
+      "research_focus": "Interpretable Machine Learning, Explainable AI (XAI), Computer Vision, Vision Transformer (ViT) architecture",
+      "email": "chaofan.chen@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/chaofan-chen/home",
+      "google_scholar": "https://scholar.google.com/citations?user=pJ0vTRUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Funded through NSF CAREER and NRT grants",
+      "lab_or_projects": "Explainable and Adaptable Artificial Intelligence for Advanced Manufacturing",
+      "funding": "National Science Foundation (NSF) CAREER Award ($584,034); NSF National Research Traineeship (NRT) co-PI (Exact monetary amount unavailable); NSF Research Infrastructure Improvement (RII) Track-2 Focused EPSCoR Collaborations (FEC) co-PI (Exact monetary amount unavailable)",
+      "sample_publications": [
+        "ProtoViT: A method for interpretable image classification combining deep learning and case-based reasoning integrating Vision Transformer (ViT) backbones (2024, Preprint)",
+        "Multi-Granularity Concept Whitening for Neural Network Interpretability (2026, CVPRW)",
+        "Deformable ProtoPNet: An Interpretable Image Classifier Using Deformable Prototypes (2022, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Integrates Vision Transformers (ViT) into case-based reasoning for image classification.",
+      "sources": [
+        "https://umaine.edu/directory/ums_directory/chaofan-chen/",
+        "https://sites.google.com/view/chaofan-chen/home"
+      ]
+    },
+    {
+      "name": "Prabuddha Chakraborty",
+      "department": "Electrical & Computer Engineering; Joint appointment with Advanced Structures & Composites Center (ASCC)",
+      "research_focus": "Generative AI and Cybersecurity, LLM Safety, Multi-Agent LLM Systems, Hardware Security",
+      "email": "prabuddha@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.prabuddha.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=zzXy8kgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/199/2211",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Funded PhD positions available in Generative AI and cybersecurity",
+      "lab_or_projects": "Applied Artificial Intelligence for Security",
+      "funding": "ASCC Digital Twin Project with Advanced Research Computing, Security and Information Management (ARCSIM) (Exact monetary amount unavailable in provided research data)",
+      "sample_publications": [
+        "HARP: Measuring Harm Amplification in Multi-Agent LLM Systems (2026, Preprint)",
+        "How a Bit Becomes a Story: Semantic Steering via Differentiable Fault Injection (2025, Preprint)",
+        "DASH: A Meta-Attack Framework for Synthesizing Effective and Stealthy Adversarial Examples (2025, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment noted. Focuses heavily on LLM vulnerabilities (at least 2 of his most recent 2025/2026 preprints, e.g., HARP and BLADE, are strictly dedicated to this specific niche). Grounding in Reality: For example, in 'Semantic Steering via Differentiable Fault Injection,' a malicious actor could imperceptibly flip a single bit in a Vision-Language Model's hardware memory, causing an image captioning system to subtly alter its generated narrative from a benign description to a targeted misrepresentation without breaking grammatical fluency.",
+      "sources": [
+        "https://www.prabuddha.org/",
+        "https://ai.umaine.edu/people/"
+      ]
+    },
+    {
+      "name": "Vikas Dhiman",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Robotics, Computer Vision, Safe Control under Uncertainty, Autonomous Navigation, Vision Transformers",
+      "email": "vikas.dhiman@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vikasdhiman.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=6Pn0FGUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting graduate students; lists 'Open PhD positions' on personal site",
+      "lab_or_projects": "Safe autonomous navigation and inverse reinforcement learning",
+      "funding": "National Science Foundation (NSF) Grant No 2218063 (Exact monetary amount unavailable in provided research data)",
+      "sample_publications": [
+        "Weather-Aware Object Detection Transformer for Domain Adaptation (2025, Preprint)",
+        "Inverse reinforcement learning for autonomous navigation via differentiable semantic mapping and planning (2023)",
+        "Cross-view geo-localization with Layer-to-Layer Transformer (2024, Survey reference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Publishes in top robotics/vision venues (Computer Vision and Pattern Recognition [CVPR], Association for the Advancement of Artificial Intelligence [AAAI]). Recently applying DEtection TRansformers (RT-DETR) to object detection under adverse weather.",
+      "sources": [
+        "https://umaine.edu/directory/ums_directory/vikas-dhiman/",
+        "https://vikasdhiman.info/"
+      ]
+    },
+    {
+      "name": "Salimeh Yasaei Sekeh",
+      "department": "School of Computing and Information Science",
+      "research_focus": "Machine Learning, Deep Neural Network Robustness, Adversarial Machine Learning, Vision-Language Models (VLM) for OOD Detection",
+      "email": "salimeh.yasaei@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=%7ESalimeh_Sekeh1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sekeh Lab",
+      "funding": "National Science Foundation (NSF) CAREER Award CCF-2451457 (Exact monetary amount unavailable in provided research data); NSF Established Program to Stimulate Competitive Research (EPSCoR) RII Track-2 INSPIRES (Exact monetary amount unavailable); Computational and Data-Enabled Science and Engineering (CDSE-MSS) NSF award (Exact monetary amount unavailable)",
+      "sample_publications": [
+        "GRASP: Gradient-Aligned Sequential Parameter Transfer for Memory-Efficient Multi-Source Learning (2026, Preprint)",
+        "Weather-Aware Object Detection Transformer for Domain Adaptation (2025, Preprint)",
+        "Foundations of deep neural network robustness and efficiency (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Recent work involves out-of-distribution detection utilizing vision-language models like CLIP.",
+      "sources": [
+        "https://umaine.edu/epscor/2022/02/18/inspires-team-profile-salimeh-yasaei-sekeh/",
+        "https://ai.umaine.edu/people/"
+      ]
+    },
+    {
+      "name": "Torsten Hahmann",
+      "department": "Spatial Informatics (School of Computing and Information Science)",
+      "research_focus": "Spatial AI, Semantic Web, Ontologies, Knowledge Graphs, NLP for Scientific Text",
+      "email": "torsten.hahmann@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.hk/citations?user=595f4agAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/83/752",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Spatial Knowledge and Artificial Intelligence (SKAI) Lab / KnowWhereGraph",
+      "funding": "USDA NIFA & ARS and the U.S. Forest Service funding for CelloGraph (Exact monetary amount unavailable in provided research data)",
+      "sample_publications": [
+        "The KnowWhereGraph: A Large-Scale Geo-Knowledge Graph for Interdisciplinary Knowledge Discovery (2025)",
+        "OnNER: An Ontology for Semantic Representation of Named Entities in Scholarly Publications (2024, Chapter)",
+        "Populating and Refining an Ontology of Cellulose... ScispaCy language model (2024, FOIS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies language models (ScispaCy) and NLP/NER techniques for information extraction and ontology construction. Actively supervising PhD research on knowledge extraction from unstructured scientific literature.",
+      "sources": [
+        "https://ai.umaine.edu/people/",
+        "https://dblp.org/pid/83/752"
+      ]
+    },
+    {
+      "name": "Nicholas Giudice",
+      "department": "Spatial Informatics (School of Computing and Information Science)",
+      "research_focus": "Human-AI collaboration, Autonomous Vehicles, Augmented Reality, Spatial Learning",
+      "email": "nicholas.giudice@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "VEMI Lab (Virtual Environment and Multimodal Interaction)",
+      "funding": "USDOT Inclusive Design Challenge (Exact monetary amount unavailable in provided research data); National Science Foundation (NSF) grant on human-vehicle collaboration (Exact monetary amount unavailable)",
+      "sample_publications": [
+        "Designing AR Driving Tools for Older Adults (2024)",
+        "AVA: Autonomous Vehicle Assistant for inclusive navigation (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research centers on Human-Computer Interaction (HCI), Spatial Informatics, and human-autonomous vehicle interaction.",
+      "sources": [
+        "https://ai.umaine.edu/people/",
+        "https://umaine.edu/scis/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Sudarshan S. Chawathe",
+      "department": "School of Computing and Information Science; Joint appointment with Climate Change Institute",
+      "research_focus": "Big Data, Data Mining, Machine Learning, Intelligent Transportation Systems",
+      "email": "sudarshan.chawathe@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://aturing.umcs.maine.edu/~sudarshan.chawathe/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation (NSF) CAREER award (Past; Exact monetary amount unavailable in provided research data)",
+      "sample_publications": [
+        "Predicting Bicycle Package Delivery Demand Using Historical Spatiotemporal Data (2022, IEEE CCWC)",
+        "Recognizing Human Falls and Routine Activities Using Accelerometers (2019, IEEE CCWC)",
+        "Classifying Self-Care Activities of Children and Youths with Disabilities (2018, IEEE UEMCON)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment noted. Primary focus is broad ML and data mining.",
+      "sources": [
+        "https://umaine.edu/scis/faculty-staff/",
+        "http://aturing.umcs.maine.edu/~sudarshan.chawathe/"
+      ]
+    },
+    {
+      "name": "Terry Yoo",
+      "department": "School of Computing and Information Science",
+      "research_focus": "Machine Learning computations for Computer Vision, VR Technology, Data Visualization",
+      "email": "terry.yoo@maine.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Real Time Reality VR applications and autonomous obstacle avoidance",
+      "funding": null,
+      "sample_publications": [
+        "Undergraduate Student Presentation: Monocular depth perception and image segmentation (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. His recent recorded activity involves supervising undergraduate engineering projects (e.g., a VR Progressive Web App application in 2022) rather than publishing tier-A computational AI research or supervising PhD-level AI thesis work, which is the standard baseline for active PhD faculty status.",
+      "sources": [
+        "https://umaine.edu/scis/faculty-staff/",
+        "https://umaine.edu/umss/2022/04/22/umss22-engineering-and-information-sciences/"
+      ]
+    },
+    {
+      "name": "Manuel Wörsdörfer",
+      "department": "Maine Business School; Joint appointment with School of Computing and Information Science",
+      "research_focus": "AI Ethics, Big Tech and Antitrust, Business and Human Rights",
+      "email": "manuel.woersdoerfer@maine.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://umaine.edu/business/faculty-and-staff/",
+      "website": "https://umaine.edu/business/people/manuel-woersdoerfer-ph-d/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "UMaine AI Seed Grant Program (2020-2021) ($60,000)",
+      "sample_publications": [
+        "AI Ethics and Governance: Historical, Cultural, and Regulatory Perspectives (2026, Book)",
+        "Biden's Executive Order on AI: Strengths, Weaknesses, and Possible Reform Steps (2025, AI and Ethics)",
+        "The E.U.'s Artificial Intelligence Act – An Ordoliberal Assessment (2025, AI and Ethics)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment in SCIS noted. Research is heavily oriented toward AI policy and ethics.",
+      "sources": [
+        "https://umaine.edu/business/people/manuel-woersdoerfer-ph-d/",
+        "https://umaine.edu/business/blog/resource/manuel-worsdorfer-cv/"
+      ]
+    }
+  ]
+}

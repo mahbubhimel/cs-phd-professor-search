@@ -1,0 +1,24 @@
+name: Report a correction
+description: An email, link, affiliation or other detail is wrong or out of date
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: professor
+    attributes:
+      label: Professor and university
+      placeholder: Jane Doe, Example University
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to an official page that shows the right information
+    validations:
+      required: true

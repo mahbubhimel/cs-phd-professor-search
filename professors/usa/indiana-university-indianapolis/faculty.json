@@ -1,0 +1,397 @@
+{
+  "university": "Indiana University Indianapolis",
+  "short_name": "IUPUI",
+  "country": "United States",
+  "domain": "iupui.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Hyeju Jang",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Clinical Applications of LLMs",
+      "email": "hyejuj@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hyejuj.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=U7x7R6YAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Clinical Application of Large Languge Models for Intervention Plan Development in Speech-Language Pathology (2025, AJSLP (American Journal of Speech-Language Pathology))",
+        "Large Language Models Are Better Logical Fallacy Reasoners with Counterargument, Explanation, and Goal-Aware Prompt Formulation (2025)",
+        "Estimating the Risk of Depression and Care Burden among Dementia Caregivers: A Feasibility Study (2025, IEEE BHI (IEEE International Conference on Biomedical and Health Informatics))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP and LLM alignment. Cross-verified with personal GitHub pages and Luddy directory.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/hyeju-jang.html",
+        "https://hyejuj.github.io/"
+      ]
+    },
+    {
+      "name": "Sunandan Chakraborty",
+      "department": "Department of Data Science / Human-Centered Computing",
+      "research_focus": "Natural Language Processing, LLM-Agent Systems, Knowledge Graphs, AI for Conservation",
+      "email": "suchak@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sunchak.pages.iu.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Sunandan-Chakraborty/2005927",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CoDe-KG Pipeline for extracting sentence-level knowledge graphs",
+      "funding": "NSF - A Community-Inclusive AI Chatbot to Support Teachers in Developing Culturally Focused and Universally Designed STEM Activities",
+      "sample_publications": [
+        "Automated Knowledge Graph Construction using Large Language Models and Sentence Complexity Modelling (2025, EMNLP (Empirical Methods in Natural Language Processing))",
+        "Descriptive Analysis of Online Wildlife Products Using Vision Language Models (2025, COMPASS (ACM SIGCAS Conference on Computing and Sustainable Societies))",
+        "A Comprehensive Guide to LLM-Agent Systems: Foundations, NLP Applications, and Future Trends (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments noted. Strong core recent publications in LLM evaluation and agents.",
+      "sources": [
+        "https://sunchak.pages.iu.edu/",
+        "https://luddy.indianapolis.iu.edu/people/sunandan-chakraborty.html"
+      ]
+    },
+    {
+      "name": "Ming Jiang",
+      "department": "Department of Data Science / Human-Centered Computing",
+      "research_focus": "Trustworthy NLP, Vision-and-Language Navigation (VLN), Scientific Information Extraction (SciIE)",
+      "email": "mj200@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HNR-VLN - Pre-trained Hierarchical Neural Radiance representation model",
+      "funding": null,
+      "sample_publications": [
+        "Scientific information extraction (SciIE) benchmark (2025, Preprint)",
+        "Pre-trained hierarchical neural radiance representation model for Vision-and-Language Navigation (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "VLM and NLP focus clearly visible in latest preprints. Joint appointment noted.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/ming-jiang.html",
+        "https://arxiv.org/html/2404.01943v1"
+      ]
+    },
+    {
+      "name": "Lu Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical AI, Brain Foundation Models, Multimodal Learning in Biomedicine",
+      "email": "lz50@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://qidianzl.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=XNbe_O4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"actively recruiting highly motivated students... Nan Zhao has joined my lab, and I now have my first PhD student! [01/2025]\"",
+      "lab_or_projects": "Brain Foundation Model / Healthcare Foundation Model",
+      "funding": "IU EMPOWER grant (medical AI)",
+      "sample_publications": [
+        "Multimodal Deep Fusion in Hyperbolic Space for Mild Cognitive Impairment Study (2023, MICCAI (Medical Image Computing and Computer Assisted Intervention))",
+        "Representative Functional Connectivity Learning for Multiple Clinical Groups in Alzheimer's Disease (2023, ISBI (International Symposium on Biomedical Imaging))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong application of LLM/VLM in healthcare and biomedicine, illustrated by his Brain Foundation Model being applied to uncover personalized network-level biomarkers for Alzheimer's disease (AD) progression and mild cognitive impairment via multimodal deep fusion. Actively recruiting PhD students for the 2026/2027 cycle.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/lu-zhang.html",
+        "https://qidianzl.github.io/"
+      ]
+    },
+    {
+      "name": "Yuchen Liang",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative Models, Discrete Diffusion Models, Safe and Trustworthy Gen AI",
+      "email": "yucliang@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuchenliang1.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am actively recruiting highly motivated students with backgrounds in CS, statistics, math, and signal processing.\"",
+      "lab_or_projects": "Foundations of Diffusion Models",
+      "funding": null,
+      "sample_publications": [
+        "Discrete Diffusion Models: Novel Analysis and New Sampler Guarantees (2025, NeurIPS (Neural Information Processing Systems))",
+        "Broadening Target Distributions for Accelerated Diffusion Models (2025, ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor Fall 2026. Strong generative AI publications.",
+      "sources": [
+        "https://yuchenliang1.github.io/",
+        "https://luddy.indianapolis.iu.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "Mohammad Al Hasan",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP algorithms for text/relation embeddings, Knowledge Graphs, Data Mining",
+      "email": "alhasan@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=fsCnri8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Database, Data Mining & Machine Learning (DDML) Research Group",
+      "funding": "NSF CAREER Award (past)",
+      "sample_publications": [
+        "Source detection on networks using spatial temporal graph convolutional networks (2021, DSAA (Data Science and Advanced Analytics))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Single source for exact recent pub details due to Google Scholar block, but department page states explicit NLP/text embedding focus.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/mohammad-al-hasan.html"
+      ]
+    },
+    {
+      "name": "Jingwen Yan",
+      "department": "Department of Bioinformatics; joint in Biomedical Engineering and Informatics",
+      "research_focus": "Multimodal LLMs, Medical Misinformation, Brain Imaging Genetics, VLM",
+      "email": "jingyan@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jw-yan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=9ZIOjDQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"Openings now available for motivated PhD students and postdocs.\"",
+      "lab_or_projects": "Jingwen Lab - Integration of brain imaging and molecular -omics data",
+      "funding": "NSF CRII grant (2018)",
+      "sample_publications": [
+        "SNIFFER: Multimodal Large Language Model for Explainable Out-of-Context Misinformation Detection (2024, CVPR (Computer Vision and Pattern Recognition))",
+        "Forecasting Alzheimer's Disease Progression with Deep Multimodal Learning via a Large Vision-Language Model (2026, Preprint)",
+        "Benchmarking Automated Community Notes Generation for Image-based Contextual Deception (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments noted. Strong intersection of multi-omics and Vision-Language Models.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/jingwen-yan.html",
+        "https://jw-yan.github.io/"
+      ]
+    },
+    {
+      "name": "Arjan Durresi",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, LLM-Agent Systems, AI Control and Alignment",
+      "email": "adurresi@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://adurresi.pages.iu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=MrVb9FkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Arjan Durresi's Lab",
+      "funding": "PI of NSF Awards NSF-CNS-9980637, NSF-CNS-0413187, NSF-1547411, and NSF-USDA INFEWS program ($1.5M)",
+      "sample_publications": [
+        "A Comprehensive Guide to LLM-Agent Systems: Foundations, NLP Applications, and Future Trends (2026, Preprint)",
+        "LLM-Based Agents Utilized in a Trustworthy Artificial Conscience Model for Controlling AI in Medical Applications (2024, Book Chapter)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Shifted recent focus to LLM agents and AI alignment.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/arjan-durresi.html",
+        "https://www.researchgate.net/profile/Arjan-Durresi"
+      ]
+    },
+    {
+      "name": "Dong Whi Yoo",
+      "department": "Department of Human-Centered Computing",
+      "research_focus": "HCI (Human-Computer Interaction) in Mental Health, LLM-based Tools for Clinical Workflows, Conversational Agents",
+      "email": "dy22@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.stewlab.org/yoo",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Socio-Technical Exploration of Wellbeing (STEW) Lab",
+      "funding": "Indiana University AI2 Consortium Pilot grant (2026), NIA supported",
+      "sample_publications": [
+        "PAIR-SAFE: A Paired-Agent Approach for Runtime Auditing and Refining AI-Mediated Mental Health Support (2026, Preprint)",
+        "A Checklist for Trustworthy, Safe, and User-Friendly Mental Health Chatbots (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain. LLM agents applied heavily in mental health/HCI.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/dong-yoo.html",
+        "https://www.stewlab.org/yoo"
+      ]
+    },
+    {
+      "name": "Aqueasha Martin-Hammond",
+      "department": "Department of Human-Centered Computing",
+      "research_focus": "HCI (Human-Computer Interaction), Intelligent Voice Assistants, Multimodal LLM Agents for Health",
+      "email": "aqumarti@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aqueashamarie.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ldnCWNQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Designing interactive personalized technologies for aging well",
+      "funding": "NSF CAREER Award (2022)",
+      "sample_publications": [
+        "A Hybrid Rule- and Large Language Model-Based Embodied Voice Assistant (GRACE) for Cognitive Stimulation in Older Adults (2026)",
+        "Digital forms for all: A Holistic Multimodal Large Language Model Agent for Health Data Entry (2024, CHI (Conference on Human Factors in Computing Systems))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "HCI-side applied LLM domain for health informatics.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/aqueasha-martin-hammond.html",
+        "https://aqueashamarie.com/"
+      ]
+    },
+    {
+      "name": "Shiaofen Fang",
+      "department": "Department of Computer Science",
+      "research_focus": "Visual Analytics, Interactive Machine Learning, LLM-based Simulation Agents",
+      "email": "shfang@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=AB2mzEsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI in brain data analytics",
+      "funding": "IUPUI AI Institute Seed Grant",
+      "sample_publications": [
+        "Simulation Agent: A Framework for Integrating Simulation and Large Language Models for Enhanced Decision-Making (2025, Preprint)",
+        "T3-Vis: visual analytic for Training and fine-Tuning Transformers in NLP (2021, IEEE Big Data)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Cross-disciplinary work leveraging LLMs for simulations and NLP visualizations.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/shiaofen-fang.html",
+        "https://sciprofiles.com/profile/2721345"
+      ]
+    },
+    {
+      "name": "Rakesh Shiradkar",
+      "department": "Department of Biomedical Engineering and Informatics",
+      "research_focus": "Medical Imaging AI, Deep Learning, Medical LLMs, Knowledge Graphs",
+      "email": "rshirad@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=r1TdMKcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence (AI) based Radio-Pathomic nomogram",
+      "funding": "DoD Prostate Cancer Research Program Idea Development Award (W81XWH-18-1-0524 / W81XWH-15-1-0558)",
+      "sample_publications": [
+        "Automated Knowledge Graph Construction using Large Language Models and Sentence Complexity Modelling (2025, EMNLP)",
+        "An integrated nomogram combining deep learning, Prostate Imaging-Reporting and Data System (PI-RADS) scoring, and clinical variables for identification of clinically significant prostate cancer on biparametric MRI: a retrospective multicentre study (2021, Lancet Digit Health)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Has recent LLM/Knowledge Graph co-authorship but primary focus is medical imaging.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html",
+        "https://arxiv.org/html/2509.17289v1"
+      ]
+    },
+    {
+      "name": "Ayoung Yoon",
+      "department": "Department of Library and Information Science; joint in Data Science",
+      "research_focus": "Data Curation, Local-LLMs for Sentiment Analysis, Open Data",
+      "email": "ayyoon@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ayoungyoon.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Ayoung-Yoon/15761043",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data to Action Lab",
+      "funding": "IMLS funded projects: Building Public Libraries' Capacity for Open Data Services (LG-250098-OLS-21, $349,084); Data Reuse for Local Community (LG-96-17-0184-17); Developing a Social Service Model in Rural Libraries (LG-254821-OLS-23, $498,268)",
+      "sample_publications": [
+        "Leveraging Local-LLM for sentiment analysis to enhance text data quality assessment in information science research (2026, The Electronic Library)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Recent application of local-LLMs to text data analysis.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/ayoung-yoon.html",
+        "https://ayoungyoon.com/"
+      ]
+    },
+    {
+      "name": "Saptarshi Purkayastha",
+      "department": "Department of Biomedical Engineering and Informatics; joint in Data Science",
+      "research_focus": "Health Informatics, Evaluating LLMs for Healthcare Decisions",
+      "email": "saptpurk@iu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://luddy.indianapolis.iu.edu/people/saptarshi-purkayastha.html",
+      "website": "https://www.regenstrief.org/person/saptarshi-purkayastha/",
+      "google_scholar": "https://scholar.google.com/citations?user=OtgAleoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Purkayastha Lab for Health Innovation",
+      "funding": null,
+      "sample_publications": [
+        "Current Clinical Applications of Artificial Intelligence in Radiology and Their Best Supporting Evidence (2020, J Am Coll Radiol)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Evaluates LLM deployment in health contexts.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/saptarshi-purkayastha.html"
+      ]
+    },
+    {
+      "name": "Fayeq Jeelani Syed",
+      "department": "Department of Computer Science (Lecturer)",
+      "research_focus": "Generative AI, NLP, Healthcare Analytics, Machine Learning",
+      "email": "faysyed@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VvBvKaUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Hyperparameter Tuning For Augmenting Feature Selection Methods... (2018, ICEECCOT (International Conference on Electrical, Electronics, Communication, Computer, and Optimization Techniques))"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline/Unverified — Primarily a lecturer but explicitly lists NLP and Generative AI as teaching and research interests.",
+      "sources": [
+        "https://luddy.indianapolis.iu.edu/people/fayeq-syed.html"
+      ]
+    }
+  ]
+}

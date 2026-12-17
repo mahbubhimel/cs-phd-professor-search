@@ -1,0 +1,28 @@
+name: Change or remove my entry
+description: For people listed in the hub
+title: "Removal: "
+labels: [removal]
+body:
+  - type: markdown
+    attributes:
+      value: You do not need to give a reason. Issues are public, so please do not add private details here.
+  - type: input
+    id: entry
+    attributes:
+      label: Name and university as shown in the hub
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like?
+      options:
+        - Remove the whole entry
+        - Remove only my email
+        - Change something (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?

@@ -1,0 +1,470 @@
+{
+  "university": "University of California, Davis",
+  "short_name": "UC Davis",
+  "country": "United States",
+  "domain": "ucdavis.edu",
+  "us_news_cs_rank": 39,
+  "collected": "2026-06-28",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Muhao Chen",
+      "department": "Computer Science",
+      "research_focus": "NLP, LLM accountability and security, multi-modal language models, AI safety",
+      "email": "muhchen@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://muhaochen.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/173/2608",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Check LUKA lab site for openings",
+      "lab_or_projects": "Language Understanding and Knowledge Acquisition (LUKA) Lab",
+      "funding": "NSF joint grant for software supply chains via language understanding ($1.5M), Amazon Research Award",
+      "sample_publications": [
+        "Active Layer-Contrastive Decoding Reduces Hallucination in Large Language Model Generation (2025, EMNLP (Empirical Methods in Natural Language Processing))",
+        "Teaching Language Models To Gather Information Proactively (2025, EMNLP (Empirical Methods in Natural Language Processing))",
+        "ModelLens: Finding the Best for Your Task from Myriads of Models (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile",
+      "sources": [
+        "https://cs.ucdavis.edu/directory/muhao-chen",
+        "https://muhaochen.github.io/"
+      ]
+    },
+    {
+      "name": "Lifu Huang",
+      "department": "Computer Science",
+      "research_focus": "NLP, Multimodal Learning, Large Language Models (LLMs), Vision-Language Models (VLMs)",
+      "email": "lfuhuang@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wilburone.github.io/",
+      "google_scholar": "https://scholar.google.com.sg/citations?user=76IEGtYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Three PhD students graduating by summer 2026, likely recruiting",
+      "lab_or_projects": "Extract structured knowledge from unstructured texts without human assistance",
+      "funding": "NSF CAREER Award (National Science Foundation Faculty Early Career Development Program) (IIS, #2238940); DARPA (Defense Advanced Research Projects Agency) FoundSci Program #HR00112490370; DARPA ECOLE Program #HR001122S0052",
+      "sample_publications": [
+        "Latte-Flow (2026, ICML (International Conference on Machine Learning))",
+        "X-eval: Generalizable multi-aspect text evaluation via augmented instruction tuning with auxiliary evaluation aspects (2024, NAACL)",
+        "Goodhart's Revenge: Reward Hacking in RL-Tuned LLMs (2026, AI Agent Frontier)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UC Davis CS in 2024 from Virginia Tech",
+      "sources": [
+        "https://cs.ucdavis.edu/people/lifu-huang",
+        "https://wilburone.github.io/"
+      ]
+    },
+    {
+      "name": "Zhe Zhao",
+      "department": "Computer Science",
+      "research_focus": "Deep learning efficiency and robustness, NLP, LLM safety, LLM backdoor threats",
+      "email": "zao@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/zhezhao",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open to prospective students",
+      "lab_or_projects": "LLM safety and robustness",
+      "funding": null,
+      "sample_publications": [
+        "ModelLens: Finding the Best for Your Task from Myriads of Models (2026, arXiv)",
+        "DebugLM: Learning Traceable Training Data Provenance for LLMs (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Fewer than 3 highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://sites.google.com/view/zhezhao",
+        "https://dblp.org/pid/173/2608"
+      ]
+    },
+    {
+      "name": "Hamed Pirsiavash",
+      "department": "Computer Science",
+      "research_focus": "Computer vision, self-supervised representation learning, Vision-Language Models (VLM), adversarial robustness",
+      "email": "hpirsiav@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucdavis.edu/~hpirsiav/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative models for instance segmentation",
+      "funding": "CITRIS (Center for Information Technology Research in the Interest of Society) AI and Health Seed Funding Award",
+      "sample_publications": [
+        "gen2seg: Generative Models Enable Generalizable Instance Segmentation (2026, ICLR (International Conference on Learning Representations))",
+        "COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning (2020, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Fewer than 3 highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://cs.ucdavis.edu/directory/hamed-pirsiavash",
+        "https://web.cs.ucdavis.edu/~hpirsiav/"
+      ]
+    },
+    {
+      "name": "Kenji Sagae",
+      "department": "Linguistics; Computer Science",
+      "research_focus": "Computational linguistics, NLP, computational models of syntax, child language development, NLP for cybersecurity",
+      "email": "sagae@ucdavis.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://linguistics.ucdavis.edu/people/kenji-sagae",
+      "website": "https://compling.ucdavis.edu/sagae/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/18/141",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — See website instructions for prospective students",
+      "lab_or_projects": "UC Davis Computational Linguistics Lab (Co-director)",
+      "funding": "NSF IIS RI (National Science Foundation - Information and Intelligent Systems: Robust Intelligence) ($1.5M), DARPA Narrative Networks, ARO grants",
+      "sample_publications": [
+        "Automatically Exposing Problems with Neural Dialog Models (2021, EMNLP (Empirical Methods in Natural Language Processing))",
+        "Language embeddings for typology and cross-lingual transfer learning (2021, ACL (Association for Computational Linguistics))",
+        "Tracking Child Language Development with Neural Network Language Models (2021, Frontiers in Psychology)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Linguistics, affiliated with CS",
+      "sources": [
+        "https://linguistics.ucdavis.edu/people/kenji-sagae",
+        "https://compling.ucdavis.edu/sagae/"
+      ]
+    },
+    {
+      "name": "Xin Liu",
+      "department": "Computer Science",
+      "research_focus": "LLMs for dietary assistants, multimodal instruction tuning, VLM safety, Machine learning in medicine",
+      "email": "xinliu@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xinliu.engineering.ucdavis.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for applied AI projects (March 2026)",
+      "lab_or_projects": "Dietary Assistant Powered by Language Models and Knowledge Graphs",
+      "funding": "NSF NeuroStorm ($3M), CDPH (California Department of Public Health) ($1M), AI Institute for Next Generation Food Systems ($20M Co-PI)",
+      "sample_publications": [
+        "VLM-Guard: An Inference-Time Safeguard for Vision Language Models (2025, arXiv)",
+        "Language-Only Instruction Tuning for Multimodal Large Language Models (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Fewer than 3 highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://xinliu.engineering.ucdavis.edu/",
+        "https://aifs.ucdavis.edu/about/people/xin-liu"
+      ]
+    },
+    {
+      "name": "Premkumar Devanbu",
+      "department": "Computer Science",
+      "research_focus": "LLMs for Software Engineering, code summarization, LLM prompting, software repair",
+      "email": "ptdevanbu@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-based code summarization and automated program repair",
+      "funding": null,
+      "sample_publications": [
+        "Automatic Semantic Augmentation of Language Model Prompts (for Code Summarization) (2024, ICSE)",
+        "Better patching using LLM prompting, via Self-Consistency (2023, ASE)",
+        "Large Language Models and Simple, Stupid Bugs (2023, MSR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published at least 3 first-author or co-authored papers in LLM/Code generation since 2023, including MSR and ICSE venues.",
+      "sources": [
+        "https://arxiv.org/pdf/2404.19318",
+        "https://www.cs.ucdavis.edu/~devanbu/self-consistency.pdf"
+      ]
+    },
+    {
+      "name": "Vladimir Filkov",
+      "department": "Computer Science",
+      "research_focus": "Software engineering, open source sustainability, application of LLMs in health informatics and software analytics",
+      "email": "vfilkov@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ucdavis.edu/~filkov/",
+      "google_scholar": "https://scholar.google.com/citations?user=rzwHnAcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Accepted new PhD student Raiyan Jahangir for the Fall 2024 cohort",
+      "lab_or_projects": "DECAL Lab (Director), OSSPREY AI-driven sustainability forecasts",
+      "funding": "Alfred P. Sloan Foundation grant ($1.85 million); NSF GCR (Growing Convergence Research) Grant No. 2020751",
+      "sample_publications": [
+        "Intelligent Documentation in Medical Education: Can AI Replace Manual Case Logging? (2026)",
+        "OSSPREY: tool to support sustainable open-source development (2024)",
+        "EvidenceBot: A Privacy-Preserving, Customizable RAG-Based Tool (2025, FSE Companion)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile",
+      "sources": [
+        "https://www.cs.ucdavis.edu/~filkov/",
+        "https://research.com/u/vladimir-filkov"
+      ]
+    },
+    {
+      "name": "Yubei Chen",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Unsupervised representation learning, generative models, world models, NeuroAI, VLMs for medical diagnosis",
+      "email": "ybchen@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yubeichen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=WeyLqFUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for Graduate/Undergraduate students interested in generative and world models",
+      "lab_or_projects": "Generative models and world models in reinforcement learning",
+      "funding": null,
+      "sample_publications": [
+        "Neural Motion Simulator Pushing the Limit of World Models in Reinforcement Learning (2025, CVPR (Computer Vision and Pattern Recognition))",
+        "Insight: A Multi-modal Diagnostic Pipeline Using LLMs for Ocular Surface Disease Diagnosis (2024, MICCAI (Medical Image Computing and Computer Assisted Intervention))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Fewer than 3 highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://ece.ucdavis.edu/people/yubei-chen",
+        "https://yubeichen.com/"
+      ]
+    },
+    {
+      "name": "Emily Morgan",
+      "department": "Linguistics",
+      "research_focus": "Computational psycholinguistics, LLM improvements, syntactic choice, evaluation of language models",
+      "email": "eimorgan@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://morganlab.ucdavis.edu/people/emily-morgan",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Morgan Computational Psycholinguistics Lab (Director)",
+      "funding": "NSF grant (Generalization versus item-specificity in language processing), MRPI Planning Grant (Leveraging California's Linguistic Diversity to Improve Large Language Models)",
+      "sample_publications": [
+        "The Role of Abstract Representations and Observed Preferences in the Ordering of Binomials in Large Language Models (2025)",
+        "Syntactic Choice Is Shaped by Fine-Grained, Item-Specific Knowledge (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Fewer than 3 highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://linguistics.ucdavis.edu/people/emily-morgan",
+        "https://morganlab.ucdavis.edu/people/emily-morgan"
+      ]
+    },
+    {
+      "name": "Ian Davidson",
+      "department": "Computer Science",
+      "research_focus": "Explainable AI (XAI), local explanations for LLMs, clustering, transfer learning",
+      "email": "davidson@cs.ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucdavis.edu/~davidson/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting Ph.D. students",
+      "lab_or_projects": "Davidson Lab (Transfer learning and AI foundations)",
+      "funding": "ONR (Office of Naval Research) Phase 1 & 2: Active Transfer Learning for Intelligent Tutoring Systems ($1,200,000 total / $590,000 sub-award); ONR: Human in the Loop Learning Methods for Electronic Medical Record Analysis ($300,000)",
+      "sample_publications": [
+        "An Exemplars-Based Approach for Explainable Clustering: Complexity and Efficient Approximation Algorithms (2024, SDM (SIAM International Conference on Data Mining))",
+        "Active Learning to Rank Using Pairwise Supervision (2013, SIAM DM)",
+        "Joint Transfer and Batch-Mode Active Learning (2013, ICML (International Conference on Machine Learning))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Supervises PhD students applying PEFT (Parameter-Efficient Fine-Tuning) methods on LLMs for instruction tuning. Only 1 highly relevant recent LLM/XAI paper found; older papers listed to meet sample requirement.",
+      "sources": [
+        "https://web.cs.ucdavis.edu/~davidson/",
+        "https://web.cs.ucdavis.edu/~davidson/AIGroup.htm"
+      ]
+    },
+    {
+      "name": "Chen-Nee Chuah",
+      "department": "Electrical and Computer Engineering; Computer Science",
+      "research_focus": "AI/ML for healthcare, LLMs for cognitive impairment detection, acoustic and speech patterns",
+      "email": "chuah@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-based Cognitive Impairment Detection in Older Adults",
+      "funding": "UC Davis/CITRIS (Center for Information Technology Research in the Interest of Society) Health Digital Health/AI Seed Grant ($50,000 for LLM-based Cognitive Impairment Detection)",
+      "sample_publications": [
+        "Interpretable Acoustic- and LLM-based Cognitive Impairment Detection in Older Adults (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain, but explicitly actively building an LLM for cognitive impairment. Only 1 highly relevant recent NLP/LLM paper found.",
+      "sources": [
+        "https://ece.ucdavis.edu/artificial-intelligence",
+        "https://engineering.ucdavis.edu/news/uc-davis-engineers-help-advance-collaboration-innovation-new-ai-and-health-award"
+      ]
+    },
+    {
+      "name": "Zubair Shafiq",
+      "department": "Computer Science",
+      "research_focus": "Privacy, security, GenAI/LLM-based extraction attacks and countermeasures in browser assistants",
+      "email": "zshafiq@ucdavis.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.ucdavis.edu/directory/zubair-shafiq",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-based privacy attacks and extraction countermeasures",
+      "funding": null,
+      "sample_publications": [
+        "Browser assistants... integrate powerful capabilities of GenAI in web browsers... raise significant privacy (2025, USENIX (USENIX Security Symposium))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Confirmed via single source (USENIX 2025 schedule); primary department inferred from broad CS security listing. Only 1 highly relevant recent GenAI/LLM paper found.",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity25/technical-sessions"
+      ]
+    },
+    {
+      "name": "Hao Chen",
+      "department": "Computer Science",
+      "research_focus": "Computer security, software verification, reducing hallucination in LLMs",
+      "email": "chen@cs.ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.ucdavis.edu/~hchen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software verification and LLM security",
+      "funding": null,
+      "sample_publications": [
+        "Active Layer-Contrastive Decoding Reduces Hallucination in Large Language Model Generation (2025, EMNLP (Empirical Methods in Natural Language Processing))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Co-authored LLM hallucination papers with Muhao Chen. Only 1 recent LLM-specific paper found.",
+      "sources": [
+        "https://faculty.engineering.ucdavis.edu/chenh/",
+        "https://muhaochen.github.io/"
+      ]
+    },
+    {
+      "name": "Joshua McCoy",
+      "department": "Computer Science",
+      "research_focus": "Conversational AI, chatbots, game AI, interactive storytelling",
+      "email": "jamccoy@ucdavis.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.ucdavis.edu/directory/joshua-mccoy",
+      "website": "https://joshmccoy.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chatbot to connect survivors of sexual assault to resources and community support",
+      "funding": "CITRIS (Center for Information Technology Research in the Interest of Society) AI and Health Seed Funding Award",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Conversational AI application in health. No highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://joshmccoy.com/",
+        "https://engineering.ucdavis.edu/news/uc-davis-engineers-help-advance-collaboration-innovation-new-ai-and-health-award"
+      ]
+    },
+    {
+      "name": "Roger Eric Goldman",
+      "department": "Radiology; Computer Science",
+      "research_focus": "Medical NLP, LLM automation for procedural case logging",
+      "email": "regoldman@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-based procedural case log documentation",
+      "funding": null,
+      "sample_publications": [
+        "Intelligent Documentation in Medical Education: Can AI Replace Manual Case Logging? (2026)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Dept unverified — check manually. Primary department is Radiology, but co-advises CS PhD students on LLM applications in health informatics. Only 1 highly relevant NLP paper found.",
+      "sources": [
+        "https://cs.ucdavis.edu/tags/artificial-intelligence-and-machine-learning",
+        "https://nafiz43.github.io/portfolio/"
+      ]
+    },
+    {
+      "name": "Raúl Aranovich",
+      "department": "Linguistics",
+      "research_focus": "Natural language processing, corpus linguistics, computer-mediated communication, syntax and morphology",
+      "email": "raranovich@ucdavis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.ucdavis.edu/people/raul-aranovich",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UC Davis Computational Linguistics Lab (Co-director)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. No highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "https://linguistics.ucdavis.edu/people/raul-aranovich",
+        "https://compling.ucdavis.edu/"
+      ]
+    },
+    {
+      "name": "Hao-Chuan Wang",
+      "department": "Computer Science",
+      "research_focus": "Human-AI interactions, CSCW (Computer-Supported Cooperative Work), video-mediated communication",
+      "email": "hciwang@ucdavis.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.ucdavis.edu/directory/hao-chuan-wang",
+      "website": "http://www.haochuanwang.info/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Collaborative and Social Computing Lab",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Single source warning. No highly relevant recent NLP/LLM papers found.",
+      "sources": [
+        "http://www.haochuanwang.info/"
+      ]
+    }
+  ]
+}

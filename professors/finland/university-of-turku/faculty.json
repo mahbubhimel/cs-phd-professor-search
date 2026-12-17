@@ -1,0 +1,333 @@
+{
+  "university": "University of Turku",
+  "short_name": "UTU",
+  "country": "Finland",
+  "domain": "utu.fi",
+  "collected": "2026-07-03",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Sampo Pyysalo",
+      "department": "Department of Computing",
+      "research_focus": "Large Language Models (LLMs), multilingual NLP, open foundation models (OpenEuroLLM, FinGPT, Poro 34B), scientific text mining",
+      "email": "sampo.pyysalo@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sampopyysalo.fi/",
+      "google_scholar": "https://scholar.google.com/citations?user=GUHpTS0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TurkuNLP; PI (Principal Investigator) in High Performance Language Technologies (HPLT) and OpenEuroLLM",
+      "funding": "Research Council of Finland (Academy of Finland) + Horizon Europe (HPLT, OpenEuroLLM)",
+      "sample_publications": [
+        "Poro 34B and the Blessing of Multilinguality (2025, arXiv)",
+        "Scaling Data-Constrained Language Models (2025, JMLR)",
+        "Aurora-M: Open Source Continual Pre-training for Multilingual Language and Code (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in foundational LLM development for Finnish and European languages.",
+      "sources": [
+        "https://www.utu.fi/en/people/sampo-pyysalo",
+        "https://turkunlp.org/people.html",
+        "https://scholar.google.com/citations?user=GUHpTS0AAAAJ"
+      ]
+    },
+    {
+      "name": "Filip Ginter",
+      "department": "Department of Computing",
+      "research_focus": "Natural Language Processing, human language technology, Universal Dependencies, Turku Neural Parser, LLM-based web data filtering, OCR (Optical Character Recognition) error post-correction",
+      "email": "figint@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fginter.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=8XsfOy8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — TurkuNLP postdoctoral/doctoral recruitment actively listed (e.g., DALAI-FIN project)",
+      "lab_or_projects": "TurkuNLP; GreenNLP - controlling the carbon footprint in sustainable language technology",
+      "funding": "Research Council of Finland (GreenNLP); Academy of Finland (Turku Paraphrase Corpus)",
+      "sample_publications": [
+        "FinerWeb-10BT: Refining Web Data with LLM-Based Line-Level Filtering (2025)",
+        "OCR Error Post-Correction with LLMs in Historical Documents: No Free Lunches (2025)",
+        "A RAG-based LLM Approach for Data Validation and Harmonization in Ship Design (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Head of Department of Computing; Faculty member at ELLIS (European Laboratory for Learning and Intelligent Systems) Institute Finland.",
+      "sources": [
+        "https://www.utu.fi/en/people/filip-ginter",
+        "https://fginter.github.io/"
+      ]
+    },
+    {
+      "name": "Veronika Laippala",
+      "department": "School of Languages and Translation Studies; Joint appointment with Department of Computing (TurkuNLP)",
+      "research_focus": "Computational linguistics, language variation, massively multilingual modeling of web registers, LLM pretraining data analysis",
+      "email": "mavela@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://turkunlp.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Veronika-Laippala/1796619",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TurkuNLP; FIN-CLARIAH; Massively multilingual modeling of registers in web-scale data",
+      "funding": "Research Council of Finland (FIN-CLARIAH)",
+      "sample_publications": [
+        "Register Always Matters: Analysis of LLM Pretraining Data Through the Lens of Language Variation (2025)",
+        "An expanded massive multilingual dataset for high-performance language technologies (2025, arXiv)",
+        "Aurora-M: Open Source Continual Pre-training for Multilingual Language and Code (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: Primary unit is Languages, but strongly embedded in CS/Language Technology via TurkuNLP.",
+      "sources": [
+        "https://www.utu.fi/en/people/veronika-laippala",
+        "https://turkunlp.org/people.html",
+        "https://www.semanticscholar.org/author/Veronika-Laippala/1796619"
+      ]
+    },
+    {
+      "name": "Shaoxiong Ji",
+      "department": "Department of Computing",
+      "research_focus": "Large language models, multilingual NLP, reasoning, AI for Health, foundation health models",
+      "email": "shaoxiong.ji@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shaoxiongji.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentions commitment to training the next generation of AI and NLP researchers, actively leads ELLIS group",
+      "lab_or_projects": "ELLIS (European Laboratory for Learning and Intelligent Systems) Institute Finland PI (Principal Investigator); FINe-Health Foundry",
+      "funding": "Business Finland (FINe-Health Foundry); Foundation PS Fellowship",
+      "sample_publications": [
+        "Graph2text or Graph2token: A Perspective of Large Language Models for Graph Learning (2026, ACM TIST)",
+        "GlotEval: A Test Suite for Massively Multilingual Evaluation of Large Language Models (2025)",
+        "Rethinking Multilingual Continual Pretraining: Data Mixing for Adapting LLMs Across Languages and Resources (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "PI (Principal Investigator) at ELLIS Institute Finland.",
+      "sources": [
+        "https://www.utu.fi/en/people/shaoxiong-ji",
+        "https://shaoxiongji.github.io/"
+      ]
+    },
+    {
+      "name": "Jenna Kanerva",
+      "department": "Department of Computing",
+      "research_focus": "Natural Language Processing, syntactic parsing, corpus annotation, OCR (Optical Character Recognition) error post-correction with LLMs, LLMs for historical texts",
+      "email": "jmnybl@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/jmnybl",
+      "google_scholar": "https://scholar.google.com/citations?user=dKpTY7IAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Jenna-Kanerva/1776599",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TurkuNLP",
+      "funding": null,
+      "sample_publications": [
+        "OCR Error Post-Correction with LLMs in Historical Documents: No Free Lunches (2025)",
+        "Extracting Social Connections from Finnish Karelian Refugee Interviews Using LLMs (2024)",
+        "Understanding the structure and meaning of Finnish texts: From corpus creation to deep language modelling (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also published as Jenna Nyblom.",
+      "sources": [
+        "https://www.utu.fi/en/people/jenna-kanerva",
+        "https://scholar.google.com/citations?user=dKpTY7IAAAAJ",
+        "https://turkunlp.org/people.html"
+      ]
+    },
+    {
+      "name": "Leo Lahti",
+      "department": "Department of Computing",
+      "research_focus": "Computational history, language models on historical data (ECCO (Eighteenth Century Collections Online)), BioNLP (Biomedical Natural Language Processing) (LLMs for Microbial Phenotype Annotation)",
+      "email": "leo.lahti@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Turku Data Science Group; Helsinki Computational History Group collaborator",
+      "funding": "Research Council of Finland (DARIAH-FI / FIN-CLARIAH)",
+      "sample_publications": [
+        "Comparative Assessment of Large Language Models for Microbial Phenotype Annotation (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline/Applied domain: Applies LLMs to historical metadata and microbiology.",
+      "sources": [
+        "https://www.utu.fi/en/university/faculty-of-technology/computing/contact/data-analytics-contact-information",
+        "https://www.dariah.fi/local-offices/local-office-detail-turku/"
+      ]
+    },
+    {
+      "name": "Jouni Isoaho",
+      "department": "Department of Computing",
+      "research_focus": "Cybersecurity technology, application of LLMs to cyber security, LLM-based phishing email detection, text anonymization",
+      "email": "jisoaho@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber Security Engineering lab",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Augmented Approach for Learning of Human-Centric Cybersecurity (2026)",
+        "A Privacy-Preserving Framework for Cyber Incident Analysis from Network Packets Using Large Language Models (2026)",
+        "Local Language Models for Context-Aware Adaptive Anonymization of Sensitive Text (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline/Applied domain: Focuses on LLM applications in cybersecurity.",
+      "sources": [
+        "https://www.utu.fi/fi/ihmiset/jouni-isoaho",
+        "https://www.researchgate.net/scientific-contributions/Jouni-Isoaho-7843872"
+      ]
+    },
+    {
+      "name": "Jukka Heikkonen",
+      "department": "Department of Computing",
+      "research_focus": "Machine learning, ViT (Vision Transformers), multimodal communication analytics, BERT (Bidirectional Encoder Representations from Transformers) approaches for customer feedback and sales calls",
+      "email": "jukhei@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Algorithmics and Computational Intelligence (ACI) research group",
+      "funding": "Business Finland (PATA project)",
+      "sample_publications": [
+        "A Dual-Model Architecture for Multilingual Customer Support AI: Language-Specific BERT Approaches (2026)",
+        "Enhanced Arabic-language cyberbullying detection: deep embedding and transformer (BERT) approaches (2025)",
+        "Stochastic Gradient Optimization with Model-Assisted Sampling (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline/Applied domain: Applied AI/ML with emerging use of transformers and BERT.",
+      "sources": [
+        "https://www.utu.fi/en/university/faculty-of-technology/computing/contact/data-analytics-contact-information",
+        "https://arxiv.org/pdf/2506.18791"
+      ]
+    },
+    {
+      "name": "Antti Airola",
+      "department": "Department of Computing",
+      "research_focus": "Machine learning and data science in health technology, Clinical NLP, biomedical relation extraction",
+      "email": "ajairo@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=5CPOSr0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Health Technology; AI Academy",
+      "funding": "Horizon Europe (PHASE IV AI)",
+      "sample_publications": [
+        "Securing deep learning models with differential privacy for cardiovascular disease prediction (2026)",
+        "Aperiodic parameters of the fMRI (Functional Magnetic Resonance Imaging) power spectrum associate with preterm birth and neonatal age (2026)",
+        "Machine Learning to Automate the Assignment of Diagnosis Codes to Free-text Radiology Reports: a Method Description (2007)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline: Heavy historical BioNLP (Biomedical Natural Language Processing)/PPI extraction work; recent work is broad health ML without explicit LLM/NLP focus.",
+      "sources": [
+        "https://www.utu.fi/fi/ihmiset/antti-airola",
+        "https://scholar.google.com/citations?user=5CPOSr0AAAAJ"
+      ]
+    },
+    {
+      "name": "Seppo Virtanen",
+      "department": "Department of Computing",
+      "research_focus": "Cyber security, applying AI and LLMs to cyber security, securing embedded systems",
+      "email": "seppo.virtanen@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.utu.fi/cyber",
+      "google_scholar": "https://scholar.google.fi/citations?user=eJvNPQcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively accepting PhD thesis research contacts via their research group website.",
+      "lab_or_projects": "Cyber Security Engineering lab",
+      "funding": "EU project SPECTRO",
+      "sample_publications": [
+        "Systematic Prompt Framework for Qualitative Data Analysis: Designing System and User Prompts (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline/Applied domain: Cyber security applications of LLMs and AI.",
+      "sources": [
+        "https://www.utu.fi/fi/ihmiset/seppo-virtanen",
+        "https://www.researchgate.net/profile/Seppo-Virtanen-4"
+      ]
+    },
+    {
+      "name": "Tapio Salakoski",
+      "department": "Department of Computing",
+      "research_focus": "Information retrieval, natural language processing in the biomedical and health care domain, learning analytics",
+      "email": "tapio.salakoski@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=t2jierQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TurkuNLP (historically); AI in education",
+      "funding": null,
+      "sample_publications": [
+        "Text Classification Model Explainability for Keyword Extraction - Towards Keyword-Based Summarization of Nursing Care Episodes (2022)",
+        "Clustering Nursing Sentences - Comparing Three Sentence Embedding Methods (2022)",
+        "Universal Lemmatizer: A sequence-to-sequence model for lemmatizing Universal Dependencies treebanks (2021)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline: Foundational figure in TurkuNLP, current focus shifted more to learning analytics and administrative roles (Vice Rector).",
+      "sources": [
+        "https://www.utu.fi/en/people/tapio-salakoski",
+        "https://scholar.google.com/citations?user=t2jierQAAAAJ"
+      ]
+    },
+    {
+      "name": "Tapio Pahikkala",
+      "department": "Department of Computing",
+      "research_focus": "Machine learning, data analysis methods, health tech, historical NLP (word sense disambiguation, BioNLP)",
+      "email": "aatapa@utu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://staff.cs.utu.fi/~aatapa/",
+      "google_scholar": "https://scholar.google.com/citations?user=ROQQmPEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Health Technology",
+      "funding": "Research Council of Finland (AIPAD); Horizon Europe (PRIVIDEMA, Phase IV AI)",
+      "sample_publications": [
+        "Securing deep learning models with differential privacy for cardiovascular disease prediction (2026)",
+        "Discriminating Chemoresistant and Chemosensitive Tubo-Ovarian High-Grade Serous Carcinoma Cells With Raman Microscopy (2026)",
+        "Kernel-based learning algorithms for natural language disambiguation tasks (2006)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline: Legacy NLP work (2005-2008), highly active in ML but no longer primarily focused on NLP/LLMs.",
+      "sources": [
+        "https://www.utu.fi/en/people/tapio-pahikkala",
+        "https://staff.cs.utu.fi/~aatapa/"
+      ]
+    }
+  ]
+}

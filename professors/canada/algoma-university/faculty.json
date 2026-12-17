@@ -1,0 +1,292 @@
+{
+  "university": "Algoma University",
+  "short_name": "Algoma",
+  "country": "Canada",
+  "domain": "algomau.ca",
+  "collected": "2026-07-02",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Kareem Jaradat",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Agentic AI, Large Language Models (LLMs), LLM Memory Management and Personalization, Smart Homes, Demand Response",
+      "email": "kareem.jaradat@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jaradat.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=y1XN-iQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website notes he welcomes inquiries for graduate supervision and research collaboration",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Smart home energy visualizer: A fusion of data analytics and information visualization (2022, IEEE Canadian Journal of Electrical and Computer Engineering)",
+        "HYDROSAFE: A Hybrid Deterministic-Probabilistic Model for Synthetic Appliance Profiles Generation (2024, Sensors)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Draft Notes: Explicitly lists Agentic-AI and LLM-driven systems as primary research interests on his newly updated 2026 faculty profile. Additional Research Notes: Holds a PhD and MSc in Computer Science from Western University and a BSc with Honors from Jordan University of Science and Technology. Recipient of the IEEE SmartNets Best Paper Award and UWORCS First Place Research Awards.",
+      "sources": [
+        "https://algomau.ca/academics/programs/computer-science/",
+        "https://jaradat.ca/"
+      ]
+    },
+    {
+      "name": "Wenjun (Randy) Lin",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Vision-Language Models (VLMs), Large Language Models (LLMs), AI in Healthcare, Digital Twins, AI Accessibility",
+      "email": "randy.lin@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://research.dilab.ca/about/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising multiple MSc Computer Science students in the Digital Innovation Lab",
+      "lab_or_projects": "Digital Innovation Lab (DiLab) — Director; Building Relationship through Inner Development, Growth and Education (BRIDGE) lab",
+      "funding": null,
+      "sample_publications": [
+        "Dynamic Web Page Modification for Accessibility Using AI and Large Language Models (2025, Studies in Computational Intelligence)",
+        "Navigational Assistance for the Blind in Complex Indoor Spaces Using a Vision-Enabled Large Language Model (2025, Computer and Information Science and Engineering)",
+        "Intra-Layer Recurrence in Transformers for Language Modeling (2025, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Draft Notes: Publishes under Wenjun Lin and Randy Lin. Highly active in LLM and VLM applications for accessibility and healthcare. Additional Research Notes: Holds a PhD and P.Eng. Director of the Digital Innovation Lab. Maintains additional affiliations with the University of Saskatchewan Division of Biomedical Engineering.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://research.dilab.ca/about/",
+        "https://orcid.org/0000-0002-2941-1239"
+      ]
+    },
+    {
+      "name": "Yasser Ebrahim",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Automated Program Repair, LLM Benchmarks, Code Generation",
+      "email": "yasser.ebrahim@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Yasser-Ebrahim",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Making the Case for LLM-Generated Automated Program Repair Benchmarks (2025, IEEE/ACIS SNPD)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Draft Notes: Recent 2025 publication directly targets LLM-generated code repair benchmarks. Additional Research Notes: Presented research at the 32nd annual IEEE/ACIS SNPD 2025 Conference hosted at Algoma University's Brampton Campus. Earned his Ph.D. in Computer Science from the University of Guelph.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://www.semanticscholar.org/paper/Making-the-Case-for-LLM-Generated-Automated-Program-Ebrahim"
+      ]
+    },
+    {
+      "name": "Md Al Maruf",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Large Language Models (LLMs) for Software Engineering, Embedded Systems, Edge/Fog Computing",
+      "email": "md.maruf@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mdalmaruf.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=RbU1B7QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/233/2115",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NEST Research Lab — Edge-Accelerated ML model training and embedded software reuse",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging LLMs for Automatic Feature Extraction in Embedded Systems to Support Software Reuse (2025, IEEE IRI)",
+        "FeaMod: Enhancing Modularity, Adaptability and Code Reuse in Embedded Software Development (2024, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Draft Notes: Actively integrating LLMs into embedded software engineering workflows per his 2025/2026 research profile. Additional Research Notes: Holds a Ph.D. from Queen's University, an M.Sc. from Toronto Metropolitan University, and an MASc. in Electrical and Computer Engineering from Ontario Tech University.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://mdalmaruf.github.io/",
+        "https://github.com/mdalmaruf"
+      ]
+    },
+    {
+      "name": "Chris Brogly",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Natural Language Processing (NLP), Machine Learning, Internet Content, Health Information",
+      "email": "christopher.brogly@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/brogly",
+      "google_scholar": "https://scholar.google.com/citations?user=UfTy76oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Do small language models generate realistic variable-quality fake news headlines? (2024, Unverified)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Official profile explicitly states research on internet content using machine learning and natural language processing.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://scholar.google.com/citations?user=UfTy76oAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Syed Muhammad Danish",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Large Language Models (LLMs) for Code Generation, Sustainable AI, Blockchain",
+      "email": "syed.danish@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/syedmuhamaddanish",
+      "google_scholar": "https://scholar.google.com/citations?user=OAiYfI8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/cisose-2025/syedmuhammaddanish",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "RefactorCoderQA: A Benchmark for Evaluating Large Language Models (LLMs) across multi-domain coding tasks (2025, arXiv)",
+        "Aligning Pre-Trained LLMs for Enhanced UAV Power Consumption Forecasting (2025, Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Draft Notes: Name sometimes spelled Syed Mohammad Danish. Highly active in LLM code generation and sustainable AI systems as of 2025/2026. Additional Research Notes: Holds a PhD in Computer Science from ETS Montreal. Served as a session chair at the 2025 IEEE/ACIS SNPD conference.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://arxiv.org/html/2509.10436v1"
+      ]
+    },
+    {
+      "name": "Mahreen Nasir",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Generative AI, Large Language Models (LLMs), NLP, Recommendation Systems",
+      "email": "mahreen.nasir@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=AnoFJ1oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RAIDAR lab actively supervises undergraduate and graduate (MSc) students in GenAI and LLMs",
+      "lab_or_projects": "RAIDAR lab (Research in Artificial Intelligence and Data Analytics for Real-World Solutions) — Director",
+      "funding": null,
+      "sample_publications": [
+        "Usability Analysis of a ChatGPT-based Learning Programming Assistant in Higher Education (2024, Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Draft Notes: Leads the RAIDAR lab and supervised the student team that won gold at the 2024 International AI Summer Camp in Germany for an LLM-based sleep application. Additional Research Notes: Holds a PhD in Computer Science from the University of Windsor.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://www.uoguelph.ca/profile/mahreen-nasir"
+      ]
+    },
+    {
+      "name": "Muhammad Azam",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Natural Language Processing, Generative AI, Speech Recognition, Computer Vision",
+      "email": "muhammad.azam@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Faculty profile explicitly lists Natural Language Processing and Generative AI as primary research expertise. Publications could not be fully verified.",
+      "sources": [
+        "https://algomau.ca/academics/programs/computer-science/",
+        "https://algomau.ca/research/current-research/"
+      ]
+    },
+    {
+      "name": "Miguel Garcia-Ruiz",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Human-Computer Interaction (HCI), NLP Models for Accessibility, ChatGPT in Education",
+      "email": "miguel.garcia@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Real-Time American Sign Language Subtitle Generation Using NLP Models for Enhanced Accessibility (2026, ACIS SNPD)",
+        "Usability Analysis of a ChatGPT-based Learning Programming Assistant in Higher Education (2024, Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Graduate Officer. Applies LLMs and NLP to accessibility, ASL translation, and VR environments.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://www.researchgate.net/profile/Miguel-Garcia-Ruiz-3"
+      ]
+    },
+    {
+      "name": "Ajmery Sultana",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "AI in Education/Wellness, NLP Applications, Secure AI",
+      "email": "ajmery.sultana@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ajmerysultana.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Project Pairwell (PI) — Secure AI Applications in Educational and Wellness Systems",
+      "funding": null,
+      "sample_publications": [
+        "Usability Analysis of a ChatGPT-based Learning Programming Assistant in Higher Education (2024, Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Draft Notes: Borderline — applied domain. Primary focus is on networking and IoT, but PI of Project Pairwell which uses transformer-based LLMs for mental health monitoring. Additional Research Notes: Holds a PhD and conducts supplementary research into deepfake voice detection for low-resource languages (Bangla) and Quantum-enhanced LLMs.",
+      "sources": [
+        "https://algomau.ca/academics/faculty-computer-science-technology/",
+        "https://projectpairwell.com/team/"
+      ]
+    },
+    {
+      "name": "Anthony Nguyen",
+      "department": "Faculty of Computer Science and Technology",
+      "research_focus": "Vision-Language Models (VLM), GUI Grounding, Iterative Narrowing",
+      "email": "anguyen@algomau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Innovation Lab (DiLab) member",
+      "funding": null,
+      "sample_publications": [
+        "Improved GUI Grounding via Iterative Narrowing (2025, arXiv)",
+        "Intra-Layer Recurrence in Transformers for Language Modeling (2025, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Unverified faculty/researcher status. Listed as affiliated with Algoma University's Digital Innovation Lab (under Dr. Randy Lin) and holds an official university email, but may be a postdoctoral researcher.",
+      "sources": [
+        "https://arxiv.org/html/2411.13591v7",
+        "https://www.caiac.ca/en/conferences/canadianai-2026/program"
+      ]
+    }
+  ]
+}

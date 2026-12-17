@@ -1,0 +1,386 @@
+{
+  "university": "Rice University",
+  "short_name": "Rice",
+  "country": "United States",
+  "domain": "rice.edu",
+  "us_news_cs_rank": 25,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Hanjie Chen",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Trustworthy AI, Explainability for LLMs, Multimodal LLMs, LLM Agents",
+      "email": "hanjie@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hanjiechen.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "2026 Rice Workshop on Large Language Models",
+      "funding": "NVIDIA Academic Grant Program Award",
+      "sample_publications": [
+        "Explainability for Large Language Models: A Survey (2024, ACM TIST)",
+        "The Unsolved Problems of LLMs in Healthcare: Explainability and Safety (2026, NLP Webinar)",
+        "One paper accepted to ICLR 2026, one paper accepted to TMLR, and one paper accepted to EACL 2026 (2026, ICLR/EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/hanjie-chen",
+        "https://hanjiechen.github.io/"
+      ]
+    },
+    {
+      "name": "Vicente Ordóñez-Román",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Natural Language Processing, Vision-Language Models, Multimodal Learning",
+      "email": "vicenteor@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rice.edu/~vo9/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision, Language and Learning Lab (vislang) — intersections of CV and NLP",
+      "funding": "Google Inclusion Research Award (2022), NSF CAREER Award",
+      "sample_publications": [
+        "SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports (2025, MATH-AI)",
+        "Grounding Language Models for Visual Entity Recognition (2024, ECCV)",
+        "SimVQA: Exploring Simulated Environments for Visual Question Answering (2022, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Promoted to Full Professor starting July 2026. Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/vicente-ordonez-roman",
+        "https://www.cs.rice.edu/~vo9/"
+      ]
+    },
+    {
+      "name": "Chen Wei",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Multimodal Learning, Generative AI, Visual Reasoning, Vision-Language Agents",
+      "email": "chen.wei@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://weichen582.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=LHQGpBUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative World Models, Agentic Vision",
+      "funding": "Lambda Research Grant ($10,000)",
+      "sample_publications": [
+        "PyVision-RL (2026, ICML)",
+        "Play to Generalize (2026, ICLR)",
+        "Perception Encoder (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Rice in Fall 2025 from Meta FAIR. Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/chen-wei",
+        "https://weichen582.github.io/"
+      ]
+    },
+    {
+      "name": "Siyu Liang",
+      "department": "Linguistics",
+      "research_focus": "Computational Linguistics, Multilingual and Under-resourced Speech, ASR (Automatic Speech Recognition) Bias, Fairness in Speech Recognition",
+      "email": "siyu.liang@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://siyuliang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational linguistic analysis and documentation for Iranian, Tibeto-Burman, Turkic, Nilotic languages",
+      "funding": null,
+      "sample_publications": [
+        "Sociophonetic analysis of ASR (Automatic Speech Recognition) bias and tokenization in multilingual ASR (2026, LREC)",
+        "Paper on the emotional impact of ASR (Automatic Speech Recognition) bias (2026, FAccT)",
+        "1 paper accepted to EMNLP 2025 (main) (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting July 2026; appointment is functionally active for the Fall 2027 PhD cycle. WARNING: Confirmed through only one source (personal website); official university profile not yet available.",
+      "sources": [
+        "https://siyuliang.github.io/"
+      ]
+    },
+    {
+      "name": "Xia \"Ben\" Hu",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, LLMs, Generative AI, RAG (Retrieval-Augmented Generation) Attacks, Social Informatics NLP",
+      "email": "xia.hu@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.rice.edu/~xh37/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=pcCS60IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Transforming Data to Knowledge (Director), AutoKeras",
+      "funding": "DARPA (Explainable AI [XAI], D3M), NSF CAREER, JP Morgan AI Research Faculty Award",
+      "sample_publications": [
+        "MQuAKE-Remastered: Multi-Hop Knowledge Editing Can Only Be Advanced with Reliable Evaluations (2025, ICLR)",
+        "CrisisSense-LLM: Instruction Fine-Tuned Large Language Model for Multi-label Social Media Text Classification in Disaster Informatics (2025, arXiv)",
+        "Sweeping Promptable Spoofs under the DirtyRAG: A Practical, Query-Blind RAG (Retrieval-Augmented Generation) Attack Done Right (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://d2k.rice.edu/about/our-team/xia-ben-hu",
+        "https://cs.rice.edu/~xh37/index.html"
+      ]
+    },
+    {
+      "name": "Anshumali Shrivastava",
+      "department": "Computer Science; Electrical and Computer Engineering; Statistics",
+      "research_focus": "Efficient AI Systems, LLM Inference, Sparse Attention for LLMs, Agentic Retrieval",
+      "email": "anshumali@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rice.edu/~as143/",
+      "google_scholar": "https://scholar.google.com/citations?user=SGT23RAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ThirdAI (co-founder) — AI efficiency on commodity hardware",
+      "funding": "NSF CAREER Award, AFOSR Young Investigator Award, Amazon Research Awards",
+      "sample_publications": [
+        "Scout Before You Attend: Sketch-and-Walk Sparse Attention for Efficient LLM Inference (2026, ICML)",
+        "To Compress or Not? Pushing the Frontier of Lossless GenAI Model Weights Compression with Exponent Concentration (2026, ICLR)",
+        "Superintelligent Retrieval Agent: The Next Frontier of Agentic Retrieval (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in CS, ECE, and Stats. Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/anshumali-shrivastava",
+        "https://www.cs.rice.edu/~as143/"
+      ]
+    },
+    {
+      "name": "Yuke Wang",
+      "department": "Computer Science",
+      "research_focus": "Deep Learning Systems, High-Performance Computing, LLM Serving, Multi-GPU Acceleration",
+      "email": "yuke.wang@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://profiles.rice.edu/faculty/yuke-wang",
+      "google_scholar": "https://scholar.google.com/citations?user=4c-GXS0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NVIDIA Graduate Fellowship",
+      "sample_publications": [
+        "Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling (2025, SOSP)",
+        "HedraRAG: Coordinating LLM Generation and Database Retrieval in Heterogeneous RAG (Retrieval-Augmented Generation) Serving (2025, SOSP)",
+        "GNNAdvisor: An Adaptive and Efficient Runtime System for GNN (Graph Neural Networks) Acceleration on GPUs (2021, OSDI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Professor, joined Rice around Fall 2025.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/yuke-wang",
+        "https://csweb.rice.edu/people/faculty"
+      ]
+    },
+    {
+      "name": "Jiarong Xing",
+      "department": "Computer Science",
+      "research_focus": "Efficient Cloud Systems, Large-scale ML Systems, LLM Routing and Serving",
+      "email": "jxing@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jxing.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — seeking self-motivated interns and PhD students in the directions of LLM and agentic systems",
+      "lab_or_projects": "Building efficient, scalable, and secure cloud data centers and large-scale AI infrastructures",
+      "funding": "Google PhD Fellowship for systems and networking",
+      "sample_publications": [
+        "ConServe: Fine-Grained GPU Harvesting for LLM Online and Offline Co-Serving (2026, ICML)",
+        "Who Routes the Router: Rethinking the Evaluation of LLM Routing Systems (2025, NeurIPS)",
+        "Remote Direct Memory Introspection (2023, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Rice as an Assistant Professor in Fall 2025.",
+      "sources": [
+        "https://jxing.me/",
+        "https://profiles.rice.edu/faculty/jiarong-xing-0"
+      ]
+    },
+    {
+      "name": "Christopher M. Jermaine",
+      "department": "Computer Science",
+      "research_focus": "Data Analytics, LLM-based Agents, Language Model Guided Concept Bottlenecks, Program Synthesis with LLMs",
+      "email": "christopher.m.jermaine@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.rice.edu/~cmj4/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data to Knowledge (D2K) Lab",
+      "funding": "NSF CAREER Award, DARPA Pliny Project",
+      "sample_publications": [
+        "RAG-Modulo: Solving Sequential Tasks using Experience, Critics, and Language Models (2024, arXiv)",
+        "Language in a Bottle: Language Model Guided Concept Bottlenecks (2023, CVPR)",
+        "DOPPLER: Dual-Policy Learning for Device Assignment in Asynchronous Dataflow Graphs (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Chair of Computer Science.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/christopher-m-jermaine",
+        "https://csweb.rice.edu/news/ml-models-teach-computer-programs-write-other-computer-programs"
+      ]
+    },
+    {
+      "name": "Vaibhav Unhelkar",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction, LLM-based Agents, Explainable AI",
+      "email": "vaibhav.unhelkar@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://unhelkar.github.io",
+      "google_scholar": "https://scholar.google.com/citations?user=A6j9ikkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Centered AI & Robotics Group",
+      "funding": null,
+      "sample_publications": [
+        "RAG-Modulo: Solving Sequential Tasks using Experience, Critics, and Language Models (2024, arXiv)",
+        "ASTRID: A Robotic Tutor for Nurse Training to Reduce Healthcare-Associated Infections (2025, RSS)",
+        "CaStL: Constraints as Specifications through LLM Translation for Long-Horizon Task and Motion Planning (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Ken Kennedy Institute.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/vaibhav-unhelkar",
+        "https://www.youtube.com/watch?v=hE4e_VGpO9A"
+      ]
+    },
+    {
+      "name": "Lydia E. Kavraki",
+      "department": "Computer Science; Bioengineering; Electrical and Computer Engineering; Mechanical Engineering",
+      "research_focus": "Robotics, Computational Biology, LLM Translation for Motion Planning, Protein Language Models",
+      "email": "kavraki@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kavrakilab.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Kavraki Lab — developing algorithms for robotics and computational structural biology",
+      "funding": "NIH P01-HD39691",
+      "sample_publications": [
+        "CaStL: Constraints as Specifications through LLM Translation for Long-Horizon Task and Motion Planning (2025, ICRA)",
+        "STAG-LLM: Predicting TCR-pHLA (T-cell receptor - peptide-human leukocyte antigen) binding with protein language models and computationally generated 3D structures (2025, CSBJ)",
+        "Leveraging Large Language Models for Predicting Microbial Virulence from Protein Structure and Sequence (2023, ACM BCB)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Director of the Ken Kennedy Institute. Joint appointments in BioE, ME, and ECE.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/lydia-e-kavraki",
+        "https://www.cs.rice.edu/~kavraki/"
+      ]
+    },
+    {
+      "name": "Kaiyu Hang",
+      "department": "Computer Science",
+      "research_focus": "Robotics, Task and Motion Planning, Vision-Language Models for Robotics",
+      "email": "kaiyu.hang@rice.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.rice.edu/faculty/kaiyu-hang",
+      "website": "https://robotpilab.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Robot Manipulation in high-uncertainty situations",
+      "funding": "NSF CAREER Award (2023)",
+      "sample_publications": [
+        "CaStL: Constraints as Specifications Through LLM Translation for Long-Horizon Task and Motion Planning (2025, ICRA)",
+        "VIZ-COAST: Leveraging Vision-Language Models to identify issues with downward refinement (2025)",
+        "Caging in Time (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline/Applied domain: Employs LLMs and Vision-Language Models specifically as translation/specification mechanisms for Robotics.",
+      "sources": [
+        "https://www.whguo.me/",
+        "https://www.asianscientist.com/2023/08/awards/kaiyu-hang-wins-nsf-career-award/"
+      ]
+    },
+    {
+      "name": "Akane Sano",
+      "department": "Electrical and Computer Engineering; Computer Science; Bioengineering",
+      "research_focus": "Multimodal Machine Learning, Health Informatics, Medical LLMs, Affective Computing",
+      "email": "Akane.Sano@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://akanesano.rice.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — For 2027 Fall, please directly apply to Rice ECE/CS/BIOE and mention your interest and my name",
+      "lab_or_projects": "Computational Wellbeing Group",
+      "funding": "Sony Faculty Innovation Award",
+      "sample_publications": [
+        "Zero-Shot ECG Diagnosis with Large Language Models and Retrieval-Augmented Generation (2023, ML4H)",
+        "Contrastive Pretraining for Stress Detection with Multimodal Wearable Sensor Data and Surveys (2024)",
+        "Mindbench.Ai: An Actionable Platform to Evaluate the Profile and Performance of Large Language Models in a Mental Healthcare Context (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: Medical & Clinical NLP / BioNLP.",
+      "sources": [
+        "https://akanesano.rice.edu/",
+        "https://www.youtube.com/watch?v=ywyht81S1OA"
+      ]
+    },
+    {
+      "name": "Todd J. Treangen",
+      "department": "Computer Science",
+      "research_focus": "Bioinformatics, Genomics, Biomedical LLMs",
+      "email": "treangen@rice.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://treangenlab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Treangen Lab — computational methods for metagenomes and sequence screening",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging Large Language Models for Predicting Microbial Virulence from Protein Structure and Sequence (2023, ACM BCB)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain: Primary focus is computational biology, but actively integrating Protein Language Models and LLMs into pathogen screening.",
+      "sources": [
+        "https://profiles.rice.edu/faculty/todd-treangen",
+        "http://treangenlab.com/ai2health/"
+      ]
+    }
+  ]
+}

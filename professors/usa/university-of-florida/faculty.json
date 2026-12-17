@@ -1,0 +1,223 @@
+{
+  "university": "University of Florida",
+  "short_name": "UF",
+  "country": "United States",
+  "domain": "ufl.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-29",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Yuanyuan Lei",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Multi-Modality Learning, Knowledge-enhanced LLMs, LLM Reasoning and Planning, Safety Alignment",
+      "email": "yuanyuan.lei@ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yuanyuan-lei",
+      "google_scholar": "https://scholar.google.com/citations?user=gJENFUQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Fully-funded positions for PhD in Computer Science are available, starting in 2027 Fall (Provides 20+ B200 GPUs)",
+      "lab_or_projects": "Natural Language Processing and Large Language Models Research Lab — Developing algorithms for reasoning, planning, and knowledge-integration in LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Logical fallacy reasoning in LLMs (2024, EMNLP)",
+        "Knowledge vector and fragility in LLM logical reasoning (2026, ACL)",
+        "Multi-document summarization (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UF in Fall 2025; highly active in LLM research with clear recruitment signaling. As a newly appointed assistant professor, alumni placement data is not yet established, but actively recruiting for her lab for Fall 2027.",
+      "sources": [
+        "https://cise.ufl.edu/people/faculty/name/yuanyuan-lei/",
+        "https://sites.google.com/view/yuanyuan-lei"
+      ]
+    },
+    {
+      "name": "Bonnie J. Dorr",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Deep language understanding, multilingual processing, explainable AI, machine translation, cyber-aware language processing, NLP",
+      "email": "bonniejdorr@ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp.cise.ufl.edu/~bonniejdorr",
+      "google_scholar": "https://scholar.google.com/citations?user=jSjEWosAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Processing & Culture (NLP&C) Laboratory — Cyber-NLP and explainable AI",
+      "funding": "DARPA + IARPA — Overseeing human language technology programs; Social Sim (SimON), ASED, SIFT, INCAS",
+      "sample_publications": [
+        "Generating phrasal and sentential paraphrases: A survey of data-driven methods (2010, Computational Linguistics)",
+        "CAMS: An Annotated Corpus for Causal Analysis of Mental Health Issues in Social Media Posts (2022, arXiv)",
+        "Psychologically-Valid Generative Agents: A Novel Approach to Agent-Based Modeling in Social Sciences (2024, AAAI Symposium)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly established researcher (AAAI/ACL Fellow); extensive funding and legacy publications combined with current active projects. Her foundational work in semantic representation, paraphrasing, and cross-language divergence provides the fundamental linguistic architecture and evaluation frameworks necessary for modern LLM alignment, explainable artificial intelligence (AI), and prompt engineering. Renowned mentor of hundreds of students (honored by the Martha Evens Distinguished Lecture Series).",
+      "sources": [
+        "https://cise.ufl.edu/ciseresearch/research-areas/",
+        "https://nlp.cise.ufl.edu/~bonniejdorr"
+      ]
+    },
+    {
+      "name": "Christan Grant",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Natural Language Processing, Interactive Machine Learning, AI Fairness, Low-Resource NLP, Audio LLMs",
+      "email": "cgrant@cise.ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ceg.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=qIQ3IwYAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/195/5990",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting a PhD student to join the Data Studio (recently advertised)",
+      "lab_or_projects": "UF Data Studio — Building NLP for encoded visual writing systems and low-resource speech",
+      "funding": "NSF, Amazon, Colgate-Palmolive, FAA, USDA — Support for time series machine learning and data pipelines",
+      "sample_publications": [
+        "Let The Jury Decide: Fair Demonstration Selection for In-Context Learning through Incremental Greedy Evaluation (2025, ACL - The 63rd Annual Meeting of the Association for Computational Linguistics)",
+        "Fairness-Aware Active Online Learning with Changing Environments (2025, ICDE - International Conference on Data Engineering)",
+        "RAMQA: A Unified Framework for Retrieval-Augmented Multi-Modal Question Answering (2025, NAACL - North American Association for Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Won Best Paper at IEEE ASRU 2025 for research on audio large language models; explicitly recruiting. Mentors numerous students in the UF Data Studio, focusing on machine translation for low-resource languages and algorithmic fairness.",
+      "sources": [
+        "https://cise.ufl.edu/people/faculty/name/christan-grant/",
+        "https://ceg.me/"
+      ]
+    },
+    {
+      "name": "Kristy Elizabeth Boyer",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "AI in Education, Natural Language Dialogue, Conversational Agents, Intelligent Tutoring Systems",
+      "email": "keboyer@ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aipoweredathletics.eng.ufl.edu/team/kristy-boyer/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NSF National AI Institute for Inclusive Intelligent Technologies for Education (INVITE) — Managing Director",
+      "funding": "NSF CAREER — Over $30M of external research funding; NSF National AI Institute",
+      "sample_publications": [
+        "AI Made By Youth: A conversational AI curriculum for middle school summer camps (2023, EAAI - Educational Advances in Artificial Intelligence)",
+        "Predicting Early and Often: Predictive Student Modeling for Block-Based Programming Environments (2019, EDM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Heavily involved in Conversational AI applied to educational settings; leads a major NSF AI Institute. Her LearnDialogue lab actively mentors and places PhD students, heavily involving them in design-based research and co-authoring publications on collaborative problem solving.",
+      "sources": [
+        "https://cise.ufl.edu/people/faculty/name/kristy-boyer/",
+        "https://iot.institute.ufl.edu/faculty/kristy-elizabeth-boyer/"
+      ]
+    },
+    {
+      "name": "Zoey Liu",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Multilingual NLP, Low-resource NLP, Language Typology",
+      "email": "liu.ying@ufl.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://lin.ufl.edu/about/research-labs/computational-linguistics-laboratory/",
+      "website": "https://zoeyliu18.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=rea0hJkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics Lab — NLP evaluation and crosslinguistic modeling",
+      "funding": "NSF / Computing Research Association — 2021-2023 Computing Innovation Fellow",
+      "sample_publications": [
+        "How Important is a Language Model for Low-resource ASR? (2022)",
+        "A Multifactorial Approach to Crosslinguistic Constituent Orderings (2021, Linguistics Vanguard)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in Linguistics, but explicitly leads the Computational Linguistics Lab with focus on NLP and models. As a recent appointee, she is actively building her lab's mentorship program.",
+      "sources": [
+        "https://zoeyliu18.github.io/",
+        "https://www.researchgate.net/profile/Zoey-Liu"
+      ]
+    },
+    {
+      "name": "Daisy Zhe Wang",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Data Science, Probabilistic Knowledge Bases, NLP, Query-driven Interactive Machine Learning",
+      "email": "daisyw@cise.ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dsr.cise.ufl.edu/daisyw/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science Research Lab — Building and reasoning with probabilistic knowledge graphs from text, images and crowd. Real-world applications include developing computer algorithms for intelligence analysts to answer queries by reasoning over event-driven knowledge bases (DARPA AIDA), and converting airborne remote sensing data into ecological information for species classification",
+      "funding": "DARPA - Active Interpretation of Disparate Alternatives (AIDA) program ($1.17M) and Concept-centric Representation, Learning, Reasoning, and Interaction (CReLeRI) program ($4.4M); NSF - Dimension of Biodiversity program grant (DEB-1442280); Other funders: NIH, NIST, Google (Faculty Award), Amazon, Pivotal, Greenplum/EMC, Adobe, DTCC, Sandia National Labs, and Harris Corporation",
+      "sample_publications": [
+        "Improving Rare Tree Species Classification using Domain Knowledge (2020)",
+        "Injecting Domain Knowledge Into Deep Neural Networks for Tree Crown Delineation (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Her lab extracts probabilistic knowledge graphs from text, marking an intersection with Information Extraction / NLP. Has a strong track record of mentoring PhD students who frequently co-author top-tier conference papers.",
+      "sources": [
+        "https://cise.ufl.edu/people/faculty/name/daisy-wang/",
+        "https://dsr.cise.ufl.edu/daisyw/index.html"
+      ]
+    },
+    {
+      "name": "Emmanuel J. Dorley",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Intelligent Tutoring Systems, Virtual Agents, NLP for Negotiation, Low-Resource Machine Translation",
+      "email": "edorley@ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.emmanueldorley.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=PC9o8yAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes 'If this work at all interests you, feel free to drop me a note' on personal site",
+      "lab_or_projects": "Intelligent Tutoring Systems — Building virtual agents and simulations using conversational AI",
+      "funding": null,
+      "sample_publications": [
+        "An Elicitation-Matrix Approach to Pragmatic Context Modeling in Low-Resource Machine Translation: The Case of Akuapem Twi (2026, FLAIRS - Florida Artificial Intelligence Research Society)",
+        "Virtual Agent Approach for Teaching the Collaborative Problem Solving Skill of Negotiation (2023, AIED)",
+        "The Impact of Personalized Feedback on Negotiation Training (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Also publishes under 'Emmanuel Johnson'. Active in Conversational AI/Dialogue applied to learning. As an Assistant Professor, he is actively seeking students to build personalized learning systems.",
+      "sources": [
+        "https://www.emmanueldorley.com/",
+        "https://cise.ufl.edu/people/faculty/"
+      ]
+    },
+    {
+      "name": "Peter J. Dobbins",
+      "department": "Department of Computer & Information Science & Engineering",
+      "research_focus": "Machine Learning, Natural Language Processing, Question Answering",
+      "email": "pjd@cise.ufl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cise.ufl.edu/~pjd/",
+      "google_scholar": "https://scholar.google.com/citations?user=QZgBk7sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Morpheus a deep web question answering system (2010)",
+        "An Ontological Query Model to Support Question Answering in the Deep Web (2010)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Senior Lecturer. Maintains 'Natural Language Processing' as a stated research interest on his primary CISE faculty profile, though publication record in the area is older/scarce. Mentorship is primarily focused on undergraduate coordination.",
+      "sources": [
+        "https://cise.ufl.edu/people/faculty/name/peter-dobbins/",
+        "https://www.cise.ufl.edu/~pjd/"
+      ]
+    }
+  ]
+}

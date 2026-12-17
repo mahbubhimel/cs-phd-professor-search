@@ -1,0 +1,200 @@
+{
+  "university": "Georgia State University",
+  "short_name": "GSU",
+  "country": "United States",
+  "domain": "gsu.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-28",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Zhipeng Cai",
+      "department": "Department of Computer Science; Joint appointment: Department of Computer Information Systems",
+      "research_focus": "Vision Language Models (VLMs), 3D Scene Understanding from 2D, Large Language Models, Generative AI (L-MAGIC), Resource Management",
+      "email": "zcai@gsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cai.csgsu.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/14/5155-3.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly invites emails for internships and collaborations. (Note: GSU Computer Science PhD application deadlines for Fall 2027 entry are expected to be between February 15 and March 15, 2027 based on historical cycles)",
+      "lab_or_projects": "INSPIRE Center (Director) & Eureka Labs (PI) — inquiry-based AI and cybersecurity research",
+      "funding": "NSF CAREER Award (Exact grant title unavailable in provided sources; recognized generally for high-performance computing/privacy in 2013)",
+      "sample_publications": [
+        "VLM3: Vision Language Models Are Native 3D Learners (2026, CVPR (Conference on Computer Vision and Pattern Recognition)/ArXiv)",
+        "DepthLM: Unlocking Expert-Level Metric Depth in Vision Language Models (2026, ICLR (International Conference on Learning Representations))",
+        "L-MAGIC: Language Model Assisted Generation of Images with Coherence (2024, CVPR (Conference on Computer Vision and Pattern Recognition))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in VLM and 3D Generative AI. Scholar profile unlinked but Semantic Scholar and DBLP verify extensive recent top-tier NLP/VLM output. Email de-obfuscated from profile.",
+      "sources": [
+        "https://cai.csgsu.org/",
+        "https://openreview.net/forum?id=ObFVZGnSFN",
+        "https://zhipengcai.github.io/"
+      ]
+    },
+    {
+      "name": "Yi Ding",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Vision-Language Models (VLMs), LLM tuning, Language Agents, Human-Computer Interaction",
+      "email": "yding@gsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Co-PI on DoD grant explicitly designated to fund 12 Ph.D. students over five years. (Note: GSU Computer Science PhD application deadlines for Fall 2027 entry are expected to be between February 15 and March 15, 2027 based on historical cycles)",
+      "lab_or_projects": "Center of Excellence in Advanced Computing and Software (CoE-ACS) — AI, edge computing, and human-robot interaction",
+      "funding": "$10M Department of Defense (DoD) grant for the Center of Excellence in Advanced Computing and Software (CoE-ACS) — A research alliance led by GSU in collaboration with Duke and ARL (Army Research Lab)",
+      "sample_publications": [
+        "Can a Unimodal Language Agent Provide Preferences to Tune a Multimodal Vision-Language Model? (2025, ArXiv)",
+        "Impact of Annotator Demographics on Sentiment Dataset Labeling (2022, CSCW (Computer-Supported Cooperative Work))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Name heavily conflated with other researchers at UT Dallas and Purdue. Retained by matching unique GSU affiliation and email (yding@gsu.edu) on 2025 VLM/Agent publication.",
+      "sources": [
+        "https://arxiv.org/html/2601.06424",
+        "https://www.lastwatchdog.com/news-alert-georgia-state-receives-a-10-million-grant-to-research-ai-robotics-and-edge-computing/"
+      ]
+    },
+    {
+      "name": "Ugur Kursuncu",
+      "department": "Institute for Insight (J. Mack Robinson College of Business)",
+      "research_focus": "Neurosymbolic AI, Knowledge-infused Learning, Social Computing, LLMs for Multi-Turn Online Harassment",
+      "email": "ugur@gsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://robinson.gsu.edu/profile/ugur-kursuncu/",
+      "website": "https://www.ugurkursuncu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=cHUVoW0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SWAN AI Research Group — designing socially responsible human-centered intelligent systems using NLP",
+      "funding": null,
+      "sample_publications": [
+        "Echoes of Human Malice in Agents: Benchmarking LLMs for Multi-Turn Online Harassment Attacks (2025, ICWSM (International AAAI Conference on Web and Social Media)/Preprint)",
+        "From Reddit to Generative AI: Evaluating Large Language Models for Anxiety Support (2025, Preprint)",
+        "Knowledge-Infused Abstractive Summarization of Clinical Diagnostic Interviews (2021, JMIR (Journal of Medical Internet Research))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment / Institute flag: Primary department is Business, but explicitly leads an AI Research Group (SWAN AI) doing heavy core NLP and LLM research.",
+      "sources": [
+        "https://www.ugurkursuncu.com/",
+        "https://scholar.google.com/citations?user=cHUVoW0AAAAJ&hl=en",
+        "https://www.researchgate.net/profile/Ugur-Kursuncu"
+      ]
+    },
+    {
+      "name": "Houping Xiao",
+      "department": "Department of Computer Information Systems (Institute for Insight)",
+      "research_focus": "Machine Learning, Natural Language Processing, Sentiment Analysis, Financial LLMs",
+      "email": "hxiao@gsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://houpingx.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=nWXeOHAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Georgia State-Augusta University Seed Grants — 'Pilot testing of an economic decision model for community based preventive interventions for dental caries in vulnerable populations' (Converge Rural Health Grant Program)",
+      "sample_publications": [
+        "Whitebox inside blackbox: Using interpretable language models to analyze financial narratives (2024, Under Review)",
+        "Intellectual Capital and Digital Platforms: An Appraisal-Based Perspective of a Large Language Model vs. an Online Community (2024, SSRN Electronic Journal)",
+        "Toward Quality of Information Aware Distributed Machine Learning (2022, ACM TKDD (Transactions on Knowledge Discovery from Data))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline applied domain. Email de-obfuscated from profile.",
+      "sources": [
+        "https://houpingx.github.io/",
+        "https://scholar.google.com/citations?user=nWXeOHAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Mario Kubek",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Text Mining, Semantic Information Retrieval, Large Language Models, Censorship Circumvention",
+      "email": "mkubek@gsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.mario-kubek.de",
+      "google_scholar": "https://scholar.google.com/citations?user=c0O25NIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Incubating the Use of Artificial Intelligence for Conducting High-Quality Research Syntheses (NSF MSRI steering committee)",
+      "funding": null,
+      "sample_publications": [
+        "Look What's There! Utilizing the Internet's Existing Data for Censorship Circumvention with OPPRESSION (2024, ACM ASIA CCS (Asia Conference on Computer and Communications Security))",
+        "Centroid Terms as Text Representatives (2016, ACM Symposium on Document Engineering)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Rank fluctuates online between Postdoc, Visiting Assistant Professor, and Assistant Professor, but confirmed active at GSU CS.",
+      "sources": [
+        "https://scholar.google.com/citations?user=c0O25NIAAAAJ&hl=en",
+        "https://www.researchgate.net/profile/Mario-Kubek",
+        "https://censorbib.nymity.ch/pdf/Zillien2024a.pdf"
+      ]
+    },
+    {
+      "name": "Min Kyu Kim",
+      "department": "Department of Learning Sciences; Affiliate: NSF National AI Institute (AI-ALOE)",
+      "research_focus": "AI-Augmented Learning Environment, NLP for Reading Comprehension, AI concept analysis",
+      "email": "mkim120@gsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://education.gsu.edu/profile/min-kyu-kim/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=H0ROCdEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively mentors and supervises GRAs doing AI/NLP research via the AI2 Research Lab. (Note: GSU Computer Science PhD application deadlines for Fall 2027 entry are expected to be between February 15 and March 15, 2027 based on historical cycles)",
+      "lab_or_projects": "AI2 Research Laboratory (Founder); SMART (Student Mental Model Analyzer for Research and Teaching)",
+      "funding": "NSF National AI Institute for Adult Learning and Online Education (AI-ALOE)",
+      "sample_publications": [
+        "AI-ALOE AI for reskilling, upskilling, and workforce development (2024, AAAI)",
+        "Technology supported reading comprehension: a design research of the student mental model analyzer for research and teaching (SMART) technology (2020, Interactive Learning Environments)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Dept Eligibility Exception: Primary department is Learning Sciences, but included because he is a leading PI in an NSF National AI Institute (AI-ALOE) and founder of an AI research lab.",
+      "sources": [
+        "https://aialoe.org/ai-aloe-member-spotlight-min-kyu-kim/",
+        "https://scholar.google.com/citations?user=H0ROCdEAAAAJ&hl=en",
+        "https://www.researchgate.net/publication/378354810_AI-ALOE_AI_for_reskilling_upskilling_and_workforce_development"
+      ]
+    },
+    {
+      "name": "Nasim Mousavi",
+      "department": "Department of Computer Information Systems",
+      "research_focus": "Recommendation Systems, Natural Language Processing, Causal Inference, Online Learning Platforms",
+      "email": "nmousavi@gsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://robinson.gsu.edu/profile/nasim-mousavi/",
+      "website": "https://www.nasimmousavi.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=gnpVItkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Should Online Learning Platforms Facilitate Off-Topic Discussions? Randomized Field Experiment on a Massive Open Online Course (2022, ICIS (International Conference on Information Systems))",
+        "Personalization Systems and Sponsored Content (2022, ICIS (International Conference on Information Systems))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies NLP and machine learning techniques heavily, primarily for business and learning platform outcomes.",
+      "sources": [
+        "https://www.nasimmousavi.com/",
+        "https://scholar.google.com/citations?user=gnpVItkAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

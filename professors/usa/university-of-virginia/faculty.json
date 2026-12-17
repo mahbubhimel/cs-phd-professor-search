@@ -1,0 +1,403 @@
+{
+  "university": "University of Virginia",
+  "short_name": "UVA",
+  "country": "United States",
+  "domain": "virginia.edu",
+  "us_news_cs_rank": 35,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Yu Meng",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models (LLMs), Natural Language Processing (NLP), training paradigms, data and inference efficiency, alignment",
+      "email": "yumeng5@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yumeng5.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=S2-yZKcAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/30/4233-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly recruiting self-motivated PhD students and interns via website form",
+      "lab_or_projects": null,
+      "funding": "OpenAI grant (next-generation AI systems); Amazon Research Award (2025)",
+      "sample_publications": [
+        "LLM Inference-Time Scaling (Deep Thinking Tokens) (2026, ICML)",
+        "LLM Alignment with Self-Synthetic Data (SAO) (2026, ACL)",
+        "ProxyThinker: Efficient Vision-Language Model (VLM) Reasoning (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM training paradigms as of 2026. Office: Rice Hall 408.",
+      "sources": [
+        "https://yumeng5.github.io/",
+        "https://www.eurekalert.org/news-releases/1058502"
+      ]
+    },
+    {
+      "name": "Yangfeng Ji",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing (NLP), text understanding and generation, LLM science, discourse processing",
+      "email": "yangfeng@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yangfengji.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=pg02-e8AAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Yangfeng-Ji/40608686",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information and Language Processing (ILP) lab — building machine learning models for text understanding and generation",
+      "funding": null,
+      "sample_publications": [
+        "Data Selection for Fine-tuning Large Language Models Using Transferred Shapley Values (2023, arXiv/Preprint)",
+        "Improving Interpretability via Explicit Word Interaction Graph Layer (2023, AAAI)",
+        "Balanced Adversarial Training: Balancing Tradeoffs between Fickleness and Obstinacy in NLP Models (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the UVA NLP group (ILP Lab).",
+      "sources": [
+        "https://yangfengji.net/",
+        "https://uvanlp.org/"
+      ]
+    },
+    {
+      "name": "Zezhou Cheng",
+      "department": "Computer Science",
+      "research_focus": "3D vision, video understanding, Vision-Language Models (VLMs), generative AI",
+      "email": "zc3bp@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.virginia.edu/~zc3bp/",
+      "google_scholar": "https://scholar.google.com/citations?user=DiQc-qEAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-7754-0871",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for research interns and PhD students to join the lab",
+      "lab_or_projects": "Computer Vision Lab — self-supervised learning and multimodal perception",
+      "funding": null,
+      "sample_publications": [
+        "Semantic-Free Procedural 3D Shapes Are Surprisingly Good Teachers (2026, 3DV)",
+        "LabelAny3D: Label Any Object 3D in the Wild (2025, NeurIPS)",
+        "Multi-Object Hallucination in Vision-Language Models (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily in multimodal foundation models and VLM hallucinaton.",
+      "sources": [
+        "https://www.cs.virginia.edu/~zc3bp/",
+        "https://xuweiyichen.github.io/"
+      ]
+    },
+    {
+      "name": "Yen-Ling Kuo",
+      "department": "Computer Science",
+      "research_focus": "Robot learning, multimodal machine learning, human-AI interaction, theory of mind in robotics, vision-language-action",
+      "email": "ylkuo@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yenlingkuo.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly states 'I'm looking for motivated students to join my group at UVA CS!'",
+      "lab_or_projects": "Cyber-Physical System Link Lab — human-robot interactions and theory-of-mind reasoning",
+      "funding": "NSF CAREER Award ($665,000); Toyota Research Institute Young Faculty Researcher Award",
+      "sample_publications": [
+        "Diff-DAgger: Uncertainty Estimation with Diffusion Policy for Robotic Manipulation (2025, WiRA Award)",
+        "MMToM-QA: Multimodal Theory of Mind Question Answering (2024)",
+        "Compositional RL Agents that Follow Language Commands in Temporal Logic (2021, Frontiers in Robotics and AI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent winner of IEEE WiRA Early Career Award (2026) for embodied AI work.",
+      "sources": [
+        "https://yenlingkuo.com/",
+        "https://www.roboticscenter.ai/news/digest/2026-06-12-award-winning-researcher-trains-robots-to-make-educated-guesses/"
+      ]
+    },
+    {
+      "name": "Tom Hartvigsen",
+      "department": "Data Science (Joint appointment: Computer Science)",
+      "research_focus": "Responsible AI, Vision-Language Models (VLMs), time series forecasting using LLMs, medical LLMs",
+      "email": "hartvigsen@virginia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://datascience.virginia.edu/people/tom-hartvigsen",
+      "website": "https://www.tomhartvigsen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=rIjeeRsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RAVE group — responsible AI in dynamic settings",
+      "funding": "NIH R01 Co-Investigator; Apple Faculty Research Award; AI & Democracy Seed Grant",
+      "sample_publications": [
+        "ReasonEdit: Editing Vision-Language Models using Human Reasoning (2026, ICML)",
+        "Inferring Events from Time Series Using Language Models (2026, ACL)",
+        "Are Language Models Actually Useful for Time Series Forecasting? (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email verified on Google Scholar as @virginia.edu but exact alias not visible on primary pages. Office: 1919 Ivy Rd., Rm. 339.",
+      "sources": [
+        "https://www.tomhartvigsen.com/",
+        "https://datascience.virginia.edu/people/tom-hartvigsen"
+      ]
+    },
+    {
+      "name": "Chirag Agarwal",
+      "department": "Data Science",
+      "research_focus": "Trustworthy AI, latent reasoning in LLMs, interpretability, debiasing Vision-Language Models (VLMs)",
+      "email": "qze3wn@virginia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://datascience.virginia.edu/people/chirag-agarwal",
+      "website": null,
+      "google_scholar": "https://scholar.google.pt/citations?user=AFEjd1QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Aikyam Lab — creating trustworthy machine learning frameworks",
+      "funding": "Baugh Family Fellow (2026) for 'Monitoring of Latent Reasoning in Frontier LLMs for Safety'; Capital One Fellowship (2025)",
+      "sample_publications": [
+        "Dear: Debiasing vision-language models with additive residuals (2023, CVPR)",
+        "Openxai: Towards a transparent evaluation of model explanations (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UVA in 2024. Email verified as @virginia.edu on Scholar but exact handle obfuscated.",
+      "sources": [
+        "https://datascience.virginia.edu/people/chirag-agarwal",
+        "https://datascience.virginia.edu/news/uva-school-data-science-names-chirag-agarwal-baugh-family-fellow"
+      ]
+    },
+    {
+      "name": "Jundong Li",
+      "department": "Electrical and Computer Engineering (Joint appointment: Computer Science, Data Science)",
+      "research_focus": "Large Language Models, Reasoning, Retrieval-Augmented Generation (RAG)/Graph-RAG, Multi-agent Communications, Graph ML",
+      "email": "jl6qk@virginia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://datascience.virginia.edu/people/jundong-li",
+      "website": "https://jundongli.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=uY6ek7sAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Jundong-Li",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2022); JP Morgan Chase Faculty Research Award; Cisco Faculty Research Award",
+      "sample_publications": [
+        "SMILE: Extended Deep Submodular Function-Based Instruction and In-context Learning Demonstration Selection (2026, ICML)",
+        "Explaining Graph Neural Networks with Large Language Models: A Counterfactual Perspective on Molecule Graphs (2024)",
+        "Knowledge Graph-Enhanced Large Language Models via Path Selection (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in ECE; joint in CS and Data Science. Email obfuscated as @virginia.edu on OpenReview.",
+      "sources": [
+        "https://jundongli.github.io/",
+        "https://datascience.virginia.edu/people/jundong-li"
+      ]
+    },
+    {
+      "name": "Sheng Li",
+      "department": "Data Science (Joint appointment: Computer Science)",
+      "research_focus": "Trustworthy representation learning, Vision-Language Modeling, Large Foundation Models, Medical LLMs",
+      "email": "shengli@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sheng-li.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-5288-2792",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — continuously looking for highly-motivated Ph.D. students to work on AI/ML/CV",
+      "lab_or_projects": "Reasoning and Knowledge Discovery (RISE) Lab",
+      "funding": "Capital One Faculty Fellowship (2025); Adobe Data Science Research Award",
+      "sample_publications": [
+        "When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior (2025, npj Digital Medicine)",
+        "SDoH-GPT: using large language models to extract social determinants of health (2024)",
+        "Medical Large Language Model Benchmarks Should Prioritize Construct Validity (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Taking a leave of absence in 2026 to be a Senior Principal Applied Scientist at Oracle, but continues to oversee research grants and mentor students at UVA.",
+      "sources": [
+        "https://sheng-li.org/",
+        "https://datascience.virginia.edu/people/sheng-li"
+      ]
+    },
+    {
+      "name": "Lei Li",
+      "department": "Data Science",
+      "research_focus": "Spatial AI, 3D scene reconstruction, generative models, Vision and Language in 3D environments",
+      "email": "eqc3xa@virginia.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://stage.datascience.virginia.edu/people/lei-li",
+      "website": "https://craigleili.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — SAIL is always looking for highly motivated PhD students and postdocs",
+      "lab_or_projects": "Spatial AI Lab (SAIL) — machines that perceive, understand, and interact with the 3D world",
+      "funding": null,
+      "sample_publications": [
+        "DiffuMatch: Category-Agnostic Spectral Diffusion Priors for Robust Non-rigid Shape Matching (2025, ICCV)",
+        "MeshPad: Interactive Sketch-Conditioned Artist-Reminiscent Mesh Generation and Editing (2025, ICCV)",
+        "GenZI: 3D Human-Scene Interaction Generation (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UVA in 2025 after a postdoc at TU Munich. Listed as a tenure-track Assistant Professor of Data Science.",
+      "sources": [
+        "https://craigleili.github.io/",
+        "https://datascience.virginia.edu/people/lei-li"
+      ]
+    },
+    {
+      "name": "Yanjun Qi",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy Generative AI, Trustworthy NLP, Deep learning generalization",
+      "email": "yanjun@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://qiyanjun.github.io/Homepage/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Yanjun-Qi-2075134416",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2015-2020); Amazon Scholar",
+      "sample_publications": [
+        "Improving Interpretability via Explicit Word Interaction Graph Layer (2023, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently an Amazon Scholar at Bedrock Science (AWS) focusing on LLMs alongside her UVA position.",
+      "sources": [
+        "https://qiyanjun.github.io/Homepage/",
+        "https://github.com/qiyanjun"
+      ]
+    },
+    {
+      "name": "Hadi Daneshmand",
+      "department": "Computer Science",
+      "research_focus": "Foundations of Generative AI, In-context learning, mechanistic analysis of LLMs, optimization for language models",
+      "email": "dhadi@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hadidaneshmand.github.io/dhadi.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Hadi_Daneshmand1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Provable optimal transport with transformers: The essence of depth and prompt engineering (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (dhadiATvirginiaDOTedu).",
+      "sources": [
+        "https://hadidaneshmand.github.io/dhadi.html",
+        "https://openreview.net/profile?id=~Hadi_Daneshmand1"
+      ]
+    },
+    {
+      "name": "Cong Shen",
+      "department": "Electrical and Computer Engineering (Joint appointment: Computer Science)",
+      "research_focus": "In-context learning, Transformers, Multi-armed bandits",
+      "email": "cong@virginia.edu",
+      "email_status": "double-check",
+      "email_source_url": "http://www.ece.virginia.edu/~cs7dt/home.html",
+      "website": "https://cshen317.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award (2022)",
+      "sample_publications": [
+        "SMILE: Extended Deep Submodular Function-Based Instruction and In-context Learning Demonstration Selection (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-author on ICML 2026 paper regarding LLM instruction tuning with Jundong Li.",
+      "sources": [
+        "https://cshen317.github.io/",
+        "https://openreview.net/profile?id=~Jundong_Li2"
+      ]
+    },
+    {
+      "name": "Zhe Zeng",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, Neurosymbolic AI, Generative Modeling, Explainability, Large Language Models",
+      "email": "zhez@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zzeng.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — open, fully-funded PhD positions in Fall 2026 or later",
+      "lab_or_projects": "Trustworthy AI through Knowledge and Optimization (TAKO) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Collapsed Inference for Bayesian Deep Learning (2023, NeurIPS)",
+        "A Unified Approach to Count-Based Weakly-Supervised Learning (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (zhez [at] virginia [dot] edu). Single source verified due to scraping restrictions.",
+      "sources": [
+        "https://zzeng.me/"
+      ]
+    },
+    {
+      "name": "Yue Cheng",
+      "department": "Data Science (Joint appointment: Computer Science)",
+      "research_focus": "LLM systems, serverless AI, storage systems for AI",
+      "email": "mrz7dp@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tddg.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2021); Amazon Research Award; Meta Research Award; Samsung GRO 2023",
+      "sample_publications": [
+        "Serverless and Function-as-a-Service (FaaS): improving serverless computing using a end-to-end approach (2023, VLDB)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Systems researcher focusing heavily on the backend infrastructure for LLMs and AI storage.",
+      "sources": [
+        "https://tddg.github.io/",
+        "https://datascience.virginia.edu/people/yue-cheng"
+      ]
+    },
+    {
+      "name": "Miaomiao Zhang",
+      "department": "Electrical and Computer Engineering (Joint appointment: Computer Science)",
+      "research_focus": "Medical Image Analysis, Vision-Language Models for Healthcare, Shape Analysis",
+      "email": "mz8rr@virginia.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.virginia.edu/~mz8rr/",
+      "google_scholar": "https://scholar.google.com/citations?user=EGBMBTwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated graduate research assistants",
+      "lab_or_projects": "Medical Image Analysis (MIA) lab",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Promote A Safe Use of Vision-Language Models for Healthcare (2025, UVA LLM Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Primarily focused on medical imaging but actively utilizing and presenting on Vision-Language Models for healthcare (Borderline — applied domain).",
+      "sources": [
+        "https://www.cs.virginia.edu/~mz8rr/",
+        "https://scholar.google.com/citations?user=EGBMBTwAAAAJ"
+      ]
+    }
+  ]
+}

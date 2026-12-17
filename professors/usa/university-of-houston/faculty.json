@@ -1,0 +1,410 @@
+{
+  "university": "University of Houston",
+  "short_name": "UH",
+  "country": "United States",
+  "domain": "uh.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Feng Yan",
+      "department": "Computer Science; Electrical & Computer Engineering",
+      "research_focus": "Large Language Models (LLMs - foundational AI models trained on vast text corpora for generation and reasoning), Machine Learning as a Service, Agentic AI, Large-scale Deep Learning",
+      "email": "fyan5@central.uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uh.edu/~fyan/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=iLE0_VAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science",
+      "funding": null,
+      "sample_publications": [
+        "DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science (2026, ICLR)",
+        "Agentic Verification for Ambiguous Query Disambiguation (2026, ACL)",
+        "Know When To Fold 'Em: Token-Efficient LLM Synthetic Data Generation via Multi-Stage In-Flight Rejection (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in ECE and CS.",
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www2.cs.uh.edu/~fyan/index.html"
+      ]
+    },
+    {
+      "name": "Chengming Zhang",
+      "department": "Computer Science",
+      "research_focus": "Efficient machine learning systems, Large-scale DL/AI applications, Large Language Model training, Agentic AI, Multimodal Generation",
+      "email": "czhang59@Central.UH.EDU",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chengmingzh8.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=F4TtJZEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Chengming_Zhang1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for multiple fully funded Ph.D. students for Efficient ML systems and Large-scale DL/AI applications",
+      "lab_or_projects": "Efficient machine learning systems (training/inference on parallel/distributed/heterogeneous hardware)",
+      "funding": "Lab is exclusively equipped with multiple high-performance computing servers worth a total of $130K (two 8-Ada6000 servers and one dual-4090 server), and executes training optimizations on setups utilizing 128 H800 GPUs via corporate/institutional collaborations.",
+      "sample_publications": [
+        "SDP4Bit: Toward 4-bit Communication Quantization in Sharded Data Parallelism for LLM Training (2024, NeurIPS)",
+        "Domino: Eliminating communication in llm training via generic tensor slicing and overlapping (2024, arXiv)",
+        "Deepspeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models (2023, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://chengmingzh8.github.io/"
+      ]
+    },
+    {
+      "name": "Jingchao Ni",
+      "department": "Computer Science",
+      "research_focus": "Agentic AI, LVMs (Large Vision Models - foundational models trained on visual data for image/video understanding) / LLMs for time series analysis, Generative models, Multi-modal causal discovery",
+      "email": "jni7@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nijingchao.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jingchao_Ni1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multi-Modal Time Series Analysis and Tool-Augmented LLM Agents",
+      "funding": "NVIDIA Academic Grant Program (PI); Google Cloud research credit award",
+      "sample_publications": [
+        "Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery (2025, ACL Findings)",
+        "Harnessing Vision Models for Time Series Analysis: A Survey (2025, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://nijingchao.github.io/"
+      ]
+    },
+    {
+      "name": "Peizhu (Pam) Qian",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction (HRI - the study of interactions and communications between humans and robots), Embodied AI with Language, LLMs for healthcare and robotic tutors, Retrieval-Augmented Generation (RAG - an AI framework combining external information retrieval with generated text)",
+      "email": "pqian@central.uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.peizhuqian.com/research",
+      "google_scholar": "https://scholar.google.com/citations?user=wUi-SVsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervising/recruiting PhD and UG students for LLM and RAG integrations in robotics",
+      "lab_or_projects": "Qian Group — interactive systems deployed in healthcare and educational settings",
+      "funding": "Principal Investigator, Qian Group",
+      "sample_publications": [
+        "ASTRID: A Robotic Tutor for Nurse Training to Reduce Healthcare-Associated Infections (2025, RSS)",
+        "Theory of Mind Abilities of Large Language Models in Human-Robot Interaction... (2024)",
+        "Understanding large-language model (llm)-powered human-robot interaction (2024, ACM/IEEE HRI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www.peizhuqian.com/research"
+      ]
+    },
+    {
+      "name": "Amin Alipour",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering AI, Code-LLMs, Machine Unlearning in LLMs (techniques to selectively erase specific memorized knowledge from an AI model without full retraining), Trust in LLM-generated code",
+      "email": "maalipou@central.uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.aminalipour.com/publications",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Quality and Trust in LLM-generated Code (2025, ICSE)",
+        "From prompts to propositions: A logic-based lens on student-llm interactions (2025, Koli Calling)",
+        "Finding Trojan Triggers in Code LLMs: An Occlusion-Based Human-in-the-Loop Approach (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www.aminalipour.com/publications"
+      ]
+    },
+    {
+      "name": "Zhigang Deng",
+      "department": "Computer Science",
+      "research_focus": "Conversational AI, Multi-modal Multi-party Dialogue, Gaze Prediction with LLMs, Virtual Humans",
+      "email": "zdeng4@central.uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://graphics.cs.uh.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=Um2XpzkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/23/6641",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multi-TPC: A Multimodal Dataset for Three-Party Conversations with Speech, Motion, and Gaze",
+      "funding": "Qatar National Research Fund ($147,787): Surgical Metaverse - Advancing Simulation and Tele-Mentoring in Open Surgeries; NIH R01 grant ($930K): AI-Doctor Collaborative Medical Image Diagnosis; NSF, NASA, DOD, Texas NHARP",
+      "sample_publications": [
+        "Enhancing Gaze Prediction in Multi-Party Conversations via Speaker-Aware Multimodal Adaptation (2025, ICMI)",
+        "An LLM Benchmark for Addressee Recognition in Multi-modal Multi-party Dialogue (2025)",
+        "Learning Multimodal Motion Cues for Online End-of-Turn Prediction in Multi-Party Dialogue (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://orcid.org/0000-0003-2571-5865"
+      ]
+    },
+    {
+      "name": "Hien Van Nguyen",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "Medical VQA (Visual Question Answering - algorithms that process images to answer text-based questions), Vision-Language Models (VLMs - multimodal models natively integrating text and visual data) for biomedical image analysis, LLM modulation for streaming video",
+      "email": "hienvnguyen@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.hvnguyen.com/",
+      "google_scholar": "https://scholar.google.lt/citations?user=PdKDsqUAAAAJ&hl=lt",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-Doctor Collaborative Medical Diagnosis to help doctors minimize diagnostic errors",
+      "funding": "NCI funds for AI-Doctor Collaborative Medical Diagnosis",
+      "sample_publications": [
+        "DualProtoSeg: Simple and Efficient Design with Text- and Image-Guided Prototype Learning for Weakly Supervised Histopathology Image Segmentation (2026)",
+        "GazeQwen: Lightweight Gaze-Conditioned LLM Modulation for Streaming Video Understanding (2026, arXiv)",
+        "Frequency Strikes Back: Boosting Parameter-Efficient Foundation Model Adaptation for Medical Imaging (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ece.uh.edu/faculty",
+        "https://www.hvnguyen.com/"
+      ]
+    },
+    {
+      "name": "Jianyi Yang",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, LLM serving, LLM operational footprints (water consumption), Reinforcement Learning",
+      "email": "jyang71@Central.UH.EDU",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/jianyiyang.php",
+      "google_scholar": "https://scholar.google.com/citations?user=n7UUdJQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/124/1315",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting 2-3 RAs / Interns for Trustworthy AI, Reinforcement Learning, LLMs (25 Spring/Fall)",
+      "lab_or_projects": "Computational IntelliGence (CIG) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Estimating GPT-3's operational water consumption footprint (2025, CACM)",
+        "Online budgeted matching with general bids (2024, NeurIPS)",
+        "Anytime-competitive reinforcement learning with policy prior (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://facnewsletter.nsm.uh.edu/issues/august-2024/articles/new-faculty"
+      ]
+    },
+    {
+      "name": "Omprakash Gnawali",
+      "department": "Computer Science",
+      "research_focus": "Deception detection, Phishing, Unsupervised LLM robot detection, Multimodal streaming video with VLMs",
+      "email": "gnawali@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uh.edu/~gnawali/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LPDetective: An unsupervised LLM robot detection method based on chat log mining (2025, IJCAI)",
+        "Event-VStream: Event-centric streaming inference for Vision-Language Models (2026, arXiv)",
+        "HII-DPO: Eliminate Hallucination via Accurate Hallucination-Inducing Counterfactual Images (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://arxiv.org/html/2601.15655v1"
+      ]
+    },
+    {
+      "name": "Rakesh Verma",
+      "department": "Computer Science",
+      "research_focus": "NLP, text processing, phishing detection, adversarial text attacks on transformer models, LLM content generation",
+      "email": "rverma@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.uh.edu/~rmverma",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for motivated PhD students and Postdocs",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The rapid development of large language models (LLMs) has significantly improved the generation of fluent and convincing text... (2024)",
+        "Adversarial text attacks remain a persistent threat to transformer models... (2024)",
+        "Advanced machine learning and natural language techniques enable attackers to launch sophisticated and targeted social engineering-based attacks (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www.researchgate.net/profile/Rakesh-Verma-8"
+      ]
+    },
+    {
+      "name": "Albert Cheng",
+      "department": "Computer Science",
+      "research_focus": "Real-time NLP, Real-time AI/machine learning",
+      "email": "amcheng@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/albertcheng.php",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Phonotomizer: A Compact, Unsupervised, Online Training Approach to Real-Time, Multilingual Phonetic Segmentation (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds a joint appointment in ECE.",
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/albertcheng.php"
+      ]
+    },
+    {
+      "name": "Zhu Han",
+      "department": "Electrical & Computer Engineering; Computer Science",
+      "research_focus": "LLM Agents for Edge Intelligence, Vision-Language Models for Communications, Embodied Intelligent Driving with LMMs",
+      "email": "zhan2@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www2.egr.uh.edu/~zhan2/index_files/cv.pdf",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CISE-MSI: RPEP... ECCS-2302469 ($250k) 2023-2026; U.S. Army Research Laboratory SMART Hub ($5M) 2023-2027",
+      "sample_publications": [
+        "Large Multimodal Models for Embodied Intelligent Driving: The Next Frontier in Self-Driving? (2026)",
+        "TokenCom: Vision-Language Model for Multimodal and Multitask Token Communications (2026)",
+        "Bayesian Inference-Aided Large Language Model Agents in Infinitely Repeated Games: A Dynamic Network View (2026, IEEE TNSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary in ECE, Joint Professor of Computer Science.",
+      "sources": [
+        "https://www.ece.uh.edu/faculty",
+        "https://www.uh.edu/nsm/computer-science/people/faculty/"
+      ]
+    },
+    {
+      "name": "Miao Pan",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "Efficient LLM Fine-Tuning over Heterogeneous Mobile Devices, LLM Watermarking",
+      "email": "mpan2@uh.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ece.uh.edu/faculty/pan",
+      "website": "http://www2.egr.uh.edu/~mpan2/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Efficient LLM Fine-Tuning over Heterogeneous Mobile Devices; LLM Watermarking and Acoustic Watermarking",
+      "funding": null,
+      "sample_publications": [
+        "Separate-Align Embedding Based Backdoor Attacks in Large Language Model-based Agents (2026, ResearchGate)",
+        "Is Embedding-as-a-Service Safe? Meta-Prompt-Based Backdoor Attacks for User-Specific Trigger Migration (2025, Transactions on Artificial Intelligence)",
+        "DiffErase: ... Audio Watermark Removal (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explicitly lists active LLM optimization projects on lab page.",
+      "sources": [
+        "https://www.ece.uh.edu/faculty",
+        "http://www2.egr.uh.edu/~mpan2/"
+      ]
+    },
+    {
+      "name": "Guoning Chen",
+      "department": "Computer Science",
+      "research_focus": "Visualization, LLMs for city generation and land-use plans",
+      "email": "gchen16@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uh.edu/~chengu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "CityCraft: ... a Large Language Model (LLM) is utilized to strategically make land-use plans (2024)",
+        "Quality and Trust in LLM-generated Code (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. LLMs and Generative AI utilized incidentally for procedural layout tasks and code evaluation.",
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/",
+        "https://www2.cs.uh.edu/~chengu/publications.html"
+      ]
+    },
+    {
+      "name": "Ioannis Pavlidis",
+      "department": "Computer Science",
+      "research_focus": "Affective computing, Synthetic data generation with LLMs for human behavior studies",
+      "email": "ipavlidis@uh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "We first used an LLM to generate synthetic Child... (2026, CHI)",
+        "The Human Burden in AI Collaboration... interface LLM (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. LLMs used incidentally to produce synthetic conversational data for human psychology studies.",
+      "sources": [
+        "https://www.uh.edu/nsm/computer-science/people/faculty/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "university": "University of California, Irvine",
+  "short_name": "UCI",
+  "country": "United States",
+  "domain": "uci.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-28",
+  "professor_count": 26,
+  "professors": [
+    {
+      "name": "Sameer Singh",
+      "department": "Computer Science",
+      "research_focus": "NLP, LLM alignment, robustness, interpretability, and adversarial NLP. His recent work introduces NUDGING, a training-free algorithm for LLM alignment.",
+      "email": "sameer@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://sameersingh.org",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Serves as CTO for Envive AI.",
+      "funding": "Supported by the NSF CAREER award, DARPA, the Allen Institute for AI, Amazon, and FICO.",
+      "sample_publications": [
+        "Work on LIME (Local Interpretable Model-agnostic Explanations)",
+        "The DROP benchmark (Discrete Reasoning Over Paragraphs)",
+        "NUDGING for LLMs (2024/2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited core LLM researcher.",
+      "sources": [
+        "http://sameersingh.org",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Stephan Mandt",
+      "department": "Computer Science and Statistics",
+      "research_focus": "Generative AI, probabilistic ML, neural compression, and efficient LLM inference. His recent innovation includes the Parallel Token Prediction (PTP) framework for faster LLM decoding.",
+      "email": "mandt@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.stephanmandt.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=HOrGe7wAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the UCI Center for Machine Learning; Co-director of UCI's AI in Science Institute.",
+      "funding": "Funded by the NSF CAREER award, the Chan Zuckerberg Initiative, DOE, DARPA, and the Hasso Plattner Research Center.",
+      "sample_publications": [
+        "Parallel Token Prediction (2025/2026)",
+        "How good is the bayes posterior in deep neural networks really?"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Computer Science and Statistics.",
+      "sources": [
+        "https://www.stephanmandt.com/",
+        "https://scholar.google.com/citations?user=HOrGe7wAAAAJ",
+        "https://ai-science.uci.edu/people/staff/"
+      ]
+    },
+    {
+      "name": "Unnat Jain",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language-Action (VLA) models for robotic control, robot learning, embodied intelligence, and multi-agent collaboration.",
+      "email": "unnatj@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://unnat.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly notes, \"The deadline for PhD applications is December 15, 2025,\" confirming active recruiting for the current cycle.",
+      "lab_or_projects": null,
+      "funding": "Previous affiliations with Meta FAIR and Skild AI.",
+      "sample_publications": [
+        "Papers spanning NeurIPS, CVPR, and ICCV"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent faculty hire bringing VLM/embodied AI expertise.",
+      "sources": [
+        "https://unnat.github.io",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Judy Hoffman",
+      "department": "Computer Science",
+      "research_focus": "Vision-language, multimodal learning, data-efficient adaptation, and robust ML systems.",
+      "email": "judy.hoffman@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jhoffman.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Highly cited works on multimodal fusion and vision-language pretraining (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent transfer to UCI.",
+      "sources": [
+        "https://jhoffman.github.io",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Alexander Berg",
+      "department": "Computer Science",
+      "research_focus": "Vision-language integration, multimodal systems, and visual grounding.",
+      "email": "bergac@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab efforts address multi-view semantic segmentation and text-to-image architectures.",
+      "funding": null,
+      "sample_publications": [
+        "Camera Control for Text-to-Image Generation via Learning Viewpoint Tokens (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UCI in 2022.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_Berg",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Charless Fowlkes",
+      "department": "Computer Science",
+      "research_focus": "Vision-language, text-to-image generation, camera control for T2I, and multimodal image retrieval.",
+      "email": "fowlkes@ics.uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ics.uci.edu/~fowlkes/",
+      "google_scholar": "https://scholar.google.com/citations?user=yLQF4mkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-leads efforts in computer vision integrating LLM/VLM technologies.",
+      "funding": "NIH funding for neuroscience imaging.",
+      "sample_publications": [
+        "Camera Control for Text-to-Image Generation via Learning Viewpoint Tokens (2026, CVPR)",
+        "Make the Pertinent Salient: Task-Relevant Reconstruction for Visual Control with Distractions (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extensive collaboration in multimodal generation and medical VLM spaces.",
+      "sources": [
+        "https://www.ics.uci.edu/~fowlkes/",
+        "https://ccbs.uci.edu/team/charless-fowlkes/",
+        "https://scholar.google.com/citations?user=yLQF4mkAAAAJ"
+      ]
+    },
+    {
+      "name": "Mohsen Imani",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models, brain-inspired computing, neuro-symbolic AI, and hyperdimensional computing.",
+      "email": "m.imani@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://mohsenimani.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly recruiting for Fall 2025 in Large Language Models and Vision-Language Models.",
+      "lab_or_projects": "Directs the BIASLab.",
+      "funding": "DARPA Young Faculty Award, SRC Young Faculty Award, ONR Young Investigator.",
+      "sample_publications": [
+        "Research on LLM unlearning and sparse graph transformers (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://mohsenimani.com",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Thomas Zimmermann",
+      "department": "Informatics",
+      "research_focus": "AI-assisted software tools, LLMs in software engineering, and developer productivity in the AI era.",
+      "email": "tzimmer@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://thomas-zimmermann.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Leading initiatives to build better software services with AI.",
+      "funding": "Chancellor's Professor.",
+      "sample_publications": [
+        "AIware in the Foundation Model Era (Year, Venue)",
+        "The AI-Native Developer (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently joined UCI from Microsoft Research.",
+      "sources": [
+        "http://thomas-zimmermann.com",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Daye Nam",
+      "department": "Informatics",
+      "research_focus": "AI tools for programmers, LLMs for Software Engineering, and human-computer interaction.",
+      "email": "daye.nam@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://dayenam.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-organizer for the HumanAISE workshop (Human-Centered AI for Software Engineering).",
+      "funding": null,
+      "sample_publications": [
+        "Works on human-centered AI for SE (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://dayenam.com",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Kai Zheng",
+      "department": "Informatics (Joint appointment with Emergency Medicine)",
+      "research_focus": "Clinical NLP, LLMs for rare disease diagnosis, EHR analysis, and digital health.",
+      "email": "kai.zheng@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VvlKLlwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Partnerships with Melax Tech for clinical NLP.",
+      "funding": "NSF-funded Digital Health for Children (DH4C).",
+      "sample_publications": [
+        "Natural language processing/LLM methods can support timely diagnosis of rare diseases using unstructured clinical text (2026, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Informatics and Emergency Medicine.",
+      "sources": [
+        "https://hai.ics.uci.edu/people.html",
+        "https://scholar.google.com/citations?user=VvlKLlwAAAAJ"
+      ]
+    },
+    {
+      "name": "Xiaohui Xie",
+      "department": "Computer Science",
+      "research_focus": "Protein language models, Medical Vision-Language Models (MoME: Mixture of Visual Language Medical Experts for Medical Image Segmentation), and deep learning for computational genomics.",
+      "email": "xhx@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xhx.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Fast sequence packing and optimization for protein language models.",
+      "funding": null,
+      "sample_publications": [
+        "MoME: A Mixture of Visual Language Medical Experts for Medical Image Segmentation (2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://xhx.github.io",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Jing Zhang",
+      "department": "Computer Science",
+      "research_focus": "Genomic language models, Multiomics cell type annotation via LLMs, and deep learning for genomics.",
+      "email": "zhang.jing@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.uci.edu/zhanglab",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Development of the SOAR-RNA and SOAR-MultiOmics benchmarks for LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "Cell2sentence: Teaching large language models the language of biology (Year, Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.uci.edu/zhanglab",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Roy Fox",
+      "department": "Computer Science",
+      "research_focus": "Language Model Actors, reinforcement learning, Skill Set Optimization (SSO), and embodied planning.",
+      "email": "royf@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://royf.org",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Aligning Language Model Agents to Environment Dynamics.",
+      "funding": null,
+      "sample_publications": [
+        "Skill Set Optimization: Reinforcing Language Model Behavior via Transferable Skills (2024, Venue)",
+        "Make the Pertinent Salient: Task-Relevant Reconstruction for Visual Control with Distractions (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://royf.org",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Sven Koenig",
+      "department": "Computer Science",
+      "research_focus": "AI, Multi-agent path finding using LLMs, and reasoning capabilities of LLMs.",
+      "email": "svenk@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://idm-lab.org",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF-funded projects on Multi-Agent Path Finding.",
+      "sample_publications": [
+        "Solving Multi-agent Path Finding as an LLM Benchmark: How, How Good and Why (2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://idm-lab.org",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Marco Levorato",
+      "department": "Computer Science",
+      "research_focus": "Edge computing, LLM inference optimization, and Speculative Decoding for LLMs.",
+      "email": "levorato@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Supported by the UC Hellman Foundation Award.",
+      "sample_publications": [
+        "Speculative Decoding for LLMs (2024/2025, Venue)",
+        "Edge-First Language Model Inference (2024/2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Hengrui Cai",
+      "department": "Statistics",
+      "research_focus": "LLM alignment, LLM-as-a-Judge, reinforcement learning, and causal inference.",
+      "email": "hengrc1@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hengruicai.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF funding for Causal Discovery and Individualized Policy Optimization for Human Text Data.",
+      "sample_publications": [
+        "Reasoning Is Not Free: Robust Adaptive Cost-Efficient Router for LLM-as-a-Judge (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Statistics but research is deeply CS/ML-facing.",
+      "sources": [
+        "https://hengruicai.github.io",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Padhraic Smyth",
+      "department": "Computer Science (Joint appointment with Statistics)",
+      "research_focus": "Machine Learning, LLM Calibration, and Linguistic uncertainty in LLMs.",
+      "email": "smyth@ics.uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ics.uci.edu/~smyth/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF grants for improving Human-AI decision-making.",
+      "sample_publications": [
+        "Perceptions of linguistic uncertainty by language models and humans (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS and Statistics.",
+      "sources": [
+        "https://www.ics.uci.edu/~smyth/",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Mark Warschauer",
+      "department": "Education (Affiliated with Informatics, Language Science, and Psychological Science)",
+      "research_focus": "Generative AI in education, AI literacy, automated essay scoring, and conversational agents for children.",
+      "email": "markw@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://markwarschauer.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Directs the Digital Learning Lab; leads the PapyrusAI platform.",
+      "funding": "Supported by over $30 million in federal funding.",
+      "sample_publications": [
+        "Cambridge Elements series on Generative AI in Education (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments provide CS/Informatics eligibility.",
+      "sources": [
+        "http://markwarschauer.com",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Mark Steyvers",
+      "department": "Cognitive Sciences (Affiliated with Center for Machine Learning)",
+      "research_focus": "LLM calibration, uncertainty communication, and human-AI decision making.",
+      "email": "mark.steyvers@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Research on the calibration gap and discrimination gap in LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "What large language models know and what people think they know (2025, Nature Machine Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Cognitive Science department but heavily ML/CS-facing.",
+      "sources": [
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Richard Futrell",
+      "department": "Language Science",
+      "research_focus": "Computational linguistics, neural language models, information theory, and cognitive constraints.",
+      "email": "rfutrell@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://langprocgroup.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Principal Investigator of the Language Processing Group.",
+      "funding": null,
+      "sample_publications": [
+        "Chinese words shorten in more predictive contexts (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://langprocgroup.github.io",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Gregory Scontras",
+      "department": "Language Science",
+      "research_focus": "Computational linguistics, Rational Speech Act (RSA) modeling (probabilistic framework modeling how listeners and speakers reason about each other), and representations within language models.",
+      "email": "g.scontras@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Predicting cross-linguistic adjective order with information gain (Year, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Ian G. Harris",
+      "department": "Computer Science",
+      "research_focus": "NLP, LLM Safety, Jailbreak defense, and synthetic data generation.",
+      "email": "iharris@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ics.uci.edu/~iharris/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Summary the Savior: Harmful Keyword and Query-based Summarization for LLM Jailbreak Defense (2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.uci.edu/~iharris/",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Pierre Baldi",
+      "department": "Computer Science",
+      "research_focus": "LLMs in healthcare/veterinary medicine and chemistry.",
+      "email": "pfbaldi@ics.uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://igb.uci.edu/~pfbaldi",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Directs the AI in Science Institute.",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating the Intelligence of Large Language Models: A Comparative Study Using Verbal and Visual IQ Tests (2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://igb.uci.edu/~pfbaldi",
+        "https://ai-science.uci.edu/people/staff/",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Rina Dechter",
+      "department": "Computer Science",
+      "research_focus": "Constraint processing, reasoning, and LLMs for knowledge curation.",
+      "email": "dechter@ics.uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF grant for Causal Foundations of Decision Making and Learning.",
+      "sample_publications": [
+        "Knowledge Curation using Manual Methods, Machine Learning and Large Language Models (2025, Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain.",
+      "sources": [
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Lisa Pearl",
+      "department": "Language Science / Cognitive Sciences",
+      "research_focus": "Cognitive modeling, recurrent neural language models for child language acquisition.",
+      "email": "lpearl@uci.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://socsci.uci.edu/~lpearl",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Work on recurrent neural networks and Bayesian modeling for speech segmentation (Year, Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — research active but primarily predates the modern LLM era.",
+      "sources": [
+        "https://socsci.uci.edu/~lpearl",
+        "https://www.ics.uci.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Shuang Zhao",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models for 3D Reconstruction.",
+      "email": "shzhao@illinois.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.shuangz.com/personal/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award.",
+      "sample_publications": [
+        "LLM-Primitives: Large Language Model for 3D Reconstruction with Primitives (2025, SIGGRAPH Asia)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Flagged for manual review: Verification notes confirm Zhao transitioned from UCI to UIUC as of August 2025. Preserved in list strictly per 'Additive-Only' protocol despite no longer being current at UCI.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/shzhao",
+        "https://www.shuangz.com/personal/"
+      ]
+    }
+  ]
+}

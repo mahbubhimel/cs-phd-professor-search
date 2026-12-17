@@ -1,0 +1,535 @@
+{
+  "university": "Université de Montréal",
+  "short_name": "UdeM",
+  "country": "Canada",
+  "domain": "umontreal.ca",
+  "collected": "2026-07-02",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Bang Liu",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Natural Language Processing, Multimodal & Embodied Learning, Large Language Models, AI for Science, Autonomous Agents",
+      "email": "bang.liu@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www-labs.iro.umontreal.ca/~liubang/",
+      "google_scholar": "https://scholar.google.com/citations?user=lmfAnP4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly-motivated students to work on natural language processing, data mining, machine learning (send CV)",
+      "lab_or_projects": "Improving Agentic AI Safety and Trust; Foundation Agents and Protocol for Collaborative Agentic AI",
+      "funding": "Canada CIFAR AI Chair, MITACS (Mathematics of Information Technology and Complex Systems)",
+      "sample_publications": [
+        "A survey of agentic materials science and engineering: where are we and where are we going? (2026, Journal of Materials Informatics)",
+        "Foundation Protocol: A Coordination Layer for Agentic Society (2026, Preprint)",
+        "Mem-π: Adaptive Memory through Learning When and What to Generate (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Core member of RALI laboratory and Mila.",
+      "sources": [
+        "https://www-labs.iro.umontreal.ca/~liubang/",
+        "https://diro.umontreal.ca/english/departement-directory/professors/professor/in/in32097/sg/Bang%20Liu/",
+        "https://mila.quebec/en/directory/bang-liu"
+      ]
+    },
+    {
+      "name": "Aishwarya Agrawal",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Vision-Language Models, Multimodal Learning, Visual Question Answering (VQA), Image Captioning, Generative Models",
+      "email": "aishwarya.agrawal@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.iro.umontreal.ca/~agrawal/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting postdocs with a strong track record in CV (Computer Vision), NLP, Multimodal research (note: 'strong track record' is not quantitatively defined by h-index or paper count; applicants should email directly to inquire)",
+      "lab_or_projects": "Vision and Language Systems; geo-diverse cultural understanding",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Improving Automatic VQA Evaluation Using Large Language Models (2024, AAAI)",
+        "MoqaGPT: Zero-Shot Multi-modal Open-domain Question Answering with Large Language Model (2023, EMNLP)",
+        "Measuring Progress in Fine-grained Vision-and-Language Understanding (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila core academic member; Google Research Scientist (1 day/week).",
+      "sources": [
+        "https://diro.umontreal.ca/repertoire-departement/professeurs/professeur/in/in32415/sg/Aishwarya%20Agrawal/",
+        "https://www.iro.umontreal.ca/~agrawal/",
+        "https://cifar.ca/bios/aishwarya-agrawal/"
+      ]
+    },
+    {
+      "name": "Dhanya Sridhar",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Causal Inference in NLP, Interpreting LLM behavior via causal representation learning, Robust prediction",
+      "email": "dhanya.sridhar@mila.quebec",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.dsridhar.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=agbUL90AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/166/1752",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — detailed instructions and requirements for prospective PhD/MSc students provided on personal website (Mila applications)",
+      "lab_or_projects": "Safe and Aligned AI (IVADO R3AI working group co-lead)",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Causal Differentiating Concepts: Interpreting LM Behavior via Causal Representation Learning (2025, NeurIPS)",
+        "Evaluating interventional reasoning capabilities of large language models (2024, arXiv)",
+        "Causal inference in natural language processing: Estimation, prediction, interpretation and beyond (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila core member. Email de-obfuscated from profile/website.",
+      "sources": [
+        "https://www.dsridhar.com/",
+        "https://mila.quebec/en/directory/dhanya-sridhar",
+        "https://cifar.ca/bios/dhanya-sridhar/"
+      ]
+    },
+    {
+      "name": "Irina Rish",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Large Language Models, Neural Scaling Laws, Emergent Behaviors and Alignment in Foundation Models, Continual Learning",
+      "email": "irina.rish@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Avse5gIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Highly active; currently supervises a large lab of over 40 graduate students and postdocs (including 40+ listed current members)",
+      "lab_or_projects": "Autonomous AI Lab (Lead); Scalable Foundation Models on Summit & Frontier supercomputers",
+      "funding": "Canada Excellence Research Chair (CERC) in Autonomous AI, Canada CIFAR AI Chair, U.S. DOE INCITE project",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core academic member of Mila; CERC Chair. Highly active with large student group.",
+      "sources": [
+        "https://recherche.umontreal.ca/english/our-researchers/professors-directory/researcher/is/in31339/",
+        "https://mila.quebec/en/directory/irina-rish"
+      ]
+    },
+    {
+      "name": "Yoshua Bengio",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Deep Learning, Language Models, Generative AI, AI Safety, AI Alignment and Existential Risk",
+      "email": "yoshua.bengio@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yoshuabengio.org/en",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LawZero (Co-President and Scientific Director)",
+      "funding": "Canada CIFAR AI Chair; Mila; IVADO",
+      "sample_publications": [
+        "Bounding the probability of harm from an AI to create a guardrail (2024)",
+        "Implications of Artificial General Intelligence on National and International Security (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Turing Award winner; seminal contributions to neural language models. Highly active in AI safety and governance.",
+      "sources": [
+        "https://yoshuabengio.org/en",
+        "https://mila.quebec/en/directory/yoshua-bengio"
+      ]
+    },
+    {
+      "name": "Jian-Yun Nie",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Information Retrieval, Retrieval-Augmented Generation (RAG) with LLMs, Cross-lingual IR, Conversational Search",
+      "email": "nie@iro.umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rali.iro.umontreal.ca/nie-site/jian-yun-nie-en/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OpenDecoder: Influencing LLM attention via document quality signals in RAG",
+      "funding": "Canada Research Chair in Natural Language Information Processing",
+      "sample_publications": [
+        "Leveraging historical information to boost retrieval-augmented generation in conversations (2026, Inf. Process. Manag.)",
+        "Measuring the Impact of Lexical Training Data Coverage on Hallucination Detection in Large Language Models (2025, CoRR)",
+        "FinAuditing: A Financial Taxonomy-Structured Multi-Document Benchmark for Evaluating LLMs (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Member of RALI (Applied Research in Computational Linguistics); SIGIR Academy.",
+      "sources": [
+        "https://rali.iro.umontreal.ca/nie-site/jian-yun-nie-en/",
+        "https://www.liglab.fr/en/laboratory-overview/scientific-animation/event-planning/talk-jian-yun-nie"
+      ]
+    },
+    {
+      "name": "Aaron Courville",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Deep Generative Models, Systematic Generalization, Multimodal Learning, Reinforcement Learning, Language Models",
+      "email": "aaron.courville@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=km6CP8cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IVADO R3AI Initiative (Scientific Director); Hierarchical Context Retrieval for LLM Question Answering",
+      "funding": "Canada CIFAR AI Chair, Canada Research Chair in Systematic Generalization, MITACS",
+      "sample_publications": [
+        "A Mechanistic Analysis of Looped Reasoning Language Models (2026, Preprint)",
+        "Advantage alignment and large language models (2026, Thesis supervision)",
+        "Hierarchical Context Retrieval for LLM Question Answering (2024, Project)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Scientific Director of IVADO.",
+      "sources": [
+        "https://diro.umontreal.ca/english/departement-directory/professors/professor/in/in19017/sg/Aaron%20Courville/",
+        "https://mila.quebec/en/directory/aaron-courville"
+      ]
+    },
+    {
+      "name": "Liam Paull",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Robotics, Vision-Language-Action Models (VLAs), Embodied AI with Language, 3D Scene Understanding with LLMs",
+      "email": "liam.paull@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://liampaull.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — advising new students on Semantic uncertainty for LLM-based robot planners",
+      "lab_or_projects": "Montréal Robotics and Embodied AI Lab (REAL) co-lead",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "π0.5: a Vision-Language-Action Model with Open-World Generalization (2025, arXiv)",
+        "EveryDayVLA: A Vision-Language-Action Model for Affordable Robotic Manipulation (2025, arXiv)",
+        "SceneGPT: 3D Scene Understanding with Large Language Models (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also uses paulll@iro.umontreal.ca.",
+      "sources": [
+        "https://diro.umontreal.ca/english/departement-directory/professors/professor/in/in29390/sg/Liam%20Paull/",
+        "https://liampaull.ca/CV/LiamPaullCV.pdf"
+      ]
+    },
+    {
+      "name": "Philippe Langlais",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Natural Language Processing (NLP), Machine Translation, Open Information Extraction, Language Models",
+      "email": "philippe.langlais@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RALI (Recherche appliquée en linguistique informatique) lab member",
+      "funding": "MITACS Inc",
+      "sample_publications": [
+        "Towards optimal knowledge transfer for efficient language models (PhD thesis supervision)",
+        "Calibrated Language Models and How to Find Them with Label Smoothing (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core member of UdeM's RALI group.",
+      "sources": [
+        "https://diro.umontreal.ca/english/departement-directory/professors/professor/in/in14396/sg/Philippe%20Langlais/",
+        "https://rali.iro.umontreal.ca/rali/?q=en/accueil"
+      ]
+    },
+    {
+      "name": "Sarath Chandar (Anbil Parthipan)",
+      "department": "Department of Computer and Software Engineering (Polytechnique Montréal); Joint appointment: Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Lifelong Machine Learning, Natural Language Understanding, Dialogue Systems, Question-Answering, LLMs",
+      "email": "sarath.chandar.anbil.parthipan@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chandar Research Lab; HintDB: Contextual Hints for Web Agents (2026)",
+      "funding": "Canada CIFAR AI Chair, Canada Research Chair in Lifelong Machine Learning, MITACS",
+      "sample_publications": [
+        "NeoBERT: A New Frontier for Open-Source Encoder Language Models (2025)",
+        "Improving CAD Design With LLMs (2025)",
+        "Towards efficient and effective preference alignment for large language models (2024, Thesis supervision)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Polytechnique Montréal and UdeM (DIRO).",
+      "sources": [
+        "https://recherche.umontreal.ca/english/our-researchers/professors-directory/researcher/is/in32539/",
+        "https://mila.quebec/en/directory/sarath-chandar"
+      ]
+    },
+    {
+      "name": "Ayla Rigouts Terryn",
+      "department": "Department of Linguistics and Translation",
+      "research_focus": "Multilingual NLP, Large Language Models Evaluation, Translation Technology, Automatic Terminology Extraction",
+      "email": "ayla.rigouts.terryn@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aylart.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — check website for funded PhD/postdoc offers; open to supervising CS Master's",
+      "lab_or_projects": "Translation and Contamination: Evaluation of the Translation Capabilities and English Bias in Large Language Models",
+      "funding": "FRQ-IVADO Research Chair (2026-2031), FRQNT (Fonds de recherche du Québec – Nature et technologies) Grant",
+      "sample_publications": [
+        "Large Language Models Are Good Term Extractors: A Systematic Evaluation (2026)",
+        "LLMs and Cultural Values: the Impact of Prompt Language and Explicit Cultural Framing (2026, COLI)",
+        "Exploratory Study on the Impact of English Bias of Generative Large Language Models in Dutch and French (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible department: Computational Linguistics. Associate Academic Member at Mila.",
+      "sources": [
+        "https://aylart.github.io/",
+        "https://ling-trad.umontreal.ca/repertoire-departement/professeurs/professeur/in/in37660/sg/Ayla%20Rigouts%20Terryn/"
+      ]
+    },
+    {
+      "name": "David Krueger",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "LLM Safety, AI Alignment, Robustness, Reasoning, Reward Modeling",
+      "email": "me@davidscottkrueger.com",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://davidscottkrueger.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "Robust, Reasoning, and Responsible AI; Evitable (Nonprofit founder)",
+      "funding": "Canada CIFAR AI Chair, IVADO Professorship",
+      "sample_publications": [
+        "Harms from increasingly agentic algorithmic systems (2023, ACM FAccT)",
+        "Defining and Characterizing Reward Gaming (2022, NeurIPS)",
+        "Goal misgeneralization in deep reinforcement learning (2022, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "On leave for 2026 to found Evitable (a nonprofit focused on AI societal risks) and halt the reckless race to superintelligence; previously UK AI Security Institute research director. Not currently accepting new students.",
+      "sources": [
+        "https://mila.quebec/en/directory/david-scott-krueger",
+        "https://davidscottkrueger.com/"
+      ]
+    },
+    {
+      "name": "Eugene Belilovsky",
+      "department": "Department of Computer Science and Software Engineering (Concordia); Joint appointment: Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Vision and Language Processing, Pre-training of LLMs, Continual Learning, Few-shot Learning",
+      "email": "eugene.belilovsky@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Globally distributed foundation model training",
+      "funding": null,
+      "sample_publications": [
+        "Communication-efficient pre-training of LLMs"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; Mila Associate Member.",
+      "sources": [
+        "https://mila.quebec/en/directory/eugene-belilovsky",
+        "https://diro.umontreal.ca/repertoire-departement/professeurs-associes-et-invites/professeur-associe-ou-invite/in/in32583/sg/Eugene%20Belilovsky/"
+      ]
+    },
+    {
+      "name": "Gauthier Gidel",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Generative Modeling, Alignment, Multi-objective Learning, Adversarial Robustness, GANs (Generative Adversarial Networks)",
+      "email": "gauthier.gidel@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gauthiergidel.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — check website instructions before emailing",
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "On the stability of iterative retraining of generative models on their own data (2024, ICLR)",
+        "Feature Likelihood Score: Evaluating Generalization of Generative Models Using Samples (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila core member.",
+      "sources": [
+        "https://mila.quebec/en/directory/gauthier-gidel",
+        "https://gauthiergidel.github.io/"
+      ]
+    },
+    {
+      "name": "Alex Hernandez-Garcia",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Generative Machine Learning for Scientific Discoveries, Climate Change AI, Active Learning",
+      "email": "alejandro.hernandez.garcia@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alexhernandezgarcia.com/",
+      "google_scholar": "https://scholar.google.be/citations?user=f8vQCOAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ClimateGAN: Raising climate change awareness by generating images of floods (2022, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila core academic member; IVADO professor.",
+      "sources": [
+        "https://recherche.umontreal.ca/english/our-researchers/professors-directory/researcher/is/in36609/",
+        "https://alexhernandezgarcia.com/"
+      ]
+    },
+    {
+      "name": "Esma Aimeur",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Cybersecurity and AI, Privacy, Generative AI, LLM Deception, Fake News Detection, Prompt Forensics",
+      "email": "aimeur@iro.umontreal.ca",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.iro.umontreal.ca/~aimeur/index_e.html",
+      "google_scholar": "https://scholar.google.com/citations?user=rBTFbxYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence and Cybersecurity Laboratory (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Toward socially responsible artificial intelligence approaches for fake news detection",
+        "DS-Fake : a data stream mining approach for fake news detection"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email inferred from verified scholar profile domain and personal webpage URL.",
+      "sources": [
+        "https://www.iro.umontreal.ca/~aimeur/index_e.html",
+        "https://recherche.umontreal.ca/english/our-researchers/professors-directory/researcher/is/in14256/"
+      ]
+    },
+    {
+      "name": "Simon Lacoste-Julien",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Machine Learning, Structured Prediction, NLP applications, Generative Methods, Large Scale Optimization",
+      "email": "slacoste@iro.umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.iro.umontreal.ca/~slacoste/",
+      "google_scholar": "https://scholar.google.com/citations?user=oejm5IUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SAIT AI Lab Montréal (Part-time VP Lab Director)",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "An Analysis of the Adaptation Speed of Causal Models (2021, AISTATS)",
+        "Stochastic Gradient Descent-Ascent and Consensus Optimization for Smooth Games (2021, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain: Works heavily on optimization underlying LLMs/NLP systems.",
+      "sources": [
+        "https://www.iro.umontreal.ca/~slacoste/",
+        "https://mila.quebec/en/directory/simon-lacoste-julien"
+      ]
+    },
+    {
+      "name": "Ioannis Mitliagkas",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Optimization, Deep Learning Theory, Dynamics of Large-Scale Learning Systems",
+      "email": "ioannis.mitliagkas@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://mitliagkas.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "State-Reification Networks: Improving Generalization by Modeling the Distribution of Hidden Representations (2019, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core optimizations for deep learning/LLMs.",
+      "sources": [
+        "https://mila.quebec/en/directory/ioannis-mitliagkas",
+        "http://mitliagkas.github.io/"
+      ]
+    },
+    {
+      "name": "Guy Wolf",
+      "department": "Department of Mathematics and Statistics",
+      "research_focus": "Geometric Deep Learning, Manifold Learning, Graph Signal Processing, Biomedical ML",
+      "email": "guy.wolf@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://guywolf.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=g0k3SjcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — UdeM students welcome to take classes and discuss supervision/internships",
+      "lab_or_projects": "RAFALES Research Team",
+      "funding": "Canada CIFAR AI Chair, Alexander von Humboldt Foundation",
+      "sample_publications": [
+        "Learnable Filters for Geometric Scattering Modules (2024, IEEE TSP)",
+        "Improving and generalizing flow-based generative models with minibatch optimal transport (2024, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain: Eligible ML-facing math department (GNN research).",
+      "sources": [
+        "https://guywolf.org/",
+        "https://www.chumontreal.qc.ca/en/crchum/chercheurs/guy-wolf"
+      ]
+    },
+    {
+      "name": "Pascal Vincent",
+      "department": "Department of Computer Science and Operations Research (DIRO)",
+      "research_focus": "Representation Learning, Self-Supervised Learning, Generative Models, Vision and Language Understanding",
+      "email": "pascal.vincent@umontreal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=WBCKQMsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Fundamental AI Research (FAIR) at Meta",
+      "funding": "CIFAR Associate Fellow",
+      "sample_publications": [
+        "Image based Joint-Embedding Predictive Architecture (I-JEPA)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Seminal contributor to neural language modeling; currently Research Scientist at Meta FAIR.",
+      "sources": [
+        "https://mila.quebec/en/directory/pascal-vincent",
+        "https://ai.meta.com/people/929907562262225/pascal-vincent/"
+      ]
+    }
+  ]
+}

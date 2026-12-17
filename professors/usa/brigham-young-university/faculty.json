@@ -1,0 +1,376 @@
+{
+  "university": "Brigham Young University",
+  "short_name": "BYU",
+  "country": "United States",
+  "domain": "byu.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-27",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Nancy Fulda",
+      "department": "Computer Science",
+      "research_focus": "Conversational AI, Large Language Models, Knowledge Representation, Neuromorphic Computing",
+      "email": "nfulda@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://DRAGN.ai",
+      "google_scholar": "https://scholar.google.com/citations?user=YDHWi5cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DRAGN Lab — Researching large-scale language models, conversational AI, and neural programming interfaces",
+      "funding": null,
+      "sample_publications": [
+        "Out of One, Many: Using Language Models to Simulate Human Samples (2023, DRAGN Lab)",
+        "An Information-theoretic Approach to Prompt Engineering Without Ground Truth Labels (2022, ACL)",
+        "A Tale of Two Cultures: Comparing Interpersonal Information Disclosure Norms on Twitter (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the DRAGN Lab specializing in LLMs and AI intersections.",
+      "sources": [
+        "https://science.byu.edu/directory/nancy-fulda",
+        "https://cs.byu.edu/department/directories/faculty-directory/nancy-fulda/"
+      ]
+    },
+    {
+      "name": "David Wingate",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models, Multi-Agent Systems, AI for Social Science, Prompt Engineering",
+      "email": "wingated@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pcc.cs.byu.edu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Science and AI Lab (SAIL) — Investigating AI roles in civic engagement and simulation using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Balancing Large Language Model Alignment and Algorithmic Fidelity in Social Science Research (2025, Sociological Methods & Research)",
+        "Testing theories of political persuasion using AI (2025, PNAS)",
+        "Leveraging Large Language Models for Multiple Choice Question Answering (2023, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Founding member of the SAIL Lab; highly active in intersections of LLMs and social sciences. Since 2023, he has published at least 4 papers explicitly involving LLMs, including works in PNAS, Sociological Methods & Research, and EMNLP.",
+      "sources": [
+        "https://science.byu.edu/directory/david-wingate",
+        "https://sail.byu.edu/"
+      ]
+    },
+    {
+      "name": "Eric Ringger",
+      "department": "Computer Science",
+      "research_focus": "Machine Translation, Natural Language Processing, Large Language Models, Text Mining",
+      "email": "ringger@byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://nlp.cs.byu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=XkkU-hwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — invite interested students, collaborators, and donors to help us succeed in this work",
+      "lab_or_projects": "BYU Matrix Lab & NLP Lab — Solving translation of text, speech, and ASL (American Sign Language), specifically focusing on low-resource machine translation",
+      "funding": null,
+      "sample_publications": [
+        "Assessing the costs of machine-assisted corpus annotation through a user study (Google Scholar)",
+        "Statistical machine translation using labeled semantic dependency graphs (2004, TMI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the BYU NLP Lab. He has extensive industry research experience, having shipped products for Search Ranking at Facebook, experimentation platforms at Zillow Group, and NLP/MT (Machine Translation) research at Microsoft Research.",
+      "sources": [
+        "https://cs.byu.edu/department/directories/faculty-directory/eric-ringger/",
+        "https://www.researchgate.net/profile/Eric-Ringger"
+      ]
+    },
+    {
+      "name": "Steve Richardson",
+      "department": "Computer Science",
+      "research_focus": "Machine Translation, Natural Language Processing, Computer-Aided Translation",
+      "email": "srichardson@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "When Scripts Diverge: Strengthening Low-Resource Neural Machine Translation Through Phonetic Cross-Lingual Transfer (2025, ACL)",
+        "Semitic Root Encoding: Tokenization Based on the Templatic Morphology of Semitic Languages in NMT (2025, ACL SIGARAB)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined BYU in 2021 after extensive industry research at Microsoft and IBM in MT (Machine Translation) and NLP. President of the Association for Machine Translation in the Americas.",
+      "sources": [
+        "https://science.byu.edu/directory/steve-richardson",
+        "https://cs111.byu.edu/archives/wi23/staff/"
+      ]
+    },
+    {
+      "name": "Dan Ventura",
+      "department": "Computer Science",
+      "research_focus": "Computational Creativity, Large Language Models, Generative AI, Prompt Engineering",
+      "email": "ventura@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/45/3183",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Creativity and Control — Applying computational techniques to narrative, authoring, and generative models",
+      "funding": null,
+      "sample_publications": [
+        "Is Prompt Engineering the Creativity Knob for Large Language Models? (2025, ICCC)",
+        "A Reward-Driven Controller for Text Generation with Black-Box Language Models (2025, ICMLA)",
+        "The Grounding Problem: An Approach to the Integration of Cognitive and Generative Models (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in analyzing creativity using LLMs; recently published several papers comparing prompting strategies for generative tasks.",
+      "sources": [
+        "https://cs.byu.edu/department/directories/faculty-directory/dan-ventura/",
+        "https://computationalcreativity.net/iccc25/accepted-papers/"
+      ]
+    },
+    {
+      "name": "Quinn Snell",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Big Data Systems, Data Analytics",
+      "email": "snell@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Health Sciences Research Group — Utilizing LLMs and Big Data for public health pattern analysis",
+      "funding": null,
+      "sample_publications": [
+        "Extracting health-related content from unstructured text found in social media platforms such as Reddit using LLMs (2025, JMIR/PubMed)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Co-director of the interdisciplinary Computational Health Sciences Research Group; actively applies LLMs to health data.",
+      "sources": [
+        "https://cs.byu.edu/department/directories/faculty-directory/quinn-snell/",
+        "https://science.byu.edu/directory/quinn-snell"
+      ]
+    },
+    {
+      "name": "Jacob Crandall",
+      "department": "Computer Science",
+      "research_focus": "Multi-Agent Systems, Artificial Intelligence, LLMs in Social Science, Human-Machine Interaction",
+      "email": "crandall@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.cs.byu.edu/~crandall/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SAIL Lab — Collaborating on AI interventions using LLMs for democratic discourse and political communication",
+      "funding": "ONR MURI (Office of Naval Research Multidisciplinary University Research Initiative) grant (Lead PI at BYU) — Research investigating proficiency self-assessment in autonomous systems",
+      "sample_publications": [
+        "Cooperating with Machines (2018, Nature Communications)",
+        "How AI Wins Friends and Influences People in Repeated Games with Cheap Talk (2018, AAAI)",
+        "Testing theories of political persuasion using AI (2025, PNAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works closely with the SAIL Lab applying LLMs and game theory to social sciences; he has published at least 5 high-tier publications involving AI/LLM agentic dynamics since 2018, including papers in Nature Communications, PNAS, AAAI, and IJCAI.",
+      "sources": [
+        "https://faculty.cs.byu.edu/~crandall/",
+        "https://sail.byu.edu/"
+      ]
+    },
+    {
+      "name": "Jeff Parker",
+      "department": "Linguistics",
+      "research_focus": "Computational Linguistics, Morphology, Lexical Processing",
+      "email": "jeff_parker@byu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://hum.byu.edu/directory/jeffrey-parker",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Morphological Diversity and Linguistic Cognition (Cambridge University Press)",
+        "SIGMORPHON Workshop on Computational Research in Phonetics, Phonology, and Morphology (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organizer for the SIGMORPHON workshop at ACL. Strongly active in computational morphology and linguistics.",
+      "sources": [
+        "https://ling.byu.edu/faculty-specialties",
+        "https://sigmorphon.github.io/workshops/2023/"
+      ]
+    },
+    {
+      "name": "Amanda Hughes",
+      "department": "Computer Science",
+      "research_focus": "Crisis Informatics, Natural Language Processing applications, Human-AI Teaming",
+      "email": "amanda@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://amandaleehughes.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Crisis Informatics Lab — Building Community Resilience with Human-AI Teaming using Citizen Helper system",
+      "funding": "NSF, Knight Foundation, NASA SERVIR grants; UTexas Good Systems NSF Civic Project",
+      "sample_publications": [
+        "Workshop on the Future of Event Detection (2024, EMNLP)",
+        "Toward Win-win Message Strategies: The Effects of Persuasive Message Content on Retweet Counts During a Natural Hazard Event (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-organized an EMNLP workshop directly linked to NLP applied to crisis informatics. Strong intersection of HCI (Human-Computer Interaction), applied AI, and NLP.",
+      "sources": [
+        "https://cs.byu.edu/department/directories/faculty-directory/amanda-hughes/",
+        "https://texastipi.org/project/building-community-resilience-with-human-ai-teaming/"
+      ]
+    },
+    {
+      "name": "Kevin Seppi",
+      "department": "Computer Science",
+      "research_focus": "Optimization, Machine Learning, Natural Language Processing, HCI (Human-Computer Interaction)",
+      "email": "kseppi@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.byu.edu/faculty/kseppi",
+      "google_scholar": "https://scholar.google.com/citations?user=xLQan5cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Humor Detection: A Transformer gets the Last Laugh (2019, ACL)",
+        "On Multinomial vs Log-linear Crowdsourcing Models with Mean-field Variational Inference (2014, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Currently serves as Associate Dean. Has strong historical NLP/Transformer publications but his most active direct AI research might be reduced due to administrative roles.",
+      "sources": [
+        "https://datascience.byu.edu/directory/kevin-seppi",
+        "https://scholar.google.com/citations?user=xLQan5cAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Porter Jenkins",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Artificial Intelligence, 3D Computer Vision, Bayesian Methods",
+      "email": "pjenkins@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=uNhwfr0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "CountNet3D: A 3D Computer Vision Approach To Infer Counts of Occluded Objects (2023, WACV)",
+        "Bayesian Model-Based Offline Reinforcement Learning for Product Allocation (2022, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primarily Vision/ML focused. Retained as active in ML/AI foundational research.",
+      "sources": [
+        "https://science.byu.edu/directory/porter-jenkins",
+        "https://cs.byu.edu/department/directories/faculty-directory/porter-jenkins/"
+      ]
+    },
+    {
+      "name": "Ryan Farrell",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Machine Learning, Fine-grained Visual Categorization",
+      "email": "farrell@cs.byu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.byu.edu/department/directories/faculty-directory/ryan-farrell/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=56EZh6YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visipedia Project",
+      "funding": "NSF CAREER Award (2017-2022) — Fine-grained Visual Categorization",
+      "sample_publications": [
+        "Deformable Part Descriptors for Fine-grained Recognition and Attribute Prediction (2013, ICCV)",
+        "Open-vocabulary Object Retrieval (Google Scholar)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email could not be explicitly confirmed in snippets. Vision-based deep learning.",
+      "sources": [
+        "https://science.byu.edu/directory/ryan-farrell",
+        "https://scholar.google.com/citations?user=56EZh6YAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Robert Reynolds",
+      "department": "Office of Digital Humanities / Linguistics",
+      "research_focus": "Russian Linguistics, Intelligent Computer-Assisted Language Learning, Natural Language Processing",
+      "email": "robert_reynolds@byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Juzh-14AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Aspectual opposition and rivalry in Russian are not discrete: new evidence from experimental data (2019, Russian Linguistics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment with Computational Linguistics and Digital Humanities. Activity aligns with computational morphology.",
+      "sources": [
+        "https://hum.byu.edu/directory/rob-reynolds",
+        "https://ling.byu.edu/faculty-specialties"
+      ]
+    },
+    {
+      "name": "Michael Goodrich",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction, Artificial Intelligence, Multi-Agent Systems, Bio-Inspired Swarms",
+      "email": "mike@cs.byu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.cs.byu.edu/~mike/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Centered Machine Intelligence Lab",
+      "funding": null,
+      "sample_publications": [
+        "Cooperating with Machines (2018, Nature Communications)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Works extensively in AI/Multi-agent robotics, but primarily earlier publications with ML intersecting language and social contexts.",
+      "sources": [
+        "https://cs.byu.edu/department/directories/faculty-directory/michael-goodrich/",
+        "https://science.byu.edu/directory/michael-goodrich"
+      ]
+    }
+  ]
+}

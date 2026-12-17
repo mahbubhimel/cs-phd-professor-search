@@ -1,0 +1,370 @@
+{
+  "university": "University of Hawaii, Manoa",
+  "short_name": "UH Manoa",
+  "country": "United States",
+  "domain": "hawaii.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Haopeng Zhang",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Natural language processing (NLP), Large language models (LLMs), Generative AI, Text Summarization, Multi-modal LLM, AI4Science (Artificial Intelligence for Science)",
+      "email": "haopengz@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hpzhang94.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting 1-2 PhDs with RA/TA for 2025 Spring/Fall (TOEFL or IELTS required, GRE not required)",
+      "lab_or_projects": "ALOHA (Advanced Language Processing and Human Analytics) Lab — Transformative research in NLP, generative AI, and LLM applications",
+      "funding": "NSF SCH program; Google Cloud credits; OpenAI Researcher Access Program",
+      "sample_publications": [
+        "Improving the Faithfulness of Abstractive Summarization via Entity Coverage Control (2022, NAACL-HLT)",
+        "HEGEL: Hypergraph Transformer for Long Document Summarization (2022, EMNLP)",
+        "Text Graph Transformer for Document Classification (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://hpzhang94.github.io/"
+      ]
+    },
+    {
+      "name": "Igor Molybog",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Generative AI, Large language models (LLMs), Multimodal Modeling, Visual-Language-Action models, Training Transformer models",
+      "email": "molybog@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://igormolybog.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HawAII reading seminar — Focuses on Visual-Language-Action models and applications of multimodal reasoning in robotics; Automatic Strategy Inference for Games (NSF-sponsored project involving ML, neural networks, and LLMs)",
+      "funding": null,
+      "sample_publications": [
+        "Over-parametrization via Lifting for Low-rank Matrix Sensing (2023, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://igormolybog.github.io/"
+      ]
+    },
+    {
+      "name": "Yifan Wang",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Databases, Retrieval-augmented generation (RAG) for LLMs, AI+DB, Information Retrieval",
+      "email": "yifanw@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wyfunique.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=dPDowWYAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring 1 PhD student with RA for 2025 Fall (TOEFL/IELTS/Duolingo required, GRE not required)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LaPuda: LLM-Enabled Policy-Based Query Optimizer for Multi-Modal Data (2024, PAKDD)",
+        "SCOPE: A Generative Approach for LLM Prompt Compression (2025, arXiv)",
+        "LIDER: An Efficient High-dimensional Learned Index for Large-scale Dense Passage Retrieval (2022, VLDB)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://wyfunique.github.io/"
+      ]
+    },
+    {
+      "name": "Huaijin (George) Chen",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Computer vision, Multimodal perception, Vision-language-action (VLA) models, Computational imaging",
+      "email": "huaijin@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hgchen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=6E9elWUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for research interns. Prospective students must apply through UH ICS graduate programs. Due to high volume, do not email unless you have published relevant work in major venues (ICCP, CVPR, ECCV, ICCV, IROS, ICRA, RSS, or SIGGRAPH) or worked with a collaborator",
+      "lab_or_projects": "Computational Imaging and Robotic Perception (CIRP) Lab — Multimodal perception and vision-language-action models for robotics",
+      "funding": "Google ($50K gift); NVIDIA (Academic Grant)",
+      "sample_publications": [
+        "3D-Object Perception Transformer (3PT) (2026, CVPR)",
+        "Generating Aligned Pseudo-Supervision from Non-Aligned Data for Image Restoration... (2023, CVPR)",
+        "Hashtag2Action: Data Engineering and Self-Supervised Pre-Training for Action Recognition in Short-Form Videos (2025, ICCV-W)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://hgchen.com/"
+      ]
+    },
+    {
+      "name": "Liuwan Zhu",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Cybersecurity and AI, Robustness of Vision-Language Multi-Modal models, Adversarial and Backdoor attacks",
+      "email": "liuwan@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://liuwan95.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=oGVnMOcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DOE (GRID-AIR: Secure and Trustworthy AI, Co-PI, $718k); NSF (SaTC Frontier Planning, Co-PI, $200k)",
+      "sample_publications": [
+        "SEER: Backdoor Detection for Vision-Language Models through Searching Target Text and Image Trigger Jointly (2024, AAAI)",
+        "Most and Least Retrievable Images in Visual-Language Query Systems (2022, ECCV)",
+        "CLEAR: Clean-up Trigger-Free Backdoor in Neural Networks (2021, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ee.hawaii.edu/faculty/profile?usr=123",
+        "https://liuwan95.github.io/"
+      ]
+    },
+    {
+      "name": "Mahdi Belcaid",
+      "department": "Department of Information and Computer Sciences; Joint appointment with Hawaii Institute of Marine Biology",
+      "research_focus": "Protein language models, BioNLP (Biomedical Natural Language Processing), Large-scale language models in biology, Genome-to-phenome relationships",
+      "email": "mahdi@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mahdi-b.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=7OmnllUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ViralEmbed — Extending protein language models; Executive Director of Hawaii Data Science Institute",
+      "funding": null,
+      "sample_publications": [
+        "ViralEmbed: Extending Protein Language Models to Viral Genomic Scale (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://mahdi-b.github.io/"
+      ]
+    },
+    {
+      "name": "Mehdi Tarrit Mirakhorli",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Software Engineering, Trustworthy Software, AI-enabled software, Cybersecurity, Software architecture",
+      "email": "mehdi23@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mehdimirakhorli.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Indo-Pacific Cybersecurity & Software Assurance Lab — Director, leading research in secure-by-design and AI-enabled assurance",
+      "funding": "DHS/CISA, DARPA, DoD, NSF, NIH ($21M+ in competitive research)",
+      "sample_publications": [
+        "Understanding Software Vulnerabilities Related to Architectural Security Tactics (2017, IEEE ICSA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.hawaii.edu/cis/people/faculty/",
+        "https://mehdimirakhorli.github.io/"
+      ]
+    },
+    {
+      "name": "Anthony Peruma",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Software Engineering for AI, Code Quality, Program Comprehension",
+      "email": "peruma@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.peruma.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/200/2545",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Software Quality Assurance Research & Engineering (iSQARE) Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "tsDetect: An Open Source Test Smells Detection Tool (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://www.peruma.me/"
+      ]
+    },
+    {
+      "name": "June Zhang",
+      "department": "Department of Electrical Engineering",
+      "research_focus": "Network Science, Modeling the evolution of news using natural language processing",
+      "email": "june.zhang@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.junezhang.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=ts80jFcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF (AI Institute in Dynamic Systems, co-PI)",
+      "sample_publications": [
+        "Contact process with exogenous infection and the scaled SIS process (2017, Journal of Complex Networks)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://ee.hawaii.edu/faculty/profile?usr=89",
+        "https://www.junezhang.net/"
+      ]
+    },
+    {
+      "name": "Peter Sadowski",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Deep learning, AI for Science, Medical Imaging, AI-enhanced breast ultrasound screening",
+      "email": "psadow@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://peterjsadowski.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Learning in the Machine: Random Backpropagation and the Deep Learning Channel (2018, Artificial Intelligence)",
+        "Sherpa: robust hyperparameter optimization for machine learning (2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://peterjsadowski.github.io/"
+      ]
+    },
+    {
+      "name": "Katy Tarrit Mirakhorli",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Medical NLP, Digital Diagnostics, Application of AI/ML to Brain Data",
+      "email": "katytm7@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Democratizing Clinical Documentation with AI: Fast, Offline, and Scalable (2021, AMIA)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.hawaii.edu/cis/people/faculty/",
+        "https://www.ics.hawaii.edu/2023/08/ics-welcomes-new-faculty/"
+      ]
+    },
+    {
+      "name": "Kim Binsted",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Artificial Intelligence, Human-Computer Interfaces, Computational Models of Humor, NLP for Joke Analysis",
+      "email": "binsted@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HI-SEAS (Hawaii Space Exploration Analog and Simulation) — Principal Investigator",
+      "funding": "NASA (HI-SEAS)",
+      "sample_publications": [
+        "HyperMask (1999)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually",
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://en.wikipedia.org/wiki/Kim_Binsted"
+      ]
+    },
+    {
+      "name": "David Chin",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "Natural Language Processing, User Modeling, Intelligent User Interfaces",
+      "email": "chin@hawaii.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ics.hawaii.edu/people/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=7wZOBBwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "UC: A Natural Language Interface to the UNIX Operating System (1988)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually",
+      "sources": [
+        "https://www.hawaii.edu/cis/research/research-areas/",
+        "https://scholar.google.com/citations?user=7wZOBBwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Guylaine Poisson",
+      "department": "Department of Information and Computer Sciences",
+      "research_focus": "AI ethics, Bioinformatics, Computational Biology",
+      "email": "guylaine@hawaii.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=NzzEb6gAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The evolution of the tape measure protein: units, duplications and losses (2012)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.ics.hawaii.edu/people/",
+        "https://www.hawaii.edu/cis/people/faculty/"
+      ]
+    }
+  ]
+}

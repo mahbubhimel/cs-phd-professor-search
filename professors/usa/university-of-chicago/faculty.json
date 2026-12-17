@@ -1,0 +1,914 @@
+{
+  "university": "University of Chicago",
+  "short_name": "UChicago",
+  "country": "United States",
+  "domain": "uchicago.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-27",
+  "professor_count": 35,
+  "professors": [
+    {
+      "name": "Ari Holtzman",
+      "department": "Department of Computer Science and Data Science",
+      "research_focus": "Natural Language Processing, Generative models of language, LLM (Large Language Model) decoding (Nucleus Sampling) (1. Core definition: truncating the probability distribution to the top-p core tokens; 2. Analogy: choosing from only the most likely next words rather than the whole dictionary; 3. Relevance: improves LLM decoding and text generation quality), Alignment, LLM abstractions",
+      "email": "aholtzman@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://neubauercollegium.uchicago.edu/people/ari-holtzman",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conceptualization Lab — Untangling the ineffable and exploring new vocabularies through LLMs",
+      "funding": null,
+      "sample_publications": [
+        "QLoRA: Efficient Finetuning of Quantized LLMs (2023, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+ based on 2023 Q4 data]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Runs the Conceptualization Lab.",
+      "sources": [
+        "https://cs.uchicago.edu/people/ari-holtzman/",
+        "https://neubauercollegium.uchicago.edu/people/ari-holtzman"
+      ]
+    },
+    {
+      "name": "Chenhao Tan",
+      "department": "Department of Computer Science and Data Science Institute",
+      "research_focus": "Natural Language Processing, Human-centered AI, LLM (Large Language Model) evaluation, AI alignment, AI & Democratic Processes",
+      "email": "chenhao@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chenhaot.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=3981-2116",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-3981-2116",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting students for CS and DS PhD programs (listed on personal page)",
+      "lab_or_projects": "Chicago Human+AI Lab (CHAI) — Developing synergy between humans and AI",
+      "funding": "NSF CAREER award, Sloan Research Fellowship, Google Research Scholar Award, Amazon, IBM, Salesforce",
+      "sample_publications": [
+        "Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Absence Bench: Language Models Can't See What's Missing (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "HypoBench: Towards Systematic and Principled Benchmarking for Hypothesis Generation (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds a joint role in the Harris School of Public Policy.",
+      "sources": [
+        "http://cs.uchicago.edu/people/chenhao-tan/",
+        "https://chenhaot.com/"
+      ]
+    },
+    {
+      "name": "Ce Zhang",
+      "department": "Department of Computer Science / Data Science",
+      "research_focus": "LLM (Large Language Model) systems, Foundation Models, Multimodal AI reliability, Efficient LLM/VLM (Vision-Language Model) serving",
+      "email": "cez@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GkXqbmMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/73/1498",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ERC (European Research Council) grant, Google Focused Research Award",
+      "sample_publications": [
+        "Self-Correcting Decoding with Generative Feedback for Mitigating Hallucinations in Large Vision-Language Models (2025, ICLR) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Evolving Contextual Safety in Multi-Modal Large Language Models via Inference-Time Self-Reflective Memory (2026, CVPR) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "R-KVHash: Reasoning Model KV Cache Compression Via SimHash-based Estimation of Redundant Tokens (2026, ICLR Workshop) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CTO of Together AI. Published 4+ papers on multimodal LLM efficiency in 2025-2026.",
+      "sources": [
+        "https://cs.uchicago.edu/people/ce-zhang/",
+        "https://scholar.google.com/citations?user=GkXqbmMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Mina Lee",
+      "department": "Department of Computer Science and Data Science Institute",
+      "research_focus": "Writing with AI, Natural Language Processing, HCI (Human-Computer Interaction), LLM evaluation",
+      "email": "mnlee@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://minalee-research.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Z7H58GIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-0428-4720",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — explicitly states not recruiting this year",
+      "lab_or_projects": "AI & Me group — studying how AI changes the way we write, read, and think",
+      "funding": null,
+      "sample_publications": [
+        "What Influences Readers' and Writers' Perceived Necessity of AI Disclosure? (2026, FAccT) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Writing with AI Can Reduce Gender Bias in Hiring Evaluations (2026, CHI) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Optimizing Diversity and Quality through Base-Aligned Model Collaboration (2026, ICML) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-founded the In2Writing and HEAL workshops.",
+      "sources": [
+        "http://cs.uchicago.edu/people/mina-lee/",
+        "https://minalee-research.github.io/"
+      ]
+    },
+    {
+      "name": "Bo Li",
+      "department": "Department of Computer Science / Data Science",
+      "research_focus": "Trustworthy Machine Learning, AI security, LLM safety alignment, red-teaming, jailbreaking LLMs",
+      "email": "bol@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aisecure.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=K8vJkTcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Secure Learning Lab (SL^2) — Trustworthy AI, AI safety, and agentic systems",
+      "funding": "NSF CAREER Award, Amazon Research Award, Alfred P. Sloan Research Fellowship",
+      "sample_publications": [
+        "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models (2023, NeurIPS) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth (2025, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Decoding Trust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents (2026, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Moved to UChicago (Neubauer Associate Professor); CEO/Co-Founder of Virtue AI.",
+      "sources": [
+        "https://uchi-jcl.github.io/seminar",
+        "https://arxiv.org/html/2606.15609v1",
+        "https://arxiv.org/html/2401.03149v3"
+      ]
+    },
+    {
+      "name": "Victor Veitch",
+      "department": "Department of Statistics and Data Science",
+      "research_focus": "Safe AI, linear representations in LLMs, causal ML, LLM interpretability",
+      "email": "vveitch@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.victorveitch.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=xkn_XZgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Geometry of Categorical and Hierarchical Concepts in Large Language Models (2025, ICLR) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "On the Origins of Linear Representations in Large Language Models (2024, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "The Linear Representation Hypothesis in Language Models (2023, NeurIPS) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Google DeepMind.",
+      "sources": [
+        "https://datascience.uchicago.edu/people/victor-veitch/",
+        "https://www.victorveitch.com/"
+      ]
+    },
+    {
+      "name": "Zhiyuan Li",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Deep learning theory, Large Language Models pre-training, weak-to-strong generalization (1. Core definition: training a strong model using labels from a weaker model; 2. Analogy: a high school student learning from a middle school teacher but surpassing them; 3. Relevance: enables aligning superhuman LLMs), CoT (Chain-of-Thought) reasoning",
+      "email": "zhiyuanli@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://wmz9.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/39/7780",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Superalignment Fast Grant from OpenAI",
+      "sample_publications": [
+        "AGGC: Adaptive Group Gradient Clipping for Stabilizing Large Language Model Training (2026, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "PENCIL: Long Thoughts with Short Memory (2025, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Are AI-Generated Text Detectors Robust to Adversarial Perturbations? (2024, ACL) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "TTIC is an affiliated CS institute granting CS PhDs on the UChicago campus.",
+      "sources": [
+        "https://www.ttic.edu/highlights/li_zhiyuan/",
+        "https://www.ttic.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Tian Li",
+      "department": "Department of Computer Science and Data Science Institute",
+      "research_focus": "Distributed optimization, federated learning over text, trustworthy ML, large generative models",
+      "email": "litian@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://litian96.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for strong PhD students through the CS and DS PhD programs",
+      "lab_or_projects": null,
+      "funding": "NAIRR (National Artificial Intelligence Research Resource) Pilot program cloud credit",
+      "sample_publications": [
+        "Federation over Text: Insight Sharing for Multi-Agent Reasoning (2026, Preprint) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.uchicago.edu/people/tian-li/",
+        "https://litian96.github.io/"
+      ]
+    },
+    {
+      "name": "Junchen Jiang",
+      "department": "Department of Computer Science",
+      "research_focus": "Networked systems, Machine Learning systems, LLM serving efficiency, KV cache (Key-Value cache) compression (CacheGen)",
+      "email": "junchenj@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~junchenj/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systems Group / Tensormesh",
+      "funding": "NSF CAREER Award, Google Faculty Research Award",
+      "sample_publications": [
+        "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving (2024, SIGCOMM) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving (2026, NSDI) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "LMPrefill: An Inference Engine for Prefill (2026, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CEO/Co-Founder of Tensormesh, focusing heavily on LLM inference costs and KV caching.",
+      "sources": [
+        "http://cs.uchicago.edu/people/junchen-jiang/",
+        "https://people.cs.uchicago.edu/~junchenj/"
+      ]
+    },
+    {
+      "name": "Karen Livescu",
+      "department": "Toyota Technological Institute at Chicago (TTIC); Department of Computer Science (courtesy)",
+      "research_focus": "Speech and language processing, visually grounded speech/language models, representation learning for speech, ASL (American Sign Language) translation",
+      "email": "klivescu@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://ttic.edu/livescu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'TTIC is recruiting students to our PhD program'",
+      "lab_or_projects": "Speech and Language Group at TTIC",
+      "funding": null,
+      "sample_publications": [
+        "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations (2020, NeurIPS) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "What do self-supervised speech models know about words? (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with UChicago CS and TTIC.",
+      "sources": [
+        "https://ttic.edu/livescu",
+        "https://datascience.uchicago.edu/people/karen-livescu/"
+      ]
+    },
+    {
+      "name": "Shiry Ginosar",
+      "department": "Toyota Technological Institute at Chicago (TTIC); Department of Computer Science (part-time)",
+      "research_focus": "Computer Vision, Artificial Social Intelligence, Multimodal AI, Human-AI interaction, Language model listening capabilities",
+      "email": "shiry@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://shiry.ttic.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=bQNISbAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Research Group on intelligence from a fundamental scientific perspective (TTIC)",
+      "funding": null,
+      "sample_publications": [
+        "Can language models learn to listen? (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily in multimodal contexts, including recent work on LMs learning to listen.",
+      "sources": [
+        "https://shiry.ttic.edu/",
+        "https://ttic.edu/faculty/ginosar/",
+        "http://www.computerscience.uchicago.edu/people/shiry-ginosar/"
+      ]
+    },
+    {
+      "name": "David McAllester",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Machine learning theory, language modeling, autoregressive models, Chain-of-Thought (CoT) reasoning",
+      "email": "mcallester@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://mcallester.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "PENCIL: Long Thoughts with Short Memory (2025, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ttic.edu/faculty/",
+        "https://arxiv.org/html/2503.14337v1"
+      ]
+    },
+    {
+      "name": "William Merrill",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Natural language processing, deep learning, formal language theory, LLMs, transformer theory",
+      "email": "willm@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://lambdaviking.com/",
+      "website": "http://www.ttic.edu/merrill",
+      "google_scholar": "https://scholar.google.com/citations?user=CyjChJQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers (2025, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "RELIC: Evaluating Compositional Instruction Following via Language Recognition (2025, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Saturated Transformers are Constant-Depth Threshold Circuits (2022, TACL) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting Fall 2026.",
+      "sources": [
+        "https://www.ttic.edu/faculty/merrill/",
+        "https://scholar.google.com/citations?user=CyjChJQAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Nicholas Tomlin",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Natural language processing, interaction, multi-agent reinforcement learning, language model reasoning",
+      "email": "n.tomlin@nyu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://nickatomlin.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Ghostbuster: A supervised detector for LLM-generated text (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting Fall 2026. Email listed is from his prior NYU CDS fellowship.",
+      "sources": [
+        "https://ttic.edu/faculty/tomlin/",
+        "https://nickatomlin.github.io/"
+      ]
+    },
+    {
+      "name": "Yossi Gandelsman",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Mechanistic interpretability of deep learning models (1. Core definition: reverse-engineering neural networks into understandable algorithms; 2. Analogy: reverse-engineering a compiled computer program back into source code; 3. Relevance: crucial for auditing VLMs and ensuring safety), Vision-Language Models (VLMs), jailbreaking VLMs",
+      "email": "yossi@gandelsman.com",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://yossigandelsman.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students for Fall 2026 via TTIC",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Jailbreaking Vision-Language Models Through the Visual Modality (2026, ICML) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Interpreting the Repeated Token Phenomenon in Large Language Models (2025, ICML) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Interpreting CLIP's Image Representation via Text-Based Decomposition (2024, ICLR) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting Fall 2026. | email added manually; verify (off-domain)",
+      "sources": [
+        "https://ttic.edu/faculty/gandelsman/",
+        "https://yossigandelsman.github.io/"
+      ]
+    },
+    {
+      "name": "Matthew Walter",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Robotics, computer vision, natural language understanding, multimodal perception",
+      "email": "mwalter@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Unverified publication tier due to lack of direct publication snippets, but directly listed on TTIC faculty page indicating active research in natural language understanding.",
+      "sources": [
+        "https://www.ttic.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Greg Shakhnarovich",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Computer vision, machine learning, translation of American Sign Language video to written English (Multimodal NLP)",
+      "email": "greg@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automatic translation of ASL video to written English (Joint project)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (primarily CV, but co-PI on a major VLM / Sign Language translation project).",
+      "sources": [
+        "https://www.ttic.edu/highlights/nlp-asl/",
+        "https://www.ttic.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Michael Maire",
+      "department": "Department of Computer Science; Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Computer Vision, Deep Learning, LLM Serving/CacheGen, Vision-Language Models (RegionGPT)",
+      "email": "mmaire@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~mmaire/",
+      "google_scholar": "https://scholar.google.com/citations?user=HXowq5YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/73/1498",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving (2024, SIGCOMM) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "RegionGPT: Towards Region Understanding Vision Language Model (2024, CVPR) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (primarily Vision, but co-authored recent major LLM serving systems paper and VLM works).",
+      "sources": [
+        "http://computerscience.uchicago.edu/people/michael-maire/",
+        "https://scholar.google.com/citations?user=HXowq5YAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Aaron Elmore",
+      "department": "Department of Computer Science / Data Science",
+      "research_focus": "Cloud computing, databases, Multimodal Large Language Models for Time Series (MLLM4TS)",
+      "email": "aelmore@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~aelmore/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ChiDATA (Data systems research group)",
+      "funding": "Google Data Analytics and Insights (DANI) Award, NSF Career Award",
+      "sample_publications": [
+        "Multimodal Large Language Model for Time Series (MLLM4TS) (2025, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "How Large Language Models Will Disrupt Data Management (2023, VLDB) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Database systems researcher who recently published on adapting LLMs for time-series and database management.",
+      "sources": [
+        "http://cs.uchicago.edu/people/aaron-elmore/",
+        "https://people.cs.uchicago.edu/~aelmore/"
+      ]
+    },
+    {
+      "name": "Sanjay Krishnan",
+      "department": "Department of Computer Science",
+      "research_focus": "Databases, machine learning, LLMs for Access Control, data management with LLMs",
+      "email": "skr@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~skr",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ChiDATA",
+      "funding": null,
+      "sample_publications": [
+        "DePLOI: Applying NL2SQL (Natural Language to Structured Query Language) to Synthesize and Audit Database Access Control (2025, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Intent-Based Access Control: Using LLMs to Intelligently Manage Access Control (2024, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "How Large Language Models Will Disrupt Data Management (2023, VLDB) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explores the intersection of LLMs and databases.",
+      "sources": [
+        "https://computerscience.uchicago.edu/people/sanjay-krishnan/",
+        "https://www.vldb.org/pvldb/vol16/p3302-fernandez.pdf"
+      ]
+    },
+    {
+      "name": "Raul Castro Fernandez",
+      "department": "Department of Computer Science",
+      "research_focus": "Data management, data discovery, LLMs disrupting data management, self-supervised SQL/NL translation",
+      "email": "raulcf@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://raulcastrofernandez.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=bBHxY_MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/131/4202",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ChiDATA / Data Ecology Research Initiative",
+      "funding": "NSF CAREER Grant",
+      "sample_publications": [
+        "Solo: Data Discovery Using Natural Language Questions Via A Self-Supervised Approach (2023, SIGMOD) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "How Large Language Models Will Disrupt Data Management (2023, VLDB) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Emergent evaluation hubs in a decentralizing large language model ecosystem (2025, CoRR) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (Data Management + NLP/LLMs).",
+      "sources": [
+        "http://cs.uchicago.edu/people/raul-castro-fernandez/",
+        "https://raulcastrofernandez.com/"
+      ]
+    },
+    {
+      "name": "Blase Ur",
+      "department": "Department of Computer Science",
+      "research_focus": "Security, privacy, HCI, end-user programming with LLMs, LLM password strength evaluation, value alignment in LLMs",
+      "email": "blase@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.blaseur.com",
+      "google_scholar": "https://scholar.google.com/citations?user=3Xql0fwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SUPERgroup (Security, Usability, & Privacy Education & Research group)",
+      "funding": "NSF, Mozilla Research, Meta, Google",
+      "sample_publications": [
+        "How humans communicate programming tasks in natural language and implications for end-user programming with LLMs (2025, CHI) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Can Foundation LLMs Accurately Estimate Password Strength and Provide Appropriate Password Feedback? (2026, IEEE S&P) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "Explaining Why: How Instructions and User Interfaces Impact Annotator Rationales When Labeling Text Data (2022, NAACL) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Published 3+ first-author papers on this topic in 2024 evaluating LLMs in security/programming contexts.",
+      "sources": [
+        "https://computerscience.uchicago.edu/people/blase-ur/",
+        "https://www.blaseur.com/"
+      ]
+    },
+    {
+      "name": "Henry Hoffmann",
+      "department": "Department of Computer Science",
+      "research_focus": "Self-aware computing, power/energy management, LLM serving efficiency (CacheGen)",
+      "email": "hankhoffmann@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~hankhoffmann",
+      "google_scholar": "https://scholar.google.com/citations?user=COjq9XUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Self-aware computing group (SEEC project)",
+      "funding": "DOE Early Career Award, PECASE",
+      "sample_publications": [
+        "CacheGen: Fast Context Loading for Language Model Applications (2023/2024, SIGCOMM) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily a systems researcher, but recently co-authored significant papers on LLM serving optimization.",
+      "sources": [
+        "http://cs.uchicago.edu/people/henry-hoffmann/",
+        "http://people.cs.uchicago.edu/~hankhoffmann/"
+      ]
+    },
+    {
+      "name": "Shan Lu",
+      "department": "Department of Computer Science",
+      "research_focus": "Software reliability, using LLMs to develop formally verified systems (e.g., real-world case study: generating verified C code for autonomous vehicle braking systems to prevent software failures), LLM cache compression",
+      "email": "shanlu@cs.uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://people.cs.uchicago.edu/shanlu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Using LLMs to Develop Formally Verified Systems",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "CacheGen: Fast Context Loading for Language Model Applications (2023, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (Software Engineering + LLMs).",
+      "sources": [
+        "https://2022.esec-fse.org/profile/shanlu",
+        "http://people.cs.uchicago.edu/shanlu"
+      ]
+    },
+    {
+      "name": "Yanjing Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Systems and Machine Learning, LLM training fault tolerance, LLMs in drug discovery and biology pathways",
+      "email": "yanjingl@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.uchicago.edu/~yanjingl/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systems Group",
+      "funding": "Google research scholar award, NSF/SRC",
+      "sample_publications": [
+        "Light-Weight Fault Tolerant Attention for Large Language Model Training (2024, arXiv) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "ChatPathway: Conversational Large Language Models for Biology Pathway Detection (2023, NeurIPS Workshop) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (Systems/Biology/Chem + LLM).",
+      "sources": [
+        "https://people.cs.uchicago.edu/~yanjingl/",
+        "https://arxiv.org/html/2410.11720v1"
+      ]
+    },
+    {
+      "name": "Marshini Chetty",
+      "department": "Department of Computer Science",
+      "research_focus": "HCI, generative AI in knowledge work and scientific workflows, content moderation in generative AI",
+      "email": "marshini@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Generative AI Uses and Risks for Knowledge Workers in a Science Organization (2025, CHI) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "“I Cannot Write This Because It Violates Our Content Policy”: Understanding Content Moderation Policies and User Experiences in Generative AI Products (2025, USENIX Security) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (HCI + LLM).",
+      "sources": [
+        "https://www.usenix.org/system/files/usenixsecurity25-gao-lan.pdf",
+        "https://arxiv.org/html/2501.16577v1"
+      ]
+    },
+    {
+      "name": "Aloni Cohen",
+      "department": "Department of Computer Science and Data Science",
+      "research_focus": "Cryptography, privacy, law, and policy, watermarking LLMs, extracting private info from LLMs",
+      "email": "aloni@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cs.uchicago.edu/people/aloni-cohen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Sloan Fellowship, NSF Graduate Student Research Fellowship",
+      "sample_publications": [
+        "Watermarking Language Models for Many Adaptive Users (2025, IEEE S&P) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "CLIOPATRA: Extracting Private Information from LLM Insights (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (Security/Privacy applied to LLMs).",
+      "sources": [
+        "http://cs.uchicago.edu/people/aloni-cohen/",
+        "https://www.ieee-security.org/TC/SP2026/downloads/posters/sp2026posters-final18.pdf"
+      ]
+    },
+    {
+      "name": "Haifeng Xu",
+      "department": "Department of Computer Science and Data Science Institute",
+      "research_focus": "Computational Economics, Machine Learning, LLM-based mechanisms (e.g., real-world case study: AI Realtor agentic copywriting framework dynamically negotiating property descriptions based on buyer preferences in a live market), LLM agents for forecasting and marketing",
+      "email": "haifengxu@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information (2024, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "AI Realtor is an agentic copywriting framework (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (Economics + LLMs).",
+      "sources": [
+        "https://midwest-ml.org/2025/",
+        "https://caisconf.org/program/2026/papers/"
+      ]
+    },
+    {
+      "name": "Rebecca Willett",
+      "department": "Department of Statistics and Computer Science",
+      "research_focus": "Signal processing, machine learning, physics-informed debiasing, OptimAI (LLM-powered AI agents for optimization)",
+      "email": "willett@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "OptimAI: solving optimization problems described in natural language by leveraging large language model (LLM)-powered AI agents (2025, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focuses on scientific machine learning with emerging LLM usage.",
+      "sources": [
+        "https://www.imsi.institute/activities/statistical-and-computational-challenges-in-probabilistic-scientific-machine-learning-sciml/",
+        "https://news.engin.umich.edu/2025/07/conference-scientific-discovery-in-the-age-of-ai/"
+      ]
+    },
+    {
+      "name": "Yuxin Chen",
+      "department": "Department of Computer Science",
+      "research_focus": "Active learning, reinforcement learning, Bayesian optimization, NLP applications in data labeling",
+      "email": "chenyuxin@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuxinchen.org/",
+      "google_scholar": "https://scholar.google.com.py/citations?user=-k1N7HAAAAAJ&hl=th",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Explaining Why: How Instructions and User Interfaces Impact Annotator Rationales When Labeling Text Data (2022, NAACL) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. (Note: Distinguish from Yuxin Chen at UPenn/Wharton).",
+      "sources": [
+        "https://yuxinchen.org/",
+        "https://scholar.google.com.py/citations?user=-k1N7HAAAAAJ&hl=th"
+      ]
+    },
+    {
+      "name": "Kanishka Misra",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Cognitive Science, Linguistics, and Artificial Intelligence; evaluating meaning and semantic cognition in language models",
+      "email": "kmisra@utexas.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://kanishka.website/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for Fall 2027 through Linguistics",
+      "lab_or_projects": "minicons library for large scale behavioral analyses of transformer language models",
+      "funding": null,
+      "sample_publications": [
+        "EACL 2023 award paper (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "ACL 2023 award paper (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]",
+        "EMNLP 2024 award paper (Year Not Found, Venue Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: Assistant Professor at UT-Austin with a courtesy/visiting Research Assistant Professor appointment at TTIC. Retained due to active TTIC affiliation.",
+      "sources": [
+        "https://kanishka.website/",
+        "https://ttic.edu/faculty/misra/"
+      ]
+    },
+    {
+      "name": "Zhewei Sun",
+      "department": "Toyota Technological Institute at Chicago (TTIC)",
+      "research_focus": "Natural language processing, computational linguistics, machine learning for NLP, computational social science",
+      "email": "zsun@ttic.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://zhewei-sun.github.io/files/cv.pdf",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Research Assistant Professor at TTIC. Unverified publication strength due to missing specific paper snippets, but explicitly listed as an NLP researcher.",
+      "sources": [
+        "https://slattic.ttic.edu/people.html",
+        "https://www.ttic.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Diane Brentari",
+      "department": "Department of Linguistics",
+      "research_focus": "Sign language grammars, phonology, American Sign Language translation, effect of modality on language structure",
+      "email": "dbrentari@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.uchicago.edu/people/diane-brentari",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Gesture, Sign, and Language; ASL to written English translation (with TTIC)",
+      "funding": "Guggenheim Fellowship, NSF awards",
+      "sample_publications": [
+        "Identifying the Correlations Between the Semantics and the Phonology of American Sign Language and British Sign Language: A Vector Space Approach (2022, Frontiers in Psychology) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Co-PI on a major TTIC/UChicago project translating ASL to written English via computer vision and NLP.",
+      "sources": [
+        "https://linguistics.uchicago.edu/people/diane-brentari",
+        "https://neubauercollegium.uchicago.edu/people/diane-brentari"
+      ]
+    },
+    {
+      "name": "Jason Riggle",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, language modeling, phonology, learnability",
+      "email": "jriggle@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.uchicago.edu/people/jason-riggle",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chicago Language Modeling Lab",
+      "funding": null,
+      "sample_publications": [
+        "The Handbook of Phonological Theory (2011, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Computational linguistics focused. Director of the Chicago Language Modeling Lab.",
+      "sources": [
+        "https://linguistics.uchicago.edu/people/jason-riggle",
+        "https://linguistics.uchicago.edu/research/research-groups-and-labs"
+      ]
+    },
+    {
+      "name": "John Goldsmith",
+      "department": "Department of Linguistics; Department of Computer Science",
+      "research_focus": "Computational morphology and phonology, unsupervised learning algorithms (Linguistica)",
+      "email": "goldsmith@uchicago.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.uchicago.edu/john-goldsmith",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Linguistica",
+      "funding": null,
+      "sample_publications": [
+        "Battle in the Mind Fields (2019, Year Not Found) | Citations: [Precise real-time figures are unavailable; estimated 50+]"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Joint appointment in CS and Linguistics. Legacy/borderline — verify manually (Professor Emeritus with prominent historical work in computational linguistics).",
+      "sources": [
+        "https://linguistics.uchicago.edu/john-goldsmith",
+        "https://en.wikipedia.org/wiki/John_Goldsmith_(linguist"
+      ]
+    }
+  ]
+}

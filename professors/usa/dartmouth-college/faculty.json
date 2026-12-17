@@ -1,0 +1,518 @@
+{
+  "university": "Dartmouth College",
+  "short_name": "Dartmouth",
+  "country": "United States",
+  "domain": "dartmouth.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-27",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Soroush Vosoughi",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Visual-Language Models, Computational Social Science, Interpretable ML",
+      "email": "soroush.vosoughi@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.dartmouth.edu/~soroush/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for Minds, Machine, and Society group",
+      "lab_or_projects": "Minds, Machine, and Society group — Mitigating LLM anti-social tendencies and applying NLP to social systems",
+      "funding": "Google Research Scholar Award (2022); Amazon Research Award (2019); NSF, NIH, Templeton Foundation",
+      "sample_publications": [
+        "Language Models are Multilingual Chain-of-Thought Reasoners (2024, Preprint/Conference)",
+        "Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge (2025, Conference)",
+        "A Generalizable Rhetorical Strategy Annotation Model Using LLM-based Debate Simulation and Labelling (2025, Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.dartmouth.edu/~soroush/",
+        "https://faculty-directory.dartmouth.edu/soroush-vosoughi"
+      ]
+    },
+    {
+      "name": "Sarah M. Preum",
+      "department": "Computer Science; Biomedical Data Science (Adjunct)",
+      "research_focus": "Natural Language Processing, Human-AI Interaction, Computational Health, Large Language Models, LLM for Event Extraction",
+      "email": "Sarah.Masud.Preum@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://persist-lab.github.io/portfolio/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pervasive Intelligent Systems Lab (PersistLab) — Socio-technical AI systems and LLM reasoning for high-stakes domains",
+      "funding": "NIH, Google Research Scholar (2025), NSF, NCATS",
+      "sample_publications": [
+        "Large Language Models for Document-Level Event-Argument Data Augmentation for Challenging Role Types (2025, ACL)",
+        "Follow-up Question Generation For Enhanced Patient-Provider Conversations (2025, ACL)",
+        "Explicit, Implicit, and Scattered: Revisiting Event Extraction to Capture Complex Arguments (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://faculty-directory.dartmouth.edu/sarah-m-preum",
+        "https://persist-lab.github.io/portfolio/"
+      ]
+    },
+    {
+      "name": "Yu-Wing Tai",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Multi-modalities Generative AI, Large Generative Pre-trained Models, Video Analysis",
+      "email": "yu-wing.tai@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuwingtai.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?hl=en&user=nFhLmFkAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yu-Wing_Tai2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective PhD students: Please submit your application to the Dartmouth Computer Sciences program",
+      "lab_or_projects": "Multimodal Generative AI and AIGC (AI-Generated Content) Lab — AIGC and large generative pre-trained models",
+      "funding": "IARPA Video LINCS program (Co-PI)",
+      "sample_publications": [
+        "Trace Anything: Representing Any Video in 4D via Trajectory Fields (2026, ICLR)",
+        "CoT-RVS: Zero-Shot Chain-of-Thought Reasoning Segmentation for Videos (2026, ICLR)",
+        "Motion-Agent: A Conversational Framework for Human Motion Generation with LLMs (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yuwingtai.github.io/",
+        "https://faculty-directory.dartmouth.edu/yu-wing-tai"
+      ]
+    },
+    {
+      "name": "Yujun Yan",
+      "department": "Computer Science",
+      "research_focus": "Graph-based Machine Learning, Large Language Models, Knowledge Reasoning, Multi-agent Systems",
+      "email": "Yujun.Yan@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/umich.edu/yujunyan/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yujun_Yan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am recruiting Ph.D. students and interns. Please apply to our Ph.D. program",
+      "lab_or_projects": "Structural Modeling and Graph-based ML Lab — Exploring structural modeling in reasoning and multi-agent systems",
+      "funding": "NSF Career Award (2026)",
+      "sample_publications": [
+        "HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs (2026, ICLR)",
+        "Exploring Consistency in Graph Representations: From Graph Kernels to Graph Neural Networks (2024, NeurIPS)",
+        "Enhancing Size Generalization in Graph Neural Networks through Disentangled Representation Learning (2024, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/umich.edu/yujunyan/home",
+        "https://faculty-directory.dartmouth.edu/yujun-yan"
+      ]
+    },
+    {
+      "name": "Yaoqing Yang",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Large Language Models Security, 3D Computer Vision, LLM Privacy",
+      "email": "Yaoqing.Yang@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/yangyaoqingcmu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yaoqing_Yang1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — You are welcome to email me if you're interested in working with me",
+      "lab_or_projects": "Diagnosing and mitigating failures in machine learning models",
+      "funding": "DARPA grant (2024); DOE grant to study scientific foundation models (2024)",
+      "sample_publications": [
+        "Teach LLMs to phish: stealing private information from language models (2024, ICLR)",
+        "AlphaLoRA (Low-Rank Adaptation): Assigning LoRA Experts Based on Layer Training Quality (2024, Preprint)",
+        "Spectral Insights into Data-Oblivious Critical Layers in Large Language Models (2025, UniReps)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/site/yangyaoqingcmu/",
+        "https://faculty-directory.dartmouth.edu/yaoqing-yang"
+      ]
+    },
+    {
+      "name": "SouYoung Jin",
+      "department": "Computer Science",
+      "research_focus": "Video Understanding, Multimodal Reasoning, Vision-Language Models, AI Empathy",
+      "email": "souyoung.jin@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://souyoungjin.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Leads SEE Lab, lists incoming students for Fall 2025",
+      "lab_or_projects": "SEE Lab @ Dartmouth — Teaching Machines to See and Feel",
+      "funding": "NSF CAREER Award (2026)",
+      "sample_publications": [
+        "MoDA: Modulation Adapter for Fine-Grained Visual Grounding in Instructional MLLMs (2026, ICML)",
+        "Beyond Final Answers: CRYSTAL Benchmark for Transparent Multimodal Reasoning Evaluation (2026, Preprint)",
+        "Unsafe2Safe: Controllable Image Anonymization for Downstream Utility (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://souyoungjin.github.io/",
+        "https://faculty-directory.dartmouth.edu/souyoung-jin"
+      ]
+    },
+    {
+      "name": "Nikhil Singh",
+      "department": "Computer Science",
+      "research_focus": "Applied Machine Learning, Human-AI Interaction, AI Agents, Multimodality, Generative Models",
+      "email": "nikhil.u.singh@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nsingh1.host.dartmouth.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=h3YzYXwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Launched SAHAS Lab in 2025",
+      "lab_or_projects": "SAHAS Lab (Science and Art of Human-AI Systems) — First-mile and last-mile problems of AI agents",
+      "funding": null,
+      "sample_publications": [
+        "A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments (2026, ICLR)",
+        "Where to hide a stolen elephant: Leaps in creative writing with multimodal machine intelligence (2022, TOCHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://nsingh1.host.dartmouth.edu/",
+        "https://faculty-directory.dartmouth.edu/nikhil-singh"
+      ]
+    },
+    {
+      "name": "Cong Chen",
+      "department": "Engineering",
+      "research_focus": "Large Language Models for Energy Consumers, Agentic AI, Optimization, Electricity Markets",
+      "email": "Cong.Chen@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://congchenhappy.github.io/-/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for students or postdocs to join my research group starting Fall 2025",
+      "lab_or_projects": "Energy Transition Optimization and Agentic AI",
+      "funding": "Amazon Research Award (2026) for 'Empowering power systems and market operations with behavioral generative agents'",
+      "sample_publications": [
+        "Behavioral Generative Agents for Energy Operations (2026, Preprint/Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Thayer School of Engineering is eligible.",
+      "sources": [
+        "https://congchenhappy.github.io/-/",
+        "https://engineering.dartmouth.edu/community/faculty/cong-chen"
+      ]
+    },
+    {
+      "name": "Peter Chin",
+      "department": "Engineering",
+      "research_focus": "Machine Learning, LLMs for Security Incident Analysis, Signal Processing, Cybersecurity",
+      "email": "Peter.Chin@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=5zZjmvEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/133/4494",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LISP (Learning, Intelligence + Signal Processing) Lab",
+      "funding": "AFOSR, DARPA, NSF, ODNI, ONR",
+      "sample_publications": [
+        "Retrieval-Augmented LLMs for Security Incident Analysis (2026, CAIS)",
+        "Simplify to Amplify: Achieving Information-Theoretic Bounds with Fewer Steps in Spectral Community Detection (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Also publishes under Sang Chin.",
+      "sources": [
+        "https://engineering.dartmouth.edu/community/faculty/peter-chin",
+        "https://www.researchgate.net/profile/Sang-Chin"
+      ]
+    },
+    {
+      "name": "Adam Breuer",
+      "department": "Computer Science; Government",
+      "research_focus": "Adversarial Robustness in Machine Learning, LLM Privacy Leakage, AI for Political Science",
+      "email": "adam.breuer@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.adambreuer.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Dartmouth Cybersecurity Research Cluster",
+      "funding": "OpenAI Cybersecurity academic lab grant; NSF",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://www.adambreuer.com/",
+        "https://web.cs.dartmouth.edu/people/adam-breuer"
+      ]
+    },
+    {
+      "name": "Jeremy R. Manning",
+      "department": "Psychological and Brain Sciences; Cognitive Science",
+      "research_focus": "Natural Language Processing Models, Computational Cognitive Neuroscience, Text Embeddings",
+      "email": "jeremy.r.manning@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.context-lab.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Contextual Dynamics Laboratory",
+      "funding": "CompX Faculty Grant (2024): Developing the next generation of multi-scale large language models; NSF CAREER Award (2022)",
+      "sample_publications": [
+        "Text embedding models yield high-resolution insights into conceptual knowledge from short multiple-choice quizzes (2026, Nature Communications)",
+        "A stylometric application of large language models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with Cognitive Science. Has a CS-facing publication record.",
+      "sources": [
+        "http://www.context-lab.com",
+        "https://faculty-directory.dartmouth.edu/jeremy-r-manning"
+      ]
+    },
+    {
+      "name": "David Kotz",
+      "department": "Computer Science",
+      "research_focus": "Security and Privacy, Smart Homes, IoT (Internet of Things), LLM Agents on Edge Devices",
+      "email": "David.F.Kotz@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.dartmouth.edu/~dfk/",
+      "google_scholar": "https://scholar.google.com/citations?user=s5QkqdcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPLICE project",
+      "funding": "NSF SPLICE project",
+      "sample_publications": [
+        "AgenTEE: Confidential LLM Agent Execution on Edge Devices (2026, EuroMLSys)",
+        "Moat: Adaptive Inside/Outside Detection System for Smart Homes (2023, IMWUT)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain: primary focus is security and pervasive computing, but recent co-authored paper involves LLM agents.",
+      "sources": [
+        "https://www.cs.dartmouth.edu/~dfk/",
+        "https://faculty-directory.dartmouth.edu/david-kotz"
+      ]
+    },
+    {
+      "name": "Saeed Hassanpour",
+      "department": "Biomedical Data Science; Computer Science (Adjunct); Epidemiology",
+      "research_focus": "Clinical NLP, Clinical Text Mining, Medical Image Analysis, Deep Learning in Healthcare",
+      "email": "Saeed.Hassanpour@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.hassanpourlab.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Precision Health & Artificial Intelligence (CPHAI)",
+      "funding": "NIH R01 grants",
+      "sample_publications": [
+        "Automatic post-stroke lesion segmentation on MR images using 3D residual convolutional neural network (2020, Neuroimage Clin)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. BioNLP applied domain.",
+      "sources": [
+        "https://faculty-directory.dartmouth.edu/saeed-hassanpour",
+        "http://www.hassanpourlab.com"
+      ]
+    },
+    {
+      "name": "Nicholas C. Jacobson",
+      "department": "Biomedical Data Science; Psychiatry; Computer Science",
+      "research_focus": "Digital Phenotyping, Generative AI Chatbots, Deep Learning Models for Mental Health",
+      "email": "Nicholas.C.Jacobson@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.nicholasjacobson.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting members to join his team, including graduate students",
+      "lab_or_projects": "AI and Mental Health: Innovation in Technology Guided Healthcare (AIM HIGH) Laboratory — Therabot LLM chatbot",
+      "funding": "NIMH R01, NSF ARIA institute ($20M grant)",
+      "sample_publications": [
+        "Investigating Generalizability of Speech-based Suicidal Ideation Detection Using Mobile Phones (2024, IMWUT)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://www.nicholasjacobson.com/",
+        "https://geiselmed.dartmouth.edu/jacobsonlab/people/"
+      ]
+    },
+    {
+      "name": "Andrew Thomas Campbell",
+      "department": "Computer Science",
+      "research_focus": "Ubiquitous Computing, Applied Machine Learning, Mental Health AI Assistants",
+      "email": "Andrew.T.Campbell@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.dartmouth.edu/~campbell/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ARIA Institute (Behavioral and mental health lead) — AI Assistants",
+      "funding": "NSF ARIA Institute ($20M grant)",
+      "sample_publications": [
+        "StudentLife: assessing mental health, academic performance and behavioral trends of college students using smartphones (2014, UbiComp)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: utilizing AI assistants/LLMs for mental health.",
+      "sources": [
+        "https://www.cs.dartmouth.edu/~campbell/",
+        "https://faculty-directory.dartmouth.edu/andrew-thomas-campbell"
+      ]
+    },
+    {
+      "name": "Indrani Bhattacharya",
+      "department": "Biomedical Data Science",
+      "research_focus": "Multimodal Machine Learning for Healthcare, Medical Image Analysis, Social Signal Processing",
+      "email": "Indrani.Bhattacharya@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Precision Health and Artificial Intelligence (CPHAI)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Verified via one source. Applied domain: Multimodal Medical AI.",
+      "sources": [
+        "https://www.c4tbh.org/meet-our-team/indrani-bhattacharya/"
+      ]
+    },
+    {
+      "name": "Rolando Coto-Solano",
+      "department": "Linguistics; Computer Science (Adjunct)",
+      "research_focus": "NLP and ASR (Automatic Speech Recognition) in Indigenous Languages, Machine Translation, Computational Sociophonetics",
+      "email": "Rolando.A.Coto.Solano@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.rolandocoto.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Findings of the AmericasNLP 2023 Shared Task on Machine Translation into Indigenous Languages (2023, Conference)",
+        "Development of automatic speech recognition for the documentation of Cook Islands Māori (2022, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://www.rolandocoto.com/",
+        "https://web.cs.dartmouth.edu/people/rolando-coto-solano"
+      ]
+    },
+    {
+      "name": "Eugene Santos Jr.",
+      "department": "Engineering",
+      "research_focus": "Nonlinear Decision-Making, Intent Inferencing, AI Hallucination, Adversarial Modeling",
+      "email": "Eugene.Santos.Jr@dartmouth.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Connections Hypothesis Provider (CHP)",
+      "funding": "NCATS (Connections Hypothesis Provider)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://engineering.dartmouth.edu/community/faculty/eugene-santos-jr",
+        "https://web.cs.dartmouth.edu/people/eugene-santos-jr"
+      ]
+    },
+    {
+      "name": "V.S. Subrahmanian",
+      "department": "Cybersecurity, Technology, and Society",
+      "research_focus": "Big Data Analytics, Social Network Data, Text Analytics, Cybersecurity",
+      "email": "Venkatramanan.Siva.Subrahmanian@dartmouth.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://faculty-directory.dartmouth.edu/vs-subrahmanian",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Security, Technology, and Society (ISTS)",
+      "funding": null,
+      "sample_publications": [
+        "VEST: An Early Warning System for Future Cyber-Attacks (2021, Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://faculty-directory.dartmouth.edu/vs-subrahmanian",
+        "https://secrypt.scitevents.org/KeynoteSpeakers.aspx?y=2021"
+      ]
+    },
+    {
+      "name": "Kenneth Lai",
+      "department": "Linguistics",
+      "research_focus": "Medical Natural Language Processing, Multimodal Meaning Representations, Computational Semantics",
+      "email": "Kenneth.Han.Lai@dartmouth.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://faculty-directory.dartmouth.edu/kenneth-lai",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Confirmed through only one source. Listed as a Lecturer and Brandeis PhD student, kept as borderline per instructions to cast a wide net.",
+      "sources": [
+        "https://faculty-directory.dartmouth.edu/kenneth-lai"
+      ]
+    }
+  ]
+}

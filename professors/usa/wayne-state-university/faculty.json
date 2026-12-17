@@ -1,0 +1,417 @@
+{
+  "university": "Wayne State University",
+  "short_name": "WSU",
+  "country": "United States",
+  "domain": "wayne.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Dongxiao Zhu",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy Artificial Intelligence (AI), Large Language Model (LLM) safety alignment, adversarial robustness, explainability, Retrieval-Augmented Generation (RAG), hallucination mitigation",
+      "email": "dzhu@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dongxiaozhu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=L0CbApYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Dongxiao-Zhu/50792504",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI Lab (Director) - Focuses on robust, fair, and explainable AI algorithms and systems",
+      "funding": "NSF NAIRR Aligning Large Reasoning Models via Safety-aware Post-Training (2026), NIH CIDH",
+      "sample_publications": [
+        "Hijacking Large Language Models via Adversarial In-Context Learning (2026, ECML)",
+        "Not All Tokens Are Meant to Be Forgotten (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Founding Director of Wayne AI Research Initiative and Inaugural Director of the Institute for AI and Data Science.",
+      "sources": [
+        "https://dongxiaozhu.github.io/",
+        "https://engineering.wayne.edu/profile/ct4442",
+        "https://scholar.google.com/citations?user=L0CbApYAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Lihui Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Knowledge graph reasoning, LLM agents, retrieval-augmented generation (RAG), neural symbolic AI",
+      "email": "hw6926@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lihuiliullh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=GI7jyeQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/97/10091",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I have several Ph.D. positions available and am always looking for self-motivated Ph.D. students to join my team",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Monte Carlo Tree Search for Graph Reasoning in Large Language Model Agents (2025, CIKM)",
+        "Improving Factuality in LLMs via Inference-Time Knowledge Graph Construction (2026, arXiv)",
+        "Multi-hop Reasoning and Retrieval in Embedding Space: Leveraging Large Language Models with Knowledge (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research includes Neural Symbolic AI, which grounds abstract logic in reality by combining deep learning's pattern recognition with symbolic logic's rule-based reasoning (e.g., enabling an AI agent to explicitly follow multi-step deductive rules when interacting with a knowledge graph).",
+      "sources": [
+        "https://lihuiliullh.github.io/",
+        "https://engineering.wayne.edu/profile/hw6926",
+        "https://scholar.google.com/citations?user=GI7jyeQAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Ming Dong",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), LLM detoxification, retrieval-augmented generation, deep learning",
+      "email": "mdong@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=HlsX6OMAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "DSCD: Large Language Model Detoxification with Self-Constrained Decoding (2025, EMNLP)",
+        "Retrieval-Augmented Generation for Large Language Model based Few-shot Chinese Spell Checking (2025, COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.wayne.edu/computer-science/faculty",
+        "https://aclanthology.org/2025.emnlp-main.197/",
+        "https://aclanthology.org/2025.coling-main.717/"
+      ]
+    },
+    {
+      "name": "Zhizhong Han",
+      "department": "Department of Computer Science",
+      "research_focus": "3D computer vision, Vision-Language Models (VLM), text-to-shape retrieval, MeshLLM",
+      "email": "h312h@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.au/citations?user=RGNWczEAAAAJ&hl=th",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "MeshLLM (2025, arXiv)",
+        "RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval (2026, CVPR)",
+        "Parts2words: Learning joint embedding of point clouds and texts by bidirectional matching (2023, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.wayne.edu/computer-science/faculty",
+        "https://arxiv.org/html/2508.01242v1",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_RI-Mamba_Rotation-Invariant_Mamba_for_Robust_Text-to-Shape_Retrieval_CVPR_2026_paper.pdf"
+      ]
+    },
+    {
+      "name": "Amiangshu Bosu",
+      "department": "Department of Computer Science",
+      "research_focus": "Software engineering analytics, code generation via LLMs, LLM-based content moderation and toxicity filtering",
+      "email": "amiangshu.bosu@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/amiangshu",
+      "google_scholar": "https://scholar.google.com/citations?user=mPJAsAMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/98/7632",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentoring PhD students is a significant time commitment. Therefore, I accept a limited number of students and select them based on their alignment with my research needs",
+      "lab_or_projects": "Software Engineering Analytics (SEAL) Lab - Conducts empirical software engineering research including LLM applications",
+      "funding": "NSF CAREER award (2024), NSF CRII award (2019)",
+      "sample_publications": [
+        "Influence-Aware Bayesian-Inspired Token Reweighting for Improved Code Generation (2026, FSE)",
+        "Combating Toxic Language: A Review of LLM-Based Strategies for Software Engineering (2025, Preprint)",
+        "Real-Time Toxicity Filtering for Open-Source Code Reviews (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.wayne.edu/profile/ej4755",
+        "https://github.com/amiangshu",
+        "https://dblp.org/pid/98/7632"
+      ]
+    },
+    {
+      "name": "Xingyu Zhou",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Reinforcement Learning from Human Feedback (RLHF), Direct Preference Optimization (DPO), differential privacy, online decision making",
+      "email": "xingyu.zhou@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xingyuzhou.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=AsTyRmwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/10352-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for self-motivated Ph.D. students. Please drop me an email with your CV and transcripts",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER: Foundations of Trustworthy Sequential Decision-Making: Privacy, Robustness, and Fairness (2026)",
+      "sample_publications": [
+        "A Unified Theoretical Analysis of Private and Robust Offline Alignment: from RLHF to DPO (2025, ICML)",
+        "On the Sample Complexity of Differentially Private Policy Optimization (2025, NeurIPS)",
+        "Multi-Armed Bandits with Local Differential Privacy (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Institute for AI and Data Science at WSU.",
+      "sources": [
+        "https://xingyuzhou.org/",
+        "https://engineering.wayne.edu/profile/hf6830",
+        "https://scholar.google.com/citations?user=AsTyRmwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Zheng Dong",
+      "department": "Department of Computer Science",
+      "research_focus": "Real-time embedded AI systems, LLM inference on edge devices, vision-language models for autonomous driving",
+      "email": "dong@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhengdong.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=QbJYBncAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/27/1207-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Real-Time Embedded AI SYstems Lab (RT-EASY Lab) / The CAR Lab - Advancements in autonomous driving systems",
+      "funding": "NSF CAREER: ChronosDrive: Ensuring Timing Correctness in DNN-Driven Autonomous Vehicles (2025)",
+      "sample_publications": [
+        "LLM Inference on Edge FPGAs via Dynamic Partial Reconfiguration (2026, DAC)",
+        "Context-Aware Perception: VLM-Augmented All-Weather Detection for Autonomous Driving (2025, SEC)",
+        "An Advanced Driving Agent with the Multimodal Large Language Model for Autonomous Vehicles (2024, IEEE MOST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zhengdong.org/",
+        "https://engineering.wayne.edu/profile/gz4573",
+        "https://scholar.google.com/citations?user=QbJYBncAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Prashant Khanduri",
+      "department": "Department of Computer Science",
+      "research_focus": "Optimization for ML, LLM unlearning, federated learning, bilevel optimization",
+      "email": "khanduri.prashant@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/khanduri-prashant/home",
+      "google_scholar": "https://scholar.google.com/citations?user=dFZ7VrwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Prashant_Khanduri1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Not All Tokens Are Meant to Be Forgotten (2026, AAAI)",
+        "On Federated Compositional Optimization: Algorithms, Analysis, and Guarantees (2026, TMLR)",
+        "SO-Lazy-BiO: Accelerating Bilevel Optimization with Reduced Second-Order Information Computation (2026, ICLR submission)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly notes on his website that he is not actively recruiting new Ph.D. students at this time. His theoretical work on bilevel optimization is grounded in real-world applications such as hyperparameter tuning and meta-learning, where one optimization problem acts as a constraint to another.",
+      "sources": [
+        "https://sites.google.com/view/khanduri-prashant/home",
+        "https://engineering.wayne.edu/profile/hm8920",
+        "https://scholar.google.com/citations?user=dFZ7VrwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Zichun Zhong",
+      "department": "Department of Computer Science",
+      "research_focus": "3D computer graphics, vision-language models for video anomaly detection, multimodal point cloud segmentation",
+      "email": "zichunzhong@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zichunzhong.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/49/4096",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Geometry for X Lab / Graphics and Imaging Lab",
+      "funding": "NSF CAREER Award (2019), NSF grant to develop MicroVessel Processor (MVP) (2023)",
+      "sample_publications": [
+        "Multimodal Correlation Fusion for Few-Shot 3D Point Cloud Segmentation (2024, arXiv)",
+        "Adapting Vision-Language Models for Weakly Supervised Video Anomaly Detection (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zichunzhong.github.io/",
+        "https://engineering.wayne.edu/computer-science/faculty",
+        "https://dblp.org/pid/49/4096"
+      ]
+    },
+    {
+      "name": "Yi Zhu",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, mechanistic interpretability for LLMs/VLMs, secure multimodal systems, AI in cyber-physical systems",
+      "email": "yzhu39@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yzhu39.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for self-motivated PhD students and research interns. If you are interested in working with me, please email me your CV",
+      "lab_or_projects": "Resilient Embodied Intelligence and Learning (REIL) Lab - Focuses on mechanistic interpretability for LLMs/VLMs and secure AI",
+      "funding": null,
+      "sample_publications": [
+        "Secure-BSM: Blockchain-Assisted Collaborative Misbehavior Detection in Vehicular Networks (2026, IEEE MOST)",
+        "Dynamic Defense against Adversarial Attacks on Car-Borne LiDAR-Based Object Detection (2025, MobiSys)",
+        "Malicious Attacks against Multi-Sensor Fusion in Autonomous Driving (2024, MobiCom)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research focuses on mechanistic interpretability for LLMs/VLMs (e.g., reverse-engineering the internal neural activations of models to understand how they make specific decisions in safety-critical cyber-physical systems like autonomous driving) and secure AI.",
+      "sources": [
+        "https://yzhu39.github.io/",
+        "https://engineering.wayne.edu/profile/hw6924"
+      ]
+    },
+    {
+      "name": "Suzan Arslanturk",
+      "department": "Department of Computer Science; Industrial and Systems Engineering",
+      "research_focus": "Data mining, predictive modeling in healthcare, LLM applications for clinical trial recruiting, LLMs for knowledge graph completion",
+      "email": "suzan.arslanturk@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/133/8987",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "RLKGC: Reinforcement Learning Retrieval with Large Language Models for Knowledge Graph Completion (2026, PAKDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Industrial and Systems Engineering.",
+      "sources": [
+        "https://engineering.wayne.edu/profile/gl9815",
+        "https://www.pakdd2026.org/technical-program"
+      ]
+    },
+    {
+      "name": "Alexander Kotov",
+      "department": "Department of Computer Science",
+      "research_focus": "Information retrieval, natural language processing, health informatics, automated motivational interviewing",
+      "email": "kotov@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rusillini.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=83gsCFsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am always looking for highly motivated Ph.D. students with strong background in mathematics and statistics, who are passionate about machine learning and applications to natural language processing",
+      "lab_or_projects": "TExtual Data ANAlytics (TEANA) laboratory",
+      "funding": "NIH R21 (Automated motivational interviewing counseling, 2024)",
+      "sample_publications": [
+        "Mining Named Entities with Temporally Correlated Bursts from Multilingual Web News Streams (WSDM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://rusillini.github.io/",
+        "https://wayne.edu/people/fn6418",
+        "https://scholar.google.com/citations?user=83gsCFsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Shiyong Lu",
+      "department": "Department of Computer Science",
+      "research_focus": "Big data workflows, large language model agents, LLM fine-tuning for medical imaging reports",
+      "email": "shiyong@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shiyong.eng.wayne.edu/literature.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "HAWK: Hierarchical Agent WorKflow (2025, arXiv)",
+        "Large Language Model Locally Fine-tuning (LLMLF) on Chinese Medical Imaging Reports (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2507.04067v1",
+        "https://engineering.wayne.edu/computer-science/faculty"
+      ]
+    },
+    {
+      "name": "Mohammed Alawad",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Applied AI, Natural Language Processing, privacy-preserving NLP, multimodal vision-language models",
+      "email": "alawad@wayne.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alawad.eng.wayne.edu/Research/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=HaBb6TEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AESIC Research Lab - Theme 4 focuses on Applied AI spanning Natural Language Processing (NLP)",
+      "funding": null,
+      "sample_publications": [
+        "A Two-Stage Vision-Language Model for Image Captioning and Future Event Prediction (2025)",
+        "Adversarial attacks in natural language processing (NLP) models (2025)",
+        "Privacy-Preserving Deep Learning NLP Models for Cancer Registries (2020, IEEE TETC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies NLP heavily but crosses into edge computing.",
+      "sources": [
+        "https://alawad.eng.wayne.edu/Research/index.html",
+        "https://scholar.google.com/citations?user=HaBb6TEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jing Hua",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-language models, cross-dimensional visual editing with LLMs, multimodal reasoning",
+      "email": "jinghua@wayne.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://wayne.edu/people/av3840",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "EVLM: Self-Reflective Multimodal Reasoning for Cross-Dimensional Visual Editing (2024, Preprint)",
+        "Accuracy Comparison of EVLM with Baseline Models Using Large LLM (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Research matches recent VLM trends but institutional profile lacks deep contact info; marked unverified publication tier.",
+      "sources": [
+        "https://engineering.wayne.edu/computer-science/faculty",
+        "https://www.researchgate.net/profile/Jing-Hua-14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "university": "Monash University",
+  "short_name": "Monash",
+  "country": "Australia",
+  "domain": "monash.edu",
+  "collected": "2026-07-21",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Jianfei Cai",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Computer Vision, Vision-Language Models, Multimodal Learning, Text-to-Video/Image Generation, Diffusion Models",
+      "email": "jianfei.cai@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jianfei-cai.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?hl=en&user=N6czCoUAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jianfei_Cai1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Positions might be available for top PhD students and visiting students in computer vision and deep learning areas.'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "FlashBlock: Attention Caching for Efficient Long-Context Block Diffusion (2026, ICML (International Conference on Machine Learning))",
+        "Single-Rollout Hidden-State Dynamics for Training-Free RLVR (Reinforcement Learning from Verifiable Rewards) Data Selection (2026, ICML (International Conference on Machine Learning))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (jianfei.cai AT monash.edu). Diffusion Models explanation: 1) Definition: Generative models that learn to create data by reversing a gradual noising process. 2) Analogy: Like a sculptor starting with a shapeless block of clay (noise) and iteratively chipping away imperfections until a clear statue emerges. 3) PhD Relevance: Crucial for 2027 PhD research in text-to-image/video generation, providing state-of-the-art visual fidelity. Grounding in reality (FlashBlock): Achieves up to 1.44x higher token throughput and up to 1.6x reduction in attention time during real-world long-context inference with negligible impact on generation quality.",
+      "sources": [
+        "https://research.monash.edu/en/persons/jianfei-cai/",
+        "https://jianfei-cai.github.io/"
+      ]
+    },
+    {
+      "name": "Lan Du",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Natural Language Processing, Topic Modeling, Knowledge Distillation, Large Language Models, Active Learning",
+      "email": "lan.du@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dulann.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/98/1504-2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — notes candidates should be proficient in programming, particularly Python",
+      "lab_or_projects": "Frontier Cortex lab",
+      "funding": null,
+      "sample_publications": [
+        "Neural Topic Modeling with Large Language Models in the Loop (2026, ACL (Association for Computational Linguistics))",
+        "WALM: Word Agreement with Language Model for Topic Modeling Evaluation (2026, ACL (Association for Computational Linguistics))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (given_name dot surname at Monash dot edu).",
+      "sources": [
+        "https://research.monash.edu/en/persons/lan-du/",
+        "https://dulann.github.io/",
+        "https://aclanthology.org/people/lan-du/"
+      ]
+    },
+    {
+      "name": "Wray Buntine",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Natural Language Processing, Large Language Models, Truthfulness, Probabilistic Methods for Text Analysis, Medical Informatics",
+      "email": "Wray.Buntine@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Wray-Buntine",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": "Machine Learning Group (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Towards Reliable Output Generation from LLMs (Project/Grant focus)",
+        "Verifiable Logical Reasoning with Language Models (Project focus)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Returned to Monash in 2026 after 4 years at VinUniversity (2022-2026). Regarding whether his contract guarantees availability to serve as a primary supervisor for the full 3.5-year duration of a PhD commencing in 2027: A precise contractual guarantee is not found in public profiles, but his official profile states 'Accepting PhD Students' as of 2026, indicating institutional endorsement for new supervision.",
+      "sources": [
+        "https://research.monash.edu/en/persons/wray-buntine/",
+        "https://vinnlp.com/profile.html?member=prof-wray-buntine"
+      ]
+    },
+    {
+      "name": "Lizhen Qu",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Legal NLP, Reasoning and Planning for LLMs, Neuro-symbolic methods, Audio MLLMs (Multimodal Large Language Models), AI Safety",
+      "email": "Lizhen.Qu@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=cHXZgHUAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Lizhen_Qu2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": "AIM lab (founding member)",
+      "funding": null,
+      "sample_publications": [
+        "Audio Is the Achilles' Heel: Red Teaming Audio Large Multimodal Models (2025, NAACL (North American Chapter of the Association for Computational Linguistics))",
+        "Jigsaw Puzzles: Splitting Harmful Questions to Jailbreak Large Language Models in Multi-turn Interactions (2025, ICLR (International Conference on Learning Representations))",
+        "Towards Probing Speech-Specific Risks in Large Multimodal Models (2024, EMNLP (Empirical Methods in Natural Language Processing))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.monash.edu/en/persons/lizhen-qu/",
+        "https://openreview.net/profile?id=~Lizhen_Qu2",
+        "https://supervisorconnect.it.monash.edu/supervisors/lizhen-qu"
+      ]
+    },
+    {
+      "name": "Trang Vu",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Trustworthy and Aligned AI, LLM Reasoning and Alignment, Multilingual NLP, Continual Learning for LLMs",
+      "email": "Trang.Vu1@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://trangvu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "TMLGenAI: Trustworthy Generative AI: Towards Safe and Aligned Foundation Models",
+      "sample_publications": [
+        "Extending LLMs to New Languages: A Case Study of Llama and Persian Adaptation (2025, COLING (International Conference on Computational Linguistics))",
+        "Active Continual Learning: On Balancing Knowledge Retention and Learnability (2024, AI 2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.monash.edu/en/persons/trang-vu/",
+        "https://trangvu.github.io/"
+      ]
+    },
+    {
+      "name": "Xiaoning Du",
+      "department": "Department of Software Systems & Cybersecurity",
+      "research_focus": "Code Generation AI, LLM-based Vulnerability Detection, Software Engineering AI, Neural Code Completion",
+      "email": "Xiaoning.Du@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xiaoningdu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=TtA9_B0AAAAJ",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/conf/xiaoningdu",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'looking for self-motivated Ph.D. students with strong programming skills... The position is supported by full scholarships.'",
+      "lab_or_projects": null,
+      "funding": "ARC DECRA (Discovery Early Career Researcher Award) Fellow; 2024 Google Research Scholar Award in Software Engineering",
+      "sample_publications": [
+        "GenDetect: Generative Large Language Model Usage in Smart Contract Vulnerability Detection (2025)",
+        "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions (2025, ICLR (International Conference on Learning Representations))",
+        "When Neural Code Completion Models Size up the Situation: Attaining Cheaper and Faster Completion (2024, ICSE (International Conference on Software Engineering))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile (xiaoning{dot}du{at}monash{dot}edu).",
+      "sources": [
+        "https://research.monash.edu/en/persons/xiaoning-du/",
+        "https://xiaoningdu.github.io/"
+      ]
+    },
+    {
+      "name": "Chakkrit (Kla) Tantithamthavorn",
+      "department": "Department of Software Systems & Cybersecurity",
+      "research_focus": "AI for Software Engineering, LLMOps (Large Language Model Operations), ChatGPT for Vulnerability Detection, Automated Testcase Generation via LLMs",
+      "email": "Chakkrit@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.ca/citations?user=idShgcoAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Chakkrit-Tantithamthavorn",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": "LLM4SE at Atlassian; RAISE: Creating Responsible AI Software Engineering Capability",
+      "funding": "ARC DECRA (Discovery Early Career Researcher Award) Fellow; CSIRO (Commonwealth Scientific and Industrial Research Organisation) Next Generation Graduates Program: Automated Testing of Large Language Models (LLMs) in MLOps",
+      "sample_publications": [
+        "Enhancing large language models for text-to-testcase generation (2025)",
+        "Chatgpt for vulnerability detection, classification, and repair: How far are we? (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint industry affiliation with Atlassian.",
+      "sources": [
+        "https://research.monash.edu/en/persons/kla-tantithamthavorn/",
+        "https://conf.researchr.org/profile/ase-2025/chakkrittantithamthavorn"
+      ]
+    },
+    {
+      "name": "Aldeida Aleti",
+      "department": "Department of Software Systems & Cybersecurity",
+      "research_focus": "Automated Software Engineering, LLMs for Code Generation, Semantic-based Optimization for LLM Repair, Automated Testing",
+      "email": "Aldeida.Aleti@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.monash.edu.au/~aldeidaa/",
+      "google_scholar": "https://scholar.google.com/citations?user=BfyTWc8AAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Aldeida_Aleti1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' and requests CVs for PhD supervision",
+      "lab_or_projects": null,
+      "funding": "ARC DECRA (Discovery Early Career Researcher Award)",
+      "sample_publications": [
+        "A Semantic-based Optimization Approach for Repairing LLMs: Case Study on Code Generation (2025)",
+        "Enhancing large language models for text-to-testcase generation (2025)",
+        "Semantic-Aware Layer-Freezing for Computation-Efficient Fine-Tuning of LMs (2025, ACL (Association for Computational Linguistics))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Grounding in reality (Semantic-Aware Layer-Freezing): Exact real-world compute time reduction percentages are not specified in the available text, but the operational benefit involves substantially reducing computational overhead and GPU memory requirements during fine-tuning by determining exactly which layers to freeze based on semantic analysis. A related method (MINT) successfully repairs models by patching merely 1 or 2 neurons.",
+      "sources": [
+        "https://research.monash.edu/en/persons/aldeida-aleti/",
+        "https://users.monash.edu.au/~aldeidaa/"
+      ]
+    },
+    {
+      "name": "Hamid Rezatofighi",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Vision-Language Models, Multimodal Learning, Neuro-symbolic AI, Robotic Visual Perception, Video Reasoning",
+      "email": "Hamid.Rezatofighi@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vm-118-138-233-13.erc.monash.edu.au/people.html",
+      "google_scholar": "https://scholar.google.com/citations?user=VxAuxMwAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Mehrtash_Harandi2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": "Vision & Learning for Autonomous AI Lab (Director)",
+      "funding": "ARC (Australian Research Council) Discovery Project (Lead CI (Chief Investigator)); DARPA (Defense Advanced Research Projects Agency) Assured Neuro Symbolic Learning and Reasoning (ANSR) program (Lead PI (Principal Investigator)) under award number FA8750-23-2-1016 (2023-2024+)",
+      "sample_publications": [
+        "NEUSIS: A Compositional Neuro-Symbolic Framework for Autonomous Perception, Reasoning, and Planning (2024)",
+        "JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Neuro-symbolic AI explanation: 1) Definition: Integrates neural networks' learning capabilities with symbolic logic's reasoning. 2) Analogy: Like a brain that uses intuition (neural) for quick pattern recognition but relies on a calculator and rulebook (symbolic) for exact math. 3) PhD Relevance: Offers a robust research trajectory in 2027 for creating interpretable, logically sound AI systems that avoid hallucinations.",
+      "sources": [
+        "https://research.monash.edu/en/persons/hamid-rezatofighi/",
+        "https://supervisorconnect.it.monash.edu/supervisors/hamid-rezatofighi"
+      ]
+    },
+    {
+      "name": "Geoff Webb",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Data Mining, Generative AI for Science, LLM4SD (Large Language Model 4 Scientific Discovery)",
+      "email": "Geoff.Webb@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://i.giwebb.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.computer.org/profiles/geoff-webb",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Monash University Centre for Data Science (Director)",
+      "funding": "Australian Laureate Fellow",
+      "sample_publications": [
+        "Large language models for scientific discovery in molecular property prediction (2025, Nature Machine Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Established researcher quantified by Google Scholar metrics: an all-time h-index of 88 and over 9,500 total citations. Recently shifted focus into LLMs for scientific discovery.",
+      "sources": [
+        "https://research.monash.edu/en/persons/geoff-webb/",
+        "https://www.eurekalert.org/news-releases/1074957"
+      ]
+    },
+    {
+      "name": "Ehsan Shareghi",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Natural Language Processing, LLM Reasoning, Audio Large Multimodal Models (LALMs), Legal LLMs",
+      "email": "Ehsan.Shareghi@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eehsan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=EhnQJFwAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-9119-8638",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Koala project",
+      "funding": null,
+      "sample_publications": [
+        "Audio Is the Achilles' Heel: Red Teaming Audio Large Multimodal Models (2025, NAACL (North American Chapter of the Association for Computational Linguistics))",
+        "Legal citation prediction with LLMs: a comparative evaluation on the AusLaw citation benchmark (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dual affiliation: Some sources indicate an Associate Prof role at UCL alongside Monash affiliation. Recent 2025/2026 papers still heavily list Monash.",
+      "sources": [
+        "https://eehsan.github.io/",
+        "https://research.monash.edu/en/publications/legal-citation-prediction-with-llms-a-comparative-evaluation-of-i/"
+      ]
+    },
+    {
+      "name": "Abhinav Dhall",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Affective Computing, Deepfake Detection via MLLMs (Multimodal Large Language Models), Video Face Swapping, Generative AI",
+      "email": "abhinav.dhall@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/dhallabhinav/abhinav-dhall-phd",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Abhinav-Dhall",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": "Deepfake Judge project",
+      "funding": null,
+      "sample_publications": [
+        "Pixels Don't Lie: Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision (2026)",
+        "VFace: A Training-Free Approach for Diffusion-Based Video Face Swapping (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.monash.edu/en/persons/abhinav-dhall/",
+        "https://sites.google.com/site/dhallabhinav/abhinav-dhall-phd"
+      ]
+    },
+    {
+      "name": "Chetan Arora",
+      "department": "Department of Software Systems & Cybersecurity",
+      "research_focus": "Applied AI in Software Engineering, LLM-based Automated Software Testing",
+      "email": "Chetan.Arora@monash.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://research.monash.edu/en/persons/chetan-arora/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Chetan-Arora",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Impact Labs",
+      "funding": "Breakdown of the >$1.1m in grants as lead CI (Chief Investigator) includes a recent ~$169,332 National Industry PhD Program grant (calculable from the $560,000 total minus the $390,668 awarded to a partner project) in partnership with Starbound Space Solutions to develop an AI 'copilot' for space mission specifications, which explicitly includes PhD student support for the upcoming cycle. Specific mathematical breakdowns for the remaining ~$930k are not found in the provided sources.",
+      "sample_publications": [
+        "Requirements-Driven Automated Software Testing: A Systematic Review (2025)",
+        "Enhancing large language models for text-to-testcase generation (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active collaborator with Chakkrit Tantithamthavorn and Aldeida Aleti on LLMs for SE.",
+      "sources": [
+        "https://research.monash.edu/en/persons/chetan-arora/"
+      ]
+    },
+    {
+      "name": "Mor Vered",
+      "department": "Department of Data Science & AI",
+      "research_focus": "XAI (Explainable Artificial Intelligence), Human-Centered AI, Neuro-symbolic AI, Plan Recognition",
+      "email": "Mor.Vered@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=_v0YqZMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Accepting PhD Students' on Monash profile",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "NEUSIS: A Compositional Neuro-Symbolic Framework for Autonomous Perception, Reasoning, and Planning (2024)",
+        "A Hypothesis-Driven Approach to Explainable Goal Recognition (2025, AAMAS (International Conference on Autonomous Agents and Multiagent Systems))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.monash.edu/en/persons/mor-vered/",
+        "https://research.csiro.au/cybersecurity-quantum-systems/human-centred-xai/"
+      ]
+    },
+    {
+      "name": "Ingrid Zukerman",
+      "department": "Department of Data Science & AI",
+      "research_focus": "Natural Language Processing, XAI (Explainable Artificial Intelligence), Discourse Planning, Human-Centered AI",
+      "email": "Ingrid.Zukerman@monash.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.monash.edu/~ingrid/",
+      "google_scholar": "https://scholar.google.com/citations?user=DFyOHW4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/z/IngridZukerman",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UMNL Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Communicating Uncertainty in Explanations of the Outcomes of Machine Learning (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.monash.edu/en/persons/ingrid-zukerman/",
+        "https://users.monash.edu/~ingrid/"
+      ]
+    }
+  ]
+}

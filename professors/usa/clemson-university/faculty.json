@@ -1,0 +1,449 @@
+{
+  "university": "Clemson University",
+  "short_name": "Clemson",
+  "country": "United States",
+  "domain": "clemson.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Kunpeng Liu",
+      "department": "School of Computing",
+      "research_focus": "Large language models (LLMs), effective LLM reasoning, efficient LLM fine-tuning, data-centric AI",
+      "email": "kunpenl@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kunpengliu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=wfF30KMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation (NSF) — CRII Award",
+      "sample_publications": [
+        "Adaptive Context-Infused Performance Evaluator for Iterative Feature Space Optimization (2025, CIKM - International Conference on Information and Knowledge Management)",
+        "Topology-aware Reinforcement Feature Space Reconstruction for Graph Data (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM reasoning/fine-tuning with recent top-tier publications.",
+      "sources": [
+        "https://www.clemson.edu/cecas/departments/computing/people/",
+        "https://www.kunpengliu.com/"
+      ]
+    },
+    {
+      "name": "Siyu Huang",
+      "department": "School of Computing",
+      "research_focus": "Generative AI, Vision-Language Models (VLM), multimodal visual-language foundation models, image synthesis",
+      "email": "siyuh@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://siyuhuang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=hQN7Zn0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"I am looking for motivated PhD students and interns\" on website",
+      "lab_or_projects": "Vision and Learning Lab (ViL) — learning-based 2D/3D CV and generative AI applications",
+      "funding": null,
+      "sample_publications": [
+        "A multimodal visual-language foundation model for computational ophthalmology (2024)",
+        "Domain-Scalable Unpaired Image Translation via Latent Space Anchoring (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on Generative AI and Multimodal Foundation Models.",
+      "sources": [
+        "https://siyuhuang.github.io/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Carlos Toxtli-Hernandez",
+      "department": "School of Computing",
+      "research_focus": "Human-Centered AI, LLM-Guided systems, Prompt-Level Supervisory Alignment, Natural Language Processing",
+      "email": "ctoxtli@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.carlostoxtli.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=p-kY8ZEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-AI Empowerment Lab — designing tools that promote fair and frictionless interactions via LLMs and AI",
+      "funding": null,
+      "sample_publications": [
+        "Supervisory Control Theory for LLM Revision (2026, CAIS - Conference on Artificial Intelligence for Society)",
+        "Prompt-Level Supervisory Alignment: Operationalizing Supervisory Control Theory for LLM-Guided (2026, ASPIRE - AI Safety and Predictability Research)",
+        "Improving Natural Product Knowledge Extraction from Academic Literature with Enhanced Text Extraction and Large Language Models (2025, SAC - Symposium on Applied Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works directly with LLMs and prompt alignment for human-AI interaction.",
+      "sources": [
+        "https://www.carlostoxtli.com/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Nianyi Li",
+      "department": "School of Computing",
+      "research_focus": "Vision-Language Models (VLM), multimodal machine learning, robotics, 3D reconstruction",
+      "email": "nianyil@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ailab.sites.clemson.edu/people.html",
+      "google_scholar": "https://scholar.google.com/citations?user=3SqliH4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 2 Ph.D. students with RA, Fall 2025 / Spring 2026",
+      "lab_or_projects": "Advanced Imaging Lab — current research from students includes vision-language model development",
+      "funding": null,
+      "sample_publications": [
+        "Learning to remove refractive distortions from underwater images (2021, ICCV - International Conference on Computer Vision)",
+        "Turb-Seg-Res: A segment-then-restore pipeline for dynamic videos with atmospheric turbulence (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Advising graduate students explicitly on Vision-Language Model development.",
+      "sources": [
+        "https://ailab.sites.clemson.edu/people.html",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Paige Rodeghero",
+      "department": "School of Computing",
+      "research_focus": "AI for Software Engineering, LLMs for code, code generation, AI-assisted development",
+      "email": "prodegh@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://paigerodeghero.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=vTZVpdqxruwC",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/145/4090",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DevLab@Clemson — AI-assisted software development and productivity",
+      "funding": null,
+      "sample_publications": [
+        "AI-Driven Software Development: A New Course Concept and Assessment Model for the Era of Large Language Models (2026, ICSE - International Conference on Software Engineering)",
+        "Accuracy and Satisfaction in Multi-Turn LLM Dialogues for NFR Assessment (2026, SIGDIAL - Special Interest Group on Discourse and Dialogue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Targeted application domain (Code Gen) using LLMs, highly active with top-tier SE/AI publications.",
+      "sources": [
+        "https://paigerodeghero.com/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Xiaoyong (Brian) Yuan",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Machine learning security, prompt learning, edge computing, federated continual learning",
+      "email": "xiaoyon@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/xiaoyong-yuan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am looking for self-motivated Ph.D. (RA support), master's, and undergraduate students.\"",
+      "lab_or_projects": "Research Group on Machine Learning, Security & Privacy, and Edge Computing",
+      "funding": "National Science Foundation (NSF) — $500K for Privacy-Preserving On-Device Intelligence, $409K for AIoT; Accenture funding",
+      "sample_publications": [
+        "Fed-CPrompt: Contrastive Prompt for Rehearsal-Free Federated Continual Learning (2023)",
+        "Adversarial Examples: Attacks and Defenses for Deep Learning (2018)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core/applied domain expert; employs prompt learning techniques for ML distributed learning. Joined Clemson in Jan 2024.",
+      "sources": [
+        "https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/xyuan.html",
+        "https://sites.google.com/view/xiaoyong-yuan/",
+        "https://clemson.discovery.academicanalytics.com/scholar/366566/XIAOYONG-YUAN"
+      ]
+    },
+    {
+      "name": "Feng Luo",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, LLMs for molecules (Mollangbench), NLP for computational social science and hate speech",
+      "email": "fluo@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.co.th/citations?user=DzkBt00AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Big Data Analytics Lab — NLP applications in bioinformatics and social sciences; Director of AIRISE",
+      "funding": null,
+      "sample_publications": [
+        "Mollangbench: A comprehensive benchmark for language-prompted molecular structure recognition, editing, and generation (2025, arXiv)",
+        "On the Impact of Word Representation in Hate Speech and Offensive Language Detection (2020, CODASPY - Conference on Data and Application Security and Privacy)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent 2025/2026 work explicitly focuses on building LLM benchmarks for molecule/language interaction. Serves as Director for the AIRISE institute.",
+      "sources": [
+        "https://www.clemson.edu/cecas/departments/computing/people/",
+        "https://scholar.google.co.th/citations?user=DzkBt00AAAAJ"
+      ]
+    },
+    {
+      "name": "Nathan J. McNeese",
+      "department": "School of Computing",
+      "research_focus": "Human-AI Teaming, LLM-based Smart Reply (LSR) systems, Conversational AI mediators, ChatGPT-mediated collaboration",
+      "email": "nmcnees@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.nathanmcneese.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TRACE Research Group / Center for Human-AI Interaction — human-autonomy/AI teaming",
+      "funding": "National Science Foundation (NSF) — CAREER Award (2023)",
+      "sample_publications": [
+        "LLM-based Smart Reply (LSR): Enhancing Collaborative Performance with ChatGPT-mediated Smart Reply System (2023, ACM)",
+        "Investigating AI Teammate Communication Strategies and Their Impact in Human-AI Teams for Effective Teamwork (2023, CSCW - Computer-Supported Cooperative Work and Social Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain (Conversational AI in teams); uses LLMs directly as testbed models for HCI.",
+      "sources": [
+        "https://www.nathanmcneese.com/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Jinkyung Katie Park",
+      "department": "School of Computing",
+      "research_focus": "Human-Centered AI, NLP for online safety, LLMs for scam detection, Human-LLM conversational interactions",
+      "email": "jinkyup@clemson.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.clemson.edu/cecas/departments/computing/people/",
+      "website": "https://sites.google.com/view/jinkyung-katie-park/home",
+      "google_scholar": "https://scholar.google.com/citations?user=QcRTJaEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HATLab (Human And Technology Lab) — online safety and human-centered AI",
+      "funding": "National Science Foundation (NSF) — multiple funded projects (promoting adolescent online safety)",
+      "sample_publications": [
+        "A Human-Centered Review of Large Language Models for Online Scam Detection (2024)",
+        "Understanding People's Willingness to Participate in Human-LLM Conversational Interaction Research Studies - A Scenario Study (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Fall 2024. Co-director of HATLab. Directly publishes on LLM interactions in social computing.",
+      "sources": [
+        "https://sites.google.com/view/jinkyung-katie-park/home",
+        "https://www.clemson.edu/centers-institutes/watt/hub/about/"
+      ]
+    },
+    {
+      "name": "Luyang Zhao",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Robotics, Embodied AI, Vision-Language-Action (VLA) models, robot perception",
+      "email": "luyangz@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luyangzhao.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am actively recruiting motivated PhD students!\" (via personal site)",
+      "lab_or_projects": "SMILE Robotics Lab — exploring VLA models for complex real-world robotics",
+      "funding": null,
+      "sample_publications": [
+        "SoftRafts: Floating and Adaptive Soft Modular Robots (2025, npj Robotics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Direct application of VLM/VLA (Vision-Language-Action) models into robotic manipulation control.",
+      "sources": [
+        "https://luyangzhao.github.io/",
+        "https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/"
+      ]
+    },
+    {
+      "name": "Long Cheng",
+      "department": "School of Computing",
+      "research_focus": "Cybersecurity, Privacy of Voice Personal Assistants (VPAs), Policy-violating voice applications",
+      "email": "lcheng2@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.computing.clemson.edu/~lcheng2/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation (NSF) — CAREER Award; NSF HCC $300K for Accessible Human-VPA Interaction",
+      "sample_publications": [
+        "SkillScanner: Detecting Policy-Violating Voice Applications Through Static Analysis at the Development Phase (2023, CCS)",
+        "Dangerous Skills Got Certified: Measuring the Trustworthiness of Skill Certification in Voice Personal Assistant Platforms (2020, CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain; focuses heavily on the privacy and security vulnerabilities inherent in NLP-driven Voice Personal Assistants.",
+      "sources": [
+        "https://people.computing.clemson.edu/~lcheng2/",
+        "https://clemson.discovery.academicanalytics.com/scholar/14953/LONG-CHENG"
+      ]
+    },
+    {
+      "name": "Fatemeh Afghah",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Multi-modal large language models, wireless communication networks, UAV systems, AI in healthcare",
+      "email": "fafghah@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fafghah.people.clemson.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=67mA71QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"currently looking for self-motivated PhD and MSc students... please email me your resume\"",
+      "lab_or_projects": "IS-WiN Laboratory — autonomous decision-making and UAV (Unmanned Aerial Vehicles) networking",
+      "funding": "National Science Foundation (NSF) — CAREER Award (2020); AFOSR — Young Investigator Award (2019)",
+      "sample_publications": [
+        "A Resistive Random Access Memory Physically Unclonable Functions-based Approach to Enhance Authentication Security (2018, Springer)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar lists 'Multi-modal large language models' as an active research interest; primarily networking/AI applied domain.",
+      "sources": [
+        "https://fafghah.people.clemson.edu/",
+        "https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/fafghah.html"
+      ]
+    },
+    {
+      "name": "Aaron Masino",
+      "department": "School of Computing",
+      "research_focus": "Medical & Clinical NLP, Biomedical LLMs, chatbots for clinical diagnostics, EHR analysis",
+      "email": "amasino@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://amasino.people.clemson.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=9nQmHUIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Masino Lab — AI and bioinformatics for rare genetic disorders and clinical decision support using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Chatbot for the Return of Positive Genetic Screening Results for Hereditary Cancer Syndromes: Prompt Engineering Project (2025, JMIR Cancer)",
+        "Machine learning models for early sepsis recognition in the neonatal intensive care unit using readily available electronic health record (EHR) data (2019, PLoS One)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment noted. Focuses closely on applying LLM and NLP capabilities to structured ontology in clinical texts.",
+      "sources": [
+        "https://amasino.people.clemson.edu/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Christopher Flathmann",
+      "department": "School of Computing",
+      "research_focus": "Human-AI Teaming, Conversational AI communication strategies, Human-AI collaboration",
+      "email": "cflathm@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chrisflathmann.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=zIseSHYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BIG CAT Research Group — human-AI collaboration, conversational trust, and coordination",
+      "funding": "AFOSR — Young Investigator Award 2025; ARL — Co-PI",
+      "sample_publications": [
+        "Investigating AI Teammate Communication Strategies and Their Impact in Human-AI Teams for Effective Teamwork (2023, CSCW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on the human-computer interaction aspects of conversational AI systems in teaming scenarios.",
+      "sources": [
+        "https://chrisflathmann.com/",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Nina Christine Hubig",
+      "department": "School of Computing",
+      "research_focus": "Explainable Artificial Intelligence (XAI), Medical NLP++, Healthcare Data Science",
+      "email": "nhubig@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nluglob.org/dr-nina-christine-hubig/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mentoring medical text processing projects using NLP++",
+      "funding": "National Science Foundation (NSF) — Smart & Connected Communities",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Mentors graduate researchers actively integrating NLP++ logic systems into medical text processing. Applies XAI frameworks to healthcare outputs.",
+      "sources": [
+        "https://wsa-global.org/person/nina-christine-hubig/",
+        "https://sccvo.org/user/412"
+      ]
+    },
+    {
+      "name": "Kai Liu",
+      "department": "School of Computing",
+      "research_focus": "Machine Learning, Natural Language Processing, Convex/Non-convex Optimization",
+      "email": "kail@clemson.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/kailiu/home",
+      "google_scholar": "https://scholar.google.com/citations?user=4justeYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation (NSF) — IIS-1849359, CNS-1932482",
+      "sample_publications": [
+        "Adaptive Weighted Multiview Kernel Matrix Factorization and Its Application in Alzheimer's Disease Analysis (2024, Analytics)",
+        "Nonnegative Matrix Factorization (NMF) (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. NLP is listed on departmental research vectors for him, but core publication strength leans heavily toward optimization/matrix factorization.",
+      "sources": [
+        "https://sites.google.com/view/kailiu/home",
+        "https://www.clemson.edu/cecas/departments/computing/people/"
+      ]
+    },
+    {
+      "name": "Eric Patterson",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, Computer Vision, Pattern Recognition, Audio-Visual Speech Recognition",
+      "email": "ekp@clemson.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://people.computing.clemson.edu/~ekp/about.html",
+      "website": "https://people.computing.clemson.edu/~ekp/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director, Digital Production Arts — focuses on facial interaction through vision, ML, and audio-visual speech",
+      "funding": "US ARMY — Virtual Prototyping of Ground Systems (VIPR-GS); NSF CHS: Small",
+      "sample_publications": [
+        "Emotion recognition using facial expressions with active appearance models (Legacy)",
+        "Aspects of Age Variation in Facial Morphology Affecting Biometrics (Legacy)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. NLP/Speech recognition is a stated research interest, but lacks verified recent publications in the specific domain.",
+      "sources": [
+        "https://people.computing.clemson.edu/~ekp/",
+        "https://clemson.discovery.academicanalytics.com/scholar/3811/ERIC-PATTERSON"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "university": "University of Maryland, Baltimore County",
+  "short_name": "UMBC",
+  "country": "United States",
+  "domain": "umbc.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Shimei Pan",
+      "department": "Information Systems",
+      "research_focus": "Core NLP, Social Media Analytics, Human-AI Interaction",
+      "email": "shimei@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp-lab.umbc.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/p/ShimeiPan",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP and Social Computing Lab — large-scale social media analytics and human behavior modeling",
+      "funding": "Fulbright Award + ATIP award + NIST grant",
+      "sample_publications": [
+        "GenderAlign: An Alignment Dataset for Mitigating Gender Bias in Large Language Models (2025, ACL)",
+        "LLM-based Corroborating and Refuting Evidence Retrieval for Scientific Claim Verification (2025, AAAI Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active core NLP researcher.",
+      "sources": [
+        "https://accl.umbc.edu/faculty/shimei-pan/",
+        "https://nlp-lab.umbc.edu/"
+      ]
+    },
+    {
+      "name": "Lara J. Martin",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Automated Story Generation, Neurosymbolic AI, AAC",
+      "email": "laramar@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://laramartin.net",
+      "google_scholar": "https://scholar.google.com/citations?user=YjiWURYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LARA Lab (Language, Aid, and Representation AI Lab) — automated story generation and neurosymbolic AI",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Human-LLM Representation Alignment: A Case Study on Affective Sentence Generation for Augmentative and Alternative Communication (2025, IJCNLP-AACL)",
+        "Does Reasoning Help LLM Agents Play Dungeons and Dragons? A Prompt Engineering Experiment (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Lab is growing with incoming students, but explicit current cycle openings not publicly confirmed.",
+      "sources": [
+        "https://www.csee.umbc.edu/people/tenure-track-faculty/lara-j-martin/",
+        "https://laramartin.net/"
+      ]
+    },
+    {
+      "name": "Tejas Gokhale",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Vision-Language Models, Multimodal Reasoning",
+      "email": "gokhale@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tejasgokhale.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=_ILTlEwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Vision Group — conceptual characterization of visual scenes",
+      "funding": null,
+      "sample_publications": [
+        "REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models (2024, ECCV)",
+        "WeaQA: Weak Supervision via Captions for Visual Question Answering (2021, ACL-IJCNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly notes on website they are not looking for new Ph.D. students.",
+      "sources": [
+        "https://umbc.edu/academics/faculty/tejas-gokhale/",
+        "https://www.tejasgokhale.com/"
+      ]
+    },
+    {
+      "name": "Manas Gaur",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Knowledge Graphs, Conversational AI, Neurosymbolic AI",
+      "email": "manas@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://manasgaur.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=VJ8ZdCEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Invites CVs directly via email",
+      "lab_or_projects": "Knowledge-infused AI and Inference Lab (KAI²-Lab) — advancing knowledge-infused learning",
+      "funding": "Ramanujan Fellowship + EPSRC-UKRI Grant",
+      "sample_publications": [
+        "Human-Readable Adversarial Prompts: An Investigation into LLM Vulnerabilities Using Situational Context (2026, ACM TIST)",
+        "Neurosymbolic Retrievers for Retrieval-Augmented Generation (2024, Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active; asks interested students to email CV and research interests.",
+      "sources": [
+        "https://umbc.edu/academics/faculty/manas-gaur/",
+        "https://manasgaur.github.io/"
+      ]
+    },
+    {
+      "name": "James Foulds",
+      "department": "Information Systems",
+      "research_focus": "AI Fairness, NLP, Socially Conscious ML",
+      "email": "jfoulds@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jfoulds.informationsystems.umbc.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=j-kLU-4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Latent Lab — latent variable models and fairness",
+      "funding": "NSF CAREER + NSF CRII",
+      "sample_publications": [
+        "DoubleDistillation: Enhancing LLMs for Informal Text Analysis using Multistage Knowledge Distillation from Speech and Text (2024, ICMI)",
+        "LLM-based Corroborating and Refuting Evidence Retrieval for Scientific Claim Verification (2025, AAAI Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://jfoulds.informationsystems.umbc.edu/"
+      ]
+    },
+    {
+      "name": "Francis Ferraro",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Semantics, Unsupervised Learning, NLP",
+      "email": "ferraro@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Bridging the Gap: Using Deep Acoustic Representations to Learn Grounded Language from Percepts and Raw Speech (2022, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Confirmed through one core source in prior data snapshot.",
+      "sources": []
+    },
+    {
+      "name": "Cynthia Matuszek",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Grounded Language Acquisition, Robotics",
+      "email": "cmat@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.csee.umbc.edu/~cmat/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interactive Robotics and Language (IRAL) lab — grounded language acquisition",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Maintains a prospective students pipeline on website, though current cycle status is unverified.",
+      "sources": [
+        "https://www.csee.umbc.edu/~cmat/"
+      ]
+    },
+    {
+      "name": "Md Osman Gani",
+      "department": "Information Systems",
+      "research_focus": "Healthcare NLP, Causal AI, LLMs",
+      "email": "mogani@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://osmanii.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_FmDHygAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently looking for motivated Ph.D. students",
+      "lab_or_projects": "Causal AI Lab — causal discovery and healthcare NLP",
+      "funding": "NSF + NIH + NIDILRR",
+      "sample_publications": [
+        "LLM-based Corroborating and Refuting Evidence Retrieval for Scientific Claim Verification (2025, AAAI Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://osmanii.github.io/"
+      ]
+    },
+    {
+      "name": "Tarannum Shaila Zaman",
+      "department": "Information Systems",
+      "research_focus": "Software Engineering AI, GenAI",
+      "email": "zamant@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tarannumzaman.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated students with NLP/LLM experience",
+      "lab_or_projects": null,
+      "funding": "NSF CRII 2024",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Publication strength is Tier A/B equivalent based on venue acceptance (FSE 2025).",
+      "sources": [
+        "https://tarannumzaman.github.io/"
+      ]
+    },
+    {
+      "name": "Khaled Solaiman",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Explainable Bias Detection, Multimodal Reasoning",
+      "email": "ksolaima@umbc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://umbc.edu/academics/faculty/khaled-solaiman/",
+      "website": "https://ksolaiman.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=4doGNBIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "H.A.R.M.O.N.I. Lab — human-aligned AI",
+      "funding": null,
+      "sample_publications": [
+        "BiasLab: Toward Explainable Political Bias Detection with Dual-Axis Annotations and Rationale (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Teaching Professor; primary advising capacity unverified.",
+      "sources": [
+        "https://ksolaiman.github.io/"
+      ]
+    },
+    {
+      "name": "Lujie (Karen) Chen",
+      "department": "Information Systems",
+      "research_focus": "Educational Technology, GenAI, Multimodal Learning",
+      "email": "lujiec@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Sherman Center Faculty Research Award",
+      "sample_publications": [
+        "CASTCurate: An Agentic System to Accelerate the Collection and Annotation of Data-Driven Stories (2026, SIGCSE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain.",
+      "sources": [
+        "https://my3.my.umbc.edu/groups/insights/posts/125477"
+      ]
+    },
+    {
+      "name": "Anupam Joshi",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Cybersecurity, Healthcare NLP",
+      "email": "joshi@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "General-Purpose Large Language Models Versus a Domain-Specific Natural Language Processing Tool for Label Extraction From Chest Radiograph Reports (2024, Radiology)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain.",
+      "sources": []
+    },
+    {
+      "name": "Karuna Pande Joshi",
+      "department": "Information Systems",
+      "research_focus": "Cloud Compliance, Knowledge Extraction",
+      "email": "karuna.joshi@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "KnACC lab — knowledge extraction for cloud automation",
+      "funding": null,
+      "sample_publications": [
+        "LLM integration for IoT regulatory compliance (2025, Unverified Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain.",
+      "sources": []
+    },
+    {
+      "name": "Keke Chen",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Privacy and Security of AI",
+      "email": "kekechen@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.csee.umbc.edu/people/tenure-track-faculty/keke-chen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for motivated students",
+      "lab_or_projects": "Trustworthy and Intelligent Computing Lab",
+      "funding": "NSF + NIH + Air Force Research Lab + DoD/AFOSR + Amazon",
+      "sample_publications": [
+        "LLM-enhanced recommender systems and domain inference attacks (2025, KDD)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Tier A/B equivalent based on funding and venue (KDD).",
+      "sources": [
+        "https://www.csee.umbc.edu/people/tenure-track-faculty/keke-chen/",
+        "https://www.oblivious.com/blog/advancing-privacy-through-testing-insights-from-the-first-pet-arena-ctf"
+      ]
+    },
+    {
+      "name": "Vandana Janeja",
+      "department": "Information Systems",
+      "research_focus": "Data Science, Climate Analytics, NLP Landscape",
+      "email": "vjaneja@umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://userpages.umbc.edu/~vjaneja/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multi Data Lab + iHARP — data heterogeneity and climate change",
+      "funding": "NSF HDR Institute (iHARP) + U.S. Army Corps of Engineers + CISCO",
+      "sample_publications": [
+        "Assessment of the LLM landscape for climate resilience (2025, Unverified Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain.",
+      "sources": [
+        "https://options.umbc.edu/academics/faculty/vandana-janeja/",
+        "https://mdata.umbc.edu/home/vandanajaneja/"
+      ]
+    },
+    {
+      "name": "Tim Finin",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Semantic Web, NLP",
+      "email": "finin@umbc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.csee.umbc.edu/~finin",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Reasoning on graphs: Faithful and interpretable large language model reasoning (2024, Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Emeritus Professor; verify manually if legally permitted to take primary advisees.",
+      "sources": []
+    },
+    {
+      "name": "Tim Oates",
+      "department": "Computer Science and Electrical Engineering",
+      "research_focus": "Machine Learning, Grounded Language, Robotics",
+      "email": "oates@cs.umbc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://coral-lab.umbc.edu/oates/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognition, Robotics, and Learning (CoRaL) Laboratory",
+      "funding": "NSF CAREER (2004) + Synaptiq (Industry)",
+      "sample_publications": [
+        "Interactive Hierarchical Guidance using Language (2021, Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — primarily robotics/ML focus currently.",
+      "sources": [
+        "https://coral-lab.umbc.edu/oates/",
+        "https://cybersecurity.umbc.edu/faculty/tim-oates/"
+      ]
+    }
+  ]
+}

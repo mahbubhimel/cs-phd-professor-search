@@ -1,0 +1,424 @@
+{
+  "university": "Temple University",
+  "short_name": "Temple",
+  "country": "United States",
+  "domain": "temple.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-28",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Eduard C. Dragut",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Natural Language Processing, Information Extraction, Large Language Models, AI-assisted Scientific Literature Analysis",
+      "email": "edragut@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cis.temple.edu/~edragut/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DMLab - Data management, NLP, and human-centered AI. Real-world application involves developing AAC (Augmentative and Alternative Communication) devices equipped with AI computer vision and speech recognition to assist users with communication limitations.",
+      "funding": "NSF (Proto-OKN (Prototype Open Knowledge Network) Theme 1 PI, ClimatePub4KG); NIDILRR grant ($1.5M) for AI-enabled AAC devices",
+      "sample_publications": [
+        "ClimateIE: A Dataset for Climate Science Information Extraction (2025, ClimateNLP)",
+        "SciER: An Entity and Relation Extraction Dataset for Datasets, Methods, and Tasks in Scientific Documents (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM-based structured knowledge extraction. To determine PhD recruiting status, prospective students should cross-reference with recent grant start dates (e.g., the NIDILRR grant) to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cis.temple.edu/~edragut/",
+        "https://aclanthology.org/people/longin-jan-latecki/"
+      ]
+    },
+    {
+      "name": "Slobodan Vucetic",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Machine Learning, Natural Language Processing, LLM Data Augmentation",
+      "email": "vucetic@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dabi.temple.edu/slobodan-vucetic/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Slobodan-Vucetic-39121151",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated 'I am interested in advising self-motivated graduate students interested in machine learning, cognitive computing'",
+      "lab_or_projects": "Center for Hybrid Intelligence (Director). Grounded in real-world applications, this center develops personalized virtual job assistants using AI-enabled gamification to help neurodivergent individuals secure employment in IT, and creates advanced AAC devices with computer vision and speech recognition.",
+      "funding": "NSF Future of Work, ONR, NSF Growing Convergence Research, NIDILRR AAC grant ($1.5M)",
+      "sample_publications": [
+        "Mini-DA: Improving Your Model Performance through Minimal Data Augmentation using LLM (2024, ACL/EMNLP)",
+        "Regular Expression Guided Entity Mention Mining from Noisy Web Data (2018, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dabi.temple.edu/slobodan-vucetic/",
+        "https://aclanthology.org/2024.dash-1.0.pdf"
+      ]
+    },
+    {
+      "name": "Sian Jin",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "HPC (High-Performance Computing), LLM Inference, Lossy Compression for KV Cache (Key-Value Cache), Large Language Models",
+      "email": "sian.jin@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sianjin.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Sian-Jin/3393245",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "KVComp: A High-Performance LLM-Aware Lossy Compression Framework for KV Cache (2026, PMLR)",
+        "Demystifying the Resilience of Large Language Model Inference: An End-to-End Perspective (2025, SC)",
+        "Concealing Compression-accelerated I/O for HPC Applications through In Situ Task Scheduling (2024, EuroSys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent federal grant start dates to infer funding availability, or monitor academic social media in Sept-Dec ahead of the Fall 2027 admission cycle.",
+      "sources": [
+        "https://www.sianjin.com/",
+        "https://arxiv.org/html/2509.00579v1"
+      ]
+    },
+    {
+      "name": "Hongchang Gao",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Machine Learning, Distributed Optimization, Federated Learning for LLMs, VLM Adversarial Attacks",
+      "email": "hongchang.gao@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hcgao.github.io/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=Yc-W6K4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Hongchang-Gao-2105790571",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2024), Cisco Faculty Research Award (2023)",
+      "sample_publications": [
+        "Set-level guidance attack: Boosting adversarial transferability of vision-language pre-training models (2023, ICCV)",
+        "Federated Stochastic Compositional and Bilevel Optimization (2025, ICDM Tutorial)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with the 2024 NSF CAREER award start date to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://hcgao.github.io/index.html",
+        "https://scholar.google.com/citations?user=Yc-W6K4AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Stephen MacNeil",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Human-Computer Interaction, Generative AI in Education, LLM Agents, Human-AI Collaboration",
+      "email": "stephen.macneil@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://stevemacn.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=leLEF3wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Stephen-Macneil-4",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Temple Human-Computer Interaction Lab (Director). Real-world applications include co-designing AAC (Augmentative and Alternative Communication) devices with end-users, incorporating AI to process environmental context (e.g., Bluetooth beacons, computer vision) to avoid techno-solutionism.",
+      "funding": "NIDILRR AAC grant ($1.5M)",
+      "sample_publications": [
+        "Feedstack: Layering Structured Representations over Unstructured Feedback to Support Exploration and Scaffold Human-AI Conversation (2025, CHI)",
+        "Analyzing Students' Preferences for LLM-Generated Analogies (2024, ITiCSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent grant start dates (e.g., the NIDILRR grant) to infer funding availability, and monitor academic social media in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cst.temple.edu/directory/stephen-macneil",
+        "https://stevemacn.github.io/resources/cv-macneil.pdf"
+      ]
+    },
+    {
+      "name": "Longin Jan Latecki",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Computer Vision, Natural Language Processing, Taxonomy-guided LLM annotation",
+      "email": "latecki@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cis.temple.edu/~latecki/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Longin-Jan-Latecki-2294435833",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Video and Vision (ViVi) Lab",
+      "funding": "Amazon Research Award",
+      "sample_publications": [
+        "ClimateIE: A Dataset for Climate Science Information Extraction (2025, ClimateNLP)",
+        "SciER: An Entity and Relation Extraction Dataset for Datasets, Methods, and Tasks in Scientific Documents (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cis.temple.edu/~latecki/",
+        "https://aclanthology.org/people/longin-jan-latecki/"
+      ]
+    },
+    {
+      "name": "Jie Wu",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Federated Learning, Edge Deployment of LLMs, Wireless Networks",
+      "email": "jiewu@temple.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cis.temple.edu/~wu/",
+      "website": "https://cis.temple.edu/~jiewu/research/publications/Publications_2026.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/w/JieWu1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Networked Computing (CNC)",
+      "funding": "NSF CNS Core (Data Augmentation and Adaptive Learning)",
+      "sample_publications": [
+        "Efficient LLM Deployment in Consumer Electronics Applications via Resource-Aware and Salience-Guided Quantization (2026, IEEE TCE)",
+        "Grasp: Refining Semantic Graphs into Purified Knowledge for Cross-Modal Communication (2026, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email could not be strictly verified from an authoritative directory page in snippets. To determine PhD recruiting status, cross-reference with recent NSF CNS Core grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cis.temple.edu/~jiewu/research/publications/Publications_2026.html",
+        "https://dblp.org/pid/w/JieWu1"
+      ]
+    },
+    {
+      "name": "Philip Dames",
+      "department": "Department of Mechanical Engineering; Secondary: Electrical & Computer Engineering, Computer & Information Sciences",
+      "research_focus": "Robotics, Embodied AI with Language, LLM-Guided Multi-Robot Coordination",
+      "email": "pdames@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.temple.edu/pdames/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Philip-Dames-2046755474",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Temple Robotics and Artificial Intelligence Lab (TRAIL)",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "DELIVER: A System for LLM-Guided Coordinated Multi-Robot Pickup and Delivery using Voronoi-Based Relay Planning (2026, IEEE/SICE)",
+        "An LLM-based High-Level Natural Language Planning and Feedback Embodied Agent for Human-Centered AI (2025, IROS)",
+        "Speech-Guided Sequential Planning for Autonomous Navigation using Large Language Model Meta AI 3 (Llama3) (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with CIS. To determine PhD recruiting status, cross-reference with the NSF CAREER award start date to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://engineering.temple.edu/directory/philip-dames-tug85627",
+        "https://sites.temple.edu/trail/publications/"
+      ]
+    },
+    {
+      "name": "Zoran Obradovic",
+      "department": "Department of Computer and Information Sciences; Secondary: Statistics",
+      "research_focus": "Data Analytics, NLP Sentiment Analysis, Agentic AI for Scoping Reviews",
+      "email": "zoran.obradovic@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dabi.temple.edu/zoran-obradovic/",
+      "google_scholar": "https://scholar.google.com/citations?user=iuNSO00AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Data Analytics and Biomedical Informatics (Director)",
+      "funding": null,
+      "sample_publications": [
+        "End-to-End Automation of Multilingual Scoping Reviews Using Agentic AI (2026, AIAI)",
+        "Improving Social Media Popularity Prediction with Language Model Generated Network Features (2026, AIAI)",
+        "TriLex: A fusion approach for unsupervised sentiment analysis of short texts (2025, PLOS One)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://www.fox.temple.edu/directory/zoran-obradovic",
+        "https://dabi.temple.edu/zoran-obradovic/publications/"
+      ]
+    },
+    {
+      "name": "Pei Wang",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Artificial General Intelligence (AGI), Neuro-Symbolic LLM Reasoning, Non-Axiomatic Reasoning System",
+      "email": "pei.wang@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cis.temple.edu/~pwang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Pei-Wang-41",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OpenNARS Project. In reality, this involves developing a general-purpose intelligent system based on Non-Axiomatic Logic designed to adapt to environments with insufficient knowledge and resources, aiming to build a thinking machine, which has been applied in collaborative projects with Cisco and NASA JPL.",
+      "funding": null,
+      "sample_publications": [
+        "Proof-Carrying Reasoning with Large Language Models under Stepwise Logical Constraints (2025, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Non-tenure track Associate Professor. To determine PhD recruiting status, verify if non-tenure track faculty can advise PhDs at Temple, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://www.digitalfutures.kth.se/mobility-projects/pei-wang/",
+        "https://www.researchgate.net/profile/Pei-Wang-41"
+      ]
+    },
+    {
+      "name": "Xinghua Mindy Shi",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Computational Biology, Bioinformatics, LLM-powered Platforms",
+      "email": "tum93569@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cis.temple.edu/people/faculty/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.aminer.cn/profile/yingbin-liang/5405a7ecdabfae450f3c22a6",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Reward Modeling for Reinforcement Learning-Based LLM Reasoning (2026, arXiv)",
+        "BioGuider: an innovative LLM-powered platform designed to standardize and enhance documentation (2025, ICIBM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cis.temple.edu/people/faculty/",
+        "https://bulletin.temple.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Yuzhou Chen",
+      "department": "Department of Computer and Information Sciences",
+      "research_focus": "Vision-Language-Action (VLA) Models, Language Grounding, Graph Neural Networks, Proto-OKN (Prototype Open Knowledge Network)",
+      "email": "tuq74297@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuzhouguangc.github.io/yuzhou/",
+      "google_scholar": "https://scholar.google.com/citations?user=4HVVIr0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-5089-5282",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DREAM-KG Project. Real-world application involves developing Dynamic, Responsive, Adaptive, and Multifaceted Knowledge Graphs to address homelessness using Explainable AI.",
+      "funding": "NSF (Proto-OKN Theme 1: DREAM-KG)",
+      "sample_publications": [
+        "Proto-OKN Theme 1: DREAM-KG: Develop Dynamic, REsponsive, Adaptive, and Multifaceted Knowledge Graphs (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with the recent Proto-OKN grant start date (Oct 2023) to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://cst.temple.edu/directory/yuzhou-chen",
+        "https://nsf.elsevierpure.com/en/persons/yuzhou-chen/"
+      ]
+    },
+    {
+      "name": "Joseph Picone",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Machine Learning, Artificial Intelligence, Natural Language Processing, Multimodal EEG (Electroencephalography) Analysis",
+      "email": "joseph.picone@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://isip.piconepress.com/projects/pabcc/about/about.shtml",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Signal and Information Processing (ISIP)",
+      "funding": "NSF",
+      "sample_publications": [
+        "EEG-CLIP: Learning EEG representations from natural language descriptions (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://isip.piconepress.com/projects/pabcc/about/about.shtml",
+        "https://isip.piconepress.com/projects/tu_cat_dpath/html/about.shtml"
+      ]
+    },
+    {
+      "name": "Iyad Obeid",
+      "department": "Department of Electrical and Computer Engineering; Secondary: Bioengineering",
+      "research_focus": "Biomedical Signal Processing, NLP for Medical Reports, EEG-CLIP (Vision-Language Models), Multimodal EEG (Electroencephalography) Analysis",
+      "email": "iyad.obeid@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=-U-yzGgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Iyad-Obeid-10466794",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neural Engineering Data Consortium (NEDC)",
+      "funding": "NSF CAREER, NIH, DARPA",
+      "sample_publications": [
+        "EEG-CLIP: Learning EEG representations from natural language descriptions (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain (Medical AI/EEG). To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://engineering.temple.edu/directory/iyad-obeid-iobeid",
+        "https://isip.piconepress.com/projects/tu_cat_dpath/html/about.shtml"
+      ]
+    },
+    {
+      "name": "Konstantin Bauman",
+      "department": "Department of Management Information Systems",
+      "research_focus": "Recommender Systems, User Reviews NLP, Sentiment Analysis",
+      "email": "kbauman@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://kobauman.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=zPPIWkgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Konstantin-Bauman",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Discovering Contextual Information from User Reviews for Recommendation Purposes (2018)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; Joint appointment/Business School MIS. To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://www.fox.temple.edu/directory/konstantin-bauman-tuh42084",
+        "http://people.stern.nyu.edu/kbauman/"
+      ]
+    },
+    {
+      "name": "Sezgin Ayabakan",
+      "department": "Department of Management Information Systems",
+      "research_focus": "Healthcare Analytics, Mental Health Chatbots, Sentiment Analysis",
+      "email": "ayabakan@temple.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://community.mis.temple.edu/ayabakan/",
+      "google_scholar": "https://scholar.google.com/citations?user=RdyRF0YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Study questions whether chatbots are more judgmental than their human counterparts (2025, Temple News)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; Joint appointment/Business School MIS. To determine PhD recruiting status, cross-reference with recent grant start dates to infer funding availability, and monitor lab pages in Sept-Dec ahead of the Fall admission cycle.",
+      "sources": [
+        "https://www.fox.temple.edu/directory/sezgin-ayabakan-tuh48038",
+        "https://community.mis.temple.edu/ayabakan/"
+      ]
+    }
+  ]
+}

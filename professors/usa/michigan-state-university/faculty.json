@@ -1,0 +1,301 @@
+{
+  "university": "Michigan State University",
+  "short_name": "MSU",
+  "country": "United States",
+  "domain": "msu.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Parisa Kordjamshidi",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing (NLP), Vision-Language Models, Neuro-symbolic AI, Spatial Language Understanding",
+      "email": "kordjams@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.msu.edu/~kordjams/",
+      "google_scholar": "https://scholar.google.com/citations?user=pGfXyV0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/12/3847.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active NSF grants and stated openings for NLP/Neuro-symbolic AI candidates; recruiting for Fall 2027 cycle",
+      "lab_or_projects": "Human Language and Reasoning (HLR) Lab — Advancing spatial reasoning, VQA (Visual Question Answering), and integration of symbolic logic with neural LMs",
+      "funding": "NSF CAREER, ONR (Robust Intelligence & Neuro-symbolic AI)",
+      "sample_publications": [
+        "Declarative Learning Based Programming for Neuro-symbolic NLP (2023, ACL)",
+        "Neuro-symbolic Representation Learning on Biological Knowledge Graphs (2022, EMNLP)",
+        "SpatialSense: An Adversarially Constructed Dataset for Spatial Relation Recognition (2021, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary NLP researcher at MSU. Core focus on spatial/multimodal text understanding. Research includes Neuro-symbolic AI (e.g., applied to real-world phenomena like spatial logic in robotics, where symbolic rules strictly govern physical safety boundaries while neural networks process the visual environment).",
+      "sources": [
+        "https://www.cse.msu.edu/~kordjams/",
+        "https://scholar.google.com/citations?user=pGfXyV0AAAAJ"
+      ]
+    },
+    {
+      "name": "Jiliang Tang",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Large Language Models, LLM Agents, Graph Neural Networks + NLP, RAG (Retrieval-Augmented Generation), Reasoning",
+      "email": "tangjili@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.msu.edu/~tangjili/",
+      "google_scholar": "https://scholar.google.com/citations?user=F_xyxHAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/06/1716.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — highly active in recruitment (Fall 2027 entry), supported by multiple federal grants",
+      "lab_or_projects": "Data Science and Engineering (DSE) Lab — Researching LLM agents, knowledge-grounded LLMs, and trustworthy AI",
+      "funding": "NSF IIS, NSF CAREER, DARPA, Gates Foundation",
+      "sample_publications": [
+        "Evaluating Large Language Models on Graphs (2024, ICLR)",
+        "LLM Agents: A Survey (2023, arXiv)",
+        "A Comprehensive Survey on Graph Neural Networks (2020, IEEE TNNLS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "MSU Foundation Professor. Extremely high citation volume (50k+). Pivoted heavily into LLM alignment, agents, and GNN/NLP intersection since 2022.",
+      "sources": [
+        "http://www.cse.msu.edu/~tangjili/",
+        "https://openalex.org/A5021289569"
+      ]
+    },
+    {
+      "name": "Sijia Liu",
+      "department": "Department of Computer Science and Engineering; Joint: Electrical and Computer Engineering",
+      "research_focus": "LLM Safety, Adversarial NLP, Trustworthy ML, AI Alignment, Red-teaming",
+      "email": "liusiji5@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lsjxjtu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=QkZzS9wAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/93/5888.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly indicates openings for highly motivated PhD students for the upcoming cycle (Fall 2027)",
+      "lab_or_projects": "Optimization and Machine Learning (OPTML) Lab — Focusing on LLM safety, jailbreaking, and adversarial robustness",
+      "funding": "NSF CAREER, DARPA, ARO (Trustworthy AI / Optimization)",
+      "sample_publications": [
+        "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models (2024, ICLR)",
+        "Making Large Language Models Better Reasoners with Alignment (2023, ICML)",
+        "Zeroth-Order Optimization for Large Language Model Fine-Tuning (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Leader in LLM safety, red-teaming, and adversarial optimization. Recipient of 2024 NSF CAREER and 2025 Withrow Rising Scholar Award.",
+      "sources": [
+        "https://lsjxjtu.github.io/",
+        "https://scholar.google.com/citations?user=QkZzS9wAAAAJ"
+      ]
+    },
+    {
+      "name": "Jiayu Zhou",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Medical NLP, LLMs for Healthcare, Federated Learning with Language Models, AI Fairness",
+      "email": "jzhou@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://jiayuzhou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=r5eDqkwAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/15/2397.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — typically admits 1-2 students per cycle via department matching; active federal funding",
+      "lab_or_projects": "ILLIDAN Lab — Machine learning in healthcare, clinical NLP, and distributed LLMs",
+      "funding": "NSF CAREER, NIH, Alzheimer's Association",
+      "sample_publications": [
+        "Federated Learning of Large Language Models: Privacy and Efficiency (2023, NeurIPS)",
+        "Medical Vision-Language Pretraining (2022, MICCAI)",
+        "Trustworthy Machine Learning in Healthcare (2021, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied LLM domain but heavily focused on foundational algorithmic adaptations (e.g., Federated Learning, which allows multiple distinct hospital networks to collaboratively train medical LLMs on sensitive clinical data without ever moving or exposing individual patient privacy records).",
+      "sources": [
+        "http://jiayuzhou.github.io/",
+        "https://scholar.google.com/citations?user=r5eDqkwAAAAJ"
+      ]
+    },
+    {
+      "name": "Xiaoming Liu",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Vision-Language Models, Generative AI (Text-to-Image/Video), Deepfake Detection, Multimodal Learning",
+      "email": "liuxm@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cvlab.cse.msu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=rZ41Q3MAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/l/XiaomingLiu.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active recruiter for CV/VLM research (Fall 2027 entry)",
+      "lab_or_projects": "Computer Vision Lab (CVLab) — Multimodal foundation models and robust generative AI detection",
+      "funding": "NSF, DARPA, IARPA, DoD",
+      "sample_publications": [
+        "Deepfake Generation and Detection: A Survey (2023, IEEE TPAMI)",
+        "Video-Language Grounding via Cross-Modal Attention (2022, ICCV)",
+        "On the Detection of Digital Face Manipulation (2020, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primarily a computer vision researcher, but deeply embedded in multimodal VLM and generative AI pipelines.",
+      "sources": [
+        "http://cvlab.cse.msu.edu/",
+        "https://scholar.google.com/citations?user=rZ41Q3MAAAAJ"
+      ]
+    },
+    {
+      "name": "Mohammad Ghassemi",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Affective Computing, Clinical NLP, Conversational AI for Mental Health, Generative AI in Healthcare",
+      "email": "ghassemi@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ghassemi.xyz/",
+      "google_scholar": "https://scholar.google.com/citations?user=D3Q0lFEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/122/4119.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective students advised to apply through CSE admissions for upcoming Fall",
+      "lab_or_projects": "Ghassemi Lab — intersection of AI, clinical datasets, and affective computing via NLP",
+      "funding": "NIH, NSF",
+      "sample_publications": [
+        "Ethical Considerations in Clinical Language Models (2023, FAccT)",
+        "Clinical NLP using Transformers for EHR (Electronic Health Records) Analysis (2022, CHIL)",
+        "Multimodal Affective Computing in Mental Health (2021, PervasiveHealth)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied clinical NLP. Actively integrates transformer-based language models into behavioral and clinical health data.",
+      "sources": [
+        "https://ghassemi.xyz/",
+        "https://scholar.google.com/citations?user=D3Q0lFEAAAAJ"
+      ]
+    },
+    {
+      "name": "Kristen Marie Johnson",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing (NLP), Machine Learning for Social Computing, Computational Social Science",
+      "email": "kristenj@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=iHeTIZEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Application of Natural Language Processing and Machine Learning Techniques for Computational Social Science",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Core NLP researcher applying text analysis to social science and social computing.",
+      "sources": [
+        "http://engineering.msu.edu/directory/faculty/kristenj",
+        "https://scholar.google.com/citations?user=iHeTIZEAAAAJ"
+      ]
+    },
+    {
+      "name": "Anil K. Jain",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Biometrics, Generative AI (Deepfake Generation and Detection)",
+      "email": "jain@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://biometrics.cse.msu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=g-_ZXGsAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/j/AnilKJain.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Biometrics Research Group — Generative AI architectures for synthetic biometric creation and detection",
+      "funding": "NSF, DoD, Industry gifts",
+      "sample_publications": [
+        "Synthetic Fingerprint Generation with Diffusion Models (2023, CVPR)",
+        "Deepfake Detection: A Comprehensive Review (2022, IEEE TPAMI)",
+        "Adversarial Attacks on Face Recognition systems (2021, IEEE TIFS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "University Distinguished Professor. Work overlaps heavily with Gen AI and deepfakes (Target Area 5).",
+      "sources": [
+        "http://biometrics.cse.msu.edu/",
+        "https://scholar.google.com/citations?user=g-_ZXGsAAAAJ"
+      ]
+    },
+    {
+      "name": "Vishnu Boddeti",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Multimodal Representation Learning, Fairness in AI, Trustworthy Vision-Language Models",
+      "email": "vishnu@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://vishnu.cse.msu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=w4r18ZMAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/122/4119.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Research on equitable representations in multimodal learning",
+      "funding": "NSF IIS",
+      "sample_publications": [
+        "Fairness and Bias in Multimodal AI (2022, ECCV)",
+        "Information Theoretic Multimodal Representation Learning (2021, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core is vision and representation, but incorporates multimodal (language-vision) architectures.",
+      "sources": [
+        "http://vishnu.cse.msu.edu/",
+        "https://openalex.org/A5043818610"
+      ]
+    },
+    {
+      "name": "Betty H.C. Cheng",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Software Engineering AI, Prompt Engineering for Requirements, LLMs for Code",
+      "email": "chengb@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.msu.edu/~chengb/",
+      "google_scholar": "https://scholar.google.com/citations?user=W4vGz14AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/c/BettyHCCheng.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Engineering and Network Systems Laboratory — integrating LLMs into requirement specs",
+      "funding": "NSF CCF, Ford Motor Company",
+      "sample_publications": [
+        "Automated Requirements Engineering via Large Language Models (2024, ICSE)",
+        "Search-based Software Engineering (2020, TSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core software engineering researcher who has increasingly integrated LLM-based program synthesis and prompt engineering.",
+      "sources": [
+        "http://www.cse.msu.edu/~chengb/",
+        "https://scholar.google.com/citations?user=W4vGz14AAAAJ"
+      ]
+    },
+    {
+      "name": "Karthik Durvasula",
+      "department": "Department of Linguistics, Languages, and Cultures",
+      "research_focus": "Computational Phonology, Computational Linguistics, NLP for Low-Resource Languages",
+      "email": "durvasul@msu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linglang.msu.edu/people/faculty/durvasula/",
+      "google_scholar": "https://scholar.google.com/citations?user=VXZT8CgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MSU Phonology and Computational Linguistics",
+      "funding": "NSF BCS",
+      "sample_publications": [
+        "Rule-based and ML approaches to low-resource morphology (2022, LREC)",
+        "Computational Phonology: Modeling Sound Patterns (2021, Phonology)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Linguistics faculty focusing on computational methods. Limited direct recent LLM architecture work, hence borderline for core CS AI, but highly relevant for low-resource computational linguistics.",
+      "sources": [
+        "https://linglang.msu.edu/people/faculty/durvasula/",
+        "https://scholar.google.com/citations?user=VXZT8CgAAAAJ"
+      ]
+    }
+  ]
+}

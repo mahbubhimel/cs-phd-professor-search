@@ -1,0 +1,379 @@
+{
+  "university": "Queensland University of Technology",
+  "short_name": "QUT",
+  "country": "Australia",
+  "domain": "qut.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Richi Nayak",
+      "department": "School of Computer Science / Centre for Data Science",
+      "research_focus": "Text mining, machine learning, NLP, and applied LLMs. Actively applies LLMs to domains such as traffic safety and cyber threat intelligence.",
+      "email": "r.nayak@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/r.nayak",
+      "google_scholar": "https://scholar.google.com/citations?user=I9nwYvsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — highly active in postgraduate supervision, backed by ARC funding.",
+      "lab_or_projects": "Leader of the Applied Data Science Program at the Centre for Data Science; MACSYS training committee.",
+      "funding": "ARC Discovery Projects and ARC Centre of Excellence (MACSYS); >$15M total historical income.",
+      "sample_publications": [
+        "Deep kernel learning enhanced fusion for multimodal classification (2026, Neural Networks)",
+        "Enhancing Traffic Crash Analysis with Fine-Tuned LLMs (2025, Safety Science)",
+        "LETNER: Label-EfficienT Named Entity Recognition for Cyber Threat Intelligence (2026, Expert Systems with Applications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly prolific and computationally oriented NLP/LLM supervisor. H-index and citation footprint is substantial in Text Mining.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/r.nayak",
+        "https://scholar.google.com/citations?user=I9nwYvsAAAAJ&hl=en",
+        "https://macsys.org/page_category/training-career-development-committee/"
+      ]
+    },
+    {
+      "name": "Md Abul Bashar",
+      "department": "School of Computer Science / Centre for Data Science",
+      "research_focus": "Generative AI, text mining, LLMs for abusive text detection, and progressive transfer learning.",
+      "email": "m1.bashar@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/m1.bashar",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Postdoctoral Research Fellow (Computer Science) in the MACSYS node at QUT; developed automatic misogyny detection model.",
+      "funding": "Supported by ARC, Government Agencies, and Industry Partners.",
+      "sample_publications": [
+        "LETNER: Label-EfficienT Named Entity Recognition for Cyber Threat Intelligence (2026, Expert Systems with Applications)",
+        "Topic Models Meet LLMs: Generating Insightful Questions from User Feedback (2026, IEEE/ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works closely with Prof. Richi Nayak. Exceptionally strong recent publication record in applied generative AI and text mining.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/m1.bashar",
+        "https://macsys.org/staff/md-abul-bashar/"
+      ]
+    },
+    {
+      "name": "Thirunavukarasu Balasubramaniam",
+      "department": "School of Computer Science / Centre for Data Science",
+      "research_focus": "Machine learning, tensor factorization, social media NLP, and cross-lingual text classification.",
+      "email": "thirunavukarasu.balas@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thiru.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=FIi0zMYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/194/2536",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data-Driven Hybrid Learning Approach for Short-Term Aboveground Biomass Forecasting.",
+      "funding": "QUT Centre for Data Science First Byte Funding ($70k total); QUT Faculty of Science funding ($50k).",
+      "sample_publications": [
+        "FarsTail: a Persian natural language inference dataset (2023, ACL/EMNLP)",
+        "Identifying Covid-19 misinformation tweets and learning their spatio-temporal topic dynamics (2021, Web Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also known as Thiru. 8,451 reads and 543 citations recorded on ResearchGate. Works on theoretical machine learning and transdisciplinary NLP applications.",
+      "sources": [
+        "https://thiru.info/",
+        "https://scholar.google.com/citations?user=FIi0zMYAAAAJ&hl=en",
+        "https://dblp.org/pid/194/2536"
+      ]
+    },
+    {
+      "name": "Clinton Fookes",
+      "department": "School of Electrical Engineering & Robotics",
+      "research_focus": "Computer vision, multimodal signal processing, video analytics, and applied AI for defence, space, and healthcare.",
+      "email": "c.fookes@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/c.fookes",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — exceptional resourcing for PhD stipends; has supervised more than 20 PhD students to completion.",
+      "lab_or_projects": "Director of the SAIVT Lab (Signal Processing, Artificial Intelligence and Vision Technologies).",
+      "funding": "Substantial Category 1 funding ($52M+ overall), including 17 ARC grants, MRFF, Defence (DSTG), and SmartSat CRC.",
+      "sample_publications": [
+        "Person Recognition in Aerial Surveillance: A Decade Survey (2026, IEEE Transactions on Biometrics, Behavior, and Identity Science)",
+        "Physics-informed Machine Learning for Medical Image Analysis (2026, ACM Computing Surveys)",
+        "Contrastive context distillation for skeleton based early action prediction (2026, Expert Systems with Applications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited researcher with over 350 internationally peer-reviewed articles. Extremely stable and well-funded environment for multimodal VLM research.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/c.fookes",
+        "https://www.fulbright.org.au/scholars/professor-clinton-fookes/"
+      ]
+    },
+    {
+      "name": "Dimity Miller",
+      "department": "School of Electrical Engineering and Robotics / QUT Centre for Robotics",
+      "research_focus": "Vision-Language Models (VLM), uncertainty estimation, open-set recognition, and deep learning introspection.",
+      "email": "d24.miller@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/d24.miller",
+      "google_scholar": "https://scholar.google.com/citations?user=MRrgOrgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Dimity-Miller/30379446",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chief Investigator at the QUT Centre for Robotics; reliable robotic vision and VLM robustness.",
+      "funding": "Previous postdoctoral research fellowship jointly across CSIRO MLAI FSP and QUT Trusted Networks Lab.",
+      "sample_publications": [
+        "Density-aware NeRF Ensembles: Quantifying Predictive Uncertainty in Neural Radiance Fields (2024, CVPR)",
+        "Evaluating Merging Strategies for Sampling-based Uncertainty Techniques in Object Detection (2024, ECCV)",
+        "Dropout Sampling for Robust Object Detection in Open-Set Conditions (2021, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Specific focus on Vision-Language Models directly aligns with target areas. Highly cited in open-set object detection (267+ citations on key paper).",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/d24.miller",
+        "https://ariamhub.com/people/dimity-miller/",
+        "https://www.semanticscholar.org/author/Dimity-Miller/30379446"
+      ]
+    },
+    {
+      "name": "Simon Denman",
+      "department": "School of Electrical Engineering & Robotics / Centre for Data Science",
+      "research_focus": "Computer vision, multimodal deep learning, trajectory prediction, and the parameter-efficient adaptation of generative-foundation models.",
+      "email": "s.denman@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/s.denman",
+      "google_scholar": "https://scholar.google.com/citations?user=2bkcCykAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SAIVT Lab core faculty; predicting behaviors in sports context and security crowd analytics.",
+      "funding": "Co-leads the Applied Data Science research programme within the QUT Centre for Data Science.",
+      "sample_publications": [
+        "Parameter-Efficient Adaptation of Generative-Foundation (Flux, Qwen) vs. Zero-Shot (Gemini, SAM3) Models for Aerial Image Segmentation (2026, IEEE)",
+        "Contrastive context distillation for skeleton based early action prediction (2026, Expert Systems with Applications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Over 140 papers in computer vision. Strong collaborator with Prof. Fookes.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/s.denman",
+        "https://scholar.google.com/citations?user=2bkcCykAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Tharindu (Fernando) Warnakulasuriya",
+      "department": "School of Electrical Engineering & Robotics / SAIVT",
+      "research_focus": "Multimodal Deep Learning, neural memory plasticity, trajectory prediction, and human behaviour analysis.",
+      "email": "t.warnakulasuriya@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/t.warnakulasuriya",
+      "google_scholar": "https://scholar.google.com/citations?user=kSQuZC8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Monitoring Intuitive Expertise of Airport Security Screeners.",
+      "funding": "Research Fellow in the Signal Processing, Artificial Intelligence, and Vision Technologies (SAIVT) program.",
+      "sample_publications": [
+        "Contrastive context distillation for skeleton based early action prediction (2026, Expert Systems with Applications)",
+        "Enhancing predictive performance on long-tail trajectories via clustering and specialized decoders (2026, Pattern Recognition)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works closely with Fookes and Denman in the SAIVT lab. Deep learning for behavior tracking.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/t.warnakulasuriya",
+        "https://scholar.google.com/citations?user=kSQuZC8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Peyman Moghadam",
+      "department": "School of Electrical Engineering and Robotics / CSIRO Data61",
+      "research_focus": "Embodied AI, vision-language, self-supervised learning, 3D multimodal perception, and 3D Multi-Modal SLAM (Simultaneous Localization and Mapping).",
+      "email": "peyman.moghadam@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/peyman.moghadam",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Peyman-Moghadam/145136889",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly seeking Postdoc Research Fellows and PhD students for Embodied AI and Self-Supervised Learning.",
+      "lab_or_projects": "Head of Embodied AI Research Cluster at CSIRO; previously led Spatiotemporal AI portfolio.",
+      "funding": "Supported by CSIRO Data61 and CSIRO's Julius Career Award.",
+      "sample_publications": [
+        "Deep Leaf Segmentation Using Synthetic Data (2024, ICRA/IROS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Critical industry bridge. Offers access to massive compute clusters essential for Embodied AI through CSIRO's HPC infrastructure.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/peyman.moghadam",
+        "https://people.csiro.au/m/p/peyman-moghadam",
+        "https://www.semanticscholar.org/author/Peyman-Moghadam/145136889"
+      ]
+    },
+    {
+      "name": "Aaron Snoswell",
+      "department": "School of Communication / Generative AI Lab / Centre for Data Science",
+      "research_focus": "Generative AI accountability, LLM toxicity measurement and mitigation, care-ethics grounded AI Alignment, and multi-agent communication safety (RLHF/mechanistic interpretability).",
+      "email": "a.snoswell@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/a.snoswell",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative Authenticity; Evaluating Automated Cultural Curating and Ranking Systems with Synthetic Data.",
+      "funding": "ARC Centre of Excellence for Automated Decision-Making and Society (ADM+S).",
+      "sample_publications": [
+        "Towards Attuned AI: Integrating Care Ethics in Large Language Model Development and Alignment (2025, FAccT)",
+        "Discerning What Matters: A Multi-Dimensional Assessment of Moral Competence in LLMs (2025, NeurIPS/ACL)"
+      ],
+      "venue_tier": "A/B",
+      "activity": "active",
+      "notes": "Eligible via Centre for Data Science and ADM+S ARC CoE affiliations. Investigates RLHF (Reinforcement Learning from Human Feedback) and AI alignment.",
+      "sources": [
+        "https://www.admscentre.org.au/aaron-snoswell/",
+        "https://www.qut.edu.au/about/our-people/academic-profiles/a.snoswell",
+        "https://www.aisafetyforum.au/people/aaron-snoswell-cmn70c"
+      ]
+    },
+    {
+      "name": "Mohammed Elhenawy",
+      "department": "School of Psychology & Counselling / Centre for Data Science",
+      "research_focus": "Multimodal Large Language Models (MLLMs) for autonomous driving (HazardNet), intelligent vehicles, and traffic safety prediction.",
+      "email": "mohammed.elhenawy@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/mohammed.elhenawy",
+      "google_scholar": "https://scholar.google.com/citations?user=i-YpTO0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning, Intelligent Transportation Systems, and Road Safety predictive modelling.",
+      "funding": "Supported by the Centre for Accident Research and Road Safety (CARRS-Q).",
+      "sample_publications": [
+        "HazardNet MLLM for safety-critical reasoning in autonomous driving (2025, Intelligent Transportation Systems)"
+      ],
+      "venue_tier": "A/B",
+      "activity": "active",
+      "notes": "Eligible via Centre for Data Science. Applies embodied Multimodal LLMs for safety-critical real-time decision making.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/mohammed.elhenawy",
+        "https://scholar.google.com/citations?user=i-YpTO0AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Laurianne Sitbon",
+      "department": "School of Computer Science",
+      "research_focus": "NLP semantics, human-computer interaction, cognitive accessibility, and multi-modal conversational systems.",
+      "email": "l.sitbon@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/l.sitbon",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervises Engineering Honours and Master of IT coursework projects.",
+      "lab_or_projects": "Investigating multi-modal conversational systems to support people with intellectual disabilities, using visual communication.",
+      "funding": "ARC Future Fellow; Chief Investigator in the QUT Centre for Justice.",
+      "sample_publications": [
+        "Analysis of Word Embeddings and Sequence Features for Clinical Information Extraction (2015, ALTA)",
+        "Predicting sense convergence with distributional semantics (2014, CogALex)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline on recent pure LLM/NLP publications vs HCI focus, but strongly aligned applied domain.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/l.sitbon",
+        "https://aufrande.eu/supervisor/assoc-prof-laurianne-sitbon/"
+      ]
+    },
+    {
+      "name": "Daniel Angus",
+      "department": "School of Communication / Digital Media Research Centre",
+      "research_focus": "Artificial intelligence, NLP, digital communication, topic modelling, and computational methodology.",
+      "email": "daniel.angus@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/daniel.angus",
+      "google_scholar": "https://scholar.google.com/citations?user=ucTdGjAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of QUT's Digital Media Research Centre.",
+      "funding": "Chief Investigator in the ARC Centre of Excellence for Automated Decision-Making and Society.",
+      "sample_publications": [
+        "Methodologies at the intersection of computer science, communication, and linguistics for automated society analysis (2024, ARC CoE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible due to ARC CoE and DMRC affiliations. Background in computer science with a focus on AI/automation societal impacts.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/daniel.angus",
+        "https://policyreview.info/users/daniel-angus"
+      ]
+    },
+    {
+      "name": "Yuefeng Li",
+      "department": "School of Computer Science",
+      "research_focus": "NLP, Information Retrieval (IR), Web Search, Data Mining, sentiment analysis, opinion mining, and advanced text analysis.",
+      "email": "y2.li@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/y2.li",
+      "google_scholar": "https://scholar.google.com/citations?user=IGIkD7oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Academic Lead HDR, responsible for overseeing School's research training activities.",
+      "lab_or_projects": "Program leader of Information Science; oversees Data Mining & Knowledge Discovery group.",
+      "funding": "5 ARC discovery grants, 1 ARC linkage grant, and 6 CRC projects.",
+      "sample_publications": [
+        "Autoencoders and their applications in machine learning: a survey (2024, Artificial Intelligence Review)",
+        "Spectral clustering on protein-protein interaction networks (2021, Computers in Biology and Medicine)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Extensive historical track record (8,100 citations, h-index=46). Recent distinctly LLM-era papers are less prominent compared to general machine learning/complex networks.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/y2.li",
+        "https://research.com/u/yuefeng-li"
+      ]
+    },
+    {
+      "name": "Sridha Sridharan",
+      "department": "School of Electrical Engineering & Robotics / SAIVT",
+      "research_focus": "Computer vision, AI, multimodal emotion recognition, and deep learning for EEG signal analysis.",
+      "email": "s.sridharan@qut.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.qut.edu.au/about/our-people/academic-profiles/s.sridharan",
+      "google_scholar": "https://scholar.google.com/citations?user=v8-lMdUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively listed as a supervisor on current PhD projects like 'Self-Supervised Learning for 3D Multimodal Perception'.",
+      "lab_or_projects": "SAIVT Lab; neural networks and sensor-data-driven approaches.",
+      "funding": "Deputy Director of the Information Security Institute (historical).",
+      "sample_publications": [
+        "LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition (2022, ICRA)",
+        "Identification of Children at Risk of Schizophrenia via Deep Learning and EEG Responses (2020, IEEE JBHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Holds Emeritus status but remains actively involved in HDR supervision for Vision/AI projects alongside Fookes and Denman.",
+      "sources": [
+        "https://www.qut.edu.au/about/our-people/academic-profiles/s.sridharan",
+        "https://research.com/u/sridha-sridharan"
+      ]
+    }
+  ]
+}

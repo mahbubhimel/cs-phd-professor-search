@@ -1,0 +1,227 @@
+{
+  "university": "Université du Québec à Chicoutimi",
+  "short_name": "UQAC",
+  "country": "Canada",
+  "domain": "uqac.ca",
+  "collected": "2026-07-02",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Kévin Bouchard",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Activity Recognition, LLM-based Smart Habitats (ActiLLM), Vision-Language Models (CLIP (Contrastive Language-Image Pretraining)) for UWB (Ultra-Wideband) Radar, NLP for User Story Generation",
+      "email": "kevin_bouchard@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.rqei.ca/member/kevin-bouchard/",
+      "google_scholar": "https://scholar.google.com/citations?user=P9EnWPkAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/14/8344",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CYNERGIA (Director) - Applied AI and Cybersecurity; 180 ActiLLM - Evaluating LLMs for activity recognition in smart homes",
+      "funding": "INTER mandate (180 ActiLLM - Lead applicant)",
+      "sample_publications": [
+        "Leveraging CLIP for Human Activity Recognition Using UWB Radar Data (2026, UCAmI)",
+        "Automatic user story generation: a comprehensive systematic literature review (2024, Int. J. Data Sci. Anal.)",
+        "Federated Contrastive Self-supervised Learning for Human Activity Recognition in Smart Homes (2026, PETRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in applying recent foundational models (LLMs/CLIP (Contrastive Language-Image Pretraining)) to pervasive computing and activity recognition, evidenced by at least 3 recent tier-A/B publications in 2024-2026 (e.g., UCAmI, PETRA) and leading the INTER mandate 180 ActiLLM project.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://www.researchgate.net/profile/Kevin-Bouchard",
+        "https://regroupementinter.com/en/mandat/180-actillm/"
+      ]
+    },
+    {
+      "name": "Fehmi Jaafar",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "LLM Safety, Secure LLM Content Generation, LLM-Generated Code Analysis, Hybrid Phishing Detection via LLMs",
+      "email": "fjaafar@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CybPro.ca (Cybersecurity Research Chair) - Development Committee Member",
+      "funding": null,
+      "sample_publications": [
+        "A Data-centric approach for safe and secure large language models against threatening and toxic content (2025, Book Chapter)",
+        "Static Analysis as a Feedback Loop: Enhancing LLM-Generated Code Beyond Correctness (2025, SCAM)",
+        "Hybrid Spear-Phishing Email Detection with LLM and Machine Learning (2025, CSNet)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Google Scholar substituted with ResearchGate due to availability. Very active in emerging LLM safety and SE AI intersections, evidenced by publishing at least 3 recent papers in 2024-2025 on LLM safety against toxic content, LLM-generated code analysis, and phishing detection.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://www.researchgate.net/profile/Fehmi-Jaafar",
+        "https://conf.researchr.org/details/scam-2025/scam-2025-engineering-track/3/FaaSGuard-Secure-CI-CD-for-Serverless-Applications-An-OpenFaaS-Case-Study"
+      ]
+    },
+    {
+      "name": "Sébastien Gaboury",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Machine Learning, Deep Learning, Activity Recognition, Vision-Language Models (CLIP (Contrastive Language-Image Pretraining)) for Smart Homes",
+      "email": "sebastien_gaboury@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/LIARA-S-Gaboury",
+      "google_scholar": "https://scholar.google.com/citations?user=RqhfIPMAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/117/1729",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIARA (Laboratoire d'Intelligence Ambiante pour la Reconnaissance des Activités) - Principal Investigator",
+      "funding": "INTER mandate (180 ActiLLM - Co-investigator)",
+      "sample_publications": [
+        "Leveraging CLIP for Human Activity Recognition Using UWB Radar Data (2026, UCAmI)",
+        "Federated Contrastive Self-supervised Learning for Human Activity Recognition in Smart Homes (2026, PETRA)",
+        "Recognizing activities of daily living from UWB radars and deep learning (2021, Expert Systems with Applications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequently co-authors with Kévin Bouchard on applied VLM and LLM projects for smart environments.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://dblp.org/pid/117/1729",
+        "https://scholar.google.com/citations?user=RqhfIPMAAAAJ&hl=fr"
+      ]
+    },
+    {
+      "name": "Elyes Manai",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Explainable AI (XAI (Explainable AI)), LLM Transparency, NLP Data Augmentation for Low-resource Languages, Cybersecurity Auditing",
+      "email": "Elyes_Manai@uqac.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uqac.ca/dim/equipe/administration-et-professeur-e-s/",
+      "website": "https://elyesmanai.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CybPro.ca (Cybersecurity Research Chair) - Director of Development Committee",
+      "funding": null,
+      "sample_publications": [
+        "Fingerprint Fraud Explainability Using Grad-Cam for Forensic Procedures (2024, IPN/IOS Press)",
+        "Minimizing Model Misclassification using Regularized Loss Interpretability (2024, IEEE SCAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent 2025 hire. Active in XAI (Explainable AI) and NLP data augmentation. Official UQAC email not found on profile (lists personal/previous esen.tn and gmail addresses). GDE (Google Developer Expert) in Machine Learning.",
+      "sources": [
+        "https://www.uqac.ca/uqactualites/2025/08/07/elyes-manai-nouveau-professeur-en-cybersecurite/",
+        "https://elyesmanai.github.io/",
+        "https://managers.tn/2026/05/25/elyes-manai-le-tunisien-qui-travaille-sur-lia-de-confiance/"
+      ]
+    },
+    {
+      "name": "Julien Maître",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Computer Vision, Machine Learning, Vision-Language Models (CLIP (Contrastive Language-Image Pretraining)) applied to Activity Recognition",
+      "email": "julien1_maitre@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://julienmaitre.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=7S6G6c8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIARA (Laboratoire d'Intelligence Ambiante pour la Reconnaissance des Activités) - Researcher",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging CLIP for Human Activity Recognition Using UWB Radar Data (2026, UCAmI)",
+        "Fall detection with UWB radars and CNN-LSTM architecture (2020, IEEE JBHI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain ML researcher; core contribution to target areas relies on recent co-authored multimodal work (CLIP (Contrastive Language-Image Pretraining)) with Bouchard and Gaboury.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://julienmaitre.wordpress.com/contact/",
+        "https://scholar.google.com/citations?user=7S6G6c8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Vincent Arnaud",
+      "department": "Département des arts et lettres (Linguistics)",
+      "research_focus": "Computational Linguistics, Natural Language Processing, Topic Modeling, Text Mining, Sociophonetics",
+      "email": "vincent.arnaud@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://portfolio.uqac.ca/vincentarnaud/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZAyv2Y4AAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratoire de phonétique expérimentale (Head)",
+      "funding": "FNS Mobility Grant (Swiss National Science Foundation) for hosting doctoral intern",
+      "sample_publications": [
+        "Utiliser un Data Paper en traitement automatique des langues : un exemple de classification automatique de mémoires et de thèses universitaires (2025, Book Chapter/Data Paper)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Department is Linguistics, but explicitly included due to active computational NLP/text-mining work. Co-organized the 2025 'Linguistique, traduction et humanités numériques à l'ère de l'IA' colloquium focusing on LLMs.",
+      "sources": [
+        "https://portfolio.uqac.ca/vincentarnaud/",
+        "https://orcid.org/0000-0002-1766-5725",
+        "https://scholar.google.com/citations?user=ZAyv2Y4AAAAJ&hl=fr"
+      ]
+    },
+    {
+      "name": "Sylvain Hallé",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Machine Learning for Natural Language text classification, Automated Systematic Literature Reviews, Formal Methods",
+      "email": "Sylvain_Halle@uqac.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uqac.ca/dim/equipe/administration-et-professeur-e-s/",
+      "website": "http://liflab.ca",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratoire d'informatique formelle (LIF) - Director",
+      "funding": "Canada Research Chair in Software Specification, Testing and Verification",
+      "sample_publications": [
+        "Emerging Results on Automated Support for Searching and Selecting Evidence for Systematic Literature Review Updates (2024, WSESE@ICSE)",
+        "Automated approaches for searching and selecting studies in SE (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is software verification, but actively uses ML/NLP for automating literature reviews. Official uqac.ca email not found; profile lists shalle@acm.org.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://www.researchgate.net/profile/Sylvain-Halle",
+        "https://www.researchgate.net/lab/Laboratoire-dinformatique-formelle-Sylvain-Halle"
+      ]
+    },
+    {
+      "name": "Hamdi Ben Abdessalem",
+      "department": "Département d'informatique et de mathématique (DIM)",
+      "research_focus": "Affective Computing, Emotion Detection via EEG (Electroencephalography), Mixed Reality, Intelligent Agents",
+      "email": "hamdi_benabdessalem@uqac.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://portfolio.uqac.ca/hamdibenabdessalem/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for Master's/PhD projects in EEG emotion detection (prospective students to contact directly via email)",
+      "lab_or_projects": "C-Pilot (Assisting the Pilot: Towards a Cognitive Cockpit) in collaboration with Bombardier and CAE",
+      "funding": "NSERC Discovery Grant (2024–2029); MITACS Accélération (2025–2027); CRIAQ Exploration Innovation (2024-2026)",
+      "sample_publications": [
+        "Best Paper Award – SENSORNET 2020 (The 9th International Conference on Sensor Networks)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Strong active focus on Affective Computing (Target 10), holding 3 active grants (NSERC Discovery Grant 2024-2029, MITACS Accélération 2025-2027, CRIAQ Exploration Innovation 2024-2026) totaling substantial federal and provincial funding in this domain. Uses EEG (Electroencephalography)/VR rather than explicitly language-based or multimodal LLMs. Included for completeness.",
+      "sources": [
+        "https://www.uqac.ca/dim/la-recherche-au-dim-professeures/",
+        "https://portfolio.uqac.ca/hamdibenabdessalem/curriculum-vitae/",
+        "https://www.uqac.ca/dim/projets-de-recherche-a-la-maitrise/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "university": "Mississippi State University",
+  "short_name": "MSU",
+  "country": "United States",
+  "domain": "msstate.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Zhiqian Chen",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "LLMs (Large Language Models), Policy Optimization, Reinforcement Learning for LLMs, Graph Neural Networks",
+      "email": "zchen@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.faculty.msstate.edu/zc347",
+      "google_scholar": "https://scholar.google.com/citations?user=NC3-O6UAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Graph Machine Learning and LLM alignment research; developing AI-assisted simulation systems such as the LLM-to-Map framework",
+      "funding": "NSF (National Science Foundation) — Advancing Speech Detection: A Hybrid Approach Using Large Language Models and Graph Neural Networks",
+      "sample_publications": [
+        "LamPO: A Lambda Style Policy Optimization for Reasoning Language Models (2026, arXiv)",
+        "Group Relative Policy Optimization (GRPO) (2026, arXiv)",
+        "Efficient End-to-end Language Model Fine-tuning on Graphs (2025, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/zhiqian-chen/",
+        "https://www.faculty.msstate.edu/zc347"
+      ]
+    },
+    {
+      "name": "Jingdao Chen",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Vision-Language Models (VLM), Robotics, Computer Vision, Object Instance Queries",
+      "email": "chenjingdao@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jingdao.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ConSLAM Dataset and Vision-Language maps for robot navigation",
+      "funding": null,
+      "sample_publications": [
+        "Interactive Construction Robots for Timber Truss Assembly via Vision-Language Model and Mark-Based Visual Prompting (2024, Automation in Construction)",
+        "Vision-Language-Spatial Graph for Object Instance Queries on Construction Sites (2023, ISARC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/jingdao-chen/",
+        "https://jingdao.github.io/"
+      ]
+    },
+    {
+      "name": "Nisha M. Pillai",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Grounded Language Learning, Explainable AI, LLMs for Cybersecurity",
+      "email": "pillai@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://npillai.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimodal dementia detection using LLMs; Cyber-physical security utilizing LLMs",
+      "funding": "USDA Agricultural Research Service — AI for agricultural and veterinary applications",
+      "sample_publications": [
+        "Does Multimodal Dementia Detection Rely on Culturally-Variable Discourse Patterns? Evidence from Gating Analysis and Perturbation Testing (2026, IEEE EMBC)",
+        "Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models (2026, IEEE SoutheastCon)",
+        "Learning Natural Language from Probabilistic Perceptual Representations with Limited Resources (2021, Dissertation/UMBC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/nisha-pillai/",
+        "https://npillai.com/"
+      ]
+    },
+    {
+      "name": "Charan Gudla",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Agentic AI, Large Language Models for Cybersecurity, Intrusion Detection",
+      "email": "gudla@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://charangudla.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=w3RatekAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PI on NSF (National Science Foundation) RET (Research Experiences for Teachers) and REU (Research Experiences for Undergraduates) grants running through 2028/2029. Prospective PhD students should apply via the MSU Graduate School Admissions Portal by the primary department deadline of February 1 for Fall intake, explicitly identifying Dr. Gudla in their Statement of Purpose.",
+      "lab_or_projects": "Applying Agentic AI and machine learning for security decision-making, specifically supporting autonomous security analysis, explainable intrusion detection, and decision-making pipelines for defenders",
+      "funding": "NSF — RET Site: Research Experiences for Teachers in Cybersecurity and Artificial Intelligence; NSF — REU Site: Cybersecurity in Emerging Technologies",
+      "sample_publications": [
+        "Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models (2026, IEEE SoutheastCon)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/charan-gudla/",
+        "https://charangudla.com/"
+      ]
+    },
+    {
+      "name": "Vini Chaudhary",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "MLOps (Machine Learning Operations), LLMOps security, Federated Learning",
+      "email": "vchaudhary@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LGVzsxkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Secure LLMOps and Federated Learning workflows",
+      "funding": null,
+      "sample_publications": [
+        "Towards Secure MLOps: Surveying Attacks, Mitigation Strategies, and Research Challenges (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; research covers LLMOps security and hallucinations within broader MLOps and wireless communications.",
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/vini-chaudhary/",
+        "https://scholar.google.com/citations?user=LGVzsxkAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Cindy L. Bethel",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Human-Robot Interaction, Affective Computing, Sentiment Analysis",
+      "email": "CBethel@cse.msstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social, Therapeutic, and Robotic Systems (STaRS) Lab",
+      "funding": null,
+      "sample_publications": [
+        "A structural equation modeling approach to leveraging the power of extant sentiment analysis tools (2025, Journal of Computational Social Science)",
+        "Conveying emotion in robotic speech: Lessons learned (2014, IEEE ROMAN)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; focuses on NLP sentiment analysis applications for human-robot interaction.",
+      "sources": [
+        "https://www.cse.msstate.edu/people/faculty/cindy-bethel/"
+      ]
+    },
+    {
+      "name": "Jonathan Barlow",
+      "department": "Data Science Program",
+      "research_focus": "Natural Language Processing, Ethics of Artificial Intelligence",
+      "email": "barlow@datascience.msstate.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.datascience.msstate.edu/directory/jhb11",
+      "website": "https://www.datascience.msstate.edu/directory/jhb11",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pedagogical applications of Generative AI, specifically integrating tools like ChatGPT and Krikey (3D avatar generation) into religious studies pedagogy, game design curricula, and literature assignments to redefine academic integrity and learning outcomes",
+      "funding": null,
+      "sample_publications": [
+        "Attention (to Virtuosity) is all You Need: Religious Studies Pedagogy and Generative AI (2023, AAR)",
+        "AI Goes to College: Learning and Living with AI in Research, Teaching, and Service (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually; largely pedagogical research on GenAI and ethics rather than technical NLP model development.",
+      "sources": [
+        "https://www.datascience.msstate.edu/directory/jhb11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "university": "Indiana University, Bloomington",
+  "short_name": "IU",
+  "country": "United States",
+  "domain": "indiana.edu",
+  "us_news_cs_rank": 51,
+  "collected": "2026-06-27",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Thai Le",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI/ML, NLP, LLMs, adversarial robustness, deepfake text detection",
+      "email": "tle@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lethaiq.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — incoming students listed for 2025 cycle, lab appears active",
+      "lab_or_projects": "ARKAI Research Lab — focuses on Accountable, Resilient, and Kind AI",
+      "funding": "NSF (ACCESS allocations on Jetstream2)",
+      "sample_publications": [
+        "A Ship of Theseus: Curious Cases of Paraphrasing in LLM-Generated Texts (2025, Empirical Methods in Natural Language Processing (EMNLP))",
+        "ADADAPTERS MIXUP: Mixing Parameter-Efficient Adapters to Enhance the Adversarial Robustness of Fine-tuned Pre-trained Text Classifiers (2024, Empirical Methods in Natural Language Processing (EMNLP))",
+        "Deepfake Text Detection with Topological Analysis (2024, European Conference on Artificial Intelligence (ECAI))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://luddy.iu.edu/people/le-thai.html",
+        "https://lethaiq.github.io/tql3/group.html"
+      ]
+    },
+    {
+      "name": "Jiangpeng He",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models, continual learning, AI for healthcare, physical scale 3D reconstruction",
+      "email": "jhe2@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiangpenghe.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=YEsCw1IAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly states 'I am seeking highly motivated Ph.D students. Please email me your CV' on personal website",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Implicit-Scale 3D Reconstruction from Monocular Multi-Food Images (2026, MetaFood Workshop)",
+        "CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning (2025, Conference on Computer Vision and Pattern Recognition (CVPR))",
+        "Long-Tailed Continual Learning For Visual Food Recognition (2025, IEEE Transactions on Multimedia (IEEE TMM))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://luddy.iu.edu/people/he-jiangpeng.html",
+        "https://jiangpenghe.github.io/"
+      ]
+    },
+    {
+      "name": "David Crandall",
+      "department": "Computer Science; Informatics; Cognitive Science; Data Science",
+      "research_focus": "Computer Vision, Vision-Language Models, temporal grounding with Video LLMs, multimodal generation",
+      "email": "djcran@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.luddy.indiana.edu/djcran/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IU Computer Vision Lab; Luddy AI Center. Actively advising a large cohort of recent and current students including Hiroki Sato, Weslie Khoo, Chuhua Wang, Ishtiak Zaman, and Zehua Zhang",
+      "funding": "NSF (CAREER), Google, Meta/Facebook, IARPA, ONR, DOD",
+      "sample_publications": [
+        "TimeRefine: Temporal Grounding with Time Refining Video LLM (2026, arXiv/Preprint)",
+        "Deep learning-based 3D reconstruction from multiple images: A survey (2024, Neurocomputing)",
+        "Combining Case-Based Reasoning with Deep Learning... Era of Large Language Models (2024, Association for the Advancement of Artificial Intelligence (AAAI) Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active advising footprint despite lacking an explicit recruiting banner, evidenced by extensive multi-student lab roster.",
+      "sources": [
+        "https://luddy.iu.edu/people/crandall-david.html",
+        "https://homes.luddy.indiana.edu/djcran/"
+      ]
+    },
+    {
+      "name": "Zoran Tiganj",
+      "department": "Computer Science; Psychological and Brain Sciences",
+      "research_focus": "Neural-level cognitive models, temporal biases in Transformer and State-Space Models, ellipsis in LLMs",
+      "email": "ztiganj@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.luddy.indiana.edu/ztiganj/",
+      "google_scholar": "https://scholar.google.com/citations?user=BrWVCo8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — listed as 'Accepting new graduate students' on Neuroscience program directory",
+      "lab_or_projects": "Cognitive Science and Artificial Intelligence Lab",
+      "funding": null,
+      "sample_publications": [
+        "Beyond Semantics: How Temporal Biases Shapes Retrieval in Transformer and State-Space Models (2026, European Chapter of the Association for Computational Linguistics (EACL))",
+        "Computing Ellipsis Constructions: Comparing Classical NLP and LLM Approaches (2024, Society for Computation in Linguistics (SCiL))",
+        "Emergence of Episodic Memory in Transformers (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://luddy.iu.edu/people/tiganj-zoran.html",
+        "https://homes.luddy.indiana.edu/ztiganj/"
+      ]
+    },
+    {
+      "name": "Luke Gessler",
+      "department": "Linguistics; joint appointments in CS and CogSci",
+      "research_focus": "Low-resource NLP, Transformer language models, computational language documentation",
+      "email": "lgessler@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lgessler.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ppYCkqgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LARC Group",
+      "funding": null,
+      "sample_publications": [
+        "PrOnto: Language Model Evaluations for 859 Languages (2024, Language Resources and Evaluation Conference (LREC)-COLING)",
+        "NLP for Language Documentation: Two Reasons for the Gap between Theory and Practice (2024, AmericasNLP)",
+        "Syntactic Inductive Bias in Transformer Language Models: Especially Helpful for Low-Resource Languages? (2023, Conference on Natural Language Learning (CoNLL))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Mentors multiple students in the IU Computational Linguistics program which supports a robust roster of active MS and PhD students.",
+      "sources": [
+        "https://linguistics.indiana.edu/about/faculty/luke-gessler.html",
+        "https://lgessler.com/"
+      ]
+    },
+    {
+      "name": "Francis M. Tyers",
+      "department": "Linguistics; joint appointment in Computer Science",
+      "research_focus": "Machine translation, morphological modelling, low-resource and indigenous languages",
+      "email": "ftyers@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=o5HSM6cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly recruiting two PhD researchers for NSF project ReDDDoT Phase 2",
+      "lab_or_projects": "Universal Dependencies project core group",
+      "funding": "NSF (ReDDDoT Phase 2: Inclusive American language technologies)",
+      "sample_publications": [
+        "Finite-state morphological transducers for three Kypchak languages (2024, ACL SIG)",
+        "Developing prototypes for machine translation between two Sámi languages (2022, Language Resources and Evaluation Conference (LREC))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://luddy.iu.edu/people/tyers-francis.html",
+        "https://list.elra.info/mailman3/hyperkitty/list/corpora@list.elra.info/thread/JHP2M6B674NH6T5AW5VABO6U724NJABJ/"
+      ]
+    },
+    {
+      "name": "Jisun An",
+      "department": "Informatics",
+      "research_focus": "Computational social science, NLP and AI methods to understand online human behavior, media bias",
+      "email": "jisunan@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jisun.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SODA (Social Data and AI) Lab — actively advising a large lab with PhD students including Fan Huang, Weihong Qi, Andrea Chung, Shintaro Sakai, Rasika Muralidharan, Juyoung An, and Shirui Zhou",
+      "funding": "DoD Multidisciplinary University Research Initiative (MURI) grant (Co-PI, $7.5M, analyzing LLMs and resonance in online communications)",
+      "sample_publications": [
+        "Zero-shot stance detection in practice: insights on training, prompting, and decoding with a capable lightweight LLM (2026, PeerJ)",
+        "FrameAxis: characterizing microframe bias and intensity with word embedding (2021, PeerJ)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong mentoring capacity via the SODA lab despite lacking specific 'recruiting' text on personal pages.",
+      "sources": [
+        "https://luddy.iu.edu/people/an-jisun.html",
+        "https://jisun.me/"
+      ]
+    },
+    {
+      "name": "Sandra Kuebler",
+      "department": "Linguistics; joint appointment in Computer Science",
+      "research_focus": "Computational Linguistics, abusive language detection, sentiment analysis, parsing morphologically rich languages",
+      "email": "skuebler@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cl.indiana.edu/~skuebler/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF Secure and Trustworthy Cyberspace (SATC) (Multi-Disciplinary Analyses of the Nature and Spread of Unsubstantiated Information Online)",
+      "sample_publications": [
+        "ADE Oracle at #SMM4H 2024: A Two-Stage NLP System... Large Language Models (LLMs) and Generalizability for Social Media NLP (2024, Social Media Mining for Health Applications (SMM4H))",
+        "IU-NLP-JeDi: Investigating Sexism Detection in English and Spanish (2022, Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis (WASSA))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Actively mentors students in Computational Linguistics; regularly co-authors with student advisees such as Matthew Fort, Zuoyu Tian, Jacob Striebel, and Daniel Dakota.",
+      "sources": [
+        "https://luddy.iu.edu/people/kuebler-sandra.html",
+        "https://cl.indiana.edu/~skuebler/"
+      ]
+    },
+    {
+      "name": "Yong-Yeol Ahn",
+      "department": "Informatics",
+      "research_focus": "Network science, machine learning, studying LLMs for social resonance",
+      "email": "yyahn@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://yongyeol.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DoD Multidisciplinary University Research Initiative (MURI) grant (PI, $7.5M, studying how LLMs are used to strengthen social bonds/resonance)",
+      "sample_publications": [
+        "Zero-shot stance detection in practice: insights on training, prompting, and decoding with a capable lightweight LLM (2026, PeerJ)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Leads multi-investigator projects and heavily advises students (e.g., Sina Kianersi, Kai-Cheng Yang).",
+      "sources": [
+        "https://stat.indiana.edu/about/faculty/adjunct-faculty/ahn-yy.html",
+        "https://peerj.com/yyahn/"
+      ]
+    },
+    {
+      "name": "Damir Cavar",
+      "department": "Linguistics; joint appointment in Intelligent Systems Engineering / Data Science",
+      "research_focus": "NLP, LLMs, Computational semantics, Quantum NLP",
+      "email": "dcavar@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://damir.cavar.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=6b8TO4cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI & Natural Language Processing Lab (NLP-Lab); Quantum AI Study group — open to student participation and oversees multiple Computational Linguistics students",
+      "funding": null,
+      "sample_publications": [
+        "Computing Ellipsis Constructions: Comparing Classical NLP and LLM Approaches (2024, Society for Computation in Linguistics (SCiL))",
+        "The Typology of Ellipsis: A Corpus for Linguistic Analysis and Machine Learning Applications (2023, SIGTYP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://damir.cavar.me/",
+        "https://tgdp.org/people/damir-cavar-external-research-associate/"
+      ]
+    },
+    {
+      "name": "Johan Bollen",
+      "department": "Informatics; Cognitive Science",
+      "research_focus": "Computational social science, LLM-generated text detection in academic writing, social media analytics",
+      "email": "jbollen@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.luddy.indiana.edu/jbollen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Social and Biomedical Complexity",
+      "funding": "NIH, NSF, DARPA, IARPA, EDA, NASA, Mellon Foundation",
+      "sample_publications": [
+        "The proliferation of Large Language Models in late 2022 has impacted academic writing (2025, arXiv)",
+        "Social media use and transdiagnostic dimensions of psychopathology... using natural language processing (2025, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Actively advising clinical science PhD students (e.g., Jiayin Jiang, Noor) who are integrating NLP analysis with psychopathology indicators.",
+      "sources": [
+        "https://homes.luddy.indiana.edu/jbollen/",
+        "https://arxiv.org/html/2505.17327v1"
+      ]
+    },
+    {
+      "name": "Haewoon Kwak",
+      "department": "Informatics",
+      "research_focus": "Network science, machine learning, computational social science, LLMs for revealing social hierarchical bias",
+      "email": "hwkwak@iu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://luddy.iu.edu/people/kwak-haewoon.html",
+      "website": "https://haewoon.github.io/",
+      "google_scholar": "https://scholar.google.ca/citations?user=dcjrz5MAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SoDA Lab — co-directs with Jisun An; actively advising multiple PhD students including Fan Huang, Weihong Qi, and Shintaro Sakai",
+      "funding": "DoD Multidisciplinary University Research Initiative (MURI) grant (Senior Personnel, $7.5M)",
+      "sample_publications": [
+        "Zero-shot stance detection in practice: insights on training, prompting, and decoding with a capable lightweight LLM (2026, PeerJ)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Robust mentorship structure in place through the SoDA Lab.",
+      "sources": [
+        "https://luddy.iu.edu/people/kwak-haewoon.html",
+        "https://haewoon.github.io/"
+      ]
+    },
+    {
+      "name": "Allen Riddell",
+      "department": "Information and Library Science; joint appointment in Computational Linguistics",
+      "research_focus": "NLP, text mining, language models in literary studies",
+      "email": "riddella@iu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ariddell.org",
+      "google_scholar": "https://scholar.google.com/citations?user=zDIvI1UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Every Victorian Novel: Dispatches from Data-Intensive Book History (2021, Cultural Analytics)",
+        "Humanities Data Analysis (2021, Princeton University Press)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Connected to the active IU Computational Linguistics group which supports numerous graduate students.",
+      "sources": [
+        "https://luddy.iu.edu/people/riddell-allen.html",
+        "https://humanities.uconn.edu/2021/02/05/dhms-present-allen-riddell/"
+      ]
+    },
+    {
+      "name": "Jacob Foster",
+      "department": "Informatics; Cognitive Science",
+      "research_focus": "Cognitive AI, NLP, social production of collective intelligence, cultural evolution with ML/NLP",
+      "email": "jacobf@iu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://luddy.iu.edu/people/foster-jacob.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Possible Minds",
+      "funding": null,
+      "sample_publications": [
+        "Integrating topic modeling and word embedding to characterize violent deaths (2022, Proceedings of the National Academy of Sciences (PNAS))",
+        "Machine learning as a model for cultural learning: Teaching an algorithm what it means to be fat (2022, Sociological Methods & Research)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Advising capacity unverified.",
+      "sources": [
+        "https://luddy.iu.edu/people/foster-jacob.html",
+        "https://soc.ucla.edu/wp-content/uploads/2020/12/JacobGFoster-CV-Fall-2023.pdf"
+      ]
+    }
+  ]
+}

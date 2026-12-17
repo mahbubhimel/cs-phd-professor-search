@@ -1,0 +1,268 @@
+{
+  "university": "Toronto Metropolitan University",
+  "short_name": "TMU",
+  "country": "Canada",
+  "domain": "torontomu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Morteza Zihayat",
+      "department": "Department of Electrical, Computer, and Biomedical Engineering",
+      "research_focus": "Information Retrieval, Human-Centred AI, Large Language Models, Fairness and Debiasing in AI",
+      "email": "mzihayat@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hcmi.ee.torontomu.ca/author/morteza-zihayat/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly lists 'Availability to Supervise Students'",
+      "lab_or_projects": "Debiasing AI algorithms and tools using blockchain technology, data management, and machine learning",
+      "funding": "Canada Research Chair in Human-Centred AI (Tier II); IBM CAS Faculty Fellow",
+      "sample_publications": [
+        "Benchmarking Prompt Sensitivity in Large Language Models (2025, ECIR (European Conference on Information Retrieval))",
+        "Enhanced Retrieval Effectiveness through Selective Query Generation (2024, CIKM (International Conference on Information and Knowledge Management))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada Research Chair (Tier II) appointed in 2025; Strong focus on responsible LLM use.",
+      "sources": [
+        "https://www.ee.torontomu.ca/people/Zihayat.html",
+        "https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/morteza-zihayat/"
+      ]
+    },
+    {
+      "name": "Reza Samavi",
+      "department": "Department of Electrical, Computer, and Biomedical Engineering",
+      "research_focus": "Trustworthy AI, Security, Privacy, LLM-based Conversation Agents, AI Safety",
+      "email": "samavi@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ee.torontomu.ca/~samavi/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab actively recruiting, recently celebrated new PhD students joining TAILab in 2025/2026",
+      "lab_or_projects": "Trustworthy AI Research Lab (TAILab) — Trustworthy LLM-based Conversation Agents to Enhance Migrant Youth Mental Health",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) Discovery Grant (2025-2030); Bridging Divides Emerging Research Grant (2025-2027); Vector Institute Faculty Affiliate",
+      "sample_publications": [
+        "Evidential uncertainty sets in deep classifiers using conformal prediction (2024, PMLR (Proceedings of Machine Learning Research))",
+        "Human vs. LLM-Based Thematic Analysis (2026, Pre-print/Under Review)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at Vector Institute for Artificial Intelligence.",
+      "sources": [
+        "https://www.ee.torontomu.ca/~samavi/",
+        "https://vectorinstitute.ai/team/reza-samavi/"
+      ]
+    },
+    {
+      "name": "Andriy Miranskyy",
+      "department": "Department of Computer Science",
+      "research_focus": "LLMs for code, Software Engineering, AI tools for detecting sarcasm, Quantum Computing SE",
+      "email": "avm@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.torontomu.ca/~avm/",
+      "google_scholar": "https://scholar.google.com/citations?user=pPi7tocAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'I am currently taking on undergraduate and graduate students with interests or expertise in my research areas'",
+      "lab_or_projects": "Training Large Language Models (LLMs) to detect sarcasm in customer service workflows",
+      "funding": "IBM CAS Faculty Fellow, Rogers Cybersecure Catalyst Fellow",
+      "sample_publications": [
+        "Challenges of Quantum Software Engineering for the Next Decade (2025, TOSEM (Transactions on Software Engineering and Methodology))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied LLM work in Software Engineering.",
+      "sources": [
+        "https://cs.torontomu.ca/~avm/",
+        "https://www.torontomu.ca/cs/our-people/andriy-miranskyy/"
+      ]
+    },
+    {
+      "name": "Qinmin Vivian Hu",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Question Answering, Text Generation, Sentiment Analysis, Applied LLMs",
+      "email": "vivian@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://huqinmin.wixsite.com/website",
+      "google_scholar": "https://scholar.google.com/citations?user=u9pfO64AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'I'm currently recruiting postdoc fellows, graduate students at the M.Sc. and Ph.D. levels'",
+      "lab_or_projects": "Research on Data Quality vs Data Generation in NLP systems",
+      "funding": null,
+      "sample_publications": [
+        "T-CACE: A Time-Conditioned Autoregressive Contrast Enhancement Multi-Task Framework (2026, IEEE JBHI (Institute of Electrical and Electronics Engineers Journal of Biomedical and Health Informatics))",
+        "PanoTPS-Net: Panoramic room layout estimation via thin plate spline transformation (2026, Pattern Recognition)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.torontomu.ca/cs/our-people/qinmin-vivian-hu/",
+        "https://huqinmin.wixsite.com/website"
+      ]
+    },
+    {
+      "name": "Faezeh Ensan",
+      "department": "Department of Electrical, Computer, and Biomedical Engineering",
+      "research_focus": "Natural Language Processing, Information Retrieval, Question Answering, Knowledge Graphs, Computational Semantics",
+      "email": "fensan@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ee.torontomu.ca/people/Ensan.html",
+      "google_scholar": "https://scholar.google.com/citations?user=kg0__6QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Semantic modeling of textual content through structured, interlinked data sources and formal ontologies",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) CREATE Program on the Responsible Development of AI (Director); Mitacs (Mathematics of Information Technology and Complex Systems)",
+      "sample_publications": [
+        "Relevance-based entity selection for ad hoc retrieval (2019, Information Processing & Management)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Director of NSERC CREATE Program on the Responsible Development of AI (RAI).",
+      "sources": [
+        "https://www.torontomu.ca/electrical-computer-biomedical/people/faculty/faezeh-ensan/",
+        "https://torontomuresearch.kosmos.expertisefinder.com/faezeh-ensan"
+      ]
+    },
+    {
+      "name": "Manar Alalfi",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering, AI for Software Security, LLMs for Code",
+      "email": "manar.alalfi@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.torontomu.ca/cs/our-people/manar-alalfi/",
+      "google_scholar": "https://scholar.google.com/citations?user=kdKdQpUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Agentic AI Framework for Conflict-Aware Smart Home Automation via Natural Language (AgentHAB)",
+      "funding": null,
+      "sample_publications": [
+        "Cracking IoT Security: Can LLMs Outsmart Static Analysis Tools? (2025/2026)",
+        "GitHub's Copilot Code Review: Can AI Spot Security Flaws Before You Commit? (2025/2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.torontomu.ca/cs/our-people/manar-alalfi/",
+        "https://orcid.org/0009-0002-7730-7126"
+      ]
+    },
+    {
+      "name": "Guanghui (Richard) Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Generative AI, Multimodal Learning, 3D Point Clouds",
+      "email": "wangcs@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.torontomu.ca/~wangcs/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'We are always looking for highly self-motivated Ph.D. and MSc. students'",
+      "lab_or_projects": "Computer Vision and Intelligent Systems Laboratory (CVIS)",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) grants: Discovery Grant RGPIN-2021-04244 for robust point cloud classification; Discovery Grant RGPIN-2025-04708 for Autoencoder-Based Hybrid Replay for Class-Incremental Learning; Alliance Missions Grant for the Clean Renewable Energy Aerial Test Vehicle (CREATeV) solar-powered aircraft ($709,700); Discovery Grant (2019-2024) for Automatic Creation and Real-time Update of Detailed 3D Maps Using LiDAR and Images ($130,000); Collaborative Research and Development (CRD) Grant for Enhancing building Facade using mobile LiDAR ($155,818). Total historical funding portfolio exceeds $1.7M as PI and $8.3M as Co-Investigator.",
+      "sample_publications": [
+        "PanoTPS-Net: Panoramic room layout estimation via thin plate spline transformation (2026, Pattern Recognition)",
+        "Mix-domain contrastive learning with Mamba generator for unpaired H&E-to-IHC (Hematoxylin and Eosin to Immunohistochemistry) stain translation (2026, Knowledge-Based Systems)",
+        "DRB-GAN: A Dynamic ResBlock Generative Adversarial Network for Artistic Style Transfer (2021, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Winner of Dean's SRC Activity Award 2026. Focus is predominantly Computer Vision, but actively co-authors work involving multimodal representations and generative AI models.",
+      "sources": [
+        "https://www.cs.torontomu.ca/~wangcs/index.html",
+        "https://orcid.org/0000-0003-3182-104X"
+      ]
+    },
+    {
+      "name": "Richard Valenzano",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing for Clinical Screening, LLM Selective Fine-Tuning, AI Planning and Search",
+      "email": "rick.valenzano@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Teacher-Driven Selective Fine-Tuning for LLMs (2025, CASCON (Center for Advanced Studies Conference))",
+        "Screening for Depression Using Natural Language Processing: Literature Review (2024, Interactive Journal of Medical Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with Unity Health Toronto for interventional psychiatry AI applications.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39496145/",
+        "https://conf.researchr.org/details/cascon-2025/technical-papers-track/68/Teacher-Driven-Selective-Fine-Tuning-for-LLMs"
+      ]
+    },
+    {
+      "name": "Cherie Ding",
+      "department": "Department of Computer Science",
+      "research_focus": "Recommender Systems, Bias and Fairness in AI, Fake News Detection",
+      "email": "cding@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.torontomu.ca/cs/our-people/cherie-ding/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/83/2822-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bias and fairness of recommender systems and social network analysis",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) Discovery Grant for 'Cloud-based Personal Information Harvesting and Recommendation Service' (awarded 2020); CFI (Canada Foundation for Innovation); SOSCIP (Smart Computing for Innovation); OCE (Ontario Center of Innovation); and Mitacs (Mathematics of Information Technology and Complex Systems). Has additionally utilized NSERC support to fund HQP research focused on balancing accuracy and diversity within news algorithms to dismantle filter bubbles.",
+      "sample_publications": [
+        "Large language models reveal the neural tracking of linguistic context in attended and unattended multi-talker speech (2024, Open Mind)",
+        "Dbias: detecting biases and ensuring fairness in news articles (2022, International Journal of Data Science and Analytics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Work relies on LLMs primarily as tools for recommender fairness rather than core model development.",
+      "sources": [
+        "https://www.torontomu.ca/cs/our-people/cherie-ding/",
+        "https://direct.mit.edu/dint/article/6/2/559/123375/FAIR-Enough-Develop-and-Assess-a-FAIR-Compliant"
+      ]
+    },
+    {
+      "name": "Preeti Raman",
+      "department": "Department of Computer Science",
+      "research_focus": "AI in Education, Caring Computing, Knowledge Graphs, Computer Science Education",
+      "email": "praman@torontomu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thecirclelab.cs.torontomu.ca/preeti-raman.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Innovations and Research for Care-centered Learning and Education (CIRCLE) lab",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) Discovery Grant; SSHRC (Social Sciences and Humanities Research Council) Connections Grant",
+      "sample_publications": [
+        "Visualizing course content with knowledge graphs (2026, SIGCSE TS (Special Interest Group on Computer Science Education Technical Symposium))"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Affiliate at MIT Teaching Systems Lab. Focused on Educational Tech + AI.",
+      "sources": [
+        "https://thecirclelab.cs.torontomu.ca/preeti-raman.html",
+        "https://sigcse2026.sigcse.org/profile/preetiraman"
+      ]
+    }
+  ]
+}

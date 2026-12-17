@@ -1,0 +1,193 @@
+{
+  "university": "University of Winnipeg",
+  "short_name": "UWinnipeg",
+  "country": "Canada",
+  "domain": "uwinnipeg.ca",
+  "collected": "2026-07-03",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Sheela Ramanna",
+      "department": "Applied Computer Science",
+      "research_focus": "Natural Language Processing, Multimodal Information Processing, Machine Learning, Tolerance Rough Sets",
+      "email": "s.ramanna@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acs.uwinnipeg.ca/sramanna/",
+      "google_scholar": "https://scholar.google.com/citations?user=cd4SFKEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective graduate students are encouraged to check Grad Studies opportunities on her website",
+      "lab_or_projects": "Computational Intelligence Laboratory (Member)",
+      "funding": "NSERC Discovery/Engage/Alliance/MITACS Accelerate grants",
+      "sample_publications": [
+        "MMLTC : A Novel Tolerance-Based Clustering Framework for Multimodal Sentiment and Harmful Meme Classification in Multilingual Settings (2026, Computational Intelligence)",
+        "Tolerance-based Methods in Natural Language Processing for Large Web Corpora (2020, Information Sciences)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in NLP/multimodal classification using rough sets.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://sciprofiles.com/profile/2009220",
+        "https://www.uwinnipeg.ca/experts-guide/sheela-ramanna.html"
+      ]
+    },
+    {
+      "name": "Michael Beck",
+      "department": "Applied Computer Science",
+      "research_focus": "Generative Diffusion Models, Vision-Language, Multimodal Learning, Digital Agriculture AI",
+      "email": "m.beck@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.michael-beck.info",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TerraByte lab — generating labelled plant data and developing generative ML models",
+      "funding": "NSERC Discovery Grant — Optimization of data and their collection processes for machine learning applications in digital agriculture",
+      "sample_publications": [
+        "Generative diffusion models for agricultural AI: plant image generation, indoor-to-outdoor translation, and expert preference alignment (2025, Preprint/arXiv)",
+        "Visualizing Feature Maps for Model Selection in Convolutional Neural Networks (2021, CVPPA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-lead of TerraByte. Strong focus on generative AI (diffusion models) and multimodal computer vision.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://terrabyte.acs.uwinnipeg.ca/",
+        "https://www.acs.uwinnipeg.ca/mbeck/"
+      ]
+    },
+    {
+      "name": "Christopher Henry",
+      "department": "Applied Computer Science",
+      "research_focus": "Deep Learning, Generative Diffusion Models, Digital Agriculture, Multimodal Remote Sensing",
+      "email": "ch.henry@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://terrabyte.acs.uwinnipeg.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TerraByte lab — Machine learning applications in agriculture",
+      "funding": "NSERC Discovery",
+      "sample_publications": [
+        "Generative diffusion models for agricultural AI: plant image generation, indoor-to-outdoor translation, and expert preference alignment (2025, Preprint)",
+        "Fusarium head blight detection, spikelet estimation, and severity assessment in wheat using 3D convolutional neural networks (2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-lead of the TerraByte lab alongside Michael Beck.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://cafamap.ca/directory/christopher-henry-university-of-winnipeg/"
+      ]
+    },
+    {
+      "name": "Qian Liu",
+      "department": "Applied Computer Science",
+      "research_focus": "Multi-modal Data Integration, Interpretable AI, Medical VQA/Imaging, Radiogenomics",
+      "email": "qi.liu@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acs.uwinnipeg.ca/liu-qi/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab explicitly notes accepting graduate students; contact via email to explore opportunities",
+      "lab_or_projects": "Liu Lab — Multimodal AI and bioinformatics",
+      "funding": "NSERC Discovery Grant / MMSF — Extracellular vesicle-based risk model for neurodegeneration with AI-enhanced radiogenomics",
+      "sample_publications": [
+        "Dual-Transformer Cross-Attention Framework for Alzheimer's disease detection via dPTE-Guided EEG channel selection and multi-modal integration (2026, Biomedical Signal Processing and Control)",
+        "PolyGraphCL: A Multi-View Graph Contrastive Learning Framework for Grain-Level Fatigue Damage Prediction in Polycrystalline Materials (2025, IEEE Sensors Journal)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works heavily in multimodal AI applications for the medical domain.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://www.acs.uwinnipeg.ca/liu-qi/"
+      ]
+    },
+    {
+      "name": "Camilo Valderrama",
+      "department": "Applied Computer Science",
+      "research_focus": "Affective Computing, Multimodal Emotion Recognition, Deep Learning, Medical AI",
+      "email": "c.valderrama@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/camilovalderrama/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Emotion Recognition AI / Deep Learning for Clinical Domains",
+      "funding": "NSERC Discovery Grant — Enhancing Subject-Independent Emotion Recognition Through Dynamic Brain Lateralization",
+      "sample_publications": [
+        "Dual-Transformer Cross-Attention Framework for Alzheimer's disease detection via dPTE-Guided EEG channel selection and multi-modal integration (2026, Biomedical Signal Processing and Control)",
+        "Evaluating the Impact of Demographic Factors on Subject-Independent EEG-Based Emotion Recognition Approaches (2025, ICICET)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works in affective computing/emotion recognition using ML and multimodal integration.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://sites.google.com/view/camilovalderrama/"
+      ]
+    },
+    {
+      "name": "Oluwasola Mary Adedayo",
+      "department": "Applied Computer Science",
+      "research_focus": "Digital Forensics AI, Document Understanding, NLP in Cybersecurity",
+      "email": "m.adedayo@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.maryadedayo.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Explainable Machine Learning Agent for Forged Document Detection in E-Communication and Educational Services (2026)",
+        "Cryptographic Techniques for Data Privacy in Digital Forensics (2026)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Her work in digital forensics incorporates NLP and text extraction techniques, but is mostly cybersecurity-oriented.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://www.maryadedayo.com/"
+      ]
+    },
+    {
+      "name": "Yangjun Chen",
+      "department": "Applied Computer Science",
+      "research_focus": "LLM-assisted Information Retrieval, Data Mining, Database Systems",
+      "email": "y.chen@uwinnipeg.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acs.uwinnipeg.ca/ychen2/",
+      "google_scholar": "https://scholar.google.com/citations?user=y3uFj-sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Grants",
+      "sample_publications": [
+        "Using a large language model (LLM) GPT-4 for sentence extraction, which greatly improves the performance of downstream ICD code classification (2024, ASTESJ)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Legacy/borderline. Core background is DB/Graph Theory, but recent papers explicitly utilize large language models (GPT-4) for data mining and sentence extraction.",
+      "sources": [
+        "https://www.acs.uwinnipeg.ca/people/faculty_staff",
+        "https://www.acs.uwinnipeg.ca/ychen2/"
+      ]
+    }
+  ]
+}

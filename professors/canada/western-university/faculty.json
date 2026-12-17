@@ -1,0 +1,430 @@
+{
+  "university": "Western University",
+  "short_name": "Western",
+  "country": "Canada",
+  "domain": "uwo.ca",
+  "collected": "2026-07-02",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Boyu Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning theory, Foundation Models, Large Language Models (LLM), Chain-of-Thought (CoT) distillation, Vision-Language Models",
+      "email": "bwang@csd.uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/borriewang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — NSERC Discovery Grant funded; actively recruiting PhDs (Mentions 1st year PhDs in 2025/2026 updates)",
+      "lab_or_projects": "Trustworthy foundation models and agentic AI systems",
+      "funding": "NSERC Discovery Grant [Mar 2026]",
+      "sample_publications": [
+        "ZETA: Leveraging Z-order Curves for Efficient Top-k Attention (2025, ICLR)",
+        "PRompt-Assisted Domain-Adversarial fine-tuning (PRADA) (2025, arXiv)",
+        "Transfer Learning via Minimizing the Performance Gap Between Domains (2019, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://www.csd.uwo.ca/people/faculty/bios/wang.html",
+        "https://sites.google.com/site/borriewang/"
+      ]
+    },
+    {
+      "name": "Charles Ling",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM reasoning, Chain-of-Thought (CoT) prompt tuning, Natural Language Processing, Machine Learning",
+      "email": "charles.ling@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "PRompt-Assisted Domain-Adversarial fine-tuning (PRADA) (2025, arXiv)",
+        "Evaluating SQL Understanding in Large Language Models (2024, ResearchGate)",
+        "ZETA: Leveraging Z-order Curves for Efficient Top-k Attention (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Fellow of Canadian Academy of Engineering. Co-supervises students with Boyu Wang.",
+      "sources": [
+        "https://www.csd.uwo.ca/people/faculty/index.html",
+        "https://arxiv.org/html/2501.09804v1"
+      ]
+    },
+    {
+      "name": "Yalda Mohsenzadeh",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models (VLM), NLP, Representational alignment between transformers and the brain",
+      "email": "ymohsenz@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mohsenzadehlab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'She supervises graduate students in the Vision and Memory Laboratory and is currently available for doctoral mentorship in artificial intelligence.'",
+      "lab_or_projects": "Vision and Memory Laboratory (Understanding computational principles of visual intelligence using DNNs/LLMs)",
+      "funding": "Ontario Early Researcher Award (2025)",
+      "sample_publications": [
+        "Shared representations of human actions across vision and language (2024, Neuropsychologia)",
+        "Investigating the role of modality and training objective on representational alignment between transformers and the brain (2024, UniReps)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate. Core member of the Brain and Mind Institute.",
+      "sources": [
+        "https://www.csd.uwo.ca/people/faculty/bios/mohsenzadeh.html",
+        "https://expertise.uwo.ca/1887-yalda-mohsenzadeh",
+        "https://arxiv.org/pdf/2510.17833"
+      ]
+    },
+    {
+      "name": "Agustinus Kristiadi",
+      "department": "Department of Computer Science",
+      "research_focus": "Uncertainty Quantification in LLMs and Foundation Models, Probabilistic Machine Learning",
+      "email": "akristi@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=_1qe2mYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Sober Look at LLMs for Material Discovery: Are They Actually Good for Bayesian Optimization Over Molecules? (2024, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://csd.uwo.ca/people/faculty/bios/akristi.html",
+        "https://vectorinstitute.ai/team/agustinus-kristiadi/"
+      ]
+    },
+    {
+      "name": "Atrisha Sarkar",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Human-centric multiagent systems, LLM-based generative agents, Behavioural Game Theory",
+      "email": "asarka27@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://atrisha.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Joining as a TT faculty... starting Jan, 2025', heads the Humans and Autonomous Agents Lab.",
+      "lab_or_projects": "Humans and Autonomous Agents Lab (Leveraging LLMs and formal simulation frameworks to model human behavior)",
+      "funding": null,
+      "sample_publications": [
+        "LLM-based generative agents that have capacity for cooperative behaviour (2024, arXiv)",
+        "Revealed multi-objective utility aggregation in human driving (2023, AAMAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at Schwartz Reisman Institute for Technology and Society.",
+      "sources": [
+        "https://atrisha.github.io/",
+        "http://www.eng.uwo.ca/electrical//people/faculty/index.html"
+      ]
+    },
+    {
+      "name": "Mostafa Milani",
+      "department": "Department of Computer Science",
+      "research_focus": "LLMs for structured data, Tabular RAG (Retrieval-Augmented Generation) systems, SQL understanding in LLMs, Data Management",
+      "email": "mostafa.milani@uwo.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.csd.uwo.ca/people/faculty/bios/milani.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising PhD students (e.g., Ramtin Sirjani, starting Sept 2025) on LLMs and Structured Data",
+      "lab_or_projects": "LLMs as Agents for Tabular RAG Systems (Supervising Ramtin Sirjani)",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating SQL Understanding in Large Language Models (2025, EDBT)",
+        "Scalable Oblivious Primitives (2025, USENIX)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "None.",
+      "sources": [
+        "https://www.csd.uwo.ca/~rsirjani/",
+        "https://uwaterloo.ca/data-systems-group/data-systems-seminar-series"
+      ]
+    },
+    {
+      "name": "Yimin Yang",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Vision-Language Models (VLMs), Large Language Models (LLMs), AI for medical imaging",
+      "email": "yimin.yang@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.yang-ailearn.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab actively lists PhD/Master's students working on VLMs and generative models",
+      "lab_or_projects": "Yang's AiLearn Lab (Focus on AI, ML, large language models)",
+      "funding": null,
+      "sample_publications": [
+        "WHAT IS MISSING: INTERPRETABLE RATINGS FOR LARGE LANGUAGE MODEL OUTPUTS (2026, arXiv)",
+        "Vision-Language Models for breast imaging (2025, ISBI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "None.",
+      "sources": [
+        "https://www.yang-ailearn.org/",
+        "https://arxiv.org/pdf/2603.04429"
+      ]
+    },
+    {
+      "name": "Luke Stark",
+      "department": "Faculty of Information and Media Studies",
+      "research_focus": "LLM safety and fairness, AI ethics, Anthropomorphism of LLMs, Affective Computing",
+      "email": "cstark23@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://starkcontrast.co/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Starling Centre for Just Technologies and Just Societies (Co-director)",
+      "funding": "SSHRC Insight Development and Insight Grants; CIFAR Azrieli Global Scholar",
+      "sample_publications": [
+        "Anthropomorphism as Social Affordance: Charting the Co-Animation of Chatbots into Social Agents (2025, AIES)",
+        "Evaluating Language Model Character Traits (2024)",
+        "Algorithmic Harms and Algorithmic Wrongs (2024, FAccT)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CIFAR Global Scholar.",
+      "sources": [
+        "https://starkcontrast.co/",
+        "https://expertise.uwo.ca/1934-charles-luke-stark",
+        "https://arxiv.org/html/2410.04272v1"
+      ]
+    },
+    {
+      "name": "Katarina Grolinger",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Clinical NLP, ClinicalBERT, Sentence-BERT, Machine Learning Applications",
+      "email": "kgroling@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair (Tier 2) in Engineering Applications of Machine Learning",
+      "sample_publications": [
+        "Benchmarking classical and contextual text encoding strategies... for predicting surgical case durations (2026)",
+        "Federated Learning for Sentiment Analysis in Presence of Non-IID Data (2024, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://www.eng.uwo.ca/electrical/faculty/grolinger_k/index.html",
+        "https://www.eng.uwo.ca/electrical/faculty/grolinger_k/docs/Text-Encoding.pdf"
+      ]
+    },
+    {
+      "name": "Apurva Narayan",
+      "department": "Department of Computer Science; Department of Electrical and Computer Engineering",
+      "research_focus": "Safe and Trustworthy AI, LLM security, Software Engineering AI, Explainable AI",
+      "email": "apurva.narayan@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://a-narayan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=e5OCZ1cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently supervising 18 graduate and undergraduate researchers, mentoring active students.",
+      "lab_or_projects": "Intelligent Data Science Lab (IDSL)",
+      "funding": "Over CAD 8 million in research funding across 21 grants (including General Motors, MDA)",
+      "sample_publications": [
+        "Evaluating Word Embedding Feature Extraction Techniques For Host-Based Intrusion Detection (2023, Discover Data)",
+        "Agents of Diffusion: Enhancing Diffusion Language Models with Multi-Agent Reinforcement Learning for Structured Data Generation (2026, AAMAS)",
+        "SCMRAG: Self-Corrective Multihop Retrieval Augmented Generation System for LLM Agents (2025, AAMAS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS and ECE.",
+      "sources": [
+        "https://space.uwo.ca/people/our-members/narayan-apurva/index.html",
+        "https://a-narayan.github.io/"
+      ]
+    },
+    {
+      "name": "Victoria Rubin",
+      "department": "Faculty of Information and Media Studies",
+      "research_focus": "Natural Language Processing (NLP), Deception detection, Information Retrieval, Fake News detection",
+      "email": "vrubin@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://victoriarubin.fims.uwo.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language & Information Technology Research Lab (LiT.RL)",
+      "funding": null,
+      "sample_publications": [
+        "Bing chat: The future of search engines? (2023, ASIST)",
+        "ChatGPT Media Coverage Metrics; Initial Examination (2023)",
+        "Fake News or Truth? Using Satirical Cues to Detect Potentially Misleading News (2016)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "None.",
+      "sources": [
+        "https://www.fims.uwo.ca/people/profiles/victoria_l_rubin.html",
+        "https://www.researchgate.net/lab/Victoria-Rubins-Language-Information-Technology-Research-Lab-LiTRL-Victoria-Rubin"
+      ]
+    },
+    {
+      "name": "Anwar Haque",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity, LLMs in SOC (Security Operations Center) workflow, IoT (Internet of Things) Security with Explainable AI and LLMs",
+      "email": "ahaque32@uwo.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.csd.uwo.ca/people/faculty/bios/haque.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "An Adaptive End-to-End IoT Security Framework Using Explainable AI and LLMs (2024)",
+        "Autonomous Cyber Incident Response Using Reasoning and Action (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Received Western Faculty Scholar Award (2025).",
+      "sources": [
+        "https://www.csd.uwo.ca/",
+        "https://www.researchgate.net/publication/384245839_An_Adaptive_End-to-End_IoT_Security_Framework_Using_Explainable_AI_and_LLMs"
+      ]
+    },
+    {
+      "name": "Angela Roberts",
+      "department": "Department of Computer Science; School of Communication Sciences and Disorders",
+      "research_focus": "Clinical NLP, Speech disfluency detection, Cognitive aging models, Multimodal AI",
+      "email": "angela.roberts@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language & Communication in Aging and Neurodegeneration Research Group",
+      "funding": "CIHR, NIH, Ontario Brain Institute, Tier 2 Canada Research Chair",
+      "sample_publications": [
+        "Enabling Off-the-Shelf Disfluency Detection and Categorization for Pathological Speech (2026/2022, Interspeech)",
+        "Automatically detecting errors and disfluencies in read speech to predict cognitive impairment (2021)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS and CSD.",
+      "sources": [
+        "https://www.uwo.ca/fhs/csd//about/faculty/roberts_a.html",
+        "https://www.isca-archive.org/interspeech_2022/romana22_interspeech.pdf"
+      ]
+    },
+    {
+      "name": "Daniel Lizotte",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical Informatics, Explainable AI in CDSS (Clinical Decision Support Systems), NLP for public health",
+      "email": "dlizotte@uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Explainable AI for Clinical Decision Support Systems: Literature Review, Key Gaps, and Research Synthesis (2025)",
+        "IRVINE: An Interactive Visualization for Spontaneous Reporting Systems Databases (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://www.csd.uwo.ca/misc/outlines/2023-Winter/CS4417-b-9117-b-9647-b.pdf",
+        "https://www.researchgate.net/publication/396998685_Explainable_AI_for_Clinical_Decision_Support_Systems_Literature_Review_Key_Gaps_and_Research_Synthesis"
+      ]
+    },
+    {
+      "name": "Mark Daley",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Diplomacy, Neural Networks, AI policy, Large Language Models applications",
+      "email": "daley@csd.uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://daleylab.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am currently looking for graduate students who are interested in working at the interface of AI, diplomacy, and international relations.'",
+      "lab_or_projects": "Daley Lab (Modelling natural and machine intelligence)",
+      "funding": "NSERC Scholar in Residence in Artificial Intelligence",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Chief AI Officer at Western University. Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://daleylab.org/",
+        "https://www.csd.uwo.ca/people/faculty/bios/daley.html"
+      ]
+    },
+    {
+      "name": "Robert E. Mercer",
+      "department": "Department of Computer Science",
+      "research_focus": "Argumentation mining, NLP, Information Extraction",
+      "email": "mercer@csd.uwo.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Use of claim graphing and argumentation schemes in biomedical literature (2020)",
+        "Multilingual corpus creation for multilingual semantic similarity task (2020)",
+        "Multi-channel convolutional neural network for Twitter emotion and sentiment recognition (2019, NAACL)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Professor Emeritus (Supervising). Vector Institute Emeritus Faculty Affiliate.",
+      "sources": [
+        "https://www.csd.uwo.ca/people/faculty/bios/mercer.html",
+        "https://www.researchgate.net/profile/Robert-Mercer-2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "university": "University of Pennsylvania",
+  "short_name": "Penn",
+  "country": "United States",
+  "domain": "upenn.edu",
+  "us_news_cs_rank": 16,
+  "collected": "2026-06-28",
+  "professor_count": 25,
+  "professors": [
+    {
+      "name": "Chris Callison-Burch",
+      "department": "Computer and Information Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Vision-Language Models, Crowdsourcing",
+      "email": "ccb@upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.upenn.edu/~ccb/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Molmo and PixMo; Media Bias Detector",
+      "funding": "Sloan Research Fellow, Google, Microsoft, Amazon, Facebook, DARPA, IARPA, NSF",
+      "sample_publications": [
+        "Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation (2025, ACL)",
+        "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models (2025, CVPR)",
+        "ReDel: A Toolkit for LLM-Powered Recursive Multi-Agent Systems (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary faculty for Penn NLP. Directs Penn's Online Master of Science in Engineering in AI program.",
+      "sources": [
+        "https://www.cis.upenn.edu/~ccb/",
+        "https://nlp.cis.upenn.edu/"
+      ]
+    },
+    {
+      "name": "Dan Roth",
+      "department": "Computer and Information Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Information Extraction, Large Language Models, Probabilistic Reasoning",
+      "email": "danroth@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.upenn.edu/~danroth/contact.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Amazon Titan Models, Amazon Q, OCI Generative AI NL2SQL (Chief AI Scientist at Oracle)",
+      "funding": null,
+      "sample_publications": [
+        "OCI Generative AI Tops Spider 2.0 Lite, Strengthening its NL2SQL leadership for Enterprise Data (2026, Oracle AI Research)",
+        "Zero-shot learning in natural language processing (2008, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneer in NLP and Machine Learning. Chief AI Scientist at Oracle; previously VP at AWS AI.",
+      "sources": [
+        "https://www.cis.upenn.edu/~danroth/contact.html",
+        "https://nlp.cis.upenn.edu/"
+      ]
+    },
+    {
+      "name": "Mark Yatskar",
+      "department": "Computer and Information Science",
+      "research_focus": "Natural Language Processing, Computer Vision, Fairness in Machine Learning, Vision-Language Models",
+      "email": "myatskar@cis.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cis.upenn.edu/~myatskar/",
+      "website": "https://www.cis.upenn.edu/~myatskar/",
+      "google_scholar": "https://scholar.google.com/citations?user=6RxMYNEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Mark-Yatskar/2064210",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Every year, I am looking for at least one new PhD student.",
+      "lab_or_projects": "Language Model Guided Bottlenecks, Synthetic Data from LLM Code",
+      "funding": "Allen Institute for Artificial Intelligence Young Investigator Award",
+      "sample_publications": [
+        "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models (2025, CVPR)",
+        "Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation (2025, ACL)",
+        "VisualBERT: A Simple and Performant Baseline for Vision and Language (2019, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research spans NLP, computer vision, and fairness in machine learning, exploring how language structures visual perception.",
+      "sources": [
+        "https://www.cis.upenn.edu/~myatskar/",
+        "https://scholar.google.com/citations?user=6RxMYNEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Lyle Ungar",
+      "department": "Computer and Information Science; Bioengineering; OID; Psychology",
+      "research_focus": "Statistical Natural Language Processing, Deep Learning, Affective Computing, Social Media Psychology",
+      "email": "ungar@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.upenn.edu/~ungar/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "World Well-Being Project",
+      "funding": null,
+      "sample_publications": [
+        "The assessment of psychological richness, meaning, and happiness with social media text data (2026, PLOS ONE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments. Focuses on social media text mining for psychological and medical research.",
+      "sources": [
+        "https://www.cis.upenn.edu/~ungar/",
+        "https://www.wwbp.org/people"
+      ]
+    },
+    {
+      "name": "Jiatao Gu",
+      "department": "Computer and Information Science; Electrical and Systems Engineering",
+      "research_focus": "Generative ML, Large Language Models, Multimodal Generative Models, Vision/3D",
+      "email": "jgu32@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://jiataogu.me/",
+      "website": "https://jiataogu.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am actively recruiting self-motivated PhD students, visiting students, and research interns.",
+      "lab_or_projects": "ASSET Center, GRASP Lab",
+      "funding": "Apple MLR",
+      "sample_publications": [
+        "PointAction: 3D Points as Universal Action Representations for Robot Control (2026, arXiv)",
+        "Normalizing Trajectory Models (2026, ICML)",
+        "Pi-E-Flow: Uncertainty-Guided Flow Distillation for Autoregressive Video Generation (2026, SPIGM @ ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Works part-time as a Staff Research Scientist at Apple MLR.",
+      "sources": [
+        "https://jiataogu.me/",
+        "https://directory.seas.upenn.edu/jiatao-gu/"
+      ]
+    },
+    {
+      "name": "Mayur Naik",
+      "department": "Computer and Information Science",
+      "research_focus": "Programming Languages, Artificial Intelligence, Neurosymbolic Programming, LLMs for Code",
+      "email": "mhnaik@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.upenn.edu/~mhnaik/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scallop neurosymbolic programming language; ASSET Center",
+      "funding": null,
+      "sample_publications": [
+        "TorchQL: A Programming Framework for Integrity Constraints in Machine Learning (2024, OOPSLA)",
+        "Scallop: A Language for Neurosymbolic Programming (2023, PLDI)",
+        "Neurosymbolic Programming in Scallop (2023, PLDI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Instructor for CIS 7000: Large Language Models (Fall 2024).",
+      "sources": [
+        "https://www.cis.upenn.edu/~mhnaik/",
+        "https://llm-class.github.io/syllabus.html"
+      ]
+    },
+    {
+      "name": "Osbert Bastani",
+      "department": "Computer and Information Science",
+      "research_focus": "Trustworthy Machine Learning, Code Generation, LLM Agents, Reinforcement Learning",
+      "email": "obastani@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://obastani.github.io/",
+      "website": "https://obastani.github.io/docs/teaching.pdf",
+      "google_scholar": "https://scholar.google.com/citations?user=cxYepGkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Eureka, PIE dataset, Quasar programming language",
+      "funding": null,
+      "sample_publications": [
+        "Eureka: Human-level reward design via coding large language models (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on using LLMs for program optimization and reward design in RL.",
+      "sources": [
+        "https://scholar.google.com/citations?user=cxYepGkAAAAJ&hl=en",
+        "https://computerscience.uchicago.edu/events/event/osbert-bastani-penn-unlocking-the-potential-of-coding-llms/"
+      ]
+    },
+    {
+      "name": "Eric Wong",
+      "department": "Computer and Information Science",
+      "research_focus": "Reliable Machine Learning, LLM Safety, Jailbreaking Large Language Models, AI Alignment",
+      "email": "exwong@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://riceric22.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=pWnTMRkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Brachio Lab (debugging machine learning); FIX benchmark",
+      "funding": null,
+      "sample_publications": [
+        "Jailbreaking black box large language models in twenty queries (2025, SaTML)",
+        "Overfitting in adversarially robust deep learning (2020, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://riceric22.github.io/",
+        "https://scholar.google.com/citations?user=pWnTMRkAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Sharath Chandra Guntuku",
+      "department": "Computer and Information Science; Annenberg School for Communication",
+      "research_focus": "NLP for Public Health, Medical NLP, Mental Health NLP, Social Media Analysis",
+      "email": "sharathg@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sharathg.cis.upenn.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=76_hrfUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Listening Lab",
+      "funding": "Over $5.1 million USD from NIH, Penn Global, World Bank Group",
+      "sample_publications": [
+        "The assessment of psychological richness, meaning, and happiness with social media text data (2026, PLOS ONE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Email de-obfuscated from profile.",
+      "sources": [
+        "https://sharathg.cis.upenn.edu/",
+        "https://ldi.upenn.edu/fellows/fellows-directory/sharath-chandra-guntuku-phd/"
+      ]
+    },
+    {
+      "name": "Dinesh Jayaraman",
+      "department": "Computer and Information Science",
+      "research_focus": "Vision-Language Representations, Robotics, Reinforcement Learning",
+      "email": "dineshj@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://sites.google.com/view/penn-data-driven-robotics/home",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=QxLpghAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-Language-Action models, LIV",
+      "funding": null,
+      "sample_publications": [
+        "SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning (2026, arXiv)",
+        "Eureka: Human-level reward design via coding large language models (2024, ICLR)",
+        "LIV: Language-Image Representations and Rewards for Robotic Control (2023, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on multimodal representations for robotic control.",
+      "sources": [
+        "https://scholar.google.com/citations?user=QxLpghAAAAAJ&hl=en",
+        "https://penn-pal-lab.github.io/LIV/"
+      ]
+    },
+    {
+      "name": "Lingjie Liu",
+      "department": "Computer and Information Science",
+      "research_focus": "3D Scene Generation, Vision-Language, Text-to-3D, Neural Rendering",
+      "email": "lingjie.liu@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lingjie0206.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — There are multiple open research positions in my Lab.",
+      "lab_or_projects": "Penn Computer Graphics Lab, GRASP Lab",
+      "funding": null,
+      "sample_publications": [
+        "Text2Interact: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation (2026, ICLR)",
+        "Zero-1-to-G: Taming Pretrained 2D Diffusion Model for Direct 3D Generation (2025, TMLR)",
+        "DressCode: Autoregressively Sewing and Generating Garments from Text Guidance (2024, OpenReview)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://lingjie0206.github.io/",
+        "https://directory.seas.upenn.edu/lingjie-liu/"
+      ]
+    },
+    {
+      "name": "Andrew Head",
+      "department": "Computer and Information Science",
+      "research_focus": "Human-Computer Interaction, LLMs for code comprehension, AI for scholarly reading",
+      "email": "head@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://directory.seas.upenn.edu/andrew-head/",
+      "website": "https://andrewhead.info/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I will be recruiting Ph.D. students this upcoming (Dec. '26) application season.",
+      "lab_or_projects": "Penn HCI, Intelligent interfaces for scholarly reading, Interactive programming tutorials",
+      "funding": null,
+      "sample_publications": [
+        "ToneWars: Connecting Language Learners and Native Speakers through Collaborative Mobile Games (2014, ITS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on NLP and HCI intersections; collaborates with Penn NLP.",
+      "sources": [
+        "https://andrewhead.info/",
+        "https://pennhci.com/people/"
+      ]
+    },
+    {
+      "name": "Jacob Gardner",
+      "department": "Computer and Information Science",
+      "research_focus": "Probabilistic Machine Learning, Agentic AI, LLMs for scientific discovery",
+      "email": "jacobrg@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jacobrgardner.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0gkajvEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking to join? I am looking for PhD students for the Fall 2025 application / Fall 2026 start cycle, particularly those interested in... Using Agentic AI and LLMs scientific discovery",
+      "lab_or_projects": "AI for drug discovery, Bayesian optimization",
+      "funding": "NSF CAREER Award (2022)",
+      "sample_publications": [
+        "Discovering Many Diverse Solutions with Bayesian Optimization (2023, AISTATS)",
+        "Local Latent Space Bayesian Optimization over Structured Inputs (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://jacobrgardner.github.io/",
+        "https://scholar.google.com/citations?user=0gkajvEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pranam Chatterjee",
+      "department": "Bioengineering; Computer and Information Science",
+      "research_focus": "Protein Language Models, Generative Sequence Modeling, AI for Biology",
+      "email": "pranam@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Programmable Biology Group",
+      "funding": "NIH and foundation grants (EndAxD, CHDI Foundation, The Hartwell Foundation)",
+      "sample_publications": [
+        "PTM-Mamba: a PTM-aware protein language model with bidirectional gated Mamba blocks (2025, Nature Methods)",
+        "EvoFlow-RNA: Generating and Representing non-coding RNA with a Language Model (2025, ICLR)",
+        "AI-Designed Peptides as Tools for Biochemistry (2026, ACS Biochemistry)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment with Bioengineering.",
+      "sources": [
+        "https://orcid.org/0000-0003-3957-8478",
+        "https://directory.seas.upenn.edu/pranam-chatterjee/"
+      ]
+    },
+    {
+      "name": "Jiayuan Mao",
+      "department": "Computer and Information Science",
+      "research_focus": "NLP, Robotics, Neuro-Symbolic Concepts, Vision-Language",
+      "email": "jiayuanm@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://jiayuanm.com/",
+      "website": "https://jiayuanm.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I'm recruiting PhD students this application cycle (Fall 2026).",
+      "lab_or_projects": "Frontier AI & Robotics (Amazon)",
+      "funding": null,
+      "sample_publications": [
+        "Agent Workflow Memory (2025, ICML)",
+        "Infer Human's Intentions Before Following Natural Language Instructions (2025, AAAI)",
+        "One-Shot Manipulation Strategy Learning by Making Contact Analogies (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (Fall 2026), currently listed in the active department directory.",
+      "sources": [
+        "https://jiayuanm.com/",
+        "https://directory.seas.upenn.edu/computer-and-information-science/"
+      ]
+    },
+    {
+      "name": "Rene Vidal",
+      "department": "Electrical and Systems Engineering; Radiology; Computer and Information Science; Statistics and Data Science",
+      "research_focus": "LLM Hallucinations, Adversarial Prompt Generation, Computer Vision, Deep Learning Theory",
+      "email": "vidalr@upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://vision.jhu.edu/rvidal.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Innovation in Data Engineering and Science (IDEAS)",
+      "funding": "NSF-Simons Collaboration (THEORINET), ONR Young Investigator Award, NSF CAREER Award",
+      "sample_publications": [
+        "SECA: Semantically Equivalent and Coherent Attacks for Eliciting LLM Hallucinations (2025, NeurIPS)",
+        "Beyond Test-Time Memory: State-Space Optimal Control for LLM Reasoning (2026, ICML)",
+        "REALISTA: Realistic Latent Adversarial Attacks that Elicit LLM Hallucinations (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Rachleff and Penn Integrates Knowledge (PIK) University Professor. Dual appointments span engineering, radiology, and statistics.",
+      "sources": [
+        "http://vision.jhu.edu/rvidal.html",
+        "https://www.med.upenn.edu/apps/faculty/index.php/g275/p9684356"
+      ]
+    },
+    {
+      "name": "Weijie Su",
+      "department": "Statistics and Data Science; Computer and Information Science",
+      "research_focus": "Statistical Foundations of LLMs, Privacy-Preserving Machine Learning, LLM Watermarking, RLHF Bias",
+      "email": "suw@wharton.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.weijie-su.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Uhf4nBkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Penn Research in Machine Learning (PRiML) Center",
+      "funding": null,
+      "sample_publications": [
+        "Optimal Detection for Language Watermarks with Pseudorandom Collision (2024, Preprint)",
+        "A Law of Next-Token Prediction in Large Language Models (2024, Preprint)",
+        "Statistical Impossibility and Possibility of Aligning LLMs with Human Preferences (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-Director of the Penn Research in Machine Learning (PRiML) Center. Primary appointment in Wharton Statistics.",
+      "sources": [
+        "https://www.weijie-su.com/",
+        "https://statistics.wharton.upenn.edu/profile/suw/"
+      ]
+    },
+    {
+      "name": "Aaron Roth",
+      "department": "Computer and Information Science; Statistics and Data Science",
+      "research_focus": "Algorithmic Fairness, Differential Privacy, LLM Membership Inference Attacks, Game Theory",
+      "email": "aaroth@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.upenn.edu/~aaroth/",
+      "google_scholar": "https://scholar.google.com/citations?user=kLUQrrYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Warren Center for Network and Data Sciences; PRiML",
+      "funding": "PECASE, Sloan Research Fellowship, NSF CAREER Award, Google Faculty Research Award, Amazon Research Award",
+      "sample_publications": [
+        "Order of Magnitude Speedups for LLM Membership Inference (2024, EMNLP)",
+        "Multicalibration for Confidence Scoring in LLMs (2024, ICML)",
+        "Alignment via Competition: Emergent Alignment from Differently Misaligned Agents (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Henry Salvatori Professor. Amazon Scholar at AWS. Focuses heavily on the privacy vulnerabilities of LLMs.",
+      "sources": [
+        "https://www.cis.upenn.edu/~aaroth/",
+        "https://scholar.google.com/citations?user=kLUQrrYAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Hamed Hassani",
+      "department": "Electrical and Systems Engineering; Computer and Information Science; Statistics and Data Science",
+      "research_focus": "Machine Learning, LLM Robustness, Jailbreaking Attacks, AI Safety",
+      "email": "hassani@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=M9V6y-0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "AFOSR Young Investigator Award, NSF CAREER Award, Intel Rising Star Award",
+      "sample_publications": [
+        "SmoothLLM: Defending large language models against jailbreaking attacks (2023, NeurIPS)",
+        "Linear convergence in federated learning: Tackling client heterogeneity and sparse gradients (2021, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior Research Scientist at Google. Co-developed the SmoothLLM algorithm for jailbreak defense.",
+      "sources": [
+        "https://scholar.google.com/citations?user=M9V6y-0AAAAJ&hl=en",
+        "https://asset.seas.upenn.edu/event/hamed-hassani-university-of-pennsylvania/"
+      ]
+    },
+    {
+      "name": "Michael Kearns",
+      "department": "Computer and Information Science",
+      "research_focus": "Ethical Algorithms, LLM Fairness, Machine Unlearning, Algorithmic Game Theory",
+      "email": "mkearns@cis.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cis.upenn.edu/~mkearns/",
+      "website": "https://www.cis.upenn.edu/~mkearns/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/78/6858",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Improving LLM Group Fairness on Tabular Data via In-Context Learning (2024, AIES)",
+        "Intersectional Fairness in Reinforcement Learning with Large State and Constraint Spaces (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "National Center Chair. Amazon Scholar. Author of 'The Ethical Algorithm'.",
+      "sources": [
+        "https://www.cis.upenn.edu/~mkearns/",
+        "https://dblp.org/pid/78/6858"
+      ]
+    },
+    {
+      "name": "Ani Nenkova",
+      "department": "Computer and Information Science",
+      "research_focus": "Computational Linguistics, Affect Recognition, Text Summarization, Document Image Understanding",
+      "email": "nenkova@seas.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cis.upenn.edu/~nlp/corpora/scinewscorpus.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Adobe Research",
+      "funding": null,
+      "sample_publications": [
+        "PDFTriage: Question Answering over Long, Structured Documents (2024, EMNLP)",
+        "ATLAS: A System for PDF-Centric Human Interaction Data Collection (2024, ACL)",
+        "Learning the Visualness of Text Using Large Vision-Language Models (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Currently on leave to serve as Principal Research Scientist at Adobe Research; retains UPenn association.",
+      "sources": [
+        "https://research.adobe.com/person/ani-nenkova/",
+        "https://en.wikipedia.org/wiki/Ani_Nenkova"
+      ]
+    },
+    {
+      "name": "Pratik Chaudhari",
+      "department": "Electrical and Systems Engineering; Computer and Information Science",
+      "research_focus": "Deep Learning Theory, LLM-based Web Agents, Visual Perception in Robotics",
+      "email": "pratikac@seas.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pratikac.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=c_z5hWEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GRASP Lab, ASSET Center",
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "AgentOccam: A simple yet strong baseline for LLM-based web agents (2025, ICLR)",
+        "Maestro: Orchestrating Robotics Modules with Vision-Language Models for Zero-Shot Generalist Robots (2025, SpaVLE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amazon Scholar at AWS focusing on LLMs.",
+      "sources": [
+        "https://pratikac.github.io/",
+        "https://www.grasp.upenn.edu/people/pratik-chaudhari/"
+      ]
+    },
+    {
+      "name": "Ryan Baker",
+      "department": "Graduate School of Education; Computer and Information Science",
+      "research_focus": "Educational Data Mining, Learning Analytics, Large Language Models in Education",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": "https://learninganalytics.upenn.edu/ryanbaker/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Penn Center for Learning Analytics",
+      "funding": null,
+      "sample_publications": [
+        "ChatGPT-Assisted Codebook Design for Learning Analytics Datasets in Multiple Languages: A Case Study (2026, CCIS)",
+        "De-identifying student personally identifying information in discussion forum posts with large language models (2025, Information and Learning Science)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Joined Adelaide University as primary affiliation in Sept 2025, but retains an Adjunct Professorship at UPenn GSE/CIS.",
+      "sources": [
+        "https://learninganalytics.upenn.edu/ryanbaker/",
+        "https://researchers.adelaide.edu.au/profile/ryan.baker"
+      ]
+    },
+    {
+      "name": "Mark Liberman",
+      "department": "Linguistics; Computer and Information Science",
+      "research_focus": "Phonetics, Prosody, Natural Language Processing, Information Retrieval",
+      "email": "myl@cis.upenn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Linguistic Data Consortium (Director)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Joint appointment. Director of the Linguistic Data Consortium. Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.ling.upenn.edu/people/faculty",
+        "https://nlp.cis.upenn.edu/"
+      ]
+    },
+    {
+      "name": "Charles Yang",
+      "department": "Linguistics; Computer and Information Science",
+      "research_focus": "Language Acquisition, Computational Linguistics, Cognitive Science",
+      "email": "charles.yang@ling.upenn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ling.upenn.edu/~ycharles/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Joint appointment. Legacy/borderline — verify manually.",
+      "sources": [
+        "https://web.sas.upenn.edu/langscience/people/",
+        "https://nlp.cis.upenn.edu/"
+      ]
+    }
+  ]
+}

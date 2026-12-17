@@ -1,0 +1,218 @@
+{
+  "university": "Laurentian University",
+  "short_name": "Laurentian",
+  "country": "Canada",
+  "domain": "laurentian.ca",
+  "collected": "2026-07-02",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Meng Cheng Lau",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Intelligent mobile robotics, computer vision, humanoid robotics, Vision-Language-Action Models (VLA0M)",
+      "email": "mclau@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/laurentian.ca/limrl/home",
+      "google_scholar": "https://scholar.google.com/citations?user=jxcJG0gAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for LIMRL; openly welcoming students from all disciplines",
+      "lab_or_projects": "Laurentian Intelligent Mobile Robotics Lab (LIMRL) — developing a general-purpose humanoid robot using a Vision-Language-Action Model (VLA0M)",
+      "funding": "IAMGOLD Innovation Fellow; NSERC Discovery Grant / IAMGOLD President's Innovation Fund",
+      "sample_publications": [
+        "Personalizing Education through an Adaptive LMS (Learning Management System) with Integrated LLMs (2025, arXiv)",
+        "Knitting Robots: A Deep Learning Approach for Reverse-Engineering Fabric Patterns (2025, Electronics)",
+        "Optimising facial expression recognition: Comparing ResNet architectures for enhanced performance (2024, Proc. Int. Conf. Control, Dyn. Syst., Robot.)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Director of LIMRL. Excellent match for Area 11 (Robotics & Embodied AI with Language) via active VLA0M research.",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/MCLau",
+        "https://sites.google.com/laurentian.ca/limrl/home",
+        "https://laurentian.ca/research/chairs/mc-lau"
+      ]
+    },
+    {
+      "name": "Kalpdrum Passi",
+      "department": "Department of Mathematics & Computer Science / School of Engineering and Computer Science",
+      "research_focus": "Web Data Management, Machine Learning, Data mining, NLP applied to Hate Speech, LLMs in Education Tech, Bioinformatics",
+      "email": "kpassi@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/46/3527",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Adaptive LMS (Learning Management System) with Integrated LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Personalizing Education through an Adaptive LMS (Learning Management System) with Integrated LLMs (2025, arXiv)",
+        "Nemesis: Neural Mean Teacher Learning-Based Emotion-Centric Speaker (2023, Algorithms)",
+        "A Rule-Based Sentiment Analysis of WhatsApp Reviews in Telugu Language (2022, Smart Innovation)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Actively publishing in applied LLMs (Education) and NLP (Sentiment Analysis, Hate Speech, Emotion-Centric Speakers).",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/kpassi",
+        "https://dblp.org/pid/46/3527",
+        "https://www.researchgate.net/profile/Kalpdrum-Passi"
+      ]
+    },
+    {
+      "name": "Amr Abdel-Dayem",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Computer Vision, Image Segmentation, Deep Learning, Natural Language Processing, Transformer models",
+      "email": "aabdeldayem@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Transformer-Based Regression Models for Reading Complexity",
+      "funding": "NSERC Discovery Grant (2011-2017); Laurentian University Research Fund (LURF)",
+      "sample_publications": [
+        "Transformer-Based Regression Models for Assessing Reading Passage Complexity: A Deep Learning Approach in Natural Language Processing (2024, International Journal of Artificial Intelligence & Applications)",
+        "Evaluation of Sensor Pattern Noise Estimators for Source Camera Identification (2018, WASET)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Recent (2024) publication explicitly applying Transformer models to NLP reading complexity.",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/aabdeldayem",
+        "https://aircconline.com/abstract/ijaia/v15n5/15524ijaia04.html",
+        "https://publications.waset.org/vol/120"
+      ]
+    },
+    {
+      "name": "Sujay Kalakala",
+      "department": "MA Program in Computational Sciences (School of Engineering and Computer Science)",
+      "research_focus": "Natural Language Processing, Sentiment Analysis, Opinion Mining",
+      "email": "skalakala@laurentian.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://laurentian.ca/academics/schools/engineering-and-computer-science/about",
+      "website": "https://www.researchgate.net/profile/Sujay_Kalakala",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Rule-Based Sentiment Analysis of WhatsApp Reviews in Telugu Language (2022, Smart Innovation)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Sessional Faculty. Borderline — applied domain. Co-authored sentiment analysis NLP paper with Kalpdrum Passi.",
+      "sources": [
+        "https://www.researchgate.net/profile/Sujay_Kalakala"
+      ]
+    },
+    {
+      "name": "Jaspreet Bhatia",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Privacy, Natural Language Processing, Software Engineering, Applied Machine Learning",
+      "email": "jbhatia@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.cmu.edu/~jbhatia/",
+      "google_scholar": "https://scholar.google.com/citations?user=_v7BZBYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Analyzing Privacy Policies Using Contextual Integrity Annotations (2018, ArXiv)",
+        "A Theory of Vagueness and Privacy Risk Perception (2016, IEEE)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Listed as Master Lecturer at Laurentian. Also affiliated with Google as a Staff Privacy Engineer. Background at CMU in analyzing natural language for privacy requirements.",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/JBhatia",
+        "https://www.cs.cmu.edu/~jbhatia/"
+      ]
+    },
+    {
+      "name": "Oumar Gueye",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Numerical methods, machine learning, data science, text classification",
+      "email": "ogueye@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Detecting Spam in Emails using Advanced Machine Learning Methods (2022, Thesis supervision)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Master Lecturer. Supervised a 2022 thesis on email spam detection using ML (an NLP classification task), making him borderline for applied NLP.",
+      "sources": [
+        "https://laurentian.ca/academics/schools/engineering-and-computer-science/about",
+        "https://www.scribd.com/document/750455056/FINAL-Thesis-Nirali-Mistry-14-Sep-2022"
+      ]
+    },
+    {
+      "name": "Williams Nwadiugwu",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Industrial IoT (Internet of Things), Wireless networks, AI frameworks, Deep learning, Assistive navigation",
+      "email": "wnwadiugwu@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NeXNet Research Lab — LuVISTA: A Vision-Integrated Semantic & Tiered Assistive Navigation System",
+      "funding": "Canada NSERC Alliance-Mitacs Postdoctoral Grant (2023-2024)",
+      "sample_publications": [
+        "Digital Twin-Assisted Load-Balanced User Association and AoI-Aware Scheduling in IoT (Internet of Things) Networks (2025, IEEE Access)",
+        "Real-time Energy-efficient Deployment of Mobile Sensors in Disaster-prone Locations (2019, Int. J. of Communication Networks)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Project LuVISTA involves 'Semantic' and 'Vision-Integrated' navigation, hinting at multimodal/VLM applications.",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/WNwadiugwu",
+        "https://laurentian.ca/research/highlights/research-week"
+      ]
+    },
+    {
+      "name": "Meysar Zeinali",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "AI-based control systems, Deep Learning, Human Robot Interaction, Object Recognition",
+      "email": "mzeinali@laurentian.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-Based Human-Robot Interaction",
+      "funding": null,
+      "sample_publications": [
+        "Deep Learning-based Robot Control using Recurrent Neural Networks (LSTM (Long Short-Term Memory); GRU (Gated Recurrent Unit)) and Adaptive Sliding Mode Control (2021, CDSR)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research involves Human-Robot Interaction and Deep Learning, tangentially related to Embodied AI.",
+      "sources": [
+        "https://laurentian.ca/academics/faculty-directory/mzeinali"
+      ]
+    }
+  ]
+}

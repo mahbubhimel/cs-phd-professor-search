@@ -1,0 +1,9 @@
+{
+  "name": "Australia",
+  "institutes": {
+    "adelaideuni.edu.au": "Australian Institute for Machine Learning (AIML)",
+    "uts.edu.au": "Australian Artificial Intelligence Institute (AAII)"
+  },
+  "institute_hint": "\"{university} AI research institute\" OR \"{short} NLP group\" (search for it; also check whether the university hosts/co-hosts an ARC Centre of Excellence)",
+  "affiliate_domains": {}
+}

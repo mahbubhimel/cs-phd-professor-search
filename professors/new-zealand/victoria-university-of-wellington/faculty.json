@@ -1,0 +1,468 @@
+{
+  "university": "Victoria University of Wellington",
+  "short_name": "VUW",
+  "country": "New Zealand",
+  "domain": "vuw.ac.nz",
+  "collected": "2026-07-30",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Hui Ma",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Large Language Models, in-context learning, prompt tuning, conceptual modelling, evolutionary resource allocation, AI for service and cloud computing",
+      "email": "hui.ma@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.ecs.vuw.ac.nz/Users/HMa/WebHome",
+      "google_scholar": "https://scholar.google.com/citations?user=jtsKXnwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — lists upcoming VUW scholarship rounds (1 Nov 2026) and CSC (Chinese Scholarship Council) scholarships on personal page",
+      "lab_or_projects": "Artificial Intelligence for Service and Cloud Computing (AI-SCC research group) — Leads the group focusing on ML/AI applications",
+      "funding": "Marsden Fund — New Zealand Royal Society (grant topic not fully specified for 2026)",
+      "sample_publications": [
+        "AsynDBT: asynchronous distributed bilevel tuning for efficient in-context learning with large language models (2026, Scientific Reports)",
+        "Leveraging rule-based NLP to translate textual reports as structured inputs automatically processed by a clinical decision support system (2026, Stud Health Technol Inform)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in 2026 LLM research.",
+      "sources": [
+        "https://people.wgtn.ac.nz/hui.ma",
+        "https://homepages.ecs.vuw.ac.nz/Users/HMa/WebHome",
+        "https://scholar.google.com/citations?user=jtsKXnwAAAAJ"
+      ]
+    },
+    {
+      "name": "Alistair (Ali) Knott",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Social impacts of AI, LLM policy, computational models of language and the brain, AI regulation, cognitive science",
+      "email": "ali.knott@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/ali.knott",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Global Partnership on AI — co-lead of project on Social Media Governance",
+      "funding": null,
+      "sample_publications": [
+        "Sensorimotor Cognition and Natural Language Syntax (2012, MIT Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leading figure in New Zealand AI policy and LLM governance.",
+      "sources": [
+        "https://people.wgtn.ac.nz/ali.knott",
+        "https://www.wgtn.ac.nz/cdsai/our-people"
+      ]
+    },
+    {
+      "name": "Xiaoying Gao",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Text mining, natural language processing, web intelligence, text classification, evolutionary computation",
+      "email": "xiaoying.gao@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/xiaoying.gao",
+      "google_scholar": "https://scholar.google.com/citations?user=6uZY9GIAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/79/86",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicit note: \"Masters Research or PhD student supervision.\"",
+      "lab_or_projects": "Web Intelligence Consortium (WIC) — Key member",
+      "funding": null,
+      "sample_publications": [
+        "Designing genetic programming classifiers with feature selection (2026, ESWA - Expert Systems with Applications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://people.wgtn.ac.nz/xiaoying.gao",
+        "https://scholar.google.com/citations?user=6uZY9GIAAAAJ"
+      ]
+    },
+    {
+      "name": "Irina Elgort",
+      "department": "School of Linguistics and Applied Language Studies (Higher Education)",
+      "research_focus": "NLP for language learning, Large Language Models for text simplification, comprehensible input generation, computational linguistics",
+      "email": "Irina.Elgort@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cad.vuw.ac.nz/wiki/index.php/Irina_Elgort",
+      "google_scholar": "https://scholar.google.com/citations?user=VW_DU3UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicit note on profile: \"Irina welcomes applications for supervision in these areas.\"",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Content Adaptation for Language Learning: A Hybrid AI Approach (2026, EUROCALL - European Association for Computer-Assisted Language Learning)",
+        "Graph-Infused Layers Transformer Language Model (2024, GiLT Preprint)",
+        "Beyond Textbooks: A Novel Workflow for Customized Vocabulary Sheet Generation with Large Language Models (2024, ResearchGate Chapter)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment or interdisciplinary overlap; very active in applying LLMs for EdTech and NLP.",
+      "sources": [
+        "https://people.wgtn.ac.nz/irina.elgort",
+        "https://scholar.google.com/citations?user=VW_DU3UAAAAJ",
+        "https://www.polipapers.upv.es/index.php/eurocall/article/view/23898"
+      ]
+    },
+    {
+      "name": "Junhong Zhao",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Deep learning, NLP, Large Language Models for text simplification, computer vision, speech recognition",
+      "email": "junhong.zhao@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=mrdP-_gAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Content Adaptation for Language Learning: A Hybrid AI Approach (2026, EUROCALL)",
+        "Beyond Textbooks: A Novel Workflow for Customized Vocabulary Sheet Generation with Large Language Models (2025, ResearchGate Chapter)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Collaborates directly with Irina Elgort on LLM text simplification.",
+      "sources": [
+        "https://scholar.google.com/citations?user=mrdP-_gAAAAJ",
+        "https://www.researchgate.net/profile/Junhong-Zhao-2",
+        "https://www.polipapers.upv.es/index.php/eurocall/article/view/23898"
+      ]
+    },
+    {
+      "name": "Mengjie Zhang",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Evolutionary computation, genetic programming, evolutionary deep learning, feature selection, image analysis",
+      "email": "mengjie.zhang@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.ecs.vuw.ac.nz/~mengjie/",
+      "google_scholar": "https://scholar.google.com/citations?user=hLvGrrkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with many PhD students, lists VUW doctoral scholarships",
+      "lab_or_projects": "Te Whiri Kawe / CDSAI — Centre Director; Evolutionary Computation and Machine Learning Research Group (ECRG) Lead",
+      "funding": "MBIE Endeavour Research Program — Cyber-physical seafood systems ($16.28M)",
+      "sample_publications": [
+        "A Survey on Evolutionary Computation Approaches to Feature Selection (2016, IEEE TEVC - IEEE Transactions on Evolutionary Computation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Represents NZ-specific strength in Evolutionary Computation.",
+      "sources": [
+        "https://people.wgtn.ac.nz/mengjie.zhang",
+        "https://homepages.ecs.vuw.ac.nz/~mengjie/",
+        "https://www.wgtn.ac.nz/cdsai/our-people"
+      ]
+    },
+    {
+      "name": "Bing Xue",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Evolutionary computation, feature selection, dimensionality reduction, evolutionary deep learning, machine learning",
+      "email": "Bing.Xue@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.ecs.vuw.ac.nz/~xuebing/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=RILgdb4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly lists Victoria PhD scholarship (next round 1 Nov) and CSC (Chinese Scholarship Council) scholarships for students with GPA A-",
+      "lab_or_projects": "CDSAI Deputy Director; Coordinator of Feature Analysis, Selection, and Learning (FASLIP)",
+      "funding": "Marsden Fund — Evolutionary Automated Design of Deep Convolutional Neural Networks for Image Classification",
+      "sample_publications": [
+        "Particle Swarm Optimization for Feature Selection in Classification (2014, IEEE TEVC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Represents NZ-specific strength in Evolutionary Computation.",
+      "sources": [
+        "https://homepages.ecs.vuw.ac.nz/~xuebing/index.html",
+        "https://en.wikipedia.org/wiki/Bing_Xue",
+        "https://www.wgtn.ac.nz/cdsai/our-people"
+      ]
+    },
+    {
+      "name": "Yi Mei",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Evolutionary Computation for Combinatorial Optimisation, genetic programming, dynamic scheduling, XAI (Explainable Artificial Intelligence)",
+      "email": "yi.mei@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://meiyi1986.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=vTC_7_wAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/74/8046-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"[PhD Vacancy]: I am looking for PhD/MSc/Honours/Summer Research students.\"",
+      "lab_or_projects": "Evolutionary Computation for Combinatorial Optimisation Group (ECCO) — Coordinator",
+      "funding": "VUW Research Excellence Award 2024",
+      "sample_publications": [
+        "Grammar-guided linear genetic programming for dynamic job shop scheduling (2023, GECCO)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Represents NZ-specific strength in Evolutionary Computation.",
+      "sources": [
+        "https://meiyi1986.github.io/",
+        "https://people.wgtn.ac.nz/yi.mei",
+        "https://scholar.google.com/citations?user=vTC_7_wAAAAJ"
+      ]
+    },
+    {
+      "name": "Qi Chen",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Genetic programming, symbolic regression, machine learning theory, evolutionary machine learning",
+      "email": "qi.chen@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=EMB-RXEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising PhD students in ECRG",
+      "lab_or_projects": "Evolutionary Computation and Machine Learning Research Group (ECRG) member",
+      "funding": null,
+      "sample_publications": [
+        "Explainable Artificial Intelligence by Genetic Programming: A Survey (2023, IEEE TEVC)",
+        "Genetic Programming for Multi-output Symbolic Regression (2023, IEEE CEC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Represents NZ-specific strength in Evolutionary Computation.",
+      "sources": [
+        "https://ecs.wgtn.ac.nz/groups/ecrg/researchteam",
+        "https://scholar.google.com/citations?user=EMB-RXEAAAAJ"
+      ]
+    },
+    {
+      "name": "Aaron Chen",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Evolutionary reinforcement learning, multiagent systems, learning classifier systems, cloud and service computing",
+      "email": "aaron.chen@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/aaron.chen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evolutionary Computation for Combinatorial Optimisation Group (ECCO) — Core member",
+      "funding": "VUW Project Grant — Smart Urban Mobility: Multi-Agent Reinforcement Learning for Optimizing Bus Services (2025-2027)",
+      "sample_publications": [
+        "Smart Urban Mobility: Multi-Agent Reinforcement Learning for Optimizing Bus Services (2025, VUW Grant Report)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also known as Gang Chen. Includes reinforcement learning intersections with evolutionary methods.",
+      "sources": [
+        "https://people.wgtn.ac.nz/aaron.chen",
+        "https://ecs.wgtn.ac.nz/groups/ecrg/researchteam"
+      ]
+    },
+    {
+      "name": "Andrew Lensen",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Explainable AI (XAI), genetic programming, unsupervised learning, social/ethical implications of AI",
+      "email": "andrew.lensen@ecs.vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://andrewlensen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=4dzbEUYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LensenMcGavin AI consultancy — responsible AI in Aotearoa",
+      "funding": null,
+      "sample_publications": [
+        "Can genetic programming do manifold learning too? (2024, IEEE TEVC)",
+        "Explainable Artificial Intelligence by Genetic Programming: A Survey (2023, IEEE TEVC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active science communicator on AI ethics and policy.",
+      "sources": [
+        "https://andrewlensen.com/",
+        "https://people.wgtn.ac.nz/andrew.lensen",
+        "https://scholar.google.com/citations?user=4dzbEUYAAAAJ"
+      ]
+    },
+    {
+      "name": "Zhenshou Song",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Large Language Models for industrial optimization, surrogate-assisted evolutionary algorithms, evolutionary multi-objective optimization",
+      "email": "zhenshou.song@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=UCmhmG4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IEEE CIS Task Force on Large Language Models for Industrial Optimization — Member",
+      "funding": null,
+      "sample_publications": [
+        "Balancing Objective Optimization and Constraint Satisfaction in Expensive Constrained Evolutionary Multi-Objective Optimization (2024, IEEE TEVC)",
+        "A Surrogate-Assisted Evolutionary Framework with Regions of Interests based Data Selection for Expensive Constrained Optimization (2023, IEEE SMC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Postdoctoral Fellow / Research Assistant; included due to highly relevant LLM+EC integration work.",
+      "sources": [
+        "https://cis.taskforce.ieee.org/llm4io/",
+        "https://www.wgtn.ac.nz/cdsai/our-people"
+      ]
+    },
+    {
+      "name": "Qurrat Ul Ain",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Computer vision, artificial intelligence, evolutionary computation, genetic programming for medical AI",
+      "email": "qurrat.ul.ain@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=XU2xTtIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automatically diagnosing skin cancers from multimodality images using two-stage genetic programming (2022, IEEE Transactions on Cybernetics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Represents NZ-specific strength in EC applied to Vision/Medical AI.",
+      "sources": [
+        "https://www.wgtn.ac.nz/cdsai/our-people",
+        "https://scholar.google.com/citations?user=XU2xTtIAAAAJ"
+      ]
+    },
+    {
+      "name": "Tiong-Thye Goh",
+      "department": "School of Information Management",
+      "research_focus": "Educational technology, AI and analytics, natural language processing, ChatGPT for computational thinking, AI classification",
+      "email": "tiong.goh@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/tiong.goh",
+      "google_scholar": "https://scholar.google.com/citations?user=1G17jkcAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/57/6226.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am currently available to supervise ONE new Master's on the topic 'AI Driven Creativity in Database Design'\"",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Bridging Theory and Simulation: Using ChatGPT for Computational Thinking Scale Replication Study (2025, IJHCI - International Journal of Human-Computer Interaction)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain; focuses on NLP and LLMs within educational technology.",
+      "sources": [
+        "https://people.wgtn.ac.nz/tiong.goh",
+        "https://www.tandfonline.com/doi/abs/10.1080/10447318.2025.2578402"
+      ]
+    },
+    {
+      "name": "Yvonne Hong",
+      "department": "School of Information Management",
+      "research_focus": "Hybrid learning, artificial intelligence in education",
+      "email": "yvonne.hong@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/yvonne.hong",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Profiles state AI in education but explicit LLM usage is unverified.",
+      "sources": [
+        "https://people.wgtn.ac.nz/yvonne.hong",
+        "https://www.researchgate.net/profile/Yvonne_Hong2"
+      ]
+    },
+    {
+      "name": "Andrew Chalmers",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Computer graphics, computer vision, virtual/augmented reality, machine learning",
+      "email": "andrew.chalmers@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/andrew.chalmers",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DreamFlux — Co-founder of Wellington-based startup",
+      "funding": null,
+      "sample_publications": [
+        "SE360: Semantic Edit in 360° Panoramas via Hierarchical Data Construction (2026, AAAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — adjacent methods. Involved in 2026 AAAI paper utilizing Vision-Language Models (VLM).",
+      "sources": [
+        "https://people.wgtn.ac.nz/andrew.chalmers",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/38356"
+      ]
+    },
+    {
+      "name": "Kevin Shedlock",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Indigenous socio-technical systems, VR/AR, Māori and Pacific IT projects, fuzzy decision making",
+      "email": "kevin.shedlock@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/kevin.shedlock",
+      "google_scholar": "https://scholar.google.com/citations?user=a8Ei0VcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Virtual Worlds Working Group (VWWG)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — adjacent method. Represents NZ-specific strengths (Indigenous tech) but focus leans toward VR rather than pure NLP.",
+      "sources": [
+        "https://people.wgtn.ac.nz/kevin.shedlock",
+        "https://scholar.google.com/citations?user=a8Ei0VcAAAAJ"
+      ]
+    },
+    {
+      "name": "Stephen MacDonell",
+      "department": "School of Engineering and Computer Science",
+      "research_focus": "Software analytics, empirical software engineering, software planning",
+      "email": "stephen.macdonell@vuw.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.wgtn.ac.nz/stephen.macdonell",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Te Whiri Kawe / CDSAI — Co-Director",
+      "funding": "MBIE Horizon Europe Pillar II National Contact Point",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — software engineering AI applications, CDSAI leadership.",
+      "sources": [
+        "https://people.wgtn.ac.nz/stephen.macdonell",
+        "https://www.researchgate.net/profile/Stephen-Macdonell"
+      ]
+    }
+  ]
+}

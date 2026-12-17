@@ -1,0 +1,604 @@
+{
+  "university": "Boston University",
+  "short_name": "BU",
+  "country": "United States",
+  "domain": "bu.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-27",
+  "professor_count": 23,
+  "professors": [
+    {
+      "name": "Aaron Mueller",
+      "department": "Computer Science; Data Science",
+      "research_focus": "NLP, LLM interpretability, robustness, sample efficiency",
+      "email": "amueller@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aaronmueller.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=lhwxXg4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Candidates should have previous research experience in machine learning or NLP, familiarity with PyTorch and HuggingFace",
+      "lab_or_projects": "Methods for improving our understanding of the internal workings of natural language systems",
+      "funding": "National Science Foundation (NSF) award 2530728 and United States–Israel Binational Science Foundation (2025–2028)",
+      "sample_publications": [
+        "From Isolation to Entanglement: When Do Interpretability Methods Identify and Disentangle Known Concepts? (2026, ACL)",
+        "Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate (2026, ACL)",
+        "Missed Causes and Ambiguous Effects: Counterfactuals Pose Challenges for Interpreting Neural Networks (2024, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/cs/profiles/aaron-mueller/",
+        "https://aaronmueller.github.io/"
+      ]
+    },
+    {
+      "name": "Najoung Kim",
+      "department": "Linguistics; Computer Science",
+      "research_focus": "Meaning and generalization in humans and LLMs, computational semantics, natural language processing",
+      "email": "najoung@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://najoung.kim/",
+      "google_scholar": "https://scholar.google.es/citations?user=Uod-_B8AAAAJ&hl=es",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "tinlab",
+      "funding": "NSF Doctoral Dissertation Research Improvement Grant BCS-2041221 ($12,771)",
+      "sample_publications": [
+        "Do Language Models Track Entities Across State Changes? (2026, ICML)",
+        "RExBench (2026, ACL)",
+        "Death of the Novel(ty): Beyond n-Gram Novelty as a Metric for Textual Creativity (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.bu.edu/cs/profiles/najoung-kim/",
+        "https://najoung.kim/"
+      ]
+    },
+    {
+      "name": "Kate Saenko",
+      "department": "Computer Science",
+      "research_focus": "Vision and Language Understanding, VLM, domain adaptation, dataset bias",
+      "email": "saenko@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ai.bu.edu/ksaenko.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — Note to prospective students: I am currently not taking on new advisees",
+      "lab_or_projects": "Computer Vision and Learning Group",
+      "funding": "$2 million DARPA project on battling automated misinformation; $800,000 of a $7.55 million DARPA Explainable AI (XAI) initiative grant",
+      "sample_publications": [
+        "Long-term Recurrent Convolutional Networks for Visual Recognition and Description (2015, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave at Meta FAIR (industry sabbatical mechanism pausing academic advising temporarily).",
+      "sources": [
+        "https://www.bu.edu/cs/profiles/saenko/",
+        "https://ai.bu.edu/ksaenko.html"
+      ]
+    },
+    {
+      "name": "Bryan Plummer",
+      "department": "Computer Science",
+      "research_focus": "Vision-language understanding, phrase grounding, multimodal machine learning",
+      "email": "bplum@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bryanplummer.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence Research (AIR) initiative (Focuses on $2M DARPA-funded project battling automated misinformation via detection algorithms identifying mismatches between machine-generated text and images)",
+      "funding": null,
+      "sample_publications": [
+        "MULE: Multimodal Universal Language Embedding (2020, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/cs/profiles/bplum/",
+        "https://bryanplummer.com/"
+      ]
+    },
+    {
+      "name": "Sophie Hao",
+      "department": "Linguistics; Faculty of Computing & Data Sciences",
+      "research_focus": "LLM interpretability, formal language theory, neural architectures, bias and fairness",
+      "email": "uu@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://notaphonologist.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=fl7rVEYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Apply to work with me!",
+      "lab_or_projects": "Cinnamonlab — computational linguistics research group",
+      "funding": null,
+      "sample_publications": [
+        "What Goes Into a LM Acceptability Judgment? Rethinking the Impact of Frequency and Length (2025, NAACL)",
+        "Verb Conjugation in Transformers is Determined by Linear Encodings of Subject Number (2023, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/sophie-hao/",
+        "https://notaphonologist.com/"
+      ]
+    },
+    {
+      "name": "Shrimai Prabhumoye",
+      "department": "Computer Science",
+      "research_focus": "LLM reasoning, pretraining data curation, toxicity mitigation",
+      "email": "sprabhum@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shrimai.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=8DKNKhkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Self-Refine: Iterative Refinement with Self-Feedback (2023, NeurIPS)",
+        "Politeness transfer: A tag and generate approach (2020, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor",
+      "sources": [
+        "https://www.bu.edu/cs/profiles/shrimai-prabhumoye/",
+        "https://shrimai.github.io/"
+      ]
+    },
+    {
+      "name": "Naomi Saphra",
+      "department": "Faculty of Computing & Data Sciences",
+      "research_focus": "NLP training dynamics, LLM interpretability, science of deep learning",
+      "email": "nsaphra@bu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.researchgate.net/publication/407062754_Adversarial_Concept_Search_Predicting_Compositional_Errors_From_Feature_Geometry",
+      "website": "https://nsaphra.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am recruiting PhD students to begin in 2026 at Boston University. Do not email me before reading my contact notes",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Loss in the crowd: Hidden breakthroughs in language model training (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting 2026",
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/naomi-saphra/",
+        "https://nsaphra.net/"
+      ]
+    },
+    {
+      "name": "Xuezhou Zhang",
+      "department": "Faculty of Computing & Data Sciences",
+      "research_focus": "RL-enhanced LLMs, LLM alignment, drug repurposing, interactive machine learning",
+      "email": "xuezhouz@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhangxz1123.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am in constant lookout for self-motivated Ph.D. students.",
+      "lab_or_projects": "RL-LLM drug repurposing",
+      "funding": "NIH + AI-Driven Biomedical Knowledge Hypergraphs",
+      "sample_publications": [
+        "A-PO: Two-Stage Policy Optimization for Large Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/hic/profile/xuezhou-zhang/",
+        "https://zhangxz1123.github.io/"
+      ]
+    },
+    {
+      "name": "Mark Crovella",
+      "department": "Computer Science; Faculty of Computing & Data Sciences",
+      "research_focus": "Auditing LLMs for bias and misinformation, mathematical reasoning in LLMs, interpretability",
+      "email": "crovella@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NAIRR LLM Auditing",
+      "funding": "NSF + NAIRR Pilot",
+      "sample_publications": [
+        "Testing the Limits of Truth Directions in LLMs (2026, arXiv)",
+        "Exploratory factor analysis of LLM reasoning (2025, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.bu.edu/articles/2024/ai-biased-spreading-misinformation/",
+        "https://arxiv.org/html/2604.03754v1"
+      ]
+    },
+    {
+      "name": "Evimaria Terzi",
+      "department": "Computer Science; Faculty of Computing & Data Sciences",
+      "research_focus": "Data mining, auditing LLMs, LLM mathematical reasoning",
+      "email": "evimaria@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NAIRR LLM Auditing",
+      "funding": "NSF + NAIRR Pilot",
+      "sample_publications": [
+        "Testing the Limits of Truth Directions in LLMs (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://arxiv.org/html/2604.03754v1",
+        "https://www.bu.edu/online/2026/06/05/computer-science-ai-ai-runs-on-infrastructure-someone-has-to-build-it/"
+      ]
+    },
+    {
+      "name": "Kayhan Batmanghelich",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Vision-Language Models (VLLMs) for medical imaging, radiology report generation",
+      "email": "batman@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.batman-lab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Batman Lab",
+      "funding": "NSF CAREER + NIH R01",
+      "sample_publications": [
+        "LADDER: Language-Driven Slice Discovery and Error Rectification in Vision Classifiers (2025, ACL Findings)",
+        "MedSyn: Text-Guided Anatomy-Aware Synthesis of High-Fidelity 3-D CT Images (2024, IEEE TMI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/eng/profile/kayhan-batmanghelich-ph-d/",
+        "https://www.batman-lab.com/"
+      ]
+    },
+    {
+      "name": "Gianluca Stringhini",
+      "department": "Electrical and Computer Engineering; Computer Science",
+      "research_focus": "LLM-based software vulnerability detection, CVE-Genie multi-agent framework",
+      "email": "gian@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "OpenAI Cybersecurity Grant + NSF SaTC",
+      "sample_publications": [
+        "CVE-Genie: an automated, large language model (LLM)-based multi-agent framework (2025, arXiv)",
+        "Evaluating LLMs for vulnerability detection (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://arxiv.org/html/2509.01835v1",
+        "https://seclab.bu.edu/people/gianluca/stringhini-cv.pdf"
+      ]
+    },
+    {
+      "name": "Venkatesh Saligrama",
+      "department": "Electrical and Computer Engineering; Computer Science; Faculty of Computing & Data Sciences",
+      "research_focus": "In-context learning with LLMs, AI bias, deep research factuality",
+      "email": "srv@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://venkatesh-saligrama.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science & Machine Learning Lab",
+      "funding": null,
+      "sample_publications": [
+        "Rethinking gold standards: Co-evolving benchmarks and agents for deep research factuality (2026, ACL)",
+        "Hearing between the lines: Unlocking the reasoning power of LLMs for speech evaluation (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; Amazon Scholar",
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/venkatesh-saligrama/",
+        "https://venkatesh-saligrama.github.io/"
+      ]
+    },
+    {
+      "name": "Siddharth Mishra-Sharma",
+      "department": "Faculty of Computing & Data Sciences; Physics",
+      "research_focus": "LLMs in scientific discovery, AI for astrophysics, simulation-based inference",
+      "email": "smishras@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://smsharma.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF + IAIFI",
+      "sample_publications": [
+        "Large Language Model-based Bayesian Optimization for Tokamak Stabilization (2025, NeurIPS ML4PS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/siddharth-mishra-sharma/",
+        "https://smsharma.io/"
+      ]
+    },
+    {
+      "name": "Joshua Peterson",
+      "department": "Faculty of Computing & Data Sciences",
+      "research_focus": "Cognitive modeling, large-scale behavioral data, LLM rationality, strategic decision-making",
+      "email": "joshcp@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://datascienceofthemind.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science of the Mind Lab",
+      "funding": "DARPA I2O",
+      "sample_publications": [
+        "Large language models assume people are more rational than we really are (2025, ICLR)",
+        "Deep models of superficial face judgments (2022, PNAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/joshua-peterson/",
+        "https://datascienceofthemind.org/"
+      ]
+    },
+    {
+      "name": "Derry Wijaya",
+      "department": "Computer Science",
+      "research_focus": "Machine translation, multimodal NLP, low-resource languages, culturally aware models",
+      "email": "wijaya@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://derrywijaya.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for motivated PhD students to work on multilingual and multicultural NLP",
+      "lab_or_projects": "Monash Data & Democracy Research Hub",
+      "funding": null,
+      "sample_publications": [
+        "Learning Translations via Images: A Large Multilingual Dataset and Comprehensive Study (2018, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently an Adjunct Professor at BU; Primary at Monash University",
+      "sources": [
+        "https://www.bu.edu/cs/profiles/derry-wijaya/",
+        "https://derrywijaya.github.io/"
+      ]
+    },
+    {
+      "name": "Maryan Rizinski",
+      "department": "Computer Science",
+      "research_focus": "NLP in finance, Responsible AI, text classification",
+      "email": "rizinski@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=cHfaHqUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Sentiment Analysis in Finance: From Transformers Back to eXplainable Lexicons (XLex) (2024, IEEE Access)",
+        "Company classification using zero-shot learning (2023, CIIT)",
+        "Comparative Analysis of NLP-Based Models for Company Classification (2024, Information)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/met/profile/maryan-rizinski/",
+        "https://www.bu.edu/csmet/profile/maryan-rizinski/"
+      ]
+    },
+    {
+      "name": "Kevin Gold",
+      "department": "Faculty of Computing & Data Sciences",
+      "research_focus": "LLM-powered tutors, practice problem generation, AI in education",
+      "email": "klgold@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kevingold.site/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLM Practice Problem Generation in a Beginning Programming Class (2025, AIET)",
+        "On the Helpfulness of a Zero-Shot Socratic Tutor (2024, AIET)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/klgold/",
+        "https://kevingold.site/"
+      ]
+    },
+    {
+      "name": "Aldo Pacchiano",
+      "department": "Faculty of Computing & Data Sciences",
+      "research_focus": "LLMs and Discovery, Reinforcement Learning, autonomous discovery",
+      "email": "pacchian@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.aldopacchiano.ai/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PLAIA (Pacchiano's Lab for Adaptive and Intelligent Algorithms)",
+      "funding": null,
+      "sample_publications": [
+        "Learning to Explore: An In-Context Learning Approach for Pure Exploration (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.bu.edu/cds-faculty/profile/aldo-pacchiano/",
+        "https://www.aldopacchiano.ai/"
+      ]
+    },
+    {
+      "name": "Eshed Ohn-Bar",
+      "department": "Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Language generation AI for assistive navigation, vision-language-action models",
+      "email": "eohnbar@bu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.bu.edu/eng/profile/ohn-bar-eshed/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ASSISTER: Assistive Navigation via Conditional Instruction Generation"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.bu.edu/cise/advancing-assistive-technologies-with-ai/",
+        "https://sighttechglobal.com/speakers-2021/"
+      ]
+    },
+    {
+      "name": "Deepti Ghadiyaram",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, safe and interpretable AI, reasoning capabilities",
+      "email": "dghadiya@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://deeptigp.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are interested in applying to BU as a PhD student and are interested in working with me, mention my name in your application",
+      "lab_or_projects": null,
+      "funding": "NAIRR Deep Partnership program award + Moorman-Simon Interdisciplinary Career Development Professorship (2025-2028)",
+      "sample_publications": [
+        "Some Modalities are More Equal Than Others (2026, CVPR)",
+        "DDiT (2026, CVPR)",
+        "Swift Sampling: Selecting Temporal Surprises via Taylor Series (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — Vision AI",
+      "sources": [
+        "https://www.bu.edu/cs/profiles/deepti-ghadiyaram/",
+        "https://deeptigp.github.io/"
+      ]
+    },
+    {
+      "name": "Wenchao Li",
+      "department": "Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Neuro-symbolic AI, AI Safety, dependable computing",
+      "email": "wenchao@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=zwA5eokAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Dependable Computing Laboratory",
+      "funding": "NSF CAREER Award 2024",
+      "sample_publications": [
+        "ReachNN: Reachability Analysis of Neural-Network Controlled Systems (2019, Computer Science Faculty Publications)",
+        "Divide and Slide: Layer-Wise Refinement for Output Range Analysis of Deep Neural Networks (2020, IEEE TCAD)",
+        "REGLO: Provable Neural Network Repair for Global Robustness Properties (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Joint appointment; Borderline — AI Safety/Formal Methods",
+      "sources": [
+        "https://www.bu.edu/hic/profile/wenchao-li/",
+        "https://www.bu.edu/cs/profiles/wenchao-li/"
+      ]
+    },
+    {
+      "name": "Ashok Cutkosky",
+      "department": "Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Optimization algorithms, power optimization in LLM inference serving",
+      "email": "cutkosky@bu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ashok.cutkosky.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=h4AbGp0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Road Less Scheduled (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Joint appointment; Borderline — General ML optimization",
+      "sources": [
+        "https://www.bu.edu/eng/profile/ashok-cutkosky/",
+        "https://ashok.cutkosky.com/"
+      ]
+    }
+  ]
+}

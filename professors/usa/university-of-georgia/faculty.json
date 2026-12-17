@@ -1,0 +1,469 @@
+{
+  "university": "University of Georgia",
+  "short_name": "UGA",
+  "country": "United States",
+  "domain": "uga.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-29",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Geng Yuan",
+      "department": "School of Computing",
+      "research_focus": "AI systems, efficient LLM fine-tuning, model compression, hardware-software co-design, zeroth-order optimization (a technique optimizing machine learning models using only objective function values without requiring gradient calculations, directly relevant to efficient LLM fine-tuning)",
+      "email": "geng.yuan@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuan-geng.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=tBIAgtgAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Geng_Yuan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly-motivated Ph.D. / Masters / Interns to join my group",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Harmony in Divergence: Towards Fast, Accurate, and Memory-efficient Zeroth-order LLM Fine-tuning (2025, International Conference on Learning Representations - ICLR)",
+        "Hybrid-grained Weight Importance Assessment for LLM Pruning (2025, Association for the Advancement of Artificial Intelligence - AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://computing.uga.edu/directory/people/geng-yuan",
+        "https://yuan-geng.com/"
+      ]
+    },
+    {
+      "name": "Zhen Xiang",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Trustworthy machine learning, AI safety, large language models, AI agents, backdoor attacks, red-teaming",
+      "email": "zxiangaa@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhenxianglance.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=BhM3udQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated PhD students",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "BadChain: Backdoor Chain-of-Thought Prompting for Large Language Models (2024, International Conference on Learning Representations - ICLR)",
+        "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs (2024, Association for Computational Linguistics - ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://computing.uga.edu/directory/people/zhen-xiang",
+        "https://zhenxianglance.github.io/"
+      ]
+    },
+    {
+      "name": "Wei Niu",
+      "department": "School of Computing",
+      "research_focus": "Real-time machine learning, AGI on embedded devices, compiler optimization, LLM pruning, LLM jailbreaking",
+      "email": "wniu@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://niuwei.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=w1RoaOMAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/68/828",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Several RA positions available for highly motivated Ph.D. candidates.",
+      "lab_or_projects": null,
+      "funding": "NSF (3-year, $600K grant) - Collaborative Research: OAC Core: CropDL - Scheduling and Checkpoint/Restart Support for Deep Learning Applications on HPC Clusters",
+      "sample_publications": [
+        "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation (2026, Institute of Electrical and Electronics Engineers Symposium on Security and Privacy - IEEE S&P)",
+        "Toward Adaptive Large Language Models Structured Pruning via Hybrid-grained Weight Importance Assessment (2025, Association for the Advancement of Artificial Intelligence - AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://computing.uga.edu/directory/people/wei-niu",
+        "http://niuwei.info/"
+      ]
+    },
+    {
+      "name": "Jin Lu",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Machine learning, optimization, efficient LLM adaptation, trustworthy AI",
+      "email": "jin.lu@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jinlucs.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=FK_W-KIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD applicants: apply through the UGA School of Computing PhD program and list me as a potential advisor.",
+      "lab_or_projects": null,
+      "funding": "NIH CARE-TRAC",
+      "sample_publications": [
+        "MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information (2025, Computing Research Repository - CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ai.uga.edu/directory/people/jin-lu",
+        "https://jinlucs.github.io/"
+      ]
+    },
+    {
+      "name": "Jin Sun",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Computer vision, multimodal learning, vision-language models, small object grounding in Large Vision-Language Models (LVLMs)",
+      "email": "jinsun@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jinsungit.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Gw10rFEAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jin_Sun2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH R21 grant (Principal Investigator - PI) - Biomedical LVLMs and vision-language applications; NSF grant (Co-PI)",
+      "sample_publications": [
+        "Self-Improving Small Object Grounding in LVLMs (2026, arXiv)",
+        "BiomedGPT: open-source vision-language model for biomedical applications (2024, Nature Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://www.ai.uga.edu/directory/people/jin-sun",
+        "https://jinsungit.github.io/"
+      ]
+    },
+    {
+      "name": "Tianming Liu",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Brain-Inspired AI, Large Language Models, BiomedGPT, LLMs for radiology",
+      "email": "tliu@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=92RPXm0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/96/5013-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cortical Architecture Imaging and Discovery (CAID) Lab",
+      "funding": "NIH R01 grant - Developing an Individualized Deep Connectome Framework for ADRD Analysis; HHS R01 grant - Connectome and ADRD analysis",
+      "sample_publications": [
+        "ChatRadio-Valuer: A Chat Large Language Model for Generalizable Radiology Impression Generation (2026, IEEE Transactions on Biomedical Engineering - IEEE TBME)",
+        "BiomedGPT: open-source vision-language model for biomedical applications (2024, Nature Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Distinguished Research Professor",
+      "sources": [
+        "https://www.cs.uga.edu/directory/people/tianming-liu",
+        "https://github.com/UGA-CAID"
+      ]
+    },
+    {
+      "name": "Prashant Doshi",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Decision-making under uncertainty, multi-agent systems, LLM agents, enhancing inductive reasoning in LLMs",
+      "email": "pdoshi@uga.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.uga.edu/directory/people/prashant-doshi",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=3PkyzawAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "THINC Lab; InversAI (startup)",
+      "funding": "U.S. Army Research Lab grant ($1.68M) - Cooperative Multi-Agent Systems",
+      "sample_publications": [
+        "SMARTLLM: Smart Multi-Agent Robot Task Planning using Large Language Models (2024, International Conference on Intelligent Robots and Systems - IROS)",
+        "Path to Generalizable Alignment: Safe RL for LLMs (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Executive Director, Institute for Artificial Intelligence",
+      "sources": [
+        "https://www.cs.uga.edu/directory/people/prashant-doshi",
+        "https://www.franklin.uga.edu/news/stories/2025/prashant-doshi-appointed-institute-artificial-intelligence-director"
+      ]
+    },
+    {
+      "name": "Hao Peng",
+      "department": "School of Computing",
+      "research_focus": "Data science, NLP, LLM-assisted fuzzing (an automated software testing method that inputs invalid or random data to find vulnerabilities, directly relevant to LLM security), language modeling",
+      "email": "penghga@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/7742",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ChatHTTPFuzz: large language model-assisted IoT HTTP fuzzing (2025, Int. J. Mach. Learn. Cybern.)",
+        "PaLM: A Hybrid Parser and Language Model (2019, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://computing.uga.edu/directory/faculty",
+        "https://dblp.org/pid/69/7742"
+      ]
+    },
+    {
+      "name": "Fei Dou",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Multimodal AI for science, federated learning, instruction-tuned LLMs for physiological signals",
+      "email": "fei.dou@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fayedou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=qt_NUQwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Our lab is seeking highly self-motivated PhD students to explore cutting-edge research in AI",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Peak-Detector: Explainable Peak Detection via Instruction-Tuned Large Language Models in Physiological Signal (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ai.uga.edu/directory/people/fei-dou",
+        "https://fayedou.github.io/"
+      ]
+    },
+    {
+      "name": "Le Guan",
+      "department": "School of Computing",
+      "research_focus": "Systems security, software security, IoT security, LLM jailbreaking",
+      "email": "leguan@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://guanle.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=gz-6ugcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Opening: I am looking for self-motivated Ph.D. students.",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2023)",
+      "sample_publications": [
+        "MetaBreak: Jailbreaking Online LLM Services via Special Token Manipulation (2026, Institute of Electrical and Electronics Engineers Symposium on Security and Privacy - IEEE S&P)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://computing.uga.edu/directory/people/le-guan",
+        "https://guanle.org/"
+      ]
+    },
+    {
+      "name": "Ramviyas Nattanmai Parasuraman",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Robotics, multi-robot systems, swarm robotics, LLM-powered interactive robots",
+      "email": "ramviyas@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ramviyas.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=gmhcslQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Send me an email if you are interested in joining our reserach lab.",
+      "lab_or_projects": "HeRoLab (Heterogeneous Robotics Research Lab)",
+      "funding": "NIFA Cyber-Physical Systems Project ($1M) - AI-driven Cyber-Physical Heterogeneous Systems for Precision Poultry Farming; U.S. Army Research Lab ($1.68M) - Cooperative Multi-Agent Systems",
+      "sample_publications": [
+        "SMARTLLM: Smart Multi-Agent Robot Task Planning using Large Language Models (2024, International Conference on Intelligent Robots and Systems - IROS)",
+        "PhysicsAssistant: An LLM-Powered Interactive Learning Robot for Physics Lab Investigations (2024, International Symposium on Robot and Human Interactive Communication - RO-MAN)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://computing.uga.edu/directory/people/ramviyas-nattanmai-parasuraman",
+        "https://ramviyas.github.io/"
+      ]
+    },
+    {
+      "name": "Ari Schlesinger",
+      "department": "School of Computing",
+      "research_focus": "Safe and responsible technology, AI safety literacy, human-centered AI, reducing sociotechnical harm",
+      "email": "ari.schlesinger@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arischlesinger.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Socially Responsible Tech Lab",
+      "funding": "Google Research Award (2025)",
+      "sample_publications": [
+        "A Case for Feminism in Programming Language Design (2024, Onward!)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ai.uga.edu/directory/people/ari-schlesinger",
+        "https://arischlesinger.com/"
+      ]
+    },
+    {
+      "name": "Ryan Ka Yau Lai",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, prosody, corpus methods, LLM word embeddings vs co-occurrence measures",
+      "email": "kayau.lai@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rkylai.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Tupleised co-occurrence measures vs LLM word embeddings for corpus linguistics: The case of English light verb construction detection (2024, Pacific Asia Conference on Language, Information and Computation - PACLIC)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.linguistics.uga.edu/directory/faculty",
+        "https://rkylai.wordpress.com/"
+      ]
+    },
+    {
+      "name": "Xiaoming Zhai",
+      "department": "Department of Mathematics and Science Education; School of Computing",
+      "research_focus": "AI in STEM education, LLMs as teachers/graders, AI assessment",
+      "email": "Xiaoming.zhai@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4STEM Education Center; National GENIUS Center",
+      "funding": "IES-funded center ($10M) - National Center on Generative AI for Uplifting STEM+C Education (GENIUS Center); NSF-funded projects (PI)",
+      "sample_publications": [
+        "Applying Machine Learning in Science Assessments (2020, Journal of Research in Science Teaching - JRST)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in School of Computing",
+      "sources": [
+        "https://www.ai.uga.edu/directory/people/xiaoming-zhai",
+        "https://people.coe.uga.edu/xiaoming-zhai/"
+      ]
+    },
+    {
+      "name": "Khaled Rasheed",
+      "department": "School of Computing; Institute for Artificial Intelligence",
+      "research_focus": "Evolutionary computation, data mining, NLP, AI applications",
+      "email": "khaled@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://khaledmrasheed.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evolutionary Computation and Machine Learning Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "Structure- and Context-aware NLP Approaches to Emotion and Subjectivity (2021, University of Georgia Dissertation)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Recently supervised a thesis using LLMs (2025).",
+      "sources": [
+        "https://arti.franklin.uga.edu/directory/people/khaled-rasheed",
+        "https://khaledmrasheed.github.io/"
+      ]
+    },
+    {
+      "name": "John A. Miller",
+      "department": "School of Computing",
+      "research_focus": "Big Data, Bioinformatics, Semantic Web, Foundation models",
+      "email": "jamill@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=K7j2Uk8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Survey of Deep Learning and Foundation Models for Time Series Forecasting (2024, Computing Research Repository - CoRR)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Profile mentions foundation models, but recent primary focus is on other ML areas.",
+      "sources": [
+        "https://www.cs.uga.edu/directory/people/john-miller",
+        "https://scholar.google.com/citations?user=K7j2Uk8AAAAJ"
+      ]
+    },
+    {
+      "name": "Jason Anastasopoulos",
+      "department": "Public Administration and Policy; Statistics; Institute for Artificial Intelligence",
+      "research_focus": "Political economy of technology, computational social science, NLP, machine learning",
+      "email": "ljanastas@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=I9yQIZ0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Facebook Integrity Research Grant - Political economy of technology and algorithmic bias",
+      "sample_publications": [
+        "Behavioral artificial intelligence and administrative decision-making (2020, Working Paper)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment. Faculty Affiliate at the Institute for Artificial Intelligence.",
+      "sources": [
+        "https://www.ai.uga.edu/directory/people/jason-anastasopoulos",
+        "https://spia.uga.edu/faculty-member/jason-anastasopoulos/"
+      ]
+    },
+    {
+      "name": "Ismailcem Budak Arpinar",
+      "department": "School of Computing",
+      "research_focus": "Semantic web, crowdsourcing, collective intelligence",
+      "email": "budak@uga.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://budakarpinar.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Large Scale Distributed Information Systems (LSDIS) Lab",
+      "funding": null,
+      "sample_publications": [
+        "A Survey of Deep Learning and Foundation Models for Time Series Forecasting (2024, Computing Research Repository - CoRR)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.cs.uga.edu/directory/people/ismailcem-budak-arpinar",
+        "https://budakarpinar.github.io/"
+      ]
+    }
+  ]
+}

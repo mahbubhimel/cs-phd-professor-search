@@ -1,0 +1,263 @@
+{
+  "university": "Dalhousie University",
+  "short_name": "Dal",
+  "country": "Canada",
+  "domain": "dal.ca",
+  "collected": "2026-07-03",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Hassan Sajjad",
+      "department": "Faculty of Computer Science",
+      "research_focus": "NLP, LLM interpretability, AI safety, open weight model safety, model editing and steering, LLM agents",
+      "email": "hsajjad@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hsajjad.github.io/",
+      "google_scholar": "https://scholar.google.com.br/citations?user=t3BH6NkAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/73/5938",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly recruiting; lab website instructs prospective PhD students to apply through the CS program and mention his name",
+      "lab_or_projects": "HyperMatrix Research Lab — Developing AI systems that are safe, reliable, and trustworthy through latent space exploration",
+      "funding": "NSERC Discovery Grant (CAD 145,000, 2022-2027)",
+      "sample_publications": [
+        "Resolving Lexical Bias in Model Editing (2025, ICML)",
+        "Data-centric Prediction Explanation via Kernelized Stein Discrepancy (2025, ICLR)",
+        "Discovering Salient Neurons in deep NLP models (2023, JMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active core LLM researcher with consistent top-tier publications in 2024-2026. Primary contact for AI safety and interpretability.",
+      "sources": [
+        "https://www.dal.ca/faculty/computerscience/faculty-staff/Hassan-Sajjad.html",
+        "https://hsajjad.github.io/"
+      ]
+    },
+    {
+      "name": "Frank Rudzicz",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Clinical NLP, LLMs in healthcare, speech recognition, responsible AI, model behaviour and interpretability",
+      "email": "frank@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.dal.ca/~rudzicz/",
+      "google_scholar": "https://scholar.google.com/citations?user=elXOB1sAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/FrankRudzicz",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Official profile confirms he has fellowship opportunities available",
+      "lab_or_projects": "Atlantic AI Institute (Director) — Building responsible AI for public benefit, focusing on language/speech and clinical systems",
+      "funding": "NSERC Discovery ($345,000, 2026-2031); Amazon Research Award ($257,710, 2026); OpenAI AI & Mental Health Grant (2026)",
+      "sample_publications": [
+        "Limits of Convergence-Rate Control for Open-Weight Safety (2026, CoRR)",
+        "Assessing the Quality of Mental Health Support in LLM Responses through Multi-Attribute Human Evaluation (2026, Secure-AI4H at AAAI)",
+        "A Straightforward Approach to Construct 'Lightweight' Token Graphs from Transformers (2026, Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds Killam Memorial Chair (2025-2029). Vector Institute Faculty Member. Canada CIFAR AI Chair. Highest profile medical NLP/LLM researcher at Dalhousie.",
+      "sources": [
+        "https://web.cs.dal.ca/~rudzicz/",
+        "https://vectorinstitute.ai/team/frank-rudzicz/",
+        "https://cifar.ca/bios/frank-rudzicz/"
+      ]
+    },
+    {
+      "name": "Sageev Oore",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Multimodal AI, vision-language models, generative deep learning, music/audio generation, depression detection via speech",
+      "email": "sageev@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Sageev-Oore-Lab",
+      "google_scholar": "https://www.semanticscholar.org/author/Sageev-Oore/2102511",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/35/2919",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly notes having well-funded openings for motivated graduate students",
+      "lab_or_projects": "GEM Lab (Graphics and Experiential Media) / Sageev Oore's Lab — Machine learning in computational creativity, speech, and multimodal interfaces",
+      "funding": "Vector Institute Faculty Member funding",
+      "sample_publications": [
+        "SUGARCREPE++ Dataset: Vision-Language Model Sensitivity to Semantic and Lexical Alterations (2024, NeurIPS)",
+        "Seeing Syntax: Uncovering Syntactic Learning Limitations in Vision-Language Models (2024, CoRR)",
+        "Evaluating Low-Dimensional Latent Representations as a Creative Interface for Digital Synthesizers (2025, AIMC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Member. Former Visiting Research Scientist at Google Brain (Magenta). Excellent target for VLM and multimodal generative AI.",
+      "sources": [
+        "https://vectorinstitute.ai/team/sageev-oore/",
+        "https://dblp.org/pid/35/2919",
+        "https://cdn.dal.ca/content/dam/dalhousie/pdf/faculty/computerscience/ResearchReport2025/2025CSFacultyResearchReport.pdf"
+      ]
+    },
+    {
+      "name": "Rita Orji",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Conversational AI, mental and sexual health chatbots, NLP for sentiment analysis, HCI, persuasive technology",
+      "email": "rita.orji@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.dal.ca/~orji/",
+      "google_scholar": "https://scholar.google.com/citations?user=-1cHtBQAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/116/7161",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Highly active lab with numerous current Masters and PhD students working on NLP/Chatbot applications",
+      "lab_or_projects": "Persuasive Computing Lab — Designing conversational AI and persuasive systems for social good and digital health",
+      "funding": "Canada Research Chair in Persuasive Technology",
+      "sample_publications": [
+        "Chatbots for Sexual Health Improvement: A Systematic Review (2024, Taylor & Francis)",
+        "Insights from User Reviews to Improve Suicide Prevention Apps: A Machine Learning and Thematic Analysis-Based Approach (2025)",
+        "Deep sentiment classification and topic discovery on novel coronavirus or covid-19 online discussions: Nlp using lstm recurrent neural network approach (2020, IEEE JBHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada Research Chair. While primarily an HCI researcher, her lab heavily relies on NLP, LLMs, and conversational agents for digital health interventions.",
+      "sources": [
+        "https://web.cs.dal.ca/~orji/students.html",
+        "https://scholar.google.com/citations?user=-1cHtBQAAAAJ"
+      ]
+    },
+    {
+      "name": "Ga Wu",
+      "department": "Faculty of Computer Science",
+      "research_focus": "LLM-powered multimodal information retrieval, recommender systems, RAG, AI safety, and data-centric prediction explanation",
+      "email": "ga.wu@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/204/8129",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applied Machine Learning Research Lab (DAMLR)",
+      "funding": null,
+      "sample_publications": [
+        "Resolving Lexical Bias in Model Editing (2025, ICML)",
+        "Data-centric Prediction Explanation via Kernelized Stein Discrepancy (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequent collaborator with Dr. Hassan Sajjad on modern LLM model editing, safety, and evaluation research.",
+      "sources": [
+        "https://dblp.org/pid/204/8129"
+      ]
+    },
+    {
+      "name": "Tushar Sharma",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Machine Learning for Software Engineering (ML4SE), code language models, attention-based neural networks for source code",
+      "email": "tushar@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/137/6268",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly notes having Funded PhD positions at SMART lab@Dalhousie University",
+      "lab_or_projects": "Software Maintenance and Analytics Research Team (SMART) lab",
+      "funding": null,
+      "sample_publications": [
+        "Taxonomy of Faults in Attention-Based Neural Networks (2025, CoRR)",
+        "A survey on machine learning techniques applied to source code (2024, J. Syst. Softw.)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: highly relevant for students interested in Code LLMs, program synthesis, and AI/ML applications to software architecture.",
+      "sources": [
+        "https://dblp.org/pid/137/6268",
+        "https://www.dagstuhl.de/de/seminars/seminar-calendar/seminar-details/24452"
+      ]
+    },
+    {
+      "name": "Nur Zincir-Heywood",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Cybersecurity, autonomous cyber operations, NLP/LLMs for user identification and insider threat detection",
+      "email": "zincir@cs.dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: uses neural language models and transformer technology strictly within cybersecurity and network contexts.",
+      "sources": [
+        "https://web.cs.dal.ca/~zincir/"
+      ]
+    },
+    {
+      "name": "Vlado Keselj",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Classical NLP, text mining, n-gram analysis, authorship attribution",
+      "email": "vlado@cs.dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes having fellowship opportunities",
+      "lab_or_projects": "Dalhousie Natural Language Processing Group (DNLP)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy researcher. Remains active in teaching advanced NLP courses (CSCI 4152/6509) through 2026, but research methodology is statistically-driven rather than LLM-focused. Verify manually.",
+      "sources": [
+        "https://web.cs.dal.ca/~vlado/"
+      ]
+    },
+    {
+      "name": "Stan Matwin",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Information extraction, classical text classification, machine learning",
+      "email": "stan@cs.dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/StanMatwin",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Big Data Analytics (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Sine-Wave Speech and Privacy-Preserving Depression Detection (2021, SMM)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Highly cited pioneer in Canadian AI text analytics (approx 10,000 citations), but most foundational NLP work predates the deep generative LLM era.",
+      "sources": [
+        "https://dblp.org/pid/m/StanMatwin"
+      ]
+    },
+    {
+      "name": "Evangelos Milios",
+      "department": "Faculty of Computer Science",
+      "research_focus": "Visual text analytics, text mining, evaluation of Vision-Language Models (VLMs)",
+      "email": "eem@dal.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/EvangelosEMilios",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — explicitly states he is no longer taking on new Master's or PhD students",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SUGARCREPE++ Dataset: Vision-Language Model Sensitivity to Semantic and Lexical Alterations (2024, NeurIPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Professor Emeritus. Retained on list due to 2024 VLM co-authorship with Sajjad and Oore, but explicitly retired from recruitment.",
+      "sources": [
+        "https://dblp.org/pid/m/EvangelosEMilios"
+      ]
+    }
+  ]
+}

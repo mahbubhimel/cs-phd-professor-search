@@ -1,0 +1,464 @@
+{
+  "university": "Stony Brook University, SUNY",
+  "short_name": "Stony Brook",
+  "country": "United States",
+  "domain": "stonybrook.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Jiawei (Joe) Zhou",
+      "department": "Department of Computer Science, Department of Applied Mathematics & Statistics",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Multimodal AI, Reasoning and Planning",
+      "email": "jiawei.zhou.1@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://joezhouai.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=fgwOGB4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jiawei_Zhou1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated students with strong technical skills in programming and mathematical reasoning",
+      "lab_or_projects": "Zhou Research Group — Enhancing capabilities of LLMs via reasoning, multimodal AI, and interactive agents",
+      "funding": "Amazon Research Award — Efficient and effective long-horizon reasoning for interactive LLM agents (2025)",
+      "sample_publications": [
+        "Hint-Assisted Reasoning: Improving Mathematical Problem Solving in Small Language Models (2026, ACL)",
+        "Features Emerge as Discrete States: The First Application of SAEs to 3D Representations (2026, ICLR)",
+        "Substituting from the Input: Distilling Sequential Computation in Transformer Language Models (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in Data Science and Applied Mathematics & Statistics.",
+      "sources": [
+        "https://joezhouai.com/",
+        "https://www.cs.stonybrook.edu/people/faculty/jiawei-joezhou",
+        "https://openreview.net/profile?id=~Jiawei_Zhou1"
+      ]
+    },
+    {
+      "name": "Tuhin Chakrabarty",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Human-AI Interaction, Generative AI, Computational Creativity",
+      "email": "tchakrabarty@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tuhinjubcse.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=HCmFuo8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "What characterizes AI slop in text (2025, CHI)",
+        "AI Safety and Future of Work (2025, ICML)",
+        "Learning better rewards for improving AI writing (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://tuhinjubcse.github.io/",
+        "https://ai.stonybrook.edu/people/faculty/TuhinChakrabarty"
+      ]
+    },
+    {
+      "name": "Ting Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Security, Machine Learning, LLM Safety, Adversarial Robustness, Jailbreak Attacks (Self-Destructive Language Models refer to operational mechanisms where models automatically degrade or unlearn specific capabilities to mitigate risks, such as preventing the spread of weaponized hacking code).",
+      "email": "twang@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alps-lab.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=cwcBTegAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ALPS Lab — Enhancing AI methods and systems across security assurance, privacy preservation, and decision-making transparency",
+      "funding": null,
+      "sample_publications": [
+        "Self-Destructive Language Models (2026, ICLR)",
+        "Reasoning or Retrieval? A Study of Answer Attribution on Large Reasoning Models (2026, ICLR)",
+        "Towards Robust Multimodal Large Language Models Against Jailbreak Attacks (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://alps-lab.github.io/",
+        "https://www.cs.stonybrook.edu/people/faculty/tingwang"
+      ]
+    },
+    {
+      "name": "Niranjan Balasubramanian",
+      "department": "Department of Computer Science, Department of Biomedical Informatics",
+      "research_focus": "Natural Language Processing, Information Retrieval, LLM Evaluation, Complex Reasoning",
+      "email": "Niranjan.Balasubramanian@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.cs.stonybrook.edu/~niranjan/",
+      "google_scholar": "https://scholar.google.com/citations?user=X3JCGVIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I'm looking for people interested in deep learning techniques",
+      "lab_or_projects": "Language Understanding and Reasoning lab (LUNR)",
+      "funding": "Amazon Research Award — Improving AI thought process through long-horizon tasks (2026)",
+      "sample_publications": [
+        "Connecting the Dots: Evaluating Abstract Reasoning Capabilities of LLMs Using the New York Times Connections Word Game (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Biomedical Informatics.",
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~niranjan/",
+        "https://www.cs.stonybrook.edu/people/faculty/niranjanbalasubramanian"
+      ]
+    },
+    {
+      "name": "Paola Cascante-Bonilla",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Natural Language Processing, Embodied AI, Vision-Language Models (Compositionality in Vision-Language Models refers to the ability to understand how smaller parts combine to form complex meanings, rather than just pattern-matching whole scenes. Analogy: Understanding that 'a dog chasing a cat' is different from 'a cat chasing a dog'. Crucial for robust multimodal AI).",
+      "email": "paola@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://paolacascante.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=4viWbgIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPEL-Lab — Compositional reasoning and common-sense inference using vision and language",
+      "funding": null,
+      "sample_publications": [
+        "NATURAL LANGUAGE INFERENCE IMPROVES COMPOSITIONALITY IN VISION-LANGUAGE MODELS (2025, ICLR)",
+        "PropTest: Automatic Property Testing for Improved Visual Programming (2024, EMNLP)",
+        "Dense and Aligned Captions (DAC) Promote Compositional Reasoning in VL Models (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined faculty in Fall 2025.",
+      "sources": [
+        "https://paolacascante.com/",
+        "https://www.cs.stonybrook.edu/people/faculty/paolacascante-bonilla"
+      ]
+    },
+    {
+      "name": "Michael Ryoo",
+      "department": "Department of Computer Science",
+      "research_focus": "Robot Learning, Computer Vision, Vision-Language-Action (VLA) Models, Multimodal Language Models for Video",
+      "email": "mryoo@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://michaelryoo.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=vcw0TJIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Michael_S_Ryoo1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF IIS: Core Programs (Specific project details unavailable in current records); IITP grant by South Korean Ministry of Science and ICT (Specific project details unavailable)",
+      "sample_publications": [
+        "LLaRA: Supercharging Robot Learning Data for Vision-Language Policy (2025, ICLR)",
+        "Pixel Motion Diffusion is What We Need for Robot Control (2026, CVPR)",
+        "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (2023, CoRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://michaelryoo.com/",
+        "https://www.cs.stonybrook.edu/people/faculty/michaelryoo"
+      ]
+    },
+    {
+      "name": "Zhaozheng Yin",
+      "department": "Department of Computer Science, Department of Biomedical Informatics",
+      "research_focus": "Biomedical Image Analysis, Computer Vision, Medical Visual Question Answering, Vision-Language Guidance",
+      "email": "Zhaozheng.Yin@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.cs.stonybrook.edu/~zyin/index.htm",
+      "google_scholar": "https://scholar.google.com/citations?user=x-y92ksAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for talented PhD students to join my research group in fall 2027",
+      "lab_or_projects": "Computer Vision Lab — Biomedical image analysis and vision-language guidance",
+      "funding": "NSF CAREER Award: Microscopy Image Analysis to Aid Biological Discovery: Optics, Algorithms and Community; NSF CPS Synergy: Cyber-Physical Sensing, Modeling, and Control with Augmented Reality for Smart Manufacturing Workforce Training and Operations Management; 12 Sigma Technologies Inc: Lung CT Image Analysis",
+      "sample_publications": [
+        "SemiDAViL: Semi-supervised Domain Adaptation with Vision-Language Guidance for Semantic Segmentation (2025, CVPR)",
+        "Alignment, Mining and Fusion: Representation Alignment with Hard Negative Mining and Selective Knowledge Fusion for Medical Visual Question Answering (2025, CVPR)",
+        "Radgaze-LLM: Anatomical Region-Grounded Radiology Report Generation via Learning From Expert Gaze (2024, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Biomedical Informatics.",
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~zyin/index.htm",
+        "https://www.cs.stonybrook.edu/people/faculty/zhaozhengyin"
+      ]
+    },
+    {
+      "name": "Dimitris Samaras",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Multimodal Vision-Language Models, Gaze-to-text Generation, Computational Photography",
+      "email": "samaras@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.cs.stonybrook.edu/~samaras/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/s/DimitrisSamaras",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Vision Lab — Interplay between 3D shape and illumination, multimodal ML",
+      "funding": "NSF (Specific project details unavailable in current records); NIH (NIDA) (Specific project details unavailable); DoE (Specific project details unavailable); DoJ (Specific project details unavailable)",
+      "sample_publications": [
+        "Gazette: Gaze-to-text Generation: Beyond Categorical Decoding of Human Attention (2026, ICLR)",
+        "Hummingbird: High Fidelity Image Generation via Multimodal Context Alignment (2025, ICLR)",
+        "Personalized Image Descriptions from Attention Sequences (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~samaras/",
+        "https://www.cs.stonybrook.edu/people/faculty/dimitrissamaras"
+      ]
+    },
+    {
+      "name": "Fusheng Wang",
+      "department": "Department of Computer Science, Department of Biomedical Informatics",
+      "research_focus": "Clinical Natural Language Processing, AI for Healthcare, Big Data Management",
+      "email": "fushwang@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.stonybrook.edu/~fuswang/",
+      "google_scholar": "https://scholar.google.com/citations?user=VB6tZFEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/3405-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (Specific project details unavailable in current records); NIH (Specific project details unavailable); Amazon (Specific project details unavailable); Google (Specific project details unavailable)",
+      "sample_publications": [
+        "Clinician-Centered Evaluation of Large Language Model-Generated Discharge Summaries for Longer Hospitalizations (2026, Preprint)",
+        "BadCLM: Backdoor Attack in Clinical Language Models for Electronic Health Records (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Biomedical Informatics.",
+      "sources": [
+        "https://ai.stonybrook.edu/people/faculty/FushengWang",
+        "https://dblp.org/pid/69/3405-1"
+      ]
+    },
+    {
+      "name": "Xiaojun Bi",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Computer Interaction, Language Models for Multimodal Text Correction, NLP for Text Entry",
+      "email": "xiaojun@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.cs.stonybrook.edu/~xiaojun/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/19/3851-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH R01 grant — Intelligent writing systems on smartphones for blind users (2024)",
+      "sample_publications": [
+        "Tap&Say: Touch Location-Informed Large Language Model for Multimodal Text Correction on Smartphones (2025, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~xiaojun/",
+        "https://pubmed.ncbi.nlm.nih.gov/41446598/"
+      ]
+    },
+    {
+      "name": "Jordan Kodner",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Low-resource NLP, Morphological Generalization, Cognitive Models of Language",
+      "email": "jordan.kodner@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jkodner05.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=hYxTJEcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Neural Language Models as Cognitive Models of Language Acquisition (2023, GenBench)",
+        "Morphological Inflection: A Reality Check (2023, ACL)",
+        "Exploring Linguistic Probes for Morphological Generalization (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Eligible under Computational Linguistics.",
+      "sources": [
+        "https://jkodner05.github.io/",
+        "https://linguistics.stonybrook.edu/faculty/jordan.kodner/index.php"
+      ]
+    },
+    {
+      "name": "Owen Rambow",
+      "department": "Department of Linguistics",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Text Classification, Morphology",
+      "email": "owen.rambow@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://owenrambow.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/55/1330",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "CADIM (Co-founder)",
+      "sample_publications": [
+        "Active Few-Shot Learning for Text Classification (2026, ACL)",
+        "A Cautious Generalization Goes a Long Way: Learning Morphophonological Rules (2023)",
+        "Using Simple NLP Tools to Trace the Globalization of the Art World (2014, ACL Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Eligible under Computational Linguistics.",
+      "sources": [
+        "https://linguistics.stonybrook.edu/faculty/owen.rambow/index.php",
+        "https://aclanthology.org/people/owen-rambow/"
+      ]
+    },
+    {
+      "name": "Ritwik Banerjee",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Social Science, Information Integrity, Argumentation",
+      "email": "rbanerjee@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ritwikbanerjee.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Ph.D. students are expected to have the ability to formulate a research problem",
+      "lab_or_projects": "Social & Computational Intelligence Research (SCIRE) group",
+      "funding": "U.S. National Science Foundation (NSF): Tracking Semantic Change in Medical Information; U.S. National Science Foundation (NSF SaTC): A Framework for Investigating Live Medical Data against Privacy Laws; Stony Brook School of Medicine TRO Award: Natural Language Processing to Improve Follow-up Compliance of Incidental Radiological Findings; AI Innovation Institute: A Pragmatic Approach to AI for Digital Media Integrity",
+      "sample_publications": [
+        "Claim Extraction and Dynamic Stance Detection in COVID-19 Tweets (2023, Companion Proceedings of the ACM Web Conference)",
+        "An empirical assessment of the qualitative aspects of misinformation in health news (2021, Proceedings of the Fourth Workshop on NLP for Internet Freedom)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ritwikbanerjee.com/",
+        "https://www.cs.stonybrook.edu/people/faculty/ritwikbanerjee"
+      ]
+    },
+    {
+      "name": "Paul Fodor",
+      "department": "Department of Computer Science",
+      "research_focus": "Artificial Intelligence, Natural Language Processing, Large Language Models, Neuro-symbolic AI",
+      "email": "pfodor@cs.stonybrook.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.stonybrook.edu/people/faculty/paulfodor",
+      "website": "https://www3.cs.stonybrook.edu/~pfodor/",
+      "google_scholar": "https://scholar.google.com/citations?user=84-hNncAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Coherent Knowledge Systems — Neuro-symbolic AI (Integrating neural networks with symbolic reasoning logic-based systems. Analogy: Like a brain using intuition for pattern recognition and conscious logic for math. Helps ground language models in verifiable rules, reducing hallucinations) and LLM integration",
+      "funding": "DARPA Initiative to use AI for encoding regulatory language",
+      "sample_publications": [
+        "A Multimodal AI System Comparing LLMs and Theorem Proving Systems (2026, Preprint/Unverified)",
+        "Paraconsistency and word puzzles (2016, ICLP)",
+        "Natural Language Processing With Prolog in the IBM Watson System (2011, The Association for Logic Programming Newsletter)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~pfodor/",
+        "https://scholar.google.com/citations?user=84-hNncAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jiwon Yun",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Semantics, Prosody, Natural Language Processing",
+      "email": "jiwon.yun@stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.stonybrook.edu/jiwonyun/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Humans' and Neural Language Model's Syntactic and Semantic Priming",
+      "funding": "The National Research Foundation of Korea (2023-2024)",
+      "sample_publications": [
+        "The accessibility of structural and semantic cues in the processing of English weak crossover (2024, LSA)",
+        "Structural and semantic cues impact the processing of the weak crossover construction at different stages (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Eligible under Computational Linguistics.",
+      "sources": [
+        "https://linguistics.stonybrook.edu/jiwonyun/Yun_CV.pdf",
+        "https://conf.ling.cornell.edu/compling/"
+      ]
+    },
+    {
+      "name": "Akshat Dave",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Physics-aware AI (Integrating physical laws of light and geometry into computer vision models to accurately reconstruct 3D scenes, such as objects behind mirrors, useful for autonomous driving and imaging), Robot Perception",
+      "email": "dave@cs.stonybrook.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — welcomes prospective students interested in AI, NLP, and human-AI interaction",
+      "lab_or_projects": "The lab bridges computational imaging and NLP by utilizing Large Language Models (LLMs) for sequential decision-making tasks (e.g., public health interventions) and integrating language priors into physics/imaging pipelines for 3D reconstruction.",
+      "funding": null,
+      "sample_publications": [
+        "Learning 3D Reconstruction with Priors in Test Time (2026, Preprint)",
+        "A Decision-Language Model (DLM) for Dynamic Restless Multi-Armed Bandit Tasks in Public Health (2024, NeurIPS)",
+        "Orca: Glossy objects as radiance-field cameras (2023, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — Core focus is computational imaging, but actively recruits for NLP and human-AI interaction. NLP projects for prospective PhDs involve integrating LLMs into physics/imaging pipelines or using LLMs for sequential decision-making (e.g., Decision-Language Models).",
+      "sources": [
+        "https://www.cewit.org/work_with_us/Faculty",
+        "https://www.cs.stonybrook.edu/about-us/News/cs-department-welcomes-three-new-faculty-members-ai"
+      ]
+    },
+    {
+      "name": "Steven Skiena",
+      "department": "Department of Computer Science",
+      "research_focus": "Large-scale Text Analytics, Sentiment Analysis, Data Science, Algorithms",
+      "email": "skiena@cs.stonybrook.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.stonybrook.edu/people/faculty/stevenskiena",
+      "website": "https://www3.cs.stonybrook.edu/~skiena/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science Laboratory — Studies large-scale text analytics and sentiment analysis",
+      "funding": "Data Science Laboratory",
+      "sample_publications": [
+        "Statistical structure and the evolution of languages (2026, Proceedings of the Royal Society B)",
+        "Harp: Hierarchical representation learning for networks (2018, AAAI)",
+        "Polyglot: Distributed word representations for multilingual nlp (2013, CoNLL)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — Strong foundational NLP/text analytics work, but less visible recent activity in deep LLM/VLM areas.",
+      "sources": [
+        "https://www3.cs.stonybrook.edu/~skiena/",
+        "https://www.cs.stonybrook.edu/people/faculty/stevenskiena"
+      ]
+    }
+  ]
+}

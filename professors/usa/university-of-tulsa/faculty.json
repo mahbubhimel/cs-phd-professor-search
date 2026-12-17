@@ -1,0 +1,276 @@
+{
+  "university": "University of Tulsa",
+  "short_name": "TU",
+  "country": "United States",
+  "domain": "utulsa.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Bo Hui",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, LLM (Large Language Model) safety, LLM reasoning, Prompt Leaking, Generative AI (GenAI) safety, Machine Unlearning",
+      "email": "bo-hui@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bohui.herokuapp.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=f8_LkWYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF award #2348177 (Machine unlearning project)",
+      "sample_publications": [
+        "Your Language Model Secretly Contains Personality Subnetworks (2026, ICLR)",
+        "Forget-It-All: Multi-Concept Machine Unlearning via Concept-Aware Neuron Masking (2026, ICML)",
+        "PLeak: Prompt Leaking Attacks against Large Language Model Applications (2024, ACM CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM safety and generative AI at Tier A venues.",
+      "sources": [
+        "https://utulsa.edu/people/bo-hui/",
+        "https://bohui.herokuapp.com/"
+      ]
+    },
+    {
+      "name": "Weiping Pei",
+      "department": "Cyber Studies",
+      "research_focus": "Security and privacy, crowdsourcing AI, Large Language Models (LLMs) for cybercriminal classification, GenAI (Generative Artificial Intelligence) text manipulation",
+      "email": "weiping-pei@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://weipingpei.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=a8x6lLQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for self-motivated students (both undergraduates and graduates) interested in doing security & privacy research in Crowdsourcing, AI, Web, and Mobile systems.",
+      "lab_or_projects": "Understanding and Detecting Online Scams from Generative AI",
+      "funding": "NSF CAREER Award (Improving Work Quality and Worker Safety in AI-Supported Crowd Work); NSF SaTC 2.0 RES (Understanding and Detecting Online Scams from Generative AI)",
+      "sample_publications": [
+        "Contextual Classification of Cybercriminal Posts Using Large Language Models (2025, eCrime)",
+        "Understanding Online Grooming Through LLMs: Stage Detection and Linguistic Patterns (2025, EAI ICDF2C)",
+        "AI Can Be Cyberbullying Perpetrators: Investigating Individuals' Perceptions and Attitudes towards AI-Generated Cyberbullying (2025, Technology in Society)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CS-adjacent primary department offering technical cyber degrees; heavy focus on LLM applications in cybercrime.",
+      "sources": [
+        "https://utulsa.edu/people/weiping-pei/",
+        "https://weipingpei.github.io/"
+      ]
+    },
+    {
+      "name": "Sandip Sen",
+      "department": "Computer Science",
+      "research_focus": "Multiagent systems, intelligent agents, LLM surrogates for user plans, explainable AI",
+      "email": "sandip-sen@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://sandip.ens.utulsa.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=UCTa4eAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MultiAgent SysTEms ReSearch (MASTERS) Group; LIBR-TU Research Agent (LITURAt) LLM analysis",
+      "funding": "NSF CAREER award (1997 - legacy)",
+      "sample_publications": [
+        "Disobedience for a cause: Leveraging Implicit Objectives in User Plans by LLM Surrogates (2026, Preprint)",
+        "Automating Intended Target Identification for Paraphasias in Discourse Using a Large Language Model (2025, Perspectives of the ASHA Special Interest Groups)",
+        "Beyond Satisfaction: From Placebic to Actionable Explanations For Enhanced Understandability (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "AAAI Senior Member. Actively incorporating LLMs into multiagent research.",
+      "sources": [
+        "https://utulsa.edu/people/sandip-sen/",
+        "http://sandip.ens.utulsa.edu/"
+      ]
+    },
+    {
+      "name": "Mauricio Papa",
+      "department": "Computer Science",
+      "research_focus": "Cybersecurity, autonomous threat modeling, large language models (LLM) for automated cyber-attacks, anomaly detection",
+      "email": "mauricio-papa@utulsa.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://utulsa.edu/people/mauricio-papa/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AttackMate: An open-source attack scripting language and execution engine (2026, arXiv)",
+        "Refining NLP Semantic Matches through Dialogue with Large Language Models (2025, ICPS)",
+        "Autoattacker: A large language model guided system to implement automatic cyber-attacks (2024, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Official email could not be located on authoritative TU pages. Heavy recent focus on LLM applications in cyber offense/defense.",
+      "sources": [
+        "https://arxiv.org/pdf/2601.14108",
+        "https://isdfs.org/wp-content/uploads/2025/04/ISDFS2025-Program_and_ABSTRACT_Book_Last-Final.pdf"
+      ]
+    },
+    {
+      "name": "Brett McKinney",
+      "department": "Computer Science, Mathematics",
+      "research_focus": "Bioinformatics, machine learning, Generative AI for biological systems, Diffusion models for protein design, NLP for text clustering",
+      "email": "brett-mckinney@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=3M1gxVsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "McKinney Lab",
+      "funding": "NASA EPSCoR grant ($750,000) for machine learning and biosignature detection",
+      "sample_publications": [
+        "Hierarchical Conditional Diffusion Models (2025, arXiv - Protein Generation)",
+        "Towards an accurate prediction of the question quality on stack overflow using a deep-learning-based nlp approach (2019, ICSOFT)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Recent expansion into diffusion models and GenAI.",
+      "sources": [
+        "https://utulsa.edu/people/brett-mckinney/",
+        "https://scholar.google.com/citations?user=3M1gxVsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "John Hale",
+      "department": "Computer Science, Cyber Studies",
+      "research_focus": "Cybersecurity, bioinformatics, applied LLM for cyber-physical threat modeling",
+      "email": "john-hale@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gSsLWL0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UTulsa Institute of Bioinformatics and Computational Biology (IBCB)",
+      "funding": "US Air Force, NSF, DARPA, NSA, NIJ",
+      "sample_publications": [
+        "CPSTRIDE: LLM-Assisted Cyber-Physical Threat Modeling (2026, ICCWS)",
+        "Towards an accurate prediction of the question quality on stack overflow using a deep-learning-based nlp approach (2019, ICSOFT)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Borderline applied domain, but utilizes LLMs for cybersecurity threat generation.",
+      "sources": [
+        "https://utulsa.edu/people/john-hale/",
+        "https://papers.academic-conferences.org/index.php/iccws/article/view/4484"
+      ]
+    },
+    {
+      "name": "Yi Ting Chua",
+      "department": "Cyber Studies",
+      "research_focus": "Cybercrime, AI-Generated Cyberbullying, Online Grooming detection using LLMs",
+      "email": "ytc2805@utulsa.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://utulsa.edu/people/yi-ting-chua/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AI Can Be Cyberbullying Perpetrators: Investigating Individuals' Perceptions and Attitudes towards AI-Generated Cyberbullying (2025, Technology in Society)",
+        "Contextual Classification of Cybercriminal Posts Using Large Language Models (2025, eCrime)",
+        "Understanding Online Grooming Through LLMs: Stage Detection and Linguistic Patterns (2025, EAI ICDF2C)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Official UTulsa email could not be located; old Cambridge email found but omitted because the prompt strictly requires a current, authoritative university-domain email to verify current appointment status. Highly active in applied LLM cybercrime research.",
+      "sources": [
+        "https://utulsa.edu/people/yi-ting-chua/",
+        "https://weipingpei.github.io/"
+      ]
+    },
+    {
+      "name": "Mahdi Khodayar",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, deep learning, NLP for text summarization, transformer neural networks",
+      "email": "mahdi-khodayar@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentioned actively mentoring both undergraduate and doctoral students contributing to advancing AI research.",
+      "lab_or_projects": "AI-driven energy project designed to improve solar-powered grids",
+      "funding": "NSF ECCS Division grant (2022); US DOT FHWA (2023); NSF grant 'UTILITARIANS: Multi-Agent Context-Aware Human-in-the-Loop Strategies'",
+      "sample_publications": [
+        "Deep Neural Networks in Power Systems: A Review (2023, Energies)",
+        "Forwardformer: a novel network architecture (2023, CSEE)",
+        "Leveraging ParsBERT and pretrained mT5 for Persian abstractive text summarization (2021, CSICC)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is power systems and spatiotemporal data, with some transformer/NLP crossover.",
+      "sources": [
+        "https://utulsa.edu/people/mahdi-khodayar/",
+        "https://par.nsf.gov/servlets/purl/10529006"
+      ]
+    },
+    {
+      "name": "Peter Hawrylak",
+      "department": "Electrical & Computer Engineering, Computer Science, Cyber Studies",
+      "research_focus": "Cybersecurity, RFID (Radio Frequency Identification), IoT (Internet of Things), NLP for dark web threat detection",
+      "email": "peter-hawrylak@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://okpvri.okstate.edu/Hawrylak.html",
+      "google_scholar": "https://scholar.google.com/citations?user=gQ0ApQ8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital energy research testbed, cyber-physical systems",
+      "funding": "DoD, DOE, NSF, EPA, DOT funding",
+      "sample_publications": [
+        "Integrating multiple NLP models in layers to provide an enhanced classifier for better detection accuracy on the dark web (2025, ISDFS)",
+        "Leveraging feature engineering and machine learning for internet of things (IoT) cyberattack detection (2025, ISDFS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment. Incorporates NLP for cybersecurity applications.",
+      "sources": [
+        "https://utulsa.edu/people/peter-hawrylak/",
+        "https://isdfs.org/wp-content/uploads/2025/04/ISDFS2025-Program_and_ABSTRACT_Book_Last-Final.pdf"
+      ]
+    },
+    {
+      "name": "Tyler Moore",
+      "department": "Cyber Studies, Computer Science",
+      "research_focus": "Security economics, cybercrime measurement, applied LLM for cybercriminal text classification",
+      "email": "tyler-moore@utulsa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tylermoore.ens.utulsa.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"We are looking for outstanding students interested in pursuing their PhD on a variety of topics. TU offers tuition support and competitive stipends to full-time students.\" (University-wide minimum doctoral assistantships start at $19,000 for 9 months, with Presidential Graduate Assistantships up to $24,000, plus tuition remission).",
+      "lab_or_projects": "Security Economics Lab at TU",
+      "funding": null,
+      "sample_publications": [
+        "Contextual Classification of Cybercriminal Posts Using Large Language Models: A Comprehensive Study on Tech Support Scam Marketplaces (2025, eCrime)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses LLMs mainly as an application for security economics and cybercrime.",
+      "sources": [
+        "https://utulsa.edu/people/tyler-moore/",
+        "https://tylermoore.ens.utulsa.edu/"
+      ]
+    }
+  ]
+}

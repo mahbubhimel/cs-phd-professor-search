@@ -1,0 +1,169 @@
+{
+  "university": "Université du Québec à Rimouski",
+  "short_name": "UQAR",
+  "country": "Canada",
+  "domain": "uqar.ca",
+  "collected": "2026-07-02",
+  "professor_count": 6,
+  "professors": [
+    {
+      "name": "Yacine Benahmed",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Natural Language Processing (NLP), Speech Recognition, Dialog Systems, Machine Learning",
+      "email": "yacine_benahmed@uqar.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://en.cliq-ai.quebec/team",
+      "google_scholar": "https://scholar.google.com/citations?user=JIVSd9MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Co-supervising a PhD project (with UdeM/RALI) starting in the Winter 2027 or Fall 2027 semester, offering $25,000 CAD/year for 4 years",
+      "lab_or_projects": "CLIQ-ai (Computational Linguistics in Québec) — Explication des corrections grammaticales fondée sur l'apprentissage profond pour le français et l'anglais",
+      "funding": null,
+      "sample_publications": [
+        "Machine Learning-Based Pre-Diagnosis Tools in Emergency Departments: Predicting Hospitalization, Mortality and Triage Acuity (2023, IEEE SCC (IEEE International Conference on Services Computing))",
+        "Evaluation of Graph Metrics for Optimizing Bin-Based Ontologically Smoothed Language Models (2016, EUSIPCO (European Signal Processing Conference))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Core NLP researcher. Member of CLIQ-ai (Computational Linguistics in Québec). Recruiting actively for a joint PhD project with Université de Montréal. Background includes a postdoctoral fellowship at Stanford University and a Google PhD fellowship at the University of Edinburgh.",
+      "sources": [
+        "https://www.uqar.ca/professeurs/benahmed-yacine/",
+        "https://en.cliq-ai.quebec/team",
+        "https://www.risc.cnrs.fr/echos/1866262"
+      ]
+    },
+    {
+      "name": "Mehdi Adda",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Large Language Models (LLMs), Prompt Engineering, API Classification, RAG (Retrieval-Augmented Generation), Cybersecurity, IoT (Internet of Things)",
+      "email": "mehdi_adda@uqar.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.co.th/citations?user=so_Apl4AAAAJ&hl=th",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/1737",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models for API Classification: An Explorative Study (2025, EASE (International Conference on Evaluation and Assessment in Software Engineering))",
+        "Multi-label classification of evolving psychosocial concerns using prompt-based large language models (2025, Procedia Computer Science)",
+        "Comprehensive Literature Review on Large Language Models and Smart Monitoring Devices for Stress Management (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in applied LLM research as of 2025, including prompt-based LLMs for healthcare and software engineering.",
+      "sources": [
+        "https://www.uqar.ca/professeurs/adda-mehdi/",
+        "https://orcid.org/0000-0002-5327-1758",
+        "https://dblp.org/pid/01/1737"
+      ]
+    },
+    {
+      "name": "Yacine Yaddaden",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Fine-Tuned Language Models, Vision-Language Models, Deep Learning, Defect Detection, Medical Machine Learning",
+      "email": "yacine_yaddaden@uqar.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linktr.ee/yacineyaddaden",
+      "google_scholar": "https://scholar.google.com/citations?user=V695LBgAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Leveraging fine tuned large language models for enhanced infrared-based defect detection (2025)",
+        "Machine Learning-Based Pre-Diagnosis Tools in Emergency Departments: Predicting Hospitalization, Mortality and Triage Acuity (2023, IEEE SCC (IEEE International Conference on Services Computing))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applying fine-tuned LLMs to non-destructive testing (defect detection) and multimodal analysis.",
+      "sources": [
+        "https://www.uqar.ca/professeurs/yaddaden-yacine/",
+        "https://www.researchgate.net/publication/392201582_Leveraging_fine_tuned_large_language_models_for_enhanced_infrared-based_defect_detection"
+      ]
+    },
+    {
+      "name": "Mohamed Tarik Moutacalli",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Neural Text Classification, Transformers (FinBERT, DistilBERT), Deep Learning, Data Mining",
+      "email": "mohamedtarik_moutacalli@uqar.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/paper/Neural-Text-Classification-for-Digital-in-the-Correa-Correa/a3eeaf3aac4b4b658c57b35ef0669b248725683e",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automating Document Classification in the Financial Markets: A Comparative Study of Simple Models Versus Complex Models (2024, IEEE)",
+        "Neural Text Classification for Digital Transformation in the Financial Regulatory Domain (2022, IEEE ANDESCON)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Supervises graduate theses on text classification and machine learning applications in clinical and financial domains.",
+      "sources": [
+        "https://www.uqar.ca/professeurs/moutacalli-mohamed-tarik/",
+        "https://semaphore.uqar.ca/id/eprint/3360/1/Fatemeh_Bashardoustjoubjarkouli_aout2025.pdf"
+      ]
+    },
+    {
+      "name": "Ismail Khriss",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Conversational Agents, Deep Learning for NLP, Model-Driven Engineering",
+      "email": "ismail_khriss@uqar.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uqar.ca/professeurs/khriss-ismail/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=1gIkTbsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Developing Conversational Agent Using Deep Learning Techniques (2023, ICSAM (International Day on Computer Science and Applied Mathematics))",
+        "Analysis of Tools for the Development of Conversational Agents (2023, Computer Sciences & Mathematics Forum)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email could not be explicitly verified via official profile text. Applied domain focus on deep learning encoder-decoder models for building conversational agents.",
+      "sources": [
+        "https://www.researchgate.net/profile/Ismail-Khriss",
+        "https://scholar.google.com/citations?user=1gIkTbsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Mohammed Bahoura",
+      "department": "Département de mathématiques, informatique et génie",
+      "research_focus": "Speech Emotion Recognition, Affective Computing, Audio Classification",
+      "email": "mohammed_bahoura@uqar.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uqar.ca/professeurs/bahoura-mohammed/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Speech Emotion Recognition in Native and Nonnative Languages (2026)",
+        "FPGA (Field-Programmable Gate Array) Implementation of Blue Whale Calls Classifier Using High-Level Programming Tool (2016, MDPI (Multidisciplinary Digital Publishing Institute))"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline / applied domain — focus is predominantly on acoustic signals and speech processing rather than text-based LLMs/NLP, but touches on computational linguistics via emotion recognition.",
+      "sources": [
+        "https://www.researchgate.net/publication/383741412_Speech_Emotion_Recognition_in_Native_and_Nonnative_Languages",
+        "https://www.mdpi.com/2079-9292/5/1/8"
+      ]
+    }
+  ]
+}

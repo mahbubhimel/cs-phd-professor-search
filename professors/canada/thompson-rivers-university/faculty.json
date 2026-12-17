@@ -1,0 +1,161 @@
+{
+  "university": "Thompson Rivers University",
+  "short_name": "TRU",
+  "country": "Canada",
+  "domain": "tru.ca",
+  "collected": "2026-07-03",
+  "professor_count": 6,
+  "professors": [
+    {
+      "name": "Munima Jahan",
+      "department": "Department of Engineering / Computing Science",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs) for software engineering, requirements verification, automated traceability linking.",
+      "email": "mjahan@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=jexnBZ4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Munima-Jahan/144671404",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Establishing Traceability Links between Release Notes & Software Artifacts: Practitioners' Perspectives (2025, arXiv)",
+        "Generating Sequence Diagram from Natural Language Requirements (2021, IEEE REW - Requirements Engineering Workshops)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong application of LLMs and NLP to software engineering tasks (e.g., Gemini 1.5 Pro for PR (Pull Request) traceability recovery).",
+      "sources": [
+        "https://www.tru.ca/science/departments/engineering/faculty.html",
+        "https://www.researchgate.net/scientific-contributions/Munima-Jahan-2293874078"
+      ]
+    },
+    {
+      "name": "Piper Jackson",
+      "department": "Department of Computing Science",
+      "research_focus": "Multi-agent LLM systems in healthcare, natural language processing for social media analysis, explainable AI, computational social science.",
+      "email": "pjackson@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently looking to supervise a MSc (Master of Science) student from Fall of 2026.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Position: Multi-Agent Algorithmic Care Systems Demand Contestability for Trustworthy AI (2026, arXiv)",
+        "From data to insights: Machine learning in thematic analysis of complex health conditions on social media (2025, Health Information Science and Systems)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Recent 2026 work specifically addresses mitigating misinformation from LLM-based agents in healthcare via multi-agent agreement. 'Unverified' publication strength because recent publications align with health informatics/systems rather than the strict Tier A/B CS venue list provided.",
+      "sources": [
+        "https://kamino.tru.ca/experts/home/main/bio.php?id=pjackson",
+        "https://arxiv.org/html/2603.20595v1"
+      ]
+    },
+    {
+      "name": "Quan Nguyen",
+      "department": "Department of Computing Science",
+      "research_focus": "Education Technology & LLMs, generative AI in CS education, AI tutors, LLM-assisted curriculum mapping.",
+      "email": "lnguyen@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://quannguyen.rbind.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TRU-Think AI tutor program — AI-driven adaptive learning tool; LLM-assisted curriculum mapping framework.",
+      "funding": "TRU Undergraduate Research Experience Award Program ($6,000 for adaptive quiz generation) & TRU Undergraduate Apprenticeship Fund ($6,000 for GenAI impact)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Official department directory explicitly lists email as lnguyen@tru.ca despite first name Quan. Actively developing LLM-driven educational systems. 'Unverified' publication strength because no comprehensive publication record in Tier A/B computer science venues could be located.",
+      "sources": [
+        "https://www.tru.ca/science/departments/compsci/people.html",
+        "https://quannguyen.rbind.io/",
+        "https://www.castanetkamloops.net/news/Kamloops/602590/TRU-faculty-testing-AI-tools-in-classrooms-as-university-zeroes-in-on-new-strategy"
+      ]
+    },
+    {
+      "name": "Zeinab Teimoori",
+      "department": "Department of Engineering / Computing Science",
+      "research_focus": "Applied AI, Generative AI, Large Language Models (LLMs), Smart Cities, Electric Vehicle infrastructure optimization.",
+      "email": "zteimoori@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://getai-lab.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GetAI Lab — LLM-Assisted Smart EV: Leveraging Large Language Models for adaptive recommendations.",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Enabled EV Charging Stations Recommendation (2025, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint/cross-listed appointment in Engineering and CS. Research clearly indicates applied integration of LLMs for transportation. 'Unverified' publication strength because recent works are preprints or in venues outside the designated Tier A/B list.",
+      "sources": [
+        "https://kamino.tru.ca/experts/home/main/bio.php?id=zteimoori",
+        "https://getai-lab.github.io/"
+      ]
+    },
+    {
+      "name": "Ghazanfar Latif",
+      "department": "Department of Computing Science",
+      "research_focus": "Generative AI, Large Language Models (LLMs), Medical Imaging, Computer Vision, Deep Learning.",
+      "email": "glatif@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.glatif.com/",
+      "google_scholar": "https://scholar.google.com/citations?hl=en&user=8VcBXHAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "FRQNT (Fonds de recherche du Québec – Nature et technologies) Post-Doctoral Fellowship funding (2021-2023) and 10 external grants totaling $122,000.",
+      "sample_publications": [
+        "AI/ML-Based Medical Image Processing and Analysis (2023, Diagnostics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Profile explicitly lists Generative AI and LLMs as core research interests, though verified recent publications skew heavily toward medical computer vision. Flagged as applied/borderline for LLM/NLP core tasks.",
+      "sources": [
+        "https://kamino.tru.ca/experts/home/main/bio.php?id=glatif",
+        "https://www.glatif.com/"
+      ]
+    },
+    {
+      "name": "Ajay Dhruv",
+      "department": "Department of Computing Science",
+      "research_focus": "Generative AI, fine-tuning large language models, statistical machine learning, computer vision.",
+      "email": "adhruv@tru.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Leveraging Advanced Machine Learning and Geospatial Analysis for Biodiversity Conservation (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Departmental bio explicitly lists 'generative AI, fine-tuning large language models', making him eligible. 'Unverified' publication strength because verifiable publications in designated Tier A/B venues are non-existent or could not be located.",
+      "sources": [
+        "https://kamino.tru.ca/experts/home/main/bio.php?id=adhruv",
+        "https://www.tru.ca/science/departments/compsci/people.html"
+      ]
+    }
+  ]
+}

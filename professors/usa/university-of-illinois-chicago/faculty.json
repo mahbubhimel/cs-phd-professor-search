@@ -1,0 +1,300 @@
+{
+  "university": "University of Illinois Chicago",
+  "short_name": "UIC",
+  "country": "United States",
+  "domain": "uic.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Natalie Parde",
+      "department": "Computer Science",
+      "research_focus": "Natural language processing, healthcare applications, multimodality, creative language, human-centered NLP",
+      "email": "parde@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.natalieparde.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=NmP-rOAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — The 2026 PhD recruitment cycle is complete, with the next review of applications starting in the Fall 2027 admissions cycle. (URL: https://www.natalieparde.com/team.html#prospective-students)",
+      "lab_or_projects": "UIC Natural Language Processing Laboratory (Co-Director); AI.Health4All Center",
+      "funding": null,
+      "sample_publications": [
+        "Empathy Speaks in Metaphors: The Empathy-Metaphor Corpus of Figurative Language in Empathetic Text (2026, LREC - Language Resources and Evaluation Conference)",
+        "Investigating Stigmatizing Language in Clinical Documentation with Open-Source Large Language Models (2026, BioNLP - Biomedical Natural Language Processing)",
+        "Two-Step Disjoint Modeling for Emotion-Cause Pair Extraction (2024, SemEval - Semantic Evaluation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.uic.edu/profiles/natalie-parde/",
+        "https://www.natalieparde.com/"
+      ]
+    },
+    {
+      "name": "Barbara Di Eugenio",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, intelligent tutoring systems, educational technology, human-computer interaction, discourse",
+      "email": "bdieugen@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp.lab.uic.edu/profiles/professor-barbara-di-eugenio/",
+      "google_scholar": "https://scholar.google.com/citations?user=I4TkqC0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UIC Natural Language Processing Laboratory (Director); KSC-PaL artificial agent",
+      "funding": "NSF CAREER award (2002)",
+      "sample_publications": [
+        "Knowledge Co-Construction and Initiative in Peer Learning for introductory Computer Science (2022, ICS Colloquium)",
+        "Understanding Natural Language Instructions: A Computational Approach to Purpose Clauses (1993, Dissertation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Named ACL (Association for Computational Linguistics) Fellow in 2023 for NLP contributions.",
+      "sources": [
+        "https://cs.uic.edu/profiles/barbara-di-eugenio/",
+        "https://nlp.lab.uic.edu/profiles/professor-barbara-di-eugenio/"
+      ]
+    },
+    {
+      "name": "Bing Liu",
+      "department": "Computer Science",
+      "research_focus": "Sentiment analysis, continual learning, open-world learning, large language models",
+      "email": "liub@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.uic.edu/~liub/",
+      "google_scholar": "https://scholar.google.com/citations?user=Kt1bjZoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lifelong Machine Learning - Continual Learning",
+      "funding": null,
+      "sample_publications": [
+        "In-context Continual Learning Assisted by an External Continual Learner (2025, COLING - International Conference on Computational Linguistics)",
+        "Open-world continual learning: Unifying novelty detection and continual learning (2025, Artif. Intell.)",
+        "Continual Pre-training of Language Models (2022, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Fellow of ACM, AAAI, IEEE. Distinguished Professor.",
+      "sources": [
+        "https://cs.uic.edu/profiles/bing-liu/",
+        "https://www.cs.uic.edu/~liub/"
+      ]
+    },
+    {
+      "name": "Cornelia Caragea",
+      "department": "Computer Science",
+      "research_focus": "Natural language processing, deep learning, information retrieval, low-resource text classification",
+      "email": "cornelia@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=vkX6VV4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/6680",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Retrieval Research Laboratory (Director)",
+      "funding": "NSF CAREER award (2017); NSF/Amazon FAI: Addressing the 3D Challenges for Data-Driven Fairness (2020, $1,087,000)",
+      "sample_publications": [
+        "LLM-Guided Co-Training for Text Classification (2025, EMNLP - Empirical Methods in Natural Language Processing)",
+        "MADIAVE: Multi-Agent Debate for Implicit Attribute Value Extraction (2026, EACL - European Chapter of the ACL)",
+        "MultiMatch: Multihead Consistency Regularization Matching for Semi-Supervised Text Classification (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently serving as an NSF Program Director for CISE (Computer and Information Science and Engineering).",
+      "sources": [
+        "https://cs.uic.edu/profiles/cornelia-caragea/",
+        "https://cahsi.utep.edu/expert/cornelia-caragea/"
+      ]
+    },
+    {
+      "name": "Moontae Lee",
+      "department": "Information and Decision Sciences",
+      "research_focus": "Large Language Models, reasoning, alignment, machine unlearning, multimodal, foundation models",
+      "email": "moontae@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://moontae.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=BMvYy9cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Head of Superintelligence Lab at LG AI Research",
+      "funding": null,
+      "sample_publications": [
+        "You don't need a personality test to know these models are unreliable: Assessing the reliability of large language models on psychometric... (2024)",
+        "Learning to Unlearn: Instance-wise Unlearning for Pre-trained Classifiers (2023, ICLR - International Conference on Learning Representations)",
+        "On-the-fly Rectification for Robust Large-Vocabulary Topic Inference (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dual role bridging academia and industry at LG AI Research; strong focus on NLP/LLMs despite non-CS primary department (eligible as Information Systems).",
+      "sources": [
+        "https://business.uic.edu/profiles/lee-moontae/",
+        "https://moontae.github.io/"
+      ]
+    },
+    {
+      "name": "Saeid Tizpaz-Niari",
+      "department": "Computer Science",
+      "research_focus": "Responsible AI, software engineering, algorithmic fairness, LLM safety, AI debugging",
+      "email": "saeid@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tizpaz.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=eQnKAqsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible, Informative, and Secure Computing Lab (RISC)",
+      "funding": "NSF SaTC (Secure and Trustworthy Cyberspace) ID CNS-2230061 (2023-2026, $600,000); NSF DASS (Designing Accountable Software Systems): Assessing Accountability of Tax Preparation Software Systems (2023-2026, $750,000); NSF CAREER award (2025-2030, $528,319)",
+      "sample_publications": [
+        "Attention Pruning: Automated Fairness Repair of Language Models via Surrogate Simulated Annealing (2026, ICSE - International Conference on Software Engineering)",
+        "An LLM Agentic Approach for Legal-Critical Software: A Case Study for Tax Prep Software (2026, ICSE)",
+        "Uncovering Discrimination Clusters: Quantifying and Explaining Systematic Fairness Violations (2025, ASE - Automated Software Engineering)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UIC as an Assistant Professor in January 2025.",
+      "sources": [
+        "https://cs.uic.edu/profiles/saeid/",
+        "https://tizpaz.github.io/"
+      ]
+    },
+    {
+      "name": "Abolfazl Asudeh",
+      "department": "Computer Science",
+      "research_focus": "Data Equity Systems, Algorithmic Fairness, Data-centric AI, LLM bias mitigation",
+      "email": "asudeh@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=cJXIgasAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Innovative Data Exploration Laboratory (InDeX Lab) (Director)",
+      "funding": "NSF IIS-2348919 (2024 - 2027); NSF IIS-2107290 (2021 - 2024); Google Research Scholar Award (2021 - 2022)",
+      "sample_publications": [
+        "AXOLOTL: Fairness through Assisted Self-Debiasing of Large Language Model Outputs (2024, Preprint)",
+        "Chameleon: Foundation Models for Fairness-aware Multi-modal Data Augmentation (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.uic.edu/profiles/asudeh/",
+        "https://cahsi.utep.edu/expert/abolfazl-abol-asudeh/"
+      ]
+    },
+    {
+      "name": "Xinhua Zhang",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, large language models, trustworthy learning, inverse reinforcement learning",
+      "email": "zhangx@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.uic.edu/~zhangx",
+      "google_scholar": "https://scholar.google.com/citations?user=jrkrn3sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF/Amazon FAI: Addressing the 3D Challenges for Data-Driven Fairness (2020, $1,087,000); NSF grant: Learning Generalized Invariant Representations",
+      "sample_publications": [
+        "Advancing Normal Tissue Complication Probability Modeling with Supervised Contrastive Learning (2026, Proc Symp Appl Comput)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly lists large language models as a primary current research focus.",
+      "sources": [
+        "https://www.cs.uic.edu/~zhangx",
+        "https://cs.uic.edu/profiles/xinhua-zhang/"
+      ]
+    },
+    {
+      "name": "Sathya Ravi",
+      "department": "Computer Science",
+      "research_focus": "Computer vision, vision-language models, CLIP, patent analysis, multimodal retrieval",
+      "email": "sathya@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automated RF phase adjustment for beam stabilization in the Fermilab Linac (2025, NAPAC - North American Particle Accelerator Conference)",
+        "DesignCLIP: Multimodal Learning with CLIP (Contrastive Language-Image Pretraining) for Design Patent Understanding (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Has explicit recent work utilizing VLMs (CLIP) for patent retrieval.",
+      "sources": [
+        "https://cs.uic.edu/profiles/sathya/",
+        "https://www.researchgate.net/scientific-contributions/Sathya-N-Ravi-2066534257"
+      ]
+    },
+    {
+      "name": "Gyu-Ho Shin",
+      "department": "Linguistics",
+      "research_focus": "Computational language science, natural language processing, language acquisition, explainability, AI literacy",
+      "email": "ghshin@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gyuhoshin.weebly.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=sN5DVoIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab for Data and Technology (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Integration of verbal and constructional information in the second language processing of English dative constructions (2020, Studies in Second Language Acquisition)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Computational linguistics researcher utilizing NLP techniques and analyzing large-scale corpora.",
+      "sources": [
+        "https://ling.uic.edu/profiles/shin-gyu-ho/",
+        "https://gyuhoshin.weebly.com/"
+      ]
+    },
+    {
+      "name": "Philip S. Yu",
+      "department": "Computer Science",
+      "research_focus": "Big data, data mining, NLP, social networks, data stream",
+      "email": "psyu@uic.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BDSC lab",
+      "funding": null,
+      "sample_publications": [
+        "Joint Slot Filling and Intent Detection via Capsule Neural Networks (2019, ACL)",
+        "Deep Distribution Network: Addressing the Data Sparsity Issue for Top-N Recommendation (2019, SIGIR - Special Interest Group on Information Retrieval)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Highly cited Distinguished Professor; explicit core NLP work is mostly from 2019 and earlier, hence flagged as legacy/borderline for the target topics.",
+      "sources": [
+        "https://cs.uic.edu/profiles/philip-yu/",
+        "https://uicollaboratory.uic.edu/730-philip-yu"
+      ]
+    }
+  ]
+}

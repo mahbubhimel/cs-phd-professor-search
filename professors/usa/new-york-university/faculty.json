@@ -1,0 +1,633 @@
+{
+  "university": "New York University",
+  "short_name": "NYU",
+  "country": "United States",
+  "domain": "nyu.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-27",
+  "professor_count": 23,
+  "professors": [
+    {
+      "name": "Kyunghyun Cho",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Machine learning, natural languages, machine translation, artificial intelligence, Large Language Models (LLMs)",
+      "email": "kyunghyun.cho@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kyunghyuncho.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=0RAmmIAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Kyunghyun-Cho/1979489",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with ongoing PhD advisement",
+      "lab_or_projects": "Machine Learning for Language (ML²) / Computational Intelligence, Learning, Vision, and Robotics (CILVR) Lab — Co-lead",
+      "funding": "Genentech Frontier Research",
+      "sample_publications": [
+        "Group Contrastive Learning for Weakly Paired Multimodal Data (2026, ICML Workshop)",
+        "MIST: Mutual Information Estimation via Supervised Training (2026)",
+        "On the Relationship between the Choice of Representation and In-context Learning (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-leads ML² and CILVR. Highly active in NLP and LLM research.",
+      "sources": [
+        "https://cs.nyu.edu/dynamic/people/faculty/type/1/",
+        "https://kyunghyuncho.me/research-group/",
+        "https://scholar.google.com/citations?user=0RAmmIAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Eunsol Choi",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Natural Language Processing (NLP), machine learning, continual learning and knowledge editing for language models, human-LM interaction",
+      "email": "ec5413@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eunsol.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=6wulN88AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/116/2765",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"recruiting 1-2 student this cycle\" on personal page",
+      "lab_or_projects": null,
+      "funding": "Google, Open Philanthrophy, CISCO, Sony, HomeDepot, Apple and NSF",
+      "sample_publications": [
+        "SAGE: Steerable Agentic Data Generation for Deep Search with Execution Feedback (2026, EACL)",
+        "Diverging Preferences: When do Annotators Disagree and do Models Know? (2024)",
+        "QuAC : Question Answering in Context (2018)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eunsol.github.io/",
+        "https://cs.nyu.edu/dynamic/people/faculty/area/Natural%20Language,%20Speech%20Processing,%20and%20Knowledge%20Representation/",
+        "https://dblp.org/pid/116/2765"
+      ]
+    },
+    {
+      "name": "Greg Durrett",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Large Language Models (LLMs), Natural Language Processing (NLP), LLM reasoning, verifying correctness of generation methods",
+      "email": "gdurrett@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gregdurrett.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TAUR (Text Analysis, Understanding, and Reasoning) Lab — Improving reasoning about knowledge in text using LLMs",
+      "funding": "2022 NSF CAREER award, 2023 Sloan Research Fellow, DARPA team, NSF-Simons AI Institute for Cosmic Origins",
+      "sample_publications": [
+        "Specializing LLMs with insights from interpretability (2024, NeurIPS)",
+        "Learning models to assess fine-grained factuality of generation systems (2024, EMNLP)",
+        "Assessing strengths and weaknesses of chain-of-thought (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined NYU from UT Austin in 2025.",
+      "sources": [
+        "https://gregdurrett.github.io/",
+        "https://cds.nyu.edu/team/greg-durrett/"
+      ]
+    },
+    {
+      "name": "He He",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Natural Language Processing (NLP), machine learning, AI alignment",
+      "email": "hehe@cs.nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hhexiy.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=K-isjagAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/85/93",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"looking for 1-2 PhD students this cycle\" on personal page",
+      "lab_or_projects": "Machine Learning for Language (ML²) / AI alignment research group at CILVR",
+      "funding": null,
+      "sample_publications": [
+        "Do AI Agents Write Less Maintainable Code Than Human Developers? (2026, ICML)",
+        "Training Continuous Chain of Thought Models: A Tale of Two Regimes (2026)",
+        "Monitoring Decomposition Attacks in LLMs with Lightweight Sequential Monitors (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.nyu.edu/dynamic/people/faculty/area/Natural%20Language,%20Speech%20Processing,%20and%20Knowledge%20Representation/",
+        "https://hhexiy.ai/"
+      ]
+    },
+    {
+      "name": "Tal Linzen",
+      "department": "Linguistics and Data Science (CDS)",
+      "research_focus": "Natural Language Processing (NLP), evaluation and analysis of language models, computational linguistics",
+      "email": "linzen@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://tallinzen.net",
+      "google_scholar": "https://scholar.google.com/citations?user=5mJDXjoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning for Language (ML²)",
+      "funding": null,
+      "sample_publications": [
+        "Bayesian Teaching Enables Probabilistic Reasoning in Large Language Models (2026, Nature Communications)",
+        "Emergence of Linear Truth Encodings in Language Models (2025, NeurIPS)",
+        "Multilingual Prompting for Improving LLM Generation Diversity (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Linguistics, joint appointment in Center for Data Science (eligible).",
+      "sources": [
+        "https://tallinzen.net/media/tal_linzen_cv.pdf",
+        "https://wp.nyu.edu/ml2/",
+        "https://scholar.google.com/citations?user=5mJDXjoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pavel Izmailov",
+      "department": "Computer Science and Engineering (Tandon) / Computer Science (Courant courtesy)",
+      "research_focus": "Reasoning in Large Language Models (LLMs), alignment, reinforcement learning, AI for science",
+      "email": "pi390@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://izmailovpavel.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=AXxTpGUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Latent Context Language Models (LCLMs) — End-to-end context compression at scale",
+      "funding": "Anthropic (concurrent researcher role)",
+      "sample_publications": [
+        "Latent Context Language Models (LCLMs) (2026, arXiv)",
+        "When Can LLMs Learn to Reason with Weak Supervision? (2026)",
+        "Learning to Reason with LLMs"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Helped develop OpenAI o1 and Claude 3.7/4 reasoning models.",
+      "sources": [
+        "https://izmailovpavel.github.io/",
+        "https://engineering.nyu.edu/faculty/pavel-izmailov"
+      ]
+    },
+    {
+      "name": "Saining Xie",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, Vision-Language Models (VLM), Diffusion Transformers (DiT)",
+      "email": "saining.xie@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sainingxie.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Y2GtJkAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with incoming 2025/2026 PhD students",
+      "lab_or_projects": "AMI Labs — Foundation models for visual intelligence and generation",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "BLIP3-o: A Family of Fully Open Unified Multimodal Models (2025, ICLR)",
+        "Scalable Diffusion Models with Transformers (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-creator of Diffusion Transformers (DiT), heavily cited for multimodal and generative architectures.",
+      "sources": [
+        "https://www.sainingxie.com/",
+        "https://openreview.net/profile?id=~Saining_Xie2"
+      ]
+    },
+    {
+      "name": "Sherry Yang (Mengjiao Yang)",
+      "department": "Computer Science",
+      "research_focus": "Generative modeling, Large Language Models (LLMs), reinforcement learning, reasoning, AI for science, Vision-Language-Action (VLA) models",
+      "email": "sherryyang@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sherryy.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Intelligence, Vision, and Robotics Lab (CILVR)",
+      "funding": "Google DeepMind (concurrent Staff Research Scientist)",
+      "sample_publications": [
+        "CrystalReasoner: reasoning model for crystal structure generation with LLMs (2026)",
+        "World-Gymnast: RL in a world model improves VLA policies (2026)",
+        "UniSim: Learning Interactive Real-World Simulators (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor 2026.",
+      "sources": [
+        "https://sherryy.github.io/",
+        "https://cs.nyu.edu/dynamic/people/faculty/type/1/"
+      ]
+    },
+    {
+      "name": "Pratyusha Sharma",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Interplay between language, reasoning, sequential decision making, Natural Language Processing (NLP), AI for Science",
+      "email": "p.sharma@nyu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://pratyushasharma.github.io/",
+      "website": "https://pratyushasharma.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"recruiting PhD students for a start in Fall 2026!\" on website; prospective Fall 2027 applicants should follow up on continued openings.",
+      "lab_or_projects": null,
+      "funding": "Microsoft Research (concurrent Senior Research Scientist role)",
+      "sample_publications": [
+        "WhaleLM: Finding Structure and Information in Sperm Whale Vocalizations and Behavior with Machine Learning (2025, NeurIPS)",
+        "Contextual and combinatorial structure in sperm whale vocalisations (2024, Nature Communications)",
+        "Language-guided Skill Learning with Temporal Variational Inference"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting September 2026. Official nyu.edu email not yet published in directory.",
+      "sources": [
+        "https://pratyushasharma.github.io/",
+        "https://cims.nyu.edu/ai/faculty/?unit=Courant+Institute"
+      ]
+    },
+    {
+      "name": "Lerrel Pinto",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Robotics, Vision-Language Models (VLM) for robot manipulation, robot learning",
+      "email": "lerrel.pinto@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lerrelpinto.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with current PhD students",
+      "lab_or_projects": "General Robotics & AI Lab (GRAIL)",
+      "funding": "Packard Fellowship, Sloan Fellowship, NSF CAREER award",
+      "sample_publications": [
+        "Robot Utility Models: General Policies for Zero-Shot Deployment in New Environments",
+        "Training Language Models on Synthetic Edit Sequences Improves Code Synthesis"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lerrelpinto.com/",
+        "https://cims.nyu.edu/ai/faculty/?type=11&taxonomy=Robotics+AI&unit=Courant+Institute"
+      ]
+    },
+    {
+      "name": "Mengye Ren",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Machine learning, computer vision, Natural Language Processing (NLP), Vision-Language Models (VLM), LLM reasoning",
+      "email": "mr3182@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning for Language (ML²)",
+      "funding": null,
+      "sample_publications": [
+        "Randomized YaRN Improves Length Generalization for Long-Context Reasoning (2026, preprint)",
+        "CREATE: Testing LLMs for Associative Creativity (2026, preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cds.nyu.edu/team/mengye-ren/",
+        "https://nyu-mll.github.io/nyu-ai-school-2024/speakers/"
+      ]
+    },
+    {
+      "name": "Yann LeCun",
+      "department": "Computer Science and Data Science",
+      "research_focus": "World models, Joint Embedding Predictive Architecture (JEPA), V-JEPA (VLM alternative), representation learning, multimodal learning",
+      "email": "yl22@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://yann.lecun.com",
+      "google_scholar": "https://scholar.google.com/citations?user=WLN3QrAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/l/YannLeCun",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Intelligence, Learning, Vision, and Robotics (CILVR) Lab — Founder",
+      "funding": "AMI Labs / Meta",
+      "sample_publications": [
+        "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning (2026, CoRR)",
+        "MetaMorph: Multimodal Understanding and Generation via Instruction Tuning (2025, ICCV)",
+        "LLM-JEPA: Bringing JEPA to Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly influential in vision-language architectures and non-autoregressive LLM alternatives. Chief AI Scientist at Meta.",
+      "sources": [
+        "https://wp.nyu.edu/cilvr/about-cilvr/",
+        "https://cims.nyu.edu/ai/faculty/",
+        "https://engineering.nyu.edu/faculty/yann-lecun"
+      ]
+    },
+    {
+      "name": "Andrew Gordon Wilson",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Large Language Models (LLMs) for time-series forecasting, Bayesian deep learning, reasoning, physics/science LLMs",
+      "email": "andrewgw@cims.nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cims.nyu.edu/~andrewgw/",
+      "google_scholar": "https://scholar.google.com/citations?user=twWX2LIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated \"in the upcoming application cycle (admission for 2026-2027), I am primarily interested in...\"",
+      "lab_or_projects": null,
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "Hyper-parameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales (2025, NeurIPS)",
+        "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking",
+        "Compute-Optimal LLMs Provably Generalize Better With Scale (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cims.nyu.edu/~andrewgw/",
+        "https://cims.nyu.edu/ai/faculty/?unit=Center+for+Data+Science"
+      ]
+    },
+    {
+      "name": "Samuel Bowman",
+      "department": "Linguistics and Data Science (CDS)",
+      "research_focus": "AI evaluations, AI safety, Large Language Models (LLMs), Natural Language Processing (NLP)",
+      "email": "bowman@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sophon.at/people/samuel-bowman",
+      "google_scholar": "https://scholar.google.com/citations?user=kV9XRxYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning for Language (ML²) / AI alignment research group",
+      "funding": "Anthropic, Open Philanthropy Grant for Alignment Research",
+      "sample_publications": [
+        "Artificial Neural Network Language Models Predict Human Brain Responses to Language Even After a Developmentally Realistic Amount of Training (2024)",
+        "What will it take to fix benchmarking in natural language understanding? (2021, NAACL)",
+        "GLUE: A multi-task benchmark and analysis platform for natural language understanding (2018)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave from 2025-2026 (at Anthropic), but holds active Associate Professor appointment. Longtime PI of the NYU Alignment Research Group.",
+      "sources": [
+        "https://cs.nyu.edu/dynamic/people/faculty/type/1/",
+        "https://wp.nyu.edu/ml2/",
+        "https://sophon.at/people/samuel-bowman"
+      ]
+    },
+    {
+      "name": "Ravid Shwartz-Ziv",
+      "department": "Center for Data Science",
+      "research_focus": "Large Language Models (LLMs), representation learning, deep learning, information theory",
+      "email": "rs8020@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ravid-shwartz-ziv.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=SqsLFwMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Moore-Sloan Fellowship",
+      "sample_publications": [
+        "You Had One Job: Per-Task Quantization Using LLMs' Hidden Representations (2026, ICML Workshop)",
+        "Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ravid-shwartz-ziv.com/",
+        "https://openreview.net/profile?id=~Ravid_Shwartz-Ziv2",
+        "https://nyu-ds1003.github.io/spring2023/"
+      ]
+    },
+    {
+      "name": "Julia Stoyanovich",
+      "department": "Computer Science and Engineering / Data Science",
+      "research_focus": "Large Language Model (LLM) safety, algorithmic fairness, LLM-based chatbots in education, responsible AI",
+      "email": "stoyanovich@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/s/JuliaStoyanovich",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Responsible AI — Director",
+      "funding": null,
+      "sample_publications": [
+        "Understanding Stakeholder Perceptions of LLM-based Chatbots in the Classroom (2025, CoRR)",
+        "We Are AI: Taking Control of Technology (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cims.nyu.edu/ai/faculty/?unit=Center+for+Data+Science",
+        "https://dblp.org/pid/s/JuliaStoyanovich"
+      ]
+    },
+    {
+      "name": "Rob Fergus",
+      "department": "Computer Science",
+      "research_focus": "Computer vision, generative models, deep learning, reinforcement learning",
+      "email": "fergus@cs.nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.nyu.edu/~fergus/index_new.html",
+      "google_scholar": "https://scholar.google.com/citations?user=GgQ9GEkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Intelligence, Learning, Vision, and Robotics (CILVR) Lab — Co-founder",
+      "funding": "DeepMind / Meta",
+      "sample_publications": [
+        "Efficient Exploration and Discriminative World Model Learning with an Object-Centric Abstraction (2025, ICLR)",
+        "Reverse-KL Reinforcement Learning Can Sample From Multiple Diverse Modes (2025, FoRLM)",
+        "KL-Regularized Reinforcement Learning for Generative Modelling is Designed to Mode Collapse (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Generative modeling pioneer; co-founded CILVR Lab.",
+      "sources": [
+        "https://cims.nyu.edu/people/profiles/FERGUS_Rob.html",
+        "https://wp.nyu.edu/cilvr/about-cilvr/",
+        "https://openreview.net/profile?id=~Rob_Fergus1"
+      ]
+    },
+    {
+      "name": "Narges Razavian",
+      "department": "Population Health and Radiology (Grossman School of Medicine)",
+      "research_focus": "Medical & Clinical NLP, deep learning for Electronic Health Records (EHR), clinical notes NLP, histology and biomedical imaging",
+      "email": "narges.razavian@nyulangone.org",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "http://razavian.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=lr1JM5MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — notes on personal page encourage interested NYU graduate students to reach out",
+      "lab_or_projects": "Center for Healthcare Innovation and Delivery Sciences (CHIDS) Predictive Analytics Unit",
+      "funding": "NYU Langone Predictive Analytics Unit",
+      "sample_publications": [
+        "Neuro-JEPA: Joint Embedding Predictive Architecture for Neuroimaging (2026)",
+        "Evaluation of ChatGPT and LLaMA-2 for extracting cognitive exam dates and scores from clinical notes (2023)",
+        "Graph Neural Network on Electronic Health Records for Predicting Alzheimer's Disease (2019)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Holds a joint CS post-doc affiliation (previously at CILVR). Strongly integrates LLMs/NLP into medical diagnostics and clinical notes processing.",
+      "sources": [
+        "http://razavian.net/",
+        "https://med.nyu.edu/faculty/narges-sharif-razavian",
+        "https://huggingface.co/NYUMedML/Neuro-JEPA"
+      ]
+    },
+    {
+      "name": "Rumi Chunara",
+      "department": "Computer Science and Engineering / Biostatistics",
+      "research_focus": "Medical & Clinical NLP, Natural Language Processing (NLP) for public health, spatio-temporal analyses, machine learning",
+      "email": "rumi.chunara@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rumichunara.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=7NhhkR8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/66/7891",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chunara Lab / Center for Health Data Science",
+      "funding": null,
+      "sample_publications": [
+        "Understanding Disparities in Post Hoc Machine Learning Explanation (2024, CoRR)",
+        "Population-aware Hierarchical Bayesian Domain Adaptation via Multiple-component Invariant Learning (2019, CoRR)",
+        "Assessing Behavior Stage Progression From Social Media Data (2017, CSCW)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment (Tandon CS / Public Health Biostatistics).",
+      "sources": [
+        "https://publichealth.nyu.edu/faculty/rumi-chunara",
+        "https://engineering.nyu.edu/faculty/rumi-chunara",
+        "https://dblp.org/pid/66/7891"
+      ]
+    },
+    {
+      "name": "João Sedoc",
+      "department": "Technology, Operations, and Statistics / Center for Data Science",
+      "research_focus": "Conversational AI, chatbots, deep learning, Natural Language Processing (NLP) for healthcare",
+      "email": "jsedoc@stern.nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=vv355NgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning for Language (ML²) / NYU ChatEval Team",
+      "funding": null,
+      "sample_publications": [
+        "Unmasking the Mask -- Evaluating Social Biases in Masked Language Models"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment (Stern / CDS). Retained due to active involvement as Co-PI of NYU's ML² NLP group and CDS affiliation.",
+      "sources": [
+        "https://wp.nyu.edu/ml2/",
+        "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/tops/faculty-staff/full-time-faculty"
+      ]
+    },
+    {
+      "name": "Jason Weston",
+      "department": "Center for Data Science (Visiting)",
+      "research_focus": "Conversational AI, dialogue modeling, RAG, reasoning, memory-augmented networks",
+      "email": "jase@fb.com",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.thespermwhale.com/jaseweston/",
+      "google_scholar": "https://scholar.google.com/citations?user=lMkTx0EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Meta FAIR",
+      "sample_publications": [
+        "Self-Rewarding Language Models (2024, arXiv)",
+        "Retrieval Augmentation Reduces Hallucination in Conversation",
+        "Jointly Reinforcing Diversity and Quality in Language Model Generations (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Visiting Research Professor at NYU / Research Scientist at Meta. Massive influence in NLP and LLM dialogues.",
+      "sources": [
+        "https://ai.meta.com/people/1163645124801199/jason-weston/",
+        "https://wp.nyu.edu/cilvr/cilvr-people/",
+        "https://cs.nyu.edu/dynamic/people/faculty/type/4/"
+      ]
+    },
+    {
+      "name": "Michael Picheny",
+      "department": "Computer Science and Data Science",
+      "research_focus": "Speech processing, text-only adaptation in LLM-based Automatic Speech Recognition (ASR), Natural Language Processing (NLP)",
+      "email": "map22@nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Text-only adaptation in llm-based asr through text denoising (2026, arXiv)",
+        "Leveraging unpaired text data for training end-to-end speech-to-intent systems"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research Professor.",
+      "sources": [
+        "https://cims.nyu.edu/ai/faculty/?unit=Courant+Institute",
+        "https://cims.nyu.edu/ai/areas/natural-language-processing/"
+      ]
+    },
+    {
+      "name": "Adam Meyers",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing (NLP), computational linguistics",
+      "email": "meyers@cs.nyu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://nlp.cs.nyu.edu/people/meyers.html",
+      "google_scholar": "https://scholar.google.com/citations?user=xW-USQMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Annotating noun argument structure for NomBank (2004, LREC)",
+        "Transducing logical relations from automatic and manual GLARF (2009, LAW-III)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Clinical Professor primarily focused on teaching NLP courses; research largely predates the LLM era.",
+      "sources": [
+        "https://cims.nyu.edu/people/profiles/MEYERS_Adam.html",
+        "https://cs.nyu.edu/dynamic/people/faculty/type/2/?area=Natural%20Language%2C%20Speech%20Processing%2C%20and%20Knowledge%20Representation"
+      ]
+    }
+  ]
+}

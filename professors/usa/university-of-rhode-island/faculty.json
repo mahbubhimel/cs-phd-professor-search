@@ -1,0 +1,200 @@
+{
+  "university": "University of Rhode Island",
+  "short_name": "URI",
+  "country": "United States",
+  "domain": "uri.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Yu Bi",
+      "department": "Department of Electrical, Computer and Biomedical Engineering",
+      "research_focus": "Hardware Security, Deep Learning, Large Language Model Backdoors, NLP Adversarial Attacks",
+      "email": "yu_bi@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=c6cEeigAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SiSL-URI - Researching architectural backdoors in LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Training-free architectural backdoor on a large language model (2024, arXiv)",
+        "Noiseattack: An evasive sample-specific multi-targeted backdoor attack through white gaussian noise (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong recent focus on white-box and architectural backdoor attacks on LLMs (BERT/DistilBERT (Bidirectional Encoder Representations from Transformers)).",
+      "sources": [
+        "https://arxiv.org/html/2409.01952v1",
+        "https://scholar.google.com/citations?user=c6cEeigAAAAJ"
+      ]
+    },
+    {
+      "name": "Kaleel Mahmood",
+      "department": "Department of Computer Science and Statistics",
+      "research_focus": "Adversarial Machine Learning, Natural Language Processing, Large Language Models, Security",
+      "email": "kaleel.mahmood@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.uri.edu/cs/meet/kaleel-mahmood/",
+      "google_scholar": "https://scholar.google.com/citations?user=axn5PtMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for motivated graduate and undergraduate students to join in research. (Note for applicants: URI CS PhD priority deadline for Fall admission with financial assistance is February 15)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Efficient Context Propagating Perceiver Architectures for Auto-Regressive Language Modeling (2025, ECAI (European Conference on Artificial Intelligence))",
+        "FilterFL: Knowledge Filtering-based Data-Free Backdoor Defense for Federated Learning (2025, CCS (ACM Conference on Computer and Communications Security))",
+        "Analyzing and Defending against Membership Inference Attacks in Natural Language Processing Classification (2022, IEEE Big Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.uri.edu/cs/meet/kaleel-mahmood/",
+        "https://scholar.google.com/citations?user=axn5PtMAAAAJ",
+        "https://arxiv.org/pdf/2412.06106"
+      ]
+    },
+    {
+      "name": "Abdeltawab Hendawi",
+      "department": "Department of Computer Science and Statistics",
+      "research_focus": "AI, Big Data, LLM Inference Benchmarking, RAG-LLM (Retrieval-Augmented Generation) Frameworks, NLP for Drug Interactions",
+      "email": "hendawi@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://csl.illinois.edu/abdeltawab-hendawi",
+      "google_scholar": "https://scholar.google.com/citations?user=aTdGyJIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "URI AI Lab - Co-Director",
+      "funding": "MindImmune Co. ($85,000 for ML/AI phenotype tools); NSF grant IIS-2203553; NSF grant OAC-2118285; NSF grant #2314107 for Elinor Wonders Why interactive game ($3.4 million, Co-PI)",
+      "sample_publications": [
+        "Benchmarking Energy, Water, and Carbon Footprint of LLM Inference (2025, arXiv)",
+        "Clara: Context-Aware RAG-LLM Framework for Anomaly Detection in Mobile Device Sensors (2025)",
+        "Harnessing Crowdsourced Mobile Data And LLM for Dynamic and Accessible Pedestrian Routing (2025, IEEE MDM (International Conference on Mobile Data Management))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.uri.edu/artsci/news/new-assistant-professor-of-computer-science-and-statistics-dr-abdeltawab-hendawi/",
+        "https://arxiv.org/html/2505.09598v4",
+        "https://scholar.google.com/citations?user=aTdGyJIAAAAJ"
+      ]
+    },
+    {
+      "name": "Shaun Wallace",
+      "department": "Department of Computer Science and Statistics",
+      "research_focus": "Human-Computer Interaction, LLMs for Reading Interfaces, Text Summarization",
+      "email": "shaun.wallace@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Exploring Cyber Dating Aggression in Real-Time Among Young Adults - NLP extraction pipeline",
+      "funding": "NSF FAIROS grant ($600,000); DoD AFOSR SBIR/STTR (Department of Defense Air Force Office of Scientific Research Small Business Innovation Research / Small Business Technology Transfer) ($100,000); URI SSIREP (Social Science Institute for Research, Education, and Policy) Public Policy Fellowship",
+      "sample_publications": [
+        "Using automated text summaries and visualizations, powered by Large Language Models (LLMs), to aid readers in distractive environments (2024, CEUR (CEUR Workshop Proceedings))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.uri.edu/cs/meet/shaun-wallace/",
+        "https://ceur-ws.org/Vol-3712/paper5.pdf",
+        "https://chinederland.nl/2025/04/chi2025-contributions/"
+      ]
+    },
+    {
+      "name": "Zhu (Drew) Zhang",
+      "department": "College of Business; Computer Science",
+      "research_focus": "Artificial Intelligence, Business Analytics, Natural Language Processing, LLM-based Mental Health Detection, Financial NLP",
+      "email": "zhuzhang@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.uri.edu/business/meet/drew-zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conversational AI agents for healthcare",
+      "funding": null,
+      "sample_publications": [
+        "Few-Shot Learning for Chronic Disease Management: Leveraging Large Language Models and Multi-Prompt Engineering with Medical Knowledge Injection (2024, Springer)",
+        "Depression Detection Using Digital Traces on Social Media: A Knowledge-aware Deep Learning Approach (2024)",
+        "Forecasting Firm Material Events from 8-K Reports (Required corporate event filings) (2019, ACL Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Primary is Business (Verrecchia Endowed Chair) with a Limited Joint Appointment in Computer Science.",
+      "sources": [
+        "https://web.uri.edu/business/meet/drew-zhang/",
+        "https://www.uri.edu/magazine/issues/fall-2024/drew-zhang-did-ai-before-ai-was-cool/",
+        "https://www.researchgate.net/scientific-contributions/Zhu-Zhang-2187398350"
+      ]
+    },
+    {
+      "name": "Lutz Hamel",
+      "department": "Department of Computer Science and Statistics",
+      "research_focus": "Machine Learning, Data Mining, Natural Language Processing, LLM-based Model Explanation",
+      "email": "lutzhamel@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A new approach to the explanation of machine learning models using a large language model (LLM) (2024, IEEE BigData)",
+        "Visualization of support vector machines with unsupervised learning (2006, IEEE CIBCB)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.uri.edu/cs/academics/computer-science/faculty/",
+        "https://www.computer.org/csdl/proceedings-article/bigdata/2024/10825667/23ykhJUQhpK"
+      ]
+    },
+    {
+      "name": "Sarah M. Brown",
+      "department": "Department of Computer Science and Statistics",
+      "research_focus": "Machine Learning, Sociotechnical AI Evaluation, LLM Safety, Fairness, and Bias Mitigation",
+      "email": "brownsarahm@uri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ml4sts.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=01V-PE4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ML4STS Lab - Benchmarking fair coding assistants to assess LLMs' performance across bias mitigation",
+      "funding": null,
+      "sample_publications": [
+        "Assessing Machine Learning Problems for Fairness Before Fitting (2023)",
+        "Machine Learning for Computational Psychology (2016, AAAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Supervises PhD student Ritta Neg Mfa directly working on LLM fairness/benchmarking.",
+      "sources": [
+        "https://web.uri.edu/cs/meet/sarah-brown/",
+        "https://ml4sts.com/people/",
+        "https://scholar.google.com/citations?user=01V-PE4AAAAJ"
+      ]
+    }
+  ]
+}

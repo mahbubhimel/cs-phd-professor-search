@@ -1,0 +1,170 @@
+{
+  "university": "University of South Carolina",
+  "short_name": "UofSC",
+  "country": "United States",
+  "domain": "sc.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-28",
+  "professor_count": 6,
+  "professors": [
+    {
+      "name": "Biplav Srivastava",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Neuro-symbolic methods, LLMs for overcoming research challenges, generative AI evaluation, Trusted AI (chatbots), AI for Society",
+      "email": "biplav.s@sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/biplavsrivastava/home",
+      "google_scholar": "https://scholar.google.com.pa/citations?user=mPC6wp4AAAAJ&hl=es",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — fully funded Ph.D. slots are available for high-performing applicants through the AIISC internship program, backed by competitive startup packages offering support for research assistants.",
+      "lab_or_projects": "AI for Society - Trusted AI, chatbots, and smarter communities",
+      "funding": null,
+      "sample_publications": [
+        "GAICo: A Deployed and Extensible Framework for Evaluating Diverse and Multimodal Generative AI Outputs (2024)",
+        "Holistic Explainable AI (H-XAI): Extending Transparency Beyond Developers in AI-Driven Decision Making (2024)",
+        "On Identifying Why and When Foundation Models Perform Well on Time-Series Forecasting Using Automated Explanations and Rating (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in AI safety, LLM evaluation, and chatbots. AAAI Senior Member.",
+      "sources": [
+        "https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/srivastava.php",
+        "https://sites.google.com/site/biplavsrivastava/home"
+      ]
+    },
+    {
+      "name": "Amit Sheth",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Knowledge-empowered neurosymbolic AI, conversational AI, chatbots for health and education, knowledge graphs, multimodal AI, generative AI safety",
+      "email": "amit@sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://amit.aiisc.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=2T3H4ekAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/s/AmitPSheth",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Directs massive AI lab (50+ researchers) with established pathways for funded PhD interns.",
+      "lab_or_projects": "Artificial Intelligence Institute of South Carolina (AIISC) - Neurosymbolic AI and Augmented Personalized Health",
+      "funding": "Initial $8m university investment to found AIISC; heavy historical commercialization funding via tech spin-offs.",
+      "sample_publications": [
+        "Symbolic-in-the-Loop: Leveraging Knowledge Graph Engineering to Ensure High-Assurance Generative Artificial Intelligence Outcomes (2024)",
+        "From Morphemes to Knowledge Graphs: Enabling Abstractions in Large Language Models With Neurosymbolic AI (2024)",
+        "Semantics of the Black-Box: Can knowledge graphs help make deep learning systems more interpretable and explainable? (2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Founding director of AIISC. AAAI, IEEE, and ACM Fellow. Major focus on neurosymbolic and multimodal conversational AI; extensive real-world grounding via spin-off companies like Cognovi Labs.",
+      "sources": [
+        "https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/amitsheth.php",
+        "https://amit.aiisc.ai/"
+      ]
+    },
+    {
+      "name": "Forest Agostinelli",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Deep reinforcement learning, heuristic search, DeepCubeA, XAI chatbots for pathfinding problem domains",
+      "email": "foresta@cse.sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.sc.edu/~foresta/",
+      "google_scholar": "https://scholar.google.com/citations?user=GXRermIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DeepCubeA - Domain-independent machine learning methods for pathfinding domains",
+      "funding": null,
+      "sample_publications": [
+        "Designing XAI Chatbots to Enhance Self-Efficacy in Youth in Pathfinding Problem Domains (Unverified)",
+        "Solving the Rubik's cube with deep reinforcement learning and search (2019, Nature Machine Intelligence)",
+        "SPLASH: Learnable Activation Functions for Improving Accuracy and Adversarial Robustness (2020, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on explainable AI (XAI) and integrating chatbots with AI pathfinding and reasoning.",
+      "sources": [
+        "https://cse.sc.edu/~foresta/",
+        "https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/forest_agostinelli.php"
+      ]
+    },
+    {
+      "name": "Ramtin Zand",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Edge computing, real-time AI systems, efficient deployment and quantization of Large Language Models (LLMs) on edge devices, Processing-In-Memory (PIM)",
+      "email": "ramtin@cse.sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.icaslab.com/team",
+      "google_scholar": "https://scholar.google.com/citations?user=JyzaowcAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/166/3057",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab page lists 'Job Opening' and he currently supervises PhD students (e.g., Mahsa Ardakani) explicitly working on LLM quantization.",
+      "lab_or_projects": "Intelligent Circuits, Architectures, and Systems (iCAS) Lab - edge AI and LLM optimization",
+      "funding": "NSF CAREER Award (2024 - $600,000); NSF grants 2228028, 2409697, and 2504839.",
+      "sample_publications": [
+        "PIM-LLM: A High-Throughput Hybrid PIM Architecture for 1-bit LLMs (2025)",
+        "LLMPi: Optimizing LLMs for High-Throughput on Raspberry Pi (2025)",
+        "LIMCA: LLM for Automating Analog In-Memory Computing Architecture Design Exploration (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Strong applied edge ML alignment; graduate students actively researching low-bit optimization techniques and physical chip architectures (PIM-LLM) for LLMs.",
+      "sources": [
+        "https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/zand.php",
+        "https://www.icaslab.com/team"
+      ]
+    },
+    {
+      "name": "Brandon Waldon",
+      "department": "Philosophy; Linguistics",
+      "research_focus": "Computational linguistics, legal NLP, probabilistic language understanding, conversational implicature, computational modeling",
+      "email": "bwaldon@mailbox.sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bwaldon.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Probabilistic language understanding and formal linguistic theory: The case of epistemic modality (2024, Stanford Dissertation)",
+        "Predicting consensus in legal document interpretation (2023, Proceedings of the Annual Meeting of the Cognitive Science Society)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Research actively connects computational language modeling and experimental pragmatics with legal interpretation.",
+      "sources": [
+        "https://sc.edu/study/colleges_schools/artsandsciences/philosophy/our_people/directory/waldon_brandon.php",
+        "https://bwaldon.github.io/"
+      ]
+    },
+    {
+      "name": "Dezhi Wu",
+      "department": "Integrated Information Technology",
+      "research_focus": "Human-Computer/AI interaction, AI in healthcare, AI-driven technologies and chatbots for STEM education, health informatics",
+      "email": "dezhiwu@cec.sc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/wudezhi/home",
+      "google_scholar": "https://scholar.google.com/citations?user=3Xt6B50AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HI3 Tech Research Lab - AI in healthcare and medicine, AI in STEM education",
+      "funding": null,
+      "sample_publications": [
+        "Patient Trust in Physicians Matters—Understanding the Role of Mobile Patient Education System and Patient-Physician Communication in Improving Patient Adherence Behavior"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research heavily centers on HCI with AI systems and chatbots, rather than core LLM development.",
+      "sources": [
+        "https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/dezhiwu.php",
+        "https://sites.google.com/view/wudezhi/home"
+      ]
+    }
+  ]
+}

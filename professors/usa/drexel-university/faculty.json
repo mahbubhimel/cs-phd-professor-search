@@ -1,0 +1,428 @@
+{
+  "university": "Drexel University",
+  "short_name": "Drexel",
+  "country": "United States",
+  "domain": "drexel.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-27",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Li \"Harry\" Zhang",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, LLMs for planning and reasoning",
+      "email": "harry.zhang@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zharry29.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_VLzlBIAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/89/5992-3",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — offers systematic research mentorship to selected interns/volunteers",
+      "lab_or_projects": "LLM Reasoning and Planning Mentorship — systematic research mentorship on LLM planning",
+      "funding": null,
+      "sample_publications": [
+        "On the Limit of Language Models as Planning Formalizers (2025, ACL)",
+        "Documentation Retrieval Improves Planning Language Generation (2025, IJCNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM reasoning/planning. ACL/EMNLP Area Chair.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/Z/Zhang-Li/",
+        "https://zharry29.github.io/"
+      ]
+    },
+    {
+      "name": "Feng Liu",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Generative AI, 3D Computer Vision, Deepfake Detection",
+      "email": "fl397@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://liufeng2915.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for passionate students to join the team (RA/interns)",
+      "lab_or_projects": "Visual Intelligence Lab (VIL) — advancing computer vision, VLMs, and geometry-consistent autonomous driving scene generation",
+      "funding": "NVIDIA Academic Grant Program Award (2026) + Google Cloud Research Award (2025)",
+      "sample_publications": [
+        "BioGait-VLM (2026, MICCAI)",
+        "HAMoBE (2025, ICCV)",
+        "Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Area Chair for CVPR 2026 and ICLR 2026.",
+      "sources": [
+        "https://liufeng2915.github.io/",
+        "https://vilab-group.com/",
+        "https://drexel.edu/cci/about/directory/L/Liu-Feng/"
+      ]
+    },
+    {
+      "name": "Rezvaneh (Shadi) Rezapour",
+      "department": "Information Science",
+      "research_focus": "Computational Social Science, Natural Language Processing, socially-aware NLP models, LLMs in Social Contexts",
+      "email": "sr3563@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.shadirezapour.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=b6UNLaAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SocialNLP Lab — integrating computational methods with social science theories",
+      "funding": null,
+      "sample_publications": [
+        "Human-Centered Evaluation of LLMs in Social Contexts (2025, EMNLP)",
+        "Analysis of Online Narratives on Substance Use Disorder (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile also lists shadi.rezapour@drexel.edu; official directory uses sr3563@drexel.edu.",
+      "sources": [
+        "https://www.shadirezapour.com/",
+        "https://drexel.edu/cci/about/directory/R/Rezapour-Shadi/"
+      ]
+    },
+    {
+      "name": "Shahin Jabbari",
+      "department": "Computer Science",
+      "research_focus": "LLM Interpretability, Algorithmic Fairness, Concept-based Explanations, Natural Language Processing",
+      "email": "shahin@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Can LLMs Faithfully Explain Themselves in Low-Resource Languages? (2025, NLP4Science)",
+        "Concept-RidgeAIME: LLM-Guided Automatic Concept-Based Explanations (2025, Venue Not Found)",
+        "The Disagreement Problem in Explainable Machine Learning (2024, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Publishes extensively on fairness and LLM alignment/explanations.",
+      "sources": [
+        "https://drexel.edu/cci/academics/computer-science-department/faculty/",
+        "https://drexel.edu/news/experts/jabbari-shahin"
+      ]
+    },
+    {
+      "name": "Michael D. Ekstrand",
+      "department": "Information Science",
+      "research_focus": "Recommender systems, Algorithmic fairness, LLM recommendations (RecLLM), AI Ethics",
+      "email": "mdekstrand@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://md.ekstrandom.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=4iy2zksAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "INERTIA Laboratory — AI-powered information access systems and recommender libraries (LensKit)",
+      "funding": "NSF CAREER (2018)",
+      "sample_publications": [
+        "The Impossibility of Fair LLMs (2026, Preprint)",
+        "PerFairX: Is There a Balance Between Fairness and Personality in Large Language Model Recommendations? (2025, ICCVW)",
+        "Fairness in Information Access: Conceptual Foundations and New Directions (2025, ECIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Heavy involvement with FAccT and RecSys.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/E/Ekstrand-Michael/",
+        "https://md.ekstrandom.net/"
+      ]
+    },
+    {
+      "name": "Preetha Chatterjee",
+      "department": "Computer Science",
+      "research_focus": "LLM-Assisted Bug Resolution, AI Coding Agents, Software Engineering AI, NLP for SE",
+      "email": "preethac@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://preethac.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SOAR Lab — Software Engineering and Analytics Research",
+      "funding": null,
+      "sample_publications": [
+        "Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub (2026, arXiv)",
+        "Behind Agentic Pull Requests: An Empirical Study on Developer Interventions in AI-Age (2026, MSR)",
+        "Hierarchical Knowledge Injection for Improving LLM-based Program Repair (2025, ASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile to match official directory.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/C/Chatterjee-Preetha/",
+        "https://soar-lab.github.io/"
+      ]
+    },
+    {
+      "name": "Santiago Ontañón",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Transformers, Game AI",
+      "email": "santi@cs.drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/santiagoontanonvillar",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Google DeepMind / Drexel Research Faculty",
+      "funding": "Google",
+      "sample_publications": [
+        "LongT5: Efficient Text-To-Text Transformer for Long Sequences (2022, NAACL)",
+        "LogicInference: A New Dataset for Teaching Logical Inference to seq2seq Models (2022, ICLR)",
+        "Big Bird: Transformers for Longer Sequences (2020, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds a dual role as Research Scientist at Google and Research Faculty at Drexel (2023-present).",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/O/Ontanon-Santiago/",
+        "https://research.google/people/santiagoontan/"
+      ]
+    },
+    {
+      "name": "Rosina Weber",
+      "department": "Information Science",
+      "research_focus": "Explainable AI (XAI), LLM-orchestrated solutions, Natural Language Understanding, Case-based Reasoning",
+      "email": "rosina@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.drexel.edu/~rw37/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TeX-Base Lab — Explanations, case bases, and text",
+      "funding": "DARPA POCUS-AI; NCATS-NIH Biomedical Data Translator",
+      "sample_publications": [
+        "Privacy-preserving Ground-truth Data for Evaluating Additive Feature Attribution in Regression Models (2025, Knowledge-Based Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate Professor of Computer Science; highly active in neurosymbolic methods.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/W/Weber-Rosina/",
+        "https://www.cs.drexel.edu/~rw37/"
+      ]
+    },
+    {
+      "name": "Yuan An",
+      "department": "Computer Science",
+      "research_focus": "LLM-Generated Retrieval Practice, LLM-based Ontology Development, Knowledge Graph Question Answering",
+      "email": "ya45@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Student Learning with LLM-Generated Retrieval Practice Questions: An Empirical Study in Data Science Courses (2025, arXiv)",
+        "Knowledge Graph Question Answering in Materials Science (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applying ChatGPT and LLMs to automated assessment and ontology generation.",
+      "sources": [
+        "https://arxiv.org/html/2507.05629v1",
+        "https://drexel.edu/cci/research/research-areas/artificial-intelligence-machine-learning-and-robotics/"
+      ]
+    },
+    {
+      "name": "Colin Gordon",
+      "department": "Computer Science",
+      "research_focus": "Computational Linguistics, Programming Languages, Formal Methods",
+      "email": "csg63@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.drexel.edu/~csgordon",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Trustworthy Formal Natural Language Specifications (2023, Onward!)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Single-source warning (primarily validated through Drexel directory).",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/G/Gordon-Colin/"
+      ]
+    },
+    {
+      "name": "Jake Ryland Williams",
+      "department": "Information Science",
+      "research_focus": "Natural Language Processing, Text Analysis, Precision LMs",
+      "email": "jake.williams@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jakerylandwilliams.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Xtj0EBAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF, DoD, ONR",
+      "sample_publications": [
+        "The Earth Is Flat and the Sun Is Not a Star: The Susceptibility of GPT-2 to Universal Adversarial Triggers (2021, AIES)",
+        "Identifying missing dictionary entries with frequency-conserving context models (2015, Phys Rev E)",
+        "Sifting Robotic from Organic Text: A Natural Language Approach for Detecting Automation on Twitter (2015, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies NLP and deep learning to computational social science.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/W/Williams-Jake/",
+        "https://drexel.edu/news/experts/williams-jake"
+      ]
+    },
+    {
+      "name": "David Han",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Machine Learning, Transformers, Computer Vision, Edge ML",
+      "email": "dkh42@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervising multiple PhD students in ML/Transformers",
+      "lab_or_projects": "iMAPLE — Computer vision, Transformers, and autonomous perception",
+      "funding": "Endowed Chair (Bruce Eisenstein Endowed Chair)",
+      "sample_publications": [
+        "Acoustic Signal Classification in Underwater and Air Environments: Leveraging Transformer Architecture and Knowledge Distillation (2026, Drexel Thesis)",
+        "TrSeg: Transformer for semantic segmentation (2021, Pattern Recognition Letters)",
+        "LRDDv3: High-Resolution Long-Range Drone Detection Dataset with Range Information and Thermal Data (2026, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Supervises student research specifically leveraging Transformer architectures.",
+      "sources": [
+        "https://research.coe.drexel.edu/ece/imaple/people/",
+        "https://drexel.edu/engineering/academics/departments/electrical-computer-engineering/"
+      ]
+    },
+    {
+      "name": "Edward Kim",
+      "department": "Computer Science",
+      "research_focus": "Medical AI & LLMs, Computer Vision, Neuromorphic Computing, Sparse Coding",
+      "email": "ek826@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://edwardkim.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPARSE Coding Lab — machine learning and large language models for medical imaging",
+      "funding": "NSF CAREER Award (2019) in Robust Intelligence",
+      "sample_publications": [
+        "Deep Action Unit Classification using a Binned Intensity Loss and Semantic Context Model (2016, ICPR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. His active research includes applying LLMs to healthcare accessibility.",
+      "sources": [
+        "https://edwardkim.net/",
+        "https://drexel.edu/cci/about/directory/K/kim-edward/"
+      ]
+    },
+    {
+      "name": "Hegler Tissot",
+      "department": "Information Science",
+      "research_focus": "NLP, Clinical Data Information Extraction, LLMs, Knowledge Representation",
+      "email": "hegler.tissot@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://hextrato.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SYNNER synthetic data generator framework (2026, Digital Health)",
+        "Normalisation of imprecise temporal expressions extracted from text (2019, Knowledge and Information Systems)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Teaching Professor but maintains an active clinical NLP research agenda.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/T/Tissot-Hegler/",
+        "https://researchdiscovery.drexel.edu/esploro/profile/hegler_correa_tissot"
+      ]
+    },
+    {
+      "name": "Joseph Alejandro Gallego Mejia",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Computer Vision, Quantum Machine Learning",
+      "email": "jg3959@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://allshaman.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Latent Anomaly Detection Through Density Matrices (2024, Neural Computing & Applications)",
+        "Anomaly Detection in Space Science (2021, Venue Not Found)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily a teaching professor instructing LLM and NLP coursework.",
+      "sources": [
+        "https://drexel.edu/cci/about/directory/G/Gallego-Mejia--Joseph%20Alejandro/"
+      ]
+    },
+    {
+      "name": "Fernand Cohen",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Computer Vision, Pattern Recognition, Object Tracking",
+      "email": "fsc22@drexel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Imaging and Computer Vision Center (ICVC)",
+      "funding": null,
+      "sample_publications": [
+        "Automated Inspection of Textile Fabrics Using Textural Models (1991, IEEE PAMI)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most relevant work predates 2018.",
+      "sources": [
+        "https://drexel.edu/engineering/about/faculty-staff/C/cohen-fernand/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "university": "Rutgers University, Newark",
+  "short_name": "Rutgers Newark",
+  "country": "United States",
+  "domain": "newark.rutgers.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-29",
+  "professor_count": 6,
+  "professors": [
+    {
+      "name": "Xiaodong Lin",
+      "department": "Management Science and Information Systems (Rutgers Business School)",
+      "research_focus": "Generative AI, on-device LLMs, language-guided image generation, text-to-3D synthesis, statistical machine learning",
+      "email": "lin@business.rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.rutgers.edu/xiaodong-lin/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Prompt Space Optimizing Few-shot Reasoning Success with Large Language Models (2024, NAACL Findings)",
+        "CKDST: Comprehensively and Effectively Distill Knowledge from Machine Translation to End-to-End Speech Translation (2023, ACL Findings)",
+        "GammaE: Gamma Embeddings for Logical Queries on Knowledge Graphs (2022, EMNLP)",
+        "Compositional Text-to-Image Synthesis with Attention Map Control of Diffusion Models (2022, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Quantitative Metrics: 3,128 Google Scholar citations and an h-index of 20 (as of 2020). Joint/Adjacent department: Primary appointment is in the Business School, but retained because 'Information Systems' is an eligible discipline and his research strongly aligns with core LLM/NLP methodologies with Tier A CS venues.",
+      "sources": [
+        "https://www.business.rutgers.edu/faculty/xiaodong-lin",
+        "https://sites.rutgers.edu/xiaodong-lin/about/"
+      ]
+    },
+    {
+      "name": "Zhao Zhang",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Scalable deep learning on supercomputers, large foundation model training at extreme scale, hpcGPT (High-Performance Computing Generative Pre-trained Transformer)",
+      "email": "zhao.zhang@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhaozhang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0bd5fscAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/87/6853-7",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Leads the NSF-funded Diamond project and the hpcGPT project; co-leads model pretraining runtime research thrust in the Trillion Parameter Consortium (TPC)",
+      "funding": "NSF CAREER award (2024); DOE INCITE (Innovative and Novel Computational Impact on Theory and Experiment) award (200,000 node hours in 2024 and 2025) on ALCF Polaris; Lead PI on nearly $3M NSF collaborative grant for hpcGPT (2025-2027)",
+      "sample_publications": [
+        "Ciri: Scaling-aware Job Scheduling for Small Language Models on Over-committed GPU Clusters (2026, Future Generation Computer Systems)",
+        "Mirage: Towards Low-interruption Services on Batch GPU Clusters with Reinforcement Learning (2023, Supercomputing / SC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Quantitative Metrics: 3,666 Google Scholar citations. Deeply involved in the hardware/systems infrastructure required for training massive foundation models.",
+      "sources": [
+        "https://ece.rutgers.edu/zhao-zhang",
+        "https://radcollaboratory.rutgers.edu/profile/zhao-zhang/"
+      ]
+    },
+    {
+      "name": "Sean Trott",
+      "department": "Department of Psychology",
+      "research_focus": "LLMs as 'model organisms' for human cognition, vision-language models, multilinguality in LLMs, cross-lingual structural priming in LMMs",
+      "email": "sean.trott@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://seantrott.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5tg5Ch8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Sean-Trott/3393311",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recently started lab (joined early 2025) and welcomed new PhD student working on LLMs, indicating active group growth.",
+      "lab_or_projects": "Language, Cognition, and Computation lab (Director)",
+      "funding": null,
+      "sample_publications": [
+        "An Outstanding Paper-winning paper on the curse of multilinguality (2024)",
+        "Can large language models help augment English psycholinguistic datasets? (2024, Behavior Research Methods)",
+        "Do large language models know what humans know? (2023, Cognitive Science)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Quantitative Metrics: 688 citations. Definition Context: 'Cross-lingual structural priming in LMMs' refers to how exposure to a grammatical structure in one language influences the generation of that structure in another language within Large Multimodal Models. Analogy: It is akin to learning an architectural blueprint in Spanish and automatically applying that layout when building a sentence in English. Evaluating this is crucial to determine if models possess true, language-agnostic conceptual reasoning rather than merely memorizing surface-level statistics. Department Eligibility Exception: Primary appointment in Psychology, but strictly retained because research is computational cognitive science centered around evaluating LLMs/VLMs with high-profile computational linguistics outputs.",
+      "sources": [
+        "https://p3.rutgers.edu/new-faculty-welcome",
+        "https://langcoglab.ucsd.edu/category/uncategorized/"
+      ]
+    },
+    {
+      "name": "Jaideep Vaidya",
+      "department": "Management Science and Information Systems (Rutgers Business School)",
+      "research_focus": "Security, privacy, artificial intelligence, LLM knowledge distillation for ABAC (Attribute-Based Access Control) policies",
+      "email": "jsvaidya@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.rutgers.edu/jsvaidya/",
+      "google_scholar": "https://scholar.google.com/citations?user=5bYRZ4sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Jaideep-Vaidya-59341819",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Rutgers Institute for Data Science, Learning, and Applications (Director)",
+      "funding": "CASS: Cyberinfrastructure & AI for Science and Society",
+      "sample_publications": [
+        "Extraction of Machine Enforceable ABAC Policies from Natural Language Text using LLM Knowledge Distillation (2025, SACMAT)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Quantitative Metrics: Over 14,000 citations and an h-index of 50. SACMAT stands for Symposium on Access Control Models and Technologies. Joint/Adjacent department: MSIS is within the Business School, but Information Systems intersects with CS, and he actively co-authors LLM-based security papers.",
+      "sources": [
+        "https://www.business.rutgers.edu/faculty/jaideep-vaidya",
+        "https://radcollaboratory.rutgers.edu/profile/jaideep-vaidya/"
+      ]
+    },
+    {
+      "name": "Vijayalakshmi Atluri",
+      "department": "Management Science and Information Systems (Rutgers Business School)",
+      "research_focus": "Information systems security, access control, extraction of ABAC (Attribute-Based Access Control) policies using LLMs",
+      "email": "atluri@business.rutgers.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.business.rutgers.edu/faculty/vijay-atluri",
+      "website": "http://sites.rutgers.edu/vijay-atluri/",
+      "google_scholar": "https://scholar.google.com.ec/citations?user=zm1GcjUAAAAJ&hl=ko",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/a/VAtluri",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Extraction of Machine Enforceable ABAC Policies from Natural Language Text using LLM Knowledge Distillation (2025, SACMAT)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Quantitative Metrics: 1,266 citations. Borderline — applied domain. Like J. Vaidya, appointment is in the Business School (MSIS). Retained due to 2025 publication involving LLMs for access control policies.",
+      "sources": [
+        "https://www.researchwithrutgers.org/en/persons/vijayalakshmi-atluri/",
+        "https://en.wikipedia.org/wiki/Vijay_Atluri"
+      ]
+    },
+    {
+      "name": "Fay Cobb Payton",
+      "department": "Department of Mathematics and Computer Science; Rutgers New Jersey Medical School (Affiliate)",
+      "research_focus": "AI fairness, equity, accountability, transparency (FEAT), AI bias/ethics, healthcare tech innovation",
+      "email": "Faycobb.payton@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cobbpayton.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Data, Research and Innovation Science (IDRIS) (Executive Director)",
+      "funding": null,
+      "sample_publications": [
+        "Targeting ML and AI Algorithms in Healthcare to Reduce Bias and Improve Population Health (2024, The Milbank Quarterly)",
+        "The Quest for Fairness: A Comparative Study of Accuracy in AI Hiring Systems (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Quantitative Metrics: Author of over 150 peer-reviewed journal articles and conference publications. Borderline — applied domain. Research primarily targets macro-level AI fairness and ethics (FEAT: Fairness, Equity, Accountability, and Transparency) rather than core model development. Directs IDRIS, qualifying as an AI institute.",
+      "sources": [
+        "https://idris.rutgers.edu/team-member/fay-cobb-payton/",
+        "https://weatherhead.case.edu/executive-education/ai-symposium/speakers"
+      ]
+    }
+  ]
+}

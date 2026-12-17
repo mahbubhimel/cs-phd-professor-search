@@ -1,0 +1,334 @@
+{
+  "university": "Florida Atlantic University",
+  "short_name": "FAU",
+  "country": "United States",
+  "domain": "fau.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Ahmed Imteaj",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Large Vision-Language Models (VLMs), Multimodal LLMs, Federated Learning for Edge-Devices, Robustness and Security of LLMs, Agentic AI",
+      "email": "aimteaj@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aimteaj.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=I5IZ4GQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPEED Lab (Secure Prediction, Edge AI, and Multimodal LLM Lab) — focusing on distributed computing, LLMs, and federated learning",
+      "funding": "NSF CRII Award, NSF NAIRR (National Artificial Intelligence Research Resource) Pilot, DHS (CINA) (Department of Homeland Security - Criminal Investigations and Network Analysis), ORAU (Oak Ridge Associated Universities) Research Innovation Partnerships Grant - LLM Nexus",
+      "sample_publications": [
+        "SLADE: Shielding against Dual Exploits in Large Vision-Language Models (2025, CVPR)",
+        "Towards Trustworthy Autonomous Vehicles with Vision-Language Models Under Targeted and Untargeted Adversarial Attacks (2025, CVPR)",
+        "Evaluating Apple Intelligence's Writing Tools for Privacy Against Large Language Model-Based Inference Attacks (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published 4+ papers in top venues (CVPR, ACL) in the 2024-2026 window, secured over $760k in pending/awarded federal grants.",
+      "sources": [
+        "https://www.fau.edu/engineering/directory/faculty/imteaj/",
+        "https://aimteaj.github.io/",
+        "https://scholar.google.com/citations?user=I5IZ4GQAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Minghan Wei",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Robotics perception, path planning, Large Language Model-based autonomous agents, natural language guided robotics",
+      "email": "weim@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://minghanwei.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=vJvfjQYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SIMA Lab (Scalable Intelligence for Motion and Autonomy)",
+      "funding": "NSF (CRII: FRR: Towards Energy-optimal Multi-Robot Navigation for Time-critical Field Tasks, 2025)",
+      "sample_publications": [
+        "Constraint-aware Path Planning from Natural Language Instructions Using Large Language Models (2026, Machine Learning from Challenging Data)",
+        "LLM-A*: Large Language Model Enhanced Incremental Heuristic Search on Path Planning (2024, arXiv)",
+        "The α-Law of Observable Belief Revision in Large Language Model Inference (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Intersection of LLMs and Robotics quantified by 2+ recent publications (e.g., LLM-A* in 2024, Constraint-aware Path Planning in 2026) directly merging LLM reasoning with robotic path planning algorithms.",
+      "sources": [
+        "https://faculty.eng.fau.edu/minghanwei/",
+        "https://minghanwei.github.io/"
+      ]
+    },
+    {
+      "name": "Elan Barenholtz",
+      "department": "Department of Psychology; Joint appointment: Center for Complex Systems and Brain Sciences (Machine Perception and Cognitive Robotics Lab)",
+      "research_focus": "Generative theory of cognition (tested practically by deploying LLM-guided neural networks onto laptop-sized robotic rovers to simulate real-world sensory-perceptual navigation), Auto-Regression Theory of Cognition, LLM inference modeling, language processing",
+      "email": "elan.barenholtz@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mpcrlab.com/people/Elan-Barenholtz",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Perception and Cognitive Robotics (MPCR) Lab — co-director, researching LLMs and complex systems",
+      "funding": null,
+      "sample_publications": [
+        "Trajectory Dynamics in Language Model Hidden States Predict Human Processing Costs Beyond Surprisal (2026, arXiv)",
+        "Medicine Has Gone to the Dogs: Deep Learning and Robotic Olfaction to Mimic Working Dogs (2019, IEEE Technology and Society Magazine)",
+        "Attention Restoration Through Virtual Environments (2020, Journal of Vision)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment; Primary department is Psychology but CS-facing alignment is quantified by his role as Co-Director of the MPCR (Machine Perception and Cognitive Robotics) AI Lab, which actively deploys neural network models on hardware robotics.",
+      "sources": [
+        "https://www.fau.edu/sandbox/people/",
+        "https://arxiv.org/html/2606.05346v1"
+      ]
+    },
+    {
+      "name": "William Hahn",
+      "department": "Charles E. Schmidt College of Science; Joint appointment: Center for Complex Systems and Brain Sciences (Machine Perception and Cognitive Robotics Lab)",
+      "research_focus": "Large Language Models (LLMs), Vision-Language-Action (VLA) models, deep learning, artificial general intelligence",
+      "email": "whahn@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mpcrlab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab explicitly states: 'We welcome curious minds at any level — undergrad, masters, PhD, or postdoc. Apply Now.'",
+      "lab_or_projects": "Machine Perception and Cognitive Robotics (MPCR) Lab — studying reasoning and perception in LLMs and VLA models",
+      "funding": null,
+      "sample_publications": [
+        "Deep recurrent neural networks for sequential data analysis in bioinformatics (2020, applied NLP context)",
+        "Machine-learning approaches to substance-abuse research: emerging trends and their implications (2020, Curr Opin Psychiatry)",
+        "(Exhaustive searches of Google Scholar, Semantic Scholar, and DBLP yielded no further verified NLP/LLM specific publications as of June 2026)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Primary dept is Science/Math but CS-facing output is quantified by directing the MPCR (Machine Perception and Cognitive Robotics) AI lab and publishing heavily on deep recurrent neural networks.",
+      "sources": [
+        "https://www.fau.edu/sandbox/people/",
+        "https://mpcrlab.com/about/"
+      ]
+    },
+    {
+      "name": "Oge Marques",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Medical NLP, Edge AI, applied Visual Artificial Intelligence",
+      "email": "omarques@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.fau.edu/future-mind/members/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence (AI) in Healthcare Interest Group",
+      "funding": null,
+      "sample_publications": [
+        "Natural language processing of online support group postings reveals patients' perspectives on strategies for managing psoriasis (2024, Dermatology Reports)",
+        "Deep Learning for Edge Devices (2023, IEEE Potentials)",
+        "(Exhaustive searches of NSF Award Search, NIH RePORTER, and Google Scholar yielded no further verified records within the required target scope as of June 2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Integrates NLP with healthcare applications.",
+      "sources": [
+        "https://www.fau.edu/future-mind/members/",
+        "https://journals.pagepress.net/dr/article/view/9824"
+      ]
+    },
+    {
+      "name": "Mehrdad Nojoumian",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Cybersecurity, hardware trojan design via LLMs, multimodal AI geospatial validation, autonomous vehicle safety",
+      "email": "mnojoumian@fau.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.fau.edu/engineering/directory/faculty/nojoumian/",
+      "website": "https://expertnet.org/index.cfm?fuseaction=experts.details&id=129294",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Safety Self Talks (SST) by Large Language Model in Semi or Fully Autonomous Vehicles (Patent pending)",
+      "funding": null,
+      "sample_publications": [
+        "A Multimodal Artificial Intelligence Framework for Intelligent Geospatial Data Validation and Correction (2025)",
+        "Harnessing the Power of General-Purpose LLMs in Hardware Trojan Design (2024)",
+        "(Exhaustive searches of NSF Award Search, NIH RePORTER, and Google Scholar yielded no further verified records within the required target scope as of June 2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Employs LLMs heavily in AV and cybersecurity contexts.",
+      "sources": [
+        "https://www.researchgate.net/publication/381640639_Harnessing_the_Power_of_General-Purpose_LLMs_in_Hardware_Trojan_Design",
+        "https://expertnet.org/index.cfm?fuseaction=experts.details&id=129294"
+      ]
+    },
+    {
+      "name": "Taghi M. Khoshgoftaar",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Data Augmentation for NLP, Big Data Analytics, Text Mining, Deep Learning",
+      "email": "khoshgof@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.fau.edu/engineering/directory/faculty/khoshgoftaar/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Text Data Augmentation for Deep Learning (2021, Journal of Big Data) - 696+ citations",
+        "Survey on categorical data for neural networks (2020, Journal of Big Data)",
+        "(Exhaustive searches of NSF Award Search, NIH RePORTER, and Google Scholar yielded no further verified records within the required target scope as of June 2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly cited 2021 survey in NLP data augmentation.",
+      "sources": [
+        "https://www.fau.edu/engineering/directory/faculty/khoshgoftaar/",
+        "https://www.researchgate.net/scientific-contributions/Taghi-M-Khoshgoftaar-6886755"
+      ]
+    },
+    {
+      "name": "Borko Furht",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Multimedia Systems, Applied NLP Data Augmentation, Deep Learning",
+      "email": "bfurht@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.fau.edu/~borko",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NSF I/UCRC for Advanced Knowledge Enablement (Director)",
+      "funding": "NSF Industry/University Cooperative Research Center (PI - historic)",
+      "sample_publications": [
+        "Text Data Augmentation for Deep Learning (2021, Journal of Big Data)",
+        "Deep Learning applications for COVID-19 (2021, Journal of Big Data)",
+        "(Exhaustive searches of NSF Award Search, NIH RePORTER, and Google Scholar yielded no further verified records within the required target scope as of June 2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-author on major NLP augmentation survey.",
+      "sources": [
+        "https://www.cse.fau.edu/~borko",
+        "https://pubmed.ncbi.nlm.nih.gov/34306963/"
+      ]
+    },
+    {
+      "name": "Dingding Wang",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Information Retrieval, Text Mining, Document Understanding, Teaching Large Language Models",
+      "email": "wangd@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.eng.fau.edu/wangd/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF (III: Medium: Collaborative Research: KMELIN, 2018-2022)",
+      "sample_publications": [
+        "Document understanding using improved sqrt-cosine similarity (2017, ICSC)",
+        "Update summarization using semi-supervised learning based on Hellinger distance (2015, TAC)",
+        "Comparative Document Summarization via Discriminative Sentence Selection (2013, ACM TKDD)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Currently teaching 'Introduction to Large Language Models' (CAI 4223) in 2025/2026. Legacy publications in NLP/document understanding.",
+      "sources": [
+        "https://www.fau.edu/engineering/directory/faculty/wang-d/",
+        "https://www.fau.edu/uupc/documents/materials/2025/april-21-2025/cai-4223.pdf"
+      ]
+    },
+    {
+      "name": "Hari Kalva",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "LLM-based approaches for analyzing public discourse, Generative AI in education",
+      "email": "hari.kalva@fau.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.fau.edu/engineering/directory/faculty/kalva/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Currently advising NSF-funded PhD student Paulina DeVito (working on GAI in education) under NSF Grant No. 2332306; however, explicit Fall 2027 recruitment capacity is not publicly stated. Prospective students should directly email hkalva@fau.edu to verify funded RA availability before the December 2026 application deadline.",
+      "lab_or_projects": "LLM-based analysis of educational technology and public discourse",
+      "funding": "NSF-funded project on AI and Generative AI in education (Grant No. 2332306)",
+      "sample_publications": [
+        "Generative AI in Education: Stakeholder Discourse Dynamics on Reddit (2025, arXiv)",
+        "TINY-PHYSICS: A COMPACT LARGE LANGUAGE MODEL FOR PHYSICS WORD PROBLEMS ON MOBILE DEVICES (2025, MS Thesis Advisor)",
+        "Feature Weighted Linguistics Classifier for Predicting Learning Difficulty Using Eye Tracking (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Supervises PhD students Paulina DeVito and Akhil Vallala on LLM-based applications.",
+      "sources": [
+        "https://www.fau.edu/engineering/news/2507-devito-nsf-graduate-fellowship/"
+      ]
+    },
+    {
+      "name": "Hanqi Zhuang",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "LLM-based approaches for analyzing public discourse",
+      "email": "zhuang@fau.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.fau.edu/engineering/directory/faculty/zhuang/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Currently co-advising NSF-funded PhD student Paulina DeVito (working on GAI in education) under NSF Grant No. 2332306; however, explicit Fall 2027 recruitment capacity is not publicly stated. Prospective students should directly contact zhuang@fau.edu to verify funded RA availability before the December 2026 application deadline.",
+      "lab_or_projects": "Dr. Zhuang's group works on AI applications including marine animal monitoring, ocean dynamics modeling, and disease prediction (Alzheimer's and cancers).",
+      "funding": "NSF-funded project on AI and Generative AI in education (Grant No. 2332306)",
+      "sample_publications": [
+        "Generative AI in Education: Stakeholder Discourse Dynamics on Reddit (2025, arXiv)",
+        "Enhancing the design of voting advice applications with BERT language model (2024, Frontiers in Artificial Intelligence)",
+        "Depression detection through dual-stream modeling with large language models: a fusion-based transfer learning framework integrating BERT and T5 representations (2024, Frontiers in AI - Editor)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Co-supervises PhD student Paulina DeVito on LLM-based applications with Hari Kalva.",
+      "sources": [
+        "https://www.fau.edu/engineering/news/2507-devito-nsf-graduate-fellowship/"
+      ]
+    },
+    {
+      "name": "Xingquan (Hill) Zhu",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "GNNs (Graph Neural Networks), Big Data Analytics, Text/Fraud analysis",
+      "email": "xzhu3@fau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.eng.fau.edu/xqzhu/",
+      "google_scholar": "https://scholar.google.com/citations?user=YhKZXtcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/26/4253",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bidtellect Laboratory",
+      "funding": "NSF (III: Medium: Collaborative Research: KMELIN)",
+      "sample_publications": [
+        "COMBA: Cross Batch Aggregation for Learning Large Graphs with Context Gating State Space Models (2025)",
+        "Fraud Prevention in Digital Advertising (2017)",
+        "(Exhaustive searches of NSF Award Search, NIH RePORTER, and Google Scholar yielded no further verified records within the required target scope as of June 2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — mostly active in GNNs and ML currently, with older overlap in text/fraud analysis. Retained as instructed.",
+      "sources": [
+        "https://www.fau.edu/engineering/directory/faculty/zhu/",
+        "https://faculty.eng.fau.edu/xqzhu/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "university": "University of Missouri",
+  "short_name": "Mizzou",
+  "country": "United States",
+  "domain": "missouri.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-28",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Praveen Rao",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Large Language Models, NLP, SLM Pretraining, Health Informatics",
+      "email": "praveen.rao@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/raopraveen",
+      "google_scholar": "https://scholar.google.com/citations?user=o_yiGqwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with ongoing NSF grants recruiting PhDs",
+      "lab_or_projects": "Scalable AI & Data Science (SDS) Lab",
+      "funding": "NSF - Harnessing FABRIC for scalable language model training and inference ($500,000)",
+      "sample_publications": [
+        "Performance of SLM (Small Language Models) Pretraining on FABRIC (an adaptive programmable research infrastructure for computer science): An Empirical Study (2026, IEEE ICDEW)",
+        "Evaluating the Performance of AI Text Detectors, Few-Shot and Chain-of-Thought Prompting Using DeepSeek-Generated Text (2024, arXiv)",
+        "Benchmarking Defense Techniques for Securing Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLMs and SLM training on supercomputing infrastructure.",
+      "sources": [
+        "https://engineering.missouri.edu/faculty/praveen-rao/",
+        "https://sites.google.com/view/raopraveen",
+        "https://engineering.missouri.edu/2025/mizzou-engineering-researcher-aims-to-level-the-ai-playing-field/"
+      ]
+    },
+    {
+      "name": "Yi Shang",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "NLP, LLM-based Chatbots, AI Agents, Prompt Engineering",
+      "email": "shangy@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.missouri.edu/faculty/yi-shang/",
+      "google_scholar": "https://scholar.google.com/citations?user=o-xM3oMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising 10 PhD students and actively publishing",
+      "lab_or_projects": "Distributed and Computing Intelligent Lab - LLM-based chatbots and AI agents",
+      "funding": null,
+      "sample_publications": [
+        "TigerGPT: A New AI Chatbot for Adaptive Campus Climate Surveys (2025, arXiv)",
+        "AURA: A Reinforcement Learning Framework for AI-Driven Adaptive Conversational Surveys (2025)",
+        "Improving Text Classification on Small-Sized, Imbalanced Datasets with Selective Few-Random-Shot Augmentation (2025, ICA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leading development on LLM chatbots (TigerGPT).",
+      "sources": [
+        "https://engineering.missouri.edu/faculty/yi-shang/",
+        "https://arxiv.org/pdf/2510.27126",
+        "https://scholar.google.com/citations?user=KEb67HcAAAAJ"
+      ]
+    },
+    {
+      "name": "Guilherme N. DeSouza",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Embodied AI with Language, Multimodal Learning",
+      "email": "desouzag@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-Guided and Intelligent Robotics Lab",
+      "funding": null,
+      "sample_publications": [
+        "VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory (2026, arXiv)",
+        "Enhancing remote sensing imagery processing with guidance from auxiliary geospatial information (2026, IEEE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core VLM and embodied AI research publishing actively in 2026.",
+      "sources": [
+        "https://arxiv.org/pdf/2602.00110",
+        "https://www.researchgate.net/publication/399755101_VLingNav_Embodied_Navigation_with_Adaptive_Reasoning_and_Visual-Assisted_Linguistic_Memory"
+      ]
+    },
+    {
+      "name": "Jianlin Cheng",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Protein Language Models, Deep Transformers, Bioinformatics ML",
+      "email": "chengji@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://calla.rnet.missouri.edu/cheng/",
+      "google_scholar": "https://scholar.google.com/citations?user=t9MY6lwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active NSF grants and large lab",
+      "lab_or_projects": "Bioinformatics and Machine Learning Lab (BML)",
+      "funding": "NSF FET: Small: Deep transformers for inferring gene regulatory networks from omics data ($598,103)",
+      "sample_publications": [
+        "TransFun - a method using a transformer-based protein language model and 3D-equivariant graph neural networks (2023, Bioinformatics)",
+        "Evolutionary-scale prediction of atomic-level protein structure with a language model (2023, Science)",
+        "3D-equivariant graph neural networks for protein model quality assessment (2023, Bioinformatics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain but highly active in foundational Transformer architectures for biology.",
+      "sources": [
+        "https://engineering.missouri.edu/faculty/jianlin-cheng/",
+        "https://precisionhealth.missouri.edu/people/jianlin-cheng-phd"
+      ]
+    },
+    {
+      "name": "Dong Xu",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Biomedical Text Mining, BioNLP, Large Language Models as Knowledge Graphs",
+      "email": "xudong@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Digital-biology-laboratory-Dong-Xu",
+      "google_scholar": "https://scholar.google.com/citations?user=xJeTtCoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with PhD students like Jiacheng Xie working on LLMs",
+      "lab_or_projects": "Digital Biology Laboratory (DBL)",
+      "funding": "NIH R35GM126985 ($576,135 federal expenditure) and R01-GM100701",
+      "sample_publications": [
+        "A Comprehensive Evaluation of Large Language Models in Mining Gene Interactions and Pathway Knowledge (2024, bioRxiv)",
+        "Iterative Prompt Refinement for Mining Gene Relationships from ChatGPT (2024, bioRxiv)",
+        "Deep Learning-Driven Multi-Temporal Detection... Semantic Segmentation (2025, Remote Sensing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied BioNLP but very active directly evaluating and fine-tuning LLMs.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38328046/",
+        "https://tbep.missouri.edu/about"
+      ]
+    },
+    {
+      "name": "Jordan Malof",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Agentic LLM Frameworks, Vision Transformers, Deep Learning for Earth Systems",
+      "email": "jmdrp@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.missouri.edu/faculty/jordan-malof/",
+      "google_scholar": "https://www.researchgate.net/profile/Jordan-Malof",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Malof Lab",
+      "funding": null,
+      "sample_publications": [
+        "Advancing time series wildfire spread prediction: Modeling improvements and the wsts+ benchmark (2025, arXiv)",
+        "Generating simulated data with a large language model (2024, SPIE)",
+        "Agentic Frameworks capable of performing complex tasks autonomously... inverse design of photonic metamaterials (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on Vision Transformers (SwinUnet) and Agentic LLMs for inverse design.",
+      "sources": [
+        "https://engineering.missouri.edu/faculty/jordan-malof/",
+        "https://arxiv.org/html/2502.12003v1"
+      ]
+    },
+    {
+      "name": "Prasad Calyam",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "LLM Agents for Cybersecurity, AI Dialog Systems, Cloud Computing",
+      "email": "calyamp@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.prasadcalyam.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Plnnv18AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active grants and advising multiple MS/PhD students working on LLM pipelines",
+      "lab_or_projects": "Center for Cyber Education, Research and Infrastructure (Mizzou CERI)",
+      "funding": "Booz Allen Hamilton ($500k), NSF CyberTraining ($480k)",
+      "sample_publications": [
+        "PEARL: An Adaptive and Explainable Hardware Trojan Detection Using Open Source and Enterprise Large Language Models (2025, IEEE Access)",
+        "NetPrompt: LLM-driven Programmable Network Policy Management and Optimization (2025, ICCCN)",
+        "Chain-of-Query Prompting Pipeline for Improving Small-Scale Language Models in Multi-Hop Open-Domain Question Answering (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research highly intersectional with cybersecurity but deeply involves LLM agents, prompt engineering, and conversational AI systems.",
+      "sources": [
+        "https://www.prasadcalyam.com/",
+        "https://engineering.missouri.edu/departments/eecs/eecs-research/"
+      ]
+    },
+    {
+      "name": "Mihail Popescu",
+      "department": "Biomedical Informatics, Biostatistics and Medical Epidemiology; joint Electrical Engineering and Computer Science",
+      "research_focus": "Medical NLP, Large Language Models, Eldercare Technologies",
+      "email": "popescum@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://medicine.missouri.edu/faculty/mihail-popescu-phd",
+      "google_scholar": "https://scholar.google.com/citations?user=NOx4QoIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical Intelligent Systems Laboratory (MISL)",
+      "funding": null,
+      "sample_publications": [
+        "Development and evaluation of a multi-stage 4M-ER (4M Entity Recognition) pipeline that combines a fine-tuned token classifier with large language model (LLM) revision (2025, IEEE JBHI)",
+        "Using novel natural language processing approaches to examine age-friendly communication about nursing home residents (2025, Gerontologist)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Primary is Biomedical Informatics, Adjunct in EECS. Highly active in clinical NLP.",
+      "sources": [
+        "https://medicine.missouri.edu/faculty/mihail-popescu-phd",
+        "https://sciprofiles.com/profile/127692"
+      ]
+    },
+    {
+      "name": "Derek T. Anderson",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "LLMs for Synthetic Data Generation, Explainable AI, Computer Vision",
+      "email": "andersondt@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.missouri.edu/faculty/derek-t-anderson/",
+      "google_scholar": "https://scholar.google.com/citations?user=wuT7X9QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — major active funding requiring student support",
+      "lab_or_projects": "Mizzou INformation and Data FUsion Laboratory (MINDFUL)",
+      "funding": "ARO ($1,858,496), ERDC ($827,809)",
+      "sample_publications": [
+        "Explainable LLM-based drone autonomy derived from partially observable geospatial data (2025, SPIE)",
+        "Generating simulated data with a large language model (2024, SPIE)",
+        "Linguistic Explanations of Black Box Deep Learning Detectors on Simulated Aerial Drone Imagery (2023, Sensors)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: uses LLMs to interpret spatial programming languages for generating scenes in UE.",
+      "sources": [
+        "https://engineering.missouri.edu/wp-content/uploads/2021/11/DerekAndersonCV.pdf",
+        "https://www.researchgate.net/scientific-contributions/Derek-T-Anderson-2222436927"
+      ]
+    },
+    {
+      "name": "Chau Tong",
+      "department": "School of Journalism; joint MU Institute for Data Science & Informatics",
+      "research_focus": "Computational Social Science, NLP, Online Misinformation, Social Media Discourse",
+      "email": "ctong@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chautong.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=-oDmvvQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — directs lab including graduate RAs and PhD students",
+      "lab_or_projects": "Computational Communication and Technology lab",
+      "funding": "National Cancer Institute / NIH R37CA259156 ($13,837+ federal expenditure noted)",
+      "sample_publications": [
+        "A Bilingual Claim-Level Audit of Health Search Answers Across U.S. Locales (2026)",
+        "Associations between news coverage, social media discussions, and search trends about celebrity deaths (2024, Prev Med)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment: Journalism and Data Science & Informatics. Borderline applied NLP focus.",
+      "sources": [
+        "https://chautong.github.io/",
+        "https://journalism.missouri.edu/people/chau-tong/"
+      ]
+    },
+    {
+      "name": "Sounak Chakraborty",
+      "department": "Statistics and Data Science",
+      "research_focus": "Generative AI, Bayesian Machine Learning, Spatial-Temporal Statistics",
+      "email": "chakrabortys@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chakrabortys.mufaculty.umsystem.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI, Bayesian machine learning, privacy-preserving statistical inference, and generative AI",
+      "funding": "NSF, NIH, NASA, and USDA supported research",
+      "sample_publications": [
+        "Scalable Survival Analysis: Equivalence of Cox and Log-Linear Models for Big Data (2025, Chest)",
+        "Federated Learning: Examining Statistical Operating Characteristics in the Context of Privacy-Preserving Information Sharing (2025, Wiley Interdisciplinary Reviews: Computational Statistics)",
+        "A Spatiotemporal Analytical Outlook of the Exposure to Air Pollution and COVID-19 Mortality in the USA (2022)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Profile establishes explicit focus on Generative AI and Machine Learning. Primary methodological work involves Bayesian learning and federated models.",
+      "sources": [
+        "https://stat.missouri.edu/people/chakraborty",
+        "https://muidsi.missouri.edu/person/sounak-chakraborty/"
+      ]
+    },
+    {
+      "name": "Kristofferson Culmer",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Topic Modeling, Twitter Data, LDA2Vec, Natural Language Processing",
+      "email": "culmerk@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Examining LDA2Vec (a model combining Latent Dirichlet Allocation and word2vec) and Tweet Pooling for Topic Modeling on Twitter Data (2021, WSEAS Transactions on Information Science and Applications)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most recent retrieved research is from 2021, currently teaching Data Analytics and NLP classes.",
+      "sources": [
+        "https://wseas.com/journals/isa/2021/a265109-009(2021).pdf",
+        "https://www.coursicle.com/missouri/courses/INFOTC/3040/"
+      ]
+    },
+    {
+      "name": "Yunxin Zhao",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Recurrent Neural Language Models, NLP, Acoustic Modeling",
+      "email": "zhaoy@missouri.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Slim Embedding Layers for Recurrent Neural Language Models (2018, AAAI)",
+        "Ensemble Machine Learning Methods for Acoustic Modeling of Speech"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Publications from 2018; limited recent activity signals.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/12000",
+        "https://jontalle.web.engr.illinois.edu/uploads/537.F18/Papers/SpeechAndAudioProcessingForCod.15.pdf"
+      ]
+    }
+  ]
+}

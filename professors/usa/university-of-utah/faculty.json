@@ -1,0 +1,281 @@
+{
+  "university": "University of Utah",
+  "short_name": "UofU",
+  "country": "United States",
+  "domain": "utah.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Ana Marasović",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Natural Language Processing, LLM reasoning, explainable AI, human-centered AI, legal NLP",
+      "email": "ana.marasovic@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.anamarasovic.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=3W6OnfAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/185/0950",
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — explicitly notes unlikely to recruit new students for Fall 2027",
+      "lab_or_projects": "ANANAS research group; Co-leads UtahNLP",
+      "funding": "Coefficient Giving, Martian, One-U RAI Initiative, Google, Allen Institute for AI",
+      "sample_publications": [
+        "BriefMe: A Legal NLP Benchmark for Assisting with Legal Briefs (2025, ACL)",
+        "Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps (2025, EMNLP)",
+        "Do Androids Laugh at Electric Sheep? (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of Utah NLP group.",
+      "sources": [
+        "https://www.anamarasovic.com/",
+        "https://www.cs.utah.edu/marasovic-ana/"
+      ]
+    },
+    {
+      "name": "Vivek Srikumar",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Natural Language Processing, neuro-symbolic models, structured prediction, multilingual LLMs, LLM reasoning",
+      "email": "svivek@cs.utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://svivek.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=TsTUfOIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Utah NLP group",
+      "funding": "National Science Foundation (NSF): Award #2411318 ($5M, 2024-2029) for Context engineering for autonomous AI agents in scientific computing (IOWarp); NSF CAREER award #2028626, IIS-2046873, CCF-1837129, IIS-1956441, IIS-1943641, CNS-1801446, IIS-1822877. National Institutes of Health (NIH): Grants R42 MH128101, R44 MH133517, R34 DA034860, R21 MH135280, R44 AA028463 for A Framework for Automation in Psychotherapy. Corporate Sponsors: Compute gifts and research awards from Intel, Google, Verisk, Bloomberg, and Nvidia. Other: US-Israel Binational Science Foundation (BSF)",
+      "sample_publications": [
+        "Found in Translation: Measuring Multilingual LLM Consistency as Simple as Translate then Evaluate (2025, AACL-IJCNLP)",
+        "Understanding the Logic of Direct Preference Alignment through Logic (2025, ICML)",
+        "State Space Models are Strong Text Rerankers (2025, RepL4NLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of Utah NLP group.",
+      "sources": [
+        "https://svivek.com/",
+        "https://www.cs.utah.edu/srikumar-vivek/"
+      ]
+    },
+    {
+      "name": "Kenneth Marino",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Multimodal LLM agents, Computer Vision, Natural Language Processing, Reinforcement Learning, Visual Question Answering (VQA)",
+      "email": "kenneth.marino@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kennethmarino.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=6bQxCusAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.uni-trier.de/pid/387/7760.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPARK Lab",
+      "funding": null,
+      "sample_publications": [
+        "BriefMe: A Legal NLP Benchmark for Assisting with Legal Briefs (2025, ACL)",
+        "A-OKVQA: A Benchmark for Visual Question Answering (VQA) using World Knowledge (2022, ECCV)",
+        "KRISP: Integrating Implicit and Symbolic Knowledge for Open-Domain Knowledge-Based VQA (2021, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Started Fall 2025 as Assistant Professor.",
+      "sources": [
+        "https://kennethmarino.com/",
+        "https://www.cs.utah.edu/marino-kenneth/"
+      ]
+    },
+    {
+      "name": "Tucker Hermans",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Robotics, Embodied AI with Language, Vision-Language-Action (VLA) models, Language-guided semantic rearrangement",
+      "email": "tucker.hermans@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://robot-learning.cs.utah.edu/thermans",
+      "google_scholar": "https://scholar.google.com/citations?user=G5_VFfkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Utah Learning Lab for Manipulation Autonomy (ULLMA)",
+      "funding": "NSF CAREER Award, 3M Non-Tenured Faculty Award, Sloan Fellowship",
+      "sample_publications": [
+        "Do What You Say: Steering Vision-Language-Action (VLA) Models via Runtime Reasoning-Action Alignment Verification (2025, arXiv/CoRL)",
+        "StructDiffusion: Language-Guided Creation of Physically-Valid Structures using Unseen Objects (2023, RSS)",
+        "StructFormer: Learning Spatial Structure for Language-Guided Semantic Rearrangement of Novel Objects (2022, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds Senior Research Scientist position at NVIDIA.",
+      "sources": [
+        "https://robot-learning.cs.utah.edu/thermans",
+        "https://www.cs.utah.edu/people/faculty/"
+      ]
+    },
+    {
+      "name": "Yue Jiang",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Computational UI Understanding, Multimodal Generative AI, Vision-Language modeling of UIs, Human-Computer Interaction (HCI)",
+      "email": "yue.jiang@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuejiang-nj.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=KkdOIRoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab for UI and Attention (LUNA)",
+      "funding": "Meta Research PhD Fellowship, FCAI, Google Europe Scholarship, Nokia Scholarship",
+      "sample_publications": [
+        "SeekUI: Predicting Visual Search Behavior on Graphical User Interfaces with a Reward-Augmented Vision Language Model (2026, CHI)",
+        "ILuvUI: Instruction-tuned LangUage-Vision modeling of UIs from Machine Conversations (2024, CHI)",
+        "Axnav: Replaying accessibility tests from natural language (2024, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Fall 2025 faculty, effectively active for current application cycle.",
+      "sources": [
+        "https://yuejiang-nj.github.io/",
+        "https://www.cs.utah.edu/jiang-yue/"
+      ]
+    },
+    {
+      "name": "Ziad Al-Halah",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Multimodal AI Assistants, Vision-Language Models, Audio-Visual Learning",
+      "email": "ziad.al-halah@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sci.utah.edu/people/ziad-al-halah/",
+      "google_scholar": "https://scholar.google.com/citations?user=pEL6l3cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "One-U Responsible AI Initiative",
+      "funding": null,
+      "sample_publications": [
+        "Learning Spatial Features from Audio-Visual Correspondence in Egocentric Videos (2024, CVPR)",
+        "Fashion IQ: A New Dataset Towards Retrieving Images by Natural Language Feedback (2021, CVPR)",
+        "SoundSpaces: Audio-Visual Navigation in 3D Environments (2020, ECCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sci.utah.edu/people/ziad-al-halah/",
+        "https://profiles.faculty.utah.edu/u6048658"
+      ]
+    },
+    {
+      "name": "Guanhong Tao",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Security of LLMs, Secure Code Generation, Backdoor Attacks on LLMs, Prompt Sanitization",
+      "email": "guanhong.tao@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tao.aisec.world/",
+      "google_scholar": "https://scholar.google.com/citations?user=ff7RmjEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/88/10370-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SaLT Lab",
+      "funding": null,
+      "sample_publications": [
+        "BAIT: Large Language Model Backdoor Scanning by Inverting Attack Target (2025, SP)",
+        "A Comprehensive Study of LLM Secure Code Generation (2026, ICSE)",
+        "Mitigating Backdoor Attacks via Trigger Reconstruction and Model Hardening (2026, WACV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.faculty.utah.edu/u6061363",
+        "https://www.cs.utah.edu/people/faculty/"
+      ]
+    },
+    {
+      "name": "Daniel Brown",
+      "department": "Kahlert School of Computing",
+      "research_focus": "Robot learning, Reinforcement Learning from Human Feedback (RLHF), LLMs for goal translation in robotics",
+      "email": "dsbrown@cs.utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.utah.edu/~dsbrown",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ARIA Lab",
+      "funding": "NIH Trailblazer award",
+      "sample_publications": [
+        "Direct preference optimization: Your language model is secretly a reward model (2024, NeurIPS)",
+        "Better-than-demonstrator imitation learning via automatically-ranked demonstrations (2020, CoRL)",
+        "Extrapolating beyond sub-optimal demonstrations via inverse reinforcement learning from observations (2019, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.utah.edu/~dsbrown",
+        "https://www.cs.utah.edu/research/research-areas/"
+      ]
+    },
+    {
+      "name": "Aniello De Santo",
+      "department": "Linguistics",
+      "research_focus": "Computational Psycholinguistics, Syntactic Parsing, Cognitive Modeling for NLP",
+      "email": "aniello.desanto@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/speech-acquisition-lab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Speech Acquisition Lab",
+      "funding": null,
+      "sample_publications": [
+        "Capturing Online SRC/ORC Effort with Memory Measures from a Minimalist Parser (2025, CMCL)",
+        "Combinatory Categorial Grammar (CCG) parsing effort and surprisal jointly predict Reaction Time (RT) but underpredict garden-path effects (2025, CMCL)",
+        "Online evidence for pseudo-relative effects on Italian RC attachment resolution (2024, Language, Cognition, and Neuroscience (LCN))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Computational linguistics, eligible via Linguistics department constraint.",
+      "sources": [
+        "https://linguistics.utah.edu/about/faculty-and-staff.php/",
+        "https://sites.google.com/view/speech-acquisition-lab/"
+      ]
+    },
+    {
+      "name": "Caleb Belth",
+      "department": "Linguistics",
+      "research_focus": "Computational modeling of phonology, low-resource segmentation, knowledge graphs",
+      "email": "caleb.belth@utah.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cbelth.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Belth Labs",
+      "funding": null,
+      "sample_publications": [
+        "Meaning-Informed Low-Resource Segmentation of Agglutinative Morphology (2024, SCiL)",
+        "A Learning-Based Account of Phonological Tiers (2024, Linguistic Inquiry)",
+        "The Greedy and Recursive Search for Morphological Productivity (2021, CogSci)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Computational linguistics, eligible via Linguistics department constraint.",
+      "sources": [
+        "https://linguistics.utah.edu/about/faculty-and-staff.php/",
+        "https://cbelth.github.io/"
+      ]
+    }
+  ]
+}

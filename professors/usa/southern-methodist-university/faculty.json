@@ -1,0 +1,335 @@
+{
+  "university": "Southern Methodist University",
+  "short_name": "SMU",
+  "country": "United States",
+  "domain": "smu.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Xiao Luo",
+      "department": "Computer Science, Electrical and Computer Engineering (Joint Appointment)",
+      "research_focus": "Large Language Models, Multimodal AI, Clinical NLP, Generative AI.",
+      "email": "xnluo@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://luoxiao12.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=MU0Rf5AAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab-Ai — Automating EHR documentation with natural language processing.",
+      "funding": "NIH, NSF. (Limitation: Exact grant values are unavailable in the public domain).",
+      "sample_publications": [
+        "Assessing the Effectiveness of Automatic Speech Recognition Technology in Emergency Medicine Settings: A Comparative Study of Four AI-powered Engines (2025, Journal of Healthcare Informatics Research)",
+        "Zero-shot learning to extract assessment criteria and medical services from the preventive healthcare guidelines using Large Language Models (2024, JAMIA - Journal of the American Medical Informatics Association)",
+        "Benchmarking Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS and ECE.",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/luo-xiao",
+        "https://luoxiao12.github.io/"
+      ]
+    },
+    {
+      "name": "LiGuo Huang",
+      "department": "Computer Science",
+      "research_focus": "Code Generation & Software Engineering AI, NLP in Software Engineering, Synergy of Machine/Deep Learning and SE.",
+      "email": "lghuang@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://s2.smu.edu/~lghuang/CS7319/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=X1GHfWcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-7790-0195",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "$50,000 NSF I-Corps grant; DoD, NSA. (Limitation: Exact DoD/NSA grant values are unavailable).",
+      "sample_publications": [
+        "Refactoring ≠ Bug-Inducing: Improving Defect Prediction with Code Change Tactics Analysis (2025, arXiv)",
+        "Domain Adaptive Code Completion via Language Models and Decoupled Domain Databases (2023, ASE - Automated Software Engineering)",
+        "SPT-Code: Sequence-to-Sequence Pre-Training for Learning the Representation of Source Code (2022, ICSE - International Conference on Software Engineering)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/huang-liguo",
+        "https://scholar.google.com/citations?user=X1GHfWcAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Labiba Jahan",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Narrative Understanding, Semantic Analysis.",
+      "email": "ljahan@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=IQymKncAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/224/6047",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Internal grants from Augustana College. (Limitation: Exact grant values are unavailable).",
+      "sample_publications": [
+        "Impacts of Low Socio-economic Status on Educational Outcomes: A Narrative Based Analysis (2022, NLP for Positive Impact / EMNLP)",
+        "Inducing Stereotypical Character Roles from Plot Structure (2021, EMNLP)",
+        "A Straightforward Approach to Narratologically Grounded Character Identification (2020, COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/jahan-labiba",
+        "https://scholar.google.com/citations?user=IQymKncAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Chen Wang",
+      "department": "Computer Science",
+      "research_focus": "Deepfake Detection, Multimodal Vision-Language Models, LLM Security, Privacy.",
+      "email": "cwang6@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://s2.smu.edu/~cwang6/",
+      "google_scholar": "https://scholar.google.com/citations?user=xvosGb8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mobile and Internet SecuriTy (MIST) Lab — Investigating and Combating Micro Signal Attacks in Video Conferencing",
+      "funding": "NSF CAREER Award, LA BOR. (Limitation: Exact individual CAREER award value is unlisted; part of a $3M+ total LSU award batch prior to SMU transition)",
+      "sample_publications": [
+        "PA-JJAMA: An LLM Based Intrusion Detection System for Controller Area Networks (2025, IEEE MASS)",
+        "Open, Adaptive, Object Detection for Edge Systems with a Vision-Language TinyLLM (2025, IEEE MASS REUNS)",
+        "Multimodal Deepfake participant detector using acoustic echo and Wi-Fi CSI (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/wang-chen",
+        "https://s2.smu.edu/~cwang6/"
+      ]
+    },
+    {
+      "name": "Jia Zhang",
+      "department": "Computer Science, Operations Research and Engineering Management (Joint Appointment)",
+      "research_focus": "Knowledge Graphs, Scientific Workflows with NLP/ML, Immune AI, Data Science Infrastructure.",
+      "email": "jiazhang@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://s2.smu.edu/~jiazhang/",
+      "google_scholar": "https://scholar.google.com/citations?user=W3el3KwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am recruiting Research Assistants with full RAship (Postdocs, Ph.D. students, MS students, and undergraduate students)",
+      "lab_or_projects": "Data Science Infrastructure Lab — Developing MATA, an AI-powered virtual assistant for Earth scientists",
+      "funding": "NSF, NASA, NIH, UTSW, Ericsson, SAP, Google. Specifics: Over $5 Million (PI); Over $11 Million (PI/Co-PI).",
+      "sample_publications": [
+        "Immunology for AI (2025, IEEE Computer)",
+        "RANGER: Context-Aware Service Unit of Work Recommendation for Incremental Scientific Workflow Composition (2024, WISE)",
+        "Multi-modal Reciprocal Spatiotemporal Framework for Predicting Usage Trend of Knowledge Services (2023, IEEE TSC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Department Chair.",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/zhang-jia",
+        "https://s2.smu.edu/~jiazhang/"
+      ]
+    },
+    {
+      "name": "Eric Larson",
+      "department": "Computer Science, Electrical & Computer Engineering, Operations Research (Multiple courtesy appointments)",
+      "research_focus": "Transformers, Attention Mechanisms, Affective Computing, NLP for Science Vocabulary.",
+      "email": "eclarson@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://s2.smu.edu/~eclarson/cv/CV2026.pdf",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/22/4287",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute for Computational Biosciences — NLP to support the assessment of science vocabulary among multilingual learners.",
+      "funding": "NSF, NIH, IES, DOE, ONR, USAFA. (Limitation: Exact grant values are unavailable).",
+      "sample_publications": [
+        "Interpretable Word-Level Context-Based Sentiment Analysis (2026, JDS - Journal of Data Science)",
+        "On the Expressiveness of Softmax Attention: A Recurrent Neural Network Perspective (2025, TMLR - Transactions on Machine Learning Research)",
+        "Evaluating Robotic Partial Nephrectomy Surgeons with Fully Convolutional Segmentation and Multitask Attention Networks (2023, JORS - Journal of Robotic Surgery)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Multiple courtesy appointments.",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/larson-eric",
+        "https://s2.smu.edu/~eclarson/cv/CV2026.pdf"
+      ]
+    },
+    {
+      "name": "Mehak Gupta",
+      "department": "Computer Science",
+      "research_focus": "NLP in Clinical Data, Deep Learning for EHR, Representation Learning.",
+      "email": "mehakg@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mehak25.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ls9V0rEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GrowSmart — Healthcare application using AI-driven NLP and machine learning for assessing personality traits in older adults via hierarchical transformers.",
+      "funding": "SMU Faculty Acceleration Grant ($50,000), DCII Grant ($32,000). Total: $82,000.",
+      "sample_publications": [
+        "Obesity prediction with ehr data: A deep learning approach with interpretable elements (2022, ACM HEALTH)",
+        "Few-Shot Learning with Semi-Supervised Transformers for Electronic Health Records (2022, MLHC - Machine Learning for Healthcare Conference)",
+        "An Extensive Data Processing Pipeline for MIMIC-IV (Medical Information Mart for Intensive Care IV) (2022, ML4H - Machine Learning for Health)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/gupta-mehak",
+        "https://mehak25.github.io/"
+      ]
+    },
+    {
+      "name": "Jing Cao",
+      "department": "Statistics and Data Science",
+      "research_focus": "Sentiment Analysis, NLP, Machine Learning, Text Mining.",
+      "email": "jcao@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.smu.edu/jingcao/",
+      "google_scholar": "https://scholar.google.com/citations?user=qvGskYYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH, NSF, PCORI, IES. (Limitation: Exact grant values are unavailable).",
+      "sample_publications": [
+        "Interpretable Word-Level Context-Based Sentiment Analysis (2026, JDS - Journal of Data Science)",
+        "Comparison of language models for wine sentiment analysis (2025, JWE - Journal of Wine Economics)",
+        "Decoding Wine Language with AI / Attention-based multiple instance classification model (AMIC) (2025, Harvard Data Science Review)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in Statistics and Data Science; highly computational ML/NLP publications make her eligible.",
+      "sources": [
+        "https://people.smu.edu/jingcao/",
+        "https://www.smu.edu/dedman/academics/departments/statistics/people"
+      ]
+    },
+    {
+      "name": "Corey Clark",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models, Generative AI, Knowledge Graphs, Human-in-the-loop AI.",
+      "email": "coreyc@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://humingamelab.com/About/People/people/clark-corey.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human and Machine Intelligence (HuMIn) Game Lab — KĀDI infrastructure for distributed autonomous agents.",
+      "funding": "NIH, DoD, NSF, SBIR. Specifics: $30M+ total",
+      "sample_publications": [
+        "PANGeA: Procedural Artificial Narrative Using Generative AI for Turn-Based, Role-Playing Video Games (2024, AIIDE)",
+        "Evaluating the Efficacy of LLMs to Emulate Realistic Human Personalities (2024, AIIDE)",
+        "SmartCADD: AI-QM Empowered Drug Discovery Platform with Explainability in a Secure, Web-Based SaaS (Software as a Service) Platform (2024, JCIM)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Applied domain intersections with LLMs/Generative AI. Deputy Director at SMU Guildhall.",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/clark-corey",
+        "https://humingamelab.com/About/People/people/clark-corey.html"
+      ]
+    },
+    {
+      "name": "Himanshu Thapliyal",
+      "department": "Electrical and Computer Engineering, Computer Science (Joint Appointment)",
+      "research_focus": "Code Generation Security, Hardware Security Verification with LLMs.",
+      "email": "hthapliyal@smu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.smu.edu/lyle/departments/cs/people/faculty/thapliyal-himanshu",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF. (Limitation: Exact grant values are unavailable).",
+      "sample_publications": [
+        "Integrating Vedic Mathematics with Large Language Model: A Novel Approach to Computational Efficiency (2026)",
+        "Enhancing 6G Network Resilience through HORSE's LLM Agent-Based Security Mechanisms (2026)",
+        "Self-HWDebug: Automation of LLM Self-Instructing for Hardware Security Verification (2024, ISVLSI - IEEE Computer Society Annual Symposium on VLSI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS. Found working on LLMs applied to hardware security and code generation.",
+      "sources": [
+        "https://eecs.utk.edu/thapliyal-and-kim-improve-industry-cybersecurity/",
+        "https://dblp.org/db/conf/isvlsi/isvlsi2024"
+      ]
+    },
+    {
+      "name": "Xihao Xie",
+      "department": "Computer Science",
+      "research_focus": "AI Immunology, Critical Learning AI, AI Safety and Interpretability.",
+      "email": "xihaox@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Beyond Pattern Recognition: Teaching AI to Think Critically Before It Learns (2025, IEEE Computer)",
+        "Immunology for AI (2025, IEEE Computer)",
+        "RANGER: Context-Aware Service Unit of Work Recommendation for Incremental Scientific Workflow Composition (2024, WISE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Work is focused on AI safety and robustness directly overlapping with LLM Safety/Fairness.",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/cs/people/faculty/xie-xihao",
+        "https://www.computer.org/csdl/magazine/co/2025/11/11220157/2bbyo6TiY3S"
+      ]
+    },
+    {
+      "name": "Adel Alaeddini",
+      "department": "Mechanical Engineering, Computer Science (Joint Appointment)",
+      "research_focus": "Physics-Inspired Machine Learning, Graph Neural Networks, Generative AI Digital Twins.",
+      "email": "aalaeddini@smu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ai4dme.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=NLV-WjgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Digital and Human-Augmented Manufacturing (CDHAM)",
+      "funding": "DOD, DOE, NSF, NIH, VA, DHS. Specifics: $9.5M+ total",
+      "sample_publications": [
+        "A Generative Framework for Predictive Modeling of Multiple Chronic Conditions Using Graph Variational Autoencoder and Bandit-Optimized Graph Neural Network (2025, IEEE JBHI - IEEE Journal of Biomedical and Health Informatics)",
+        "Discrimination of Radiologists' Experience Level Using Eye-Tracking Technology and Machine Learning: Case Study (2025, Technometrics)",
+        "Structured segment rescaling with Gaussian processes for parameter efficient ConvNets (2024, JSA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Borderline - applied domain (GNNs and Generative AI).",
+      "sources": [
+        "https://www.smu.edu/lyle/departments/me/people/faculty/alaeddini-adel",
+        "https://www.ai4dme.com/"
+      ]
+    }
+  ]
+}

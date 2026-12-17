@@ -1,0 +1,218 @@
+{
+  "university": "Oklahoma State University",
+  "short_name": "OSU",
+  "country": "United States",
+  "domain": "okstate.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Xiao Luo",
+      "department": "Department of Management Science and Information Systems",
+      "research_focus": "Medical & Clinical NLP, Biomedical LLMs, LLM integration frameworks for Electronic Health Record (EHR) documentation",
+      "email": "xiao.luo@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.okstate.edu/xiao.luo",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/50/1585-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing LLM-powered interpretable AI models to predict stroke risks in patients",
+      "funding": "Spears Business Internal Grant ($10,000) for LLM-powered AI models",
+      "sample_publications": [
+        "Embeddings from language models are good learners for single-cell data analysis (2026, Patterns)",
+        "A Large Language Model Based Pipeline for Review of Systems Entity Recognition from Clinical Notes (2025, Preprint/Springer)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in medical NLP and applied LLM frameworks.",
+      "sources": [
+        "https://news.okstate.edu/magazines/business/discover/articles/2024/discover_2024_xiao_luo_medical_profiles",
+        "https://pubmed.ncbi.nlm.nih.gov/40381087/"
+      ]
+    },
+    {
+      "name": "Zhuqi Miao",
+      "department": "Department of Management Science and Information Systems",
+      "research_focus": "Health Data Science, Clinical NLP, Text Mining, LLM pipelines for medical entity recognition",
+      "email": "zhuqi.miao@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.okstate.edu/zhuqi.miao",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Institute of Predictive Medicine at CHSI (Interim Manager)",
+      "funding": null,
+      "sample_publications": [
+        "Graph attention network with comorbidity connectivity embedding for post-traumatic epilepsy risk prediction (2026, Int J Med Inform)",
+        "A Large Language Model Based Pipeline for Review of Systems Entity Recognition from Clinical Notes (2025, Springer)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with Xiao Luo on clinical NLP and LLM entity recognition.",
+      "sources": [
+        "https://scholars.okstate.edu/en/persons/zhuqi-miao/",
+        "https://business.okstate.edu/departments_programs/msis/meet_the_department"
+      ]
+    },
+    {
+      "name": "Weihua Sheng",
+      "department": "School of Electrical and Computer Engineering",
+      "research_focus": "Robotics, Human-Robot Interaction, LLMs for conversational agents and natural language queries",
+      "email": "weihua.sheng@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://ascc.okstate.edu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting PhD and undergraduate students to train on LLMs and AI",
+      "lab_or_projects": "ASCC Lab — AI-driven virtual assistants using Large Language Models (LLMs) for sewer system data",
+      "funding": "NSF CISE/IIS 1910993; NSF CPS 2212582",
+      "sample_publications": [
+        "Multimodal approach to monitor older adults' activities of daily living (2024, IEEE Sensors)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Actively integrating LLMs into robotic and Geographic Information Systems (GIS) virtual assistant frameworks.",
+      "sources": [
+        "https://experts.okstate.edu/weihua.sheng",
+        "https://news.okstate.edu/magazines/engineering-architecture-technology/impact/articles/2024/ceat_professors_research_development_of_ai_virtual_assistant_to_aid_municipalities"
+      ]
+    },
+    {
+      "name": "Guoliang Fan",
+      "department": "School of Electrical and Computer Engineering",
+      "research_focus": "Computer Vision, Multimodal Topic Modeling, Image/Video Processing",
+      "email": "guoliang.fan@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ceat.okstate.edu/ece/faculty/guoliang-fan",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visual Computing and Image Processing Laboratory (VCIPL)",
+      "funding": "NSF CAREER: Advanced Statistical Modeling Approaches for Structured Video Representation and Research Oriented Multidisciplinary Education (2004-2009)",
+      "sample_publications": [
+        "Multimodal Topic Modeling-based Geo-annotation for Social Event Detection in Large Photo Collections (2015, IEEE International Conference on Image Processing (ICIP))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "ECE Department Head; active in multimodal modeling.",
+      "sources": [
+        "https://experts.okstate.edu/guoliang.fan",
+        "https://directory.okstate.edu/index.php/module/Default/action/ViewPerson?dirkey=139504&campus=1"
+      ]
+    },
+    {
+      "name": "Atriya Sen",
+      "department": "Department of Computer Science",
+      "research_focus": "Explainable Artificial Intelligence (XAI), mechanical interpretability of deep neural networks, logic and reasoning, Biodiversity AI",
+      "email": "atriya.sen@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.atriyasen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=i431XYsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Masters or PhD research supervision listed on profile",
+      "lab_or_projects": "Reasoning and Artificial Intelligence (rAIson) Laboratory",
+      "funding": "National Science Foundation (NSF) grant ($175,000) for AI techniques in biodiversity science",
+      "sample_publications": [
+        "Towards Determining How Deep Neural Models Learn to Reason (2024, ICML Workshop on LLMs and Cognition)",
+        "Combining Machine Learning & Reasoning for Biodiversity Data Intelligence (2021, AAAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined OSU recently (2024). Highly relevant core focus on XAI and reasoning.",
+      "sources": [
+        "https://experts.okstate.edu/atriya.sen",
+        "https://cas.okstate.edu/computer_science/about_us/dr_sen_lab"
+      ]
+    },
+    {
+      "name": "Rittika Shamsuddin",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning in Healthcare, Explainable AI, LLMs for user understanding",
+      "email": "r.shamsuddin@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ileadlabrittikas.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iLead Lab",
+      "funding": "OSU Internal Grant for algebraic reasoning and KU Leuven internal grant STG/19/047",
+      "sample_publications": [
+        "Towards responsible AI: an implementable blueprint for integrating explainability and social-cognitive frameworks in AI systems (2025, ResearchGate)",
+        "Generating Healthcare Time Series Data for Improving Diagnostic Accuracy of Deep Neural Networks (2021, IEEE TIM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent 2025/2026 work explicitly incorporates Large Language Models for explanation generation.",
+      "sources": [
+        "https://experts.okstate.edu/r.shamsuddin",
+        "https://www.researchgate.net/publication/388111207_Towards_responsible_AI_an_implementable_blueprint_for_integrating_explainability_and_social-cognitive_frameworks_in_AI_systems"
+      ]
+    },
+    {
+      "name": "Christopher Crick",
+      "department": "Department of Computer Science",
+      "research_focus": "Robotics, Deep NLP Explainability, NLP Adversarial Attacks, Cognitive Science",
+      "email": "chris.crick@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cs.okstate.edu/~chriscrick/",
+      "google_scholar": "https://scholar.google.com/citations?user=hyEds7sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Robotic Cognition Lab",
+      "funding": "NSF #1527828; NSF #1539070; NSF #2050978",
+      "sample_publications": [
+        "Deep NLP explainer: Using prediction slope to explain NLP models (2021, ICANN)",
+        "Targeting the Most Important Words Across the Entire Corpus in NLP Adversarial Attacks (2021, Preprint)",
+        "Enhancing Textual Accessibility for Readers with Dyslexia through Transfer Learning (2023, ACM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Has specific publications targeting NLP explainability and adversarial robustness.",
+      "sources": [
+        "https://experts.okstate.edu/chris.crick",
+        "https://cs.okstate.edu/~chriscrick/"
+      ]
+    },
+    {
+      "name": "Johnson Thomas",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP Adversarial Attacks, Deep Learning, Hopfield Networks",
+      "email": "johnson.thomas@okstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.okstate.edu/johnson.thomas",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ZerOne Lab",
+      "funding": null,
+      "sample_publications": [
+        "Targeting the Most Important Words Across the Entire Corpus in NLP Adversarial Attacks (2021, Preprint)",
+        "Brain-inspired distributed cognitive framework that integrates deep learning with Hopfield networks (2025, Elsevier)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Legacy/borderline for NLP specifically, but maintains recent activity in deep learning and cognitive frameworks.",
+      "sources": [
+        "https://experts.okstate.edu/johnson.thomas",
+        "https://cas.okstate.edu/computer_science/about_us/dr_thomas_lab/research_team"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "university": "Vanderbilt University",
+  "short_name": "Vanderbilt",
+  "country": "United States",
+  "domain": "vanderbilt.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-28",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "H. Andrew Schwartz",
+      "department": "Computer Science (Joint Appointment in Psychology)",
+      "research_focus": "Computational psychology, mental health NLP, text analysis, LLM adaptation (PsychAdapter)",
+      "email": "andy.schwartz@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haschwartz.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Na16PsUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of HLAB (Human Language Analysis Beings)",
+      "funding": "DARPA Young Faculty Award, NIH, NSF, Templeton Foundation",
+      "sample_publications": [
+        "PsychAdapter: adapting LLMs to reflect traits, personality, and mental health (2026, npj Mental Health Research)",
+        "Automatic personality assessment through social media language (2013, JPSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently transitioned to Vanderbilt to build computational psychology program. Email de-obfuscated from profile/publications.",
+      "sources": [
+        "https://computing.vanderbilt.edu/bio/andrew-schwartz/",
+        "https://haschwartz.com/"
+      ]
+    },
+    {
+      "name": "Christopher Jules White",
+      "department": "Computer Science",
+      "research_focus": "Prompt engineering, generative AI applications, cyber-physical security",
+      "email": "jules.white@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.magnum.io/people/jules.html",
+      "google_scholar": "https://scholar.google.com/citations?user=10HSX90AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MAGNUM Group, Director of Vanderbilt's Initiative on the Future of Learning & Generative AI",
+      "funding": "NSF CAREER",
+      "sample_publications": [
+        "Assessing the Threat of ChatGPT-based Phishing Attacks in Collaboration with VU Cybersecurity (2023, Not found)",
+        "At-scale Analysis of Issues in Cyber-security and Software Engineering (2020, NSF)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Global pioneer in prompt engineering MOOCs.",
+      "sources": [
+        "https://computing.vanderbilt.edu/bio/jules-white/",
+        "https://www.isis.vanderbilt.edu/jules-white"
+      ]
+    },
+    {
+      "name": "Dan Lin",
+      "department": "Computer Science",
+      "research_focus": "Data privacy, machine learning attacks, defensive mechanisms for AI, LLM privacy",
+      "email": "dan.lin@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lab.vanderbilt.edu/lin-iprivacylab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "I-Privacy Lab",
+      "funding": "NSF, NSA, DOE, Vanderbilt Innovation Catalyst Fund",
+      "sample_publications": [
+        "Cost-Efficient AI for Detecting Unseen Synthetic Media (2026, Vanderbilt)",
+        "Ensemble Privacy Defense (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on the intersection of cybersecurity, data privacy, and large language models.",
+      "sources": [
+        "https://engineering.vanderbilt.edu/bio/dan-lin/",
+        "https://lab.vanderbilt.edu/lin-iprivacylab/"
+      ]
+    },
+    {
+      "name": "Yu Huang",
+      "department": "Computer Science (Joint Appointment in Teaching and Learning)",
+      "research_focus": "Human-centered AI for software engineering, code LLMs, human cognition in programming, eye tracking",
+      "email": "yu.huang@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuhuang-lab.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — For potential PhD students, please send me an email first with your CV and research interests",
+      "lab_or_projects": "MIND Lab (Mixed INtelligence Development for programming lab)",
+      "funding": "NSF CAREER, GitHub, ARPA-H, Provost's Faculty Immersion Grant",
+      "sample_publications": [
+        "Breaking the Flow: A Study of Interruptions During Software Engineering Activities (2024, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works explicitly with LLMs to simulate human attention patterns for programming.",
+      "sources": [
+        "https://yuhuang-lab.github.io/",
+        "https://engineering.vanderbilt.edu/bio/yu-huang/"
+      ]
+    },
+    {
+      "name": "Tyler Derr",
+      "department": "Computer Science",
+      "research_focus": "Graph neural networks (GNNs), deep learning on graphs, LLM personalization, social network analysis",
+      "email": "tyler.derr@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tylersnetwork.github.io/openings.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — He is looking for PhD students who are interested in pursuing data mining and machine learning research",
+      "lab_or_projects": "Network and Data Science (NDS) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Ego-centric Spectral subGraph Embedding Augmentation (2023, IEEE ICMLA)",
+        "ADEPT: Autoencoder with differentially expressed genes and imputation (2023, iScience)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Bridges LLMs with Knowledge Graphs to mitigate hallucinations.",
+      "sources": [
+        "https://www.vanderbilt.edu/valiant/person/tyler-derr/",
+        "https://tylersnetwork.github.io/openings.html"
+      ]
+    },
+    {
+      "name": "Soheil Kolouri",
+      "department": "Computer Science (Joint Appointment in Electrical and Computer Engineering)",
+      "research_focus": "Machine learning, computer vision, uncertainty in ML models, optimal transport, VLM efficiency",
+      "email": "soheil.kolouri@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://skolouri.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — [Open Positions] I am recruiting motivated PhD students with strong mathematical background",
+      "lab_or_projects": "Machine Intelligence and Neural Technologies (MINT) Lab",
+      "funding": "NSF CAREER (2024), DARPA LwLL, DARPA L2M",
+      "sample_publications": [
+        "NSF CAREER Award to enhance machine learning (2024, Vanderbilt News)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on the algorithmic foundation and efficiency of transformers and VLMs.",
+      "sources": [
+        "https://skolouri.github.io/",
+        "https://engineering.vanderbilt.edu/2024/01/08/soheil-kolouri-receives-nsf-career-award-to-enhance-machine-learning/"
+      ]
+    },
+    {
+      "name": "Meiyi Ma",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, Formal Methods, Cyber-Physical Systems, LLM-enabled simulation",
+      "email": "meiyi.ma@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://meiyima.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively adding PhD students (several started Summer/Fall 2025)",
+      "lab_or_projects": "Sim911, ISL Monitoring Image Segmentation Logic",
+      "funding": "NSF CAREER Award, Google Academic Research Award, Metro Nashville Water Service",
+      "sample_publications": [
+        "Sim911: Towards Effective and Equitable 9-1-1 Dispatcher Training with an LLM-Enabled Simulation (2025, AAAI)",
+        "Trigger-Finder: A Real-Time Freezing-of-Gait Trigger Detection System Using an Instruction-Tuned Multimodal Large Language Model (2025, CHASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active integration of multimodal LLMs into cyber-physical systems.",
+      "sources": [
+        "https://meiyima.github.io/",
+        "https://www.isis.vanderbilt.edu/team/283"
+      ]
+    },
+    {
+      "name": "Yuankai Huo",
+      "department": "Computer Science",
+      "research_focus": "Medical image analysis, machine learning, vision-language models (VLMs), segmentation",
+      "email": "yuankai.huo@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://my.vanderbilt.edu/huolab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "tHe biomedical data Representation and Learning laB (HRLB)",
+      "funding": "NIH R01, Vanderbilt University Seeding Success Grant",
+      "sample_publications": [
+        "Circle Representation for Medical Instance Object Segmentation (2024, arXiv)",
+        "Holistic fine-grained global glomerulosclerosis characterization (2022, SPIE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily in multimodal AI, adapting large pretrained VLMs for digital pathology.",
+      "sources": [
+        "https://my.vanderbilt.edu/huolab/",
+        "https://www.vanderbilt.edu/vise/people/yuankai-huo/"
+      ]
+    },
+    {
+      "name": "Wei-Qi Wei",
+      "department": "Biomedical Informatics (Joint Appointment in Computer Science)",
+      "research_focus": "High-throughput phenotyping, EHR NLP, LLM-generated phenotyping algorithms (GPT-4/GPT-3.5)",
+      "email": "wei-qi.wei@vumc.org",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.vumc.org/wei-lab/welcome",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We are always seeking highly motivated individuals (postdoc fellows, graduate students, and programmers) to join our group",
+      "lab_or_projects": "Director of the Precision Phenotyping Core, Wei Lab",
+      "funding": "AHA, NHLBI, NIGMS, NHGRI, NIA (NIH R01s/P50s)",
+      "sample_publications": [
+        "Large language models facilitate the generation of electronic health record phenotyping algorithms (2024, npj Digit Med)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS verified. Applicants can apply via DBMI Research MS/PhD program or traditional CS.",
+      "sources": [
+        "https://www.vumc.org/wei-lab/welcome",
+        "https://vicc.org/member/weiqi-wei"
+      ]
+    },
+    {
+      "name": "Bradley Malin",
+      "department": "Biomedical Informatics (Joint Appointments in Computer Science, Biostatistics)",
+      "research_focus": "Data privacy, machine learning, large language models privacy, data mining",
+      "email": "b.malin@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Kf97-EkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Applications and inquiries regarding available positions can be sent electronically to Dr. Bradley Malin",
+      "lab_or_projects": "Privacy preservation in biomedical data",
+      "funding": "NIH, NSF",
+      "sample_publications": [
+        "Scalable Iterative Classification for Sanitizing Large-Scale Datasets (2017, IEEE TKDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS verified. Highly active in LLM Privacy.",
+      "sources": [
+        "https://engineering.vanderbilt.edu/bio/bradley-malin",
+        "https://wag.app.vanderbilt.edu/PublicPage/Faculty/Details/24762"
+      ]
+    },
+    {
+      "name": "Siru Liu",
+      "department": "Biomedical Informatics (Joint Appointment in Computer Science)",
+      "research_focus": "Clinical decision support, LLMs for generating responses to patient messages, explainable AI",
+      "email": "siru.liu@vumc.org",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.au/citations?user=JKXOENIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vanderbilt Clinical Informatics Center (VCLIC)",
+      "funding": "NIH NLM K99/R00 Pathway to Independence Award",
+      "sample_publications": [
+        "Leveraging Large Language Models for Generating Responses to Patient Messages (2023, medRxiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS verified.",
+      "sources": [
+        "https://www.vumc.org/dbmi/person/siru-liu-phd",
+        "https://www.medrxiv.org/content/10.1101/2023.07.14.23292669v1.full.pdf"
+      ]
+    },
+    {
+      "name": "Zhijun Yin",
+      "department": "Biomedical Informatics (Joint Appointments in Computer Science, Electrical and Computer Engineering)",
+      "research_focus": "Applied clinical NLP, patient portal messages, social media text mining, health equity in AI",
+      "email": "zhijun.yin.1@vumc.org",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=6-3JvK8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cancer Health Outcomes and Control Research Program",
+      "funding": "VUMC Research Derivative",
+      "sample_publications": [
+        "Developing Ethics and Equity Principles, Terms, and Engagement Tools to Advance Health Equity and Researcher Diversity in Artificial Intelligence/Machine Learning (2023, Not found)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS verified.",
+      "sources": [
+        "https://vicc.org/member/zhijun-yin",
+        "https://scholar.google.com/citations?user=6-3JvK8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Gautam Biswas",
+      "department": "Computer Science (Joint Appointments in Electrical and Computer Engineering, Teaching and Learning)",
+      "research_focus": "Intelligent Learning Environments for STEM + CS Education, Reinforcement Learning, Learner Behavior Modeling",
+      "email": "gautam.biswas@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://my.vanderbilt.edu/gautambiswas/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent open-ended learning environments",
+      "funding": "Army, Navy, NASA, NSF, DARPA, US Dept of Education",
+      "sample_publications": [
+        "Artificial Intelligence in Education (2011, AIED)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://engineering.vanderbilt.edu/bio/gautam-biswas/",
+        "https://my.vanderbilt.edu/gautambiswas/"
+      ]
+    },
+    {
+      "name": "Abhishek Dubey",
+      "department": "Computer Science (Joint Appointment in Electrical and Computer Engineering)",
+      "research_focus": "AI decision making for cyber-physical systems, resilient design, online edge computing, non-stationarity",
+      "email": "abhishek.dubey@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scopelab.ai/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ScopeLab, SmartTransit.ai, StatResp.ai",
+      "funding": "NSF, NASA, DOE, ARPA-E, AFRL, DARPA",
+      "sample_publications": [
+        "Dynamic Vehicle Routing with Prompt Confirmation and Continual Optimization (2026, HSCC/ICCPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on intelligent multi-agent/LLM integration in autonomous transit.",
+      "sources": [
+        "https://scopelab.ai/",
+        "https://computing.vanderbilt.edu/bio/abhishek-dubey/"
+      ]
+    },
+    {
+      "name": "Thomas Lasko",
+      "department": "Biomedical Informatics (Joint Appointment in Computer Science)",
+      "research_focus": "Machine learning on EMRs, contextual deep regression network for volume estimation",
+      "email": "tom.lasko@vanderbilt.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://wag.app.vanderbilt.edu/PublicPage/Faculty/Details/36642",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH, NLM",
+      "sample_publications": [
+        "Contextual Deep Regression Network for Volume Estimation in Orbital CT (2019, MICCAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment in CS verified. Explicit email not found.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8796819/",
+        "https://computing.vanderbilt.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Kevin Leach",
+      "department": "Computer Science",
+      "research_focus": "Software security, AI robustness, software engineering, document classification",
+      "email": "kevin.leach@vanderbilt.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kjl.name/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "Cybersecurity and software engineering group",
+      "funding": "Amazon Research Award (2023)",
+      "sample_publications": [
+        "Breaking the Flow: A Study of Interruptions During Software Engineering Activities (2024, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Profile states explicitly: 'I am not currently recruiting students'.",
+      "sources": [
+        "https://kjl.name/",
+        "https://engineering.vanderbilt.edu/bio/kevin-leach/"
+      ]
+    }
+  ]
+}

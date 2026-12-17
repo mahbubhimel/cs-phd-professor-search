@@ -1,0 +1,12 @@
+{
+  "name": "United States",
+  "institutes": {
+    "umd.edu": "CLIP Lab (Computational Linguistics & Information Processing) / UMIACS"
+  },
+  "institute_hint": "\"{university} AI research institute\" OR \"{short} NLP group\" (search for it; also check whether the university hosts/co-hosts an NSF National AI Institute)",
+  "affiliate_domains": {
+    "ttic.edu": [
+      "uchicago.edu"
+    ]
+  }
+}

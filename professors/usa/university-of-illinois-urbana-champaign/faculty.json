@@ -1,0 +1,759 @@
+{
+  "university": "University of Illinois, Urbana-Champaign",
+  "short_name": "UIUC",
+  "country": "United States",
+  "domain": "illinois.edu",
+  "us_news_cs_rank": 5,
+  "collected": "2026-06-29",
+  "professor_count": 30,
+  "professors": [
+    {
+      "name": "Heng Ji",
+      "department": "Department of Computer Science; Electrical and Computer Engineering (Affiliate)",
+      "research_focus": "Natural Language Processing (NLP), Information Extraction, Knowledge-enhanced Large Language Models (LLMs), Vision-Language Models (VLMs)",
+      "email": "hengji@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://blender.cs.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=z7GCqT4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/61/2408-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Blender Lab (Director); AICE Center (Director)",
+      "funding": "Amazon-Illinois Center on AI for Interactive Conversational Experiences (AICE)",
+      "sample_publications": [
+        "BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with ECE (Electrical and Computer Engineering) and CSL (Coordinated Science Laboratory).",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/hengji",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Hao Peng",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models (LLMs), Reinforcement Learning, Causal Reasoning, LLM Agents",
+      "email": "haopeng@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haopeng-nlp.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=6Y37nm0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/7742-9",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+        "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+        "Good SFT Optimizes for SFT, Better SFT Prepares for Reinforcement Learning"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM reasoning and RLHF (Reinforcement Learning from Human Feedback).",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/haopeng",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Tong Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning Theory, Reinforcement Learning, Generative AI, Foundation-Model Alignment and Reasoning, LLM (Large Language Model) Post-training",
+      "email": "tozhang@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tongzhang-ml.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=LurWtuYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/4227-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UIUC in 2024.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/tozhang",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Jiaxuan You",
+      "department": "Department of Computer Science",
+      "research_focus": "Foundation Models, Graph Neural Networks (GNN), Large Language Models (LLMs), AI Agents",
+      "email": "jiaxuan@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiaxuan.web.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=NDbMl7oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated PhD and research MS students; candidates asked to fill out Google Form",
+      "lab_or_projects": "U Lab @ UIUC",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/jiaxuan",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Han Zhao",
+      "department": "Department of Computer Science; Electrical and Computer Engineering (Affiliate)",
+      "research_focus": "Trustworthy Machine Learning, Algorithmic Fairness, LLM (Large Language Model) Safety, Neuro-symbolic AI",
+      "email": "hanzhao@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=x942ipYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award; Meta Multi-domain Learning Research",
+      "sample_publications": [
+        "Neural Probabilistic Circuits: Towards Compositional and Interpretable Predictions through Logical Reasoning"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with ECE (Electrical and Computer Engineering).",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/hanzhao",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Julia Hockenmaier",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Computational Linguistics, Embodied NLP, Vision and Language",
+      "email": "juliahmr@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://juliahmr.cs.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=iIiVrrQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hockenmaier Lab",
+      "funding": "DARPA CwC program",
+      "sample_publications": [
+        "Randomized Greedy Search for Structured Prediction: Amortized Inference and Learning (2019, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/juliahmr",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Dilek Hakkani-Tür",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI, Spoken Language Understanding, Dialogue Systems",
+      "email": "dilek@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GMcL_9kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conversational AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Multi-domain joint semantic frame parsing using bi-directional rnn-lstm"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amazon Scholar.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/dilek",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Gokhan Tur",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI, Language Understanding, Large Language Models (LLMs)",
+      "email": "gokhan@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8XSlAp4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conversational AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Multi-domain joint semantic frame parsing using bi-directional rnn-lstm"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/gokhan",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Ismini Lourentzou",
+      "department": "School of Information Sciences; Computer Science (Affiliate); ECE (Affiliate)",
+      "research_focus": "Multimodal Machine Learning, Vision-Language Models (VLMs), Generative Modeling, Embodied AI",
+      "email": "lourent2@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://isminoula.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=CjxQvikAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/136/7883",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Perception and LANguage (PLAN) Lab",
+      "funding": "NSF CAREER Award (2026) 'Shaping Embodied Intelligence Through Language-Guided Introspection'",
+      "sample_publications": [
+        "CALICO: Part-Focused Semantic Co-Segmentation with Large Vision-Language Models (2025, CVPR)",
+        "Fine-Grained Preference Optimization Improves Spatial Reasoning in VLMs (2025, NeurIPS)",
+        "Best of Both Worlds: Multimodal Reasoning and Generation via Unified Discrete Flow Matching (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment across iSchool, CS (Computer Science), and ECE (Electrical and Computer Engineering).",
+      "sources": [
+        "https://ischool.illinois.edu/people/ismini-lourentzou",
+        "https://siebelschool.illinois.edu/about/people/faculty/lourent2"
+      ]
+    },
+    {
+      "name": "Svetlana Lazebnik",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models (VLMs), Joint modeling of images and text, Multimodal Learning",
+      "email": "slazebni@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://slazebni.cs.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=xKOEaRoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/55/5180",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amazon Research Award, NSF Grants",
+      "sample_publications": [
+        "Robotic Manipulation by Imitating Generated Videos with Zero Training Demos (2025, arXiv)",
+        "A Real-to-Sim-to-Real Approach to Robotic Manipulation with VLM-Generated Iterative Keypoint Rewards (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering highly active VLM robotics work.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/slazebni",
+        "https://slazebni.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Lingming Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering, Large Language Models (LLMs) for Code, Machine Learning (ML) System Reliability (SWE-RL (Software Engineering Reinforcement Learning), Code World Model)",
+      "email": "lingming@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lingming.cs.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=zzbWQE4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/324/4827",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for Fall'26 PhD students interested in Software Systems and/or Machine Learning (such as Code LLMs, Software Agents)",
+      "lab_or_projects": null,
+      "funding": "2025 Google Academic Research Award (Next-Generation Vulnerability Detection in the Era of LLM Agents)",
+      "sample_publications": [
+        "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT (2024, ISSTA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://lingming.cs.illinois.edu/",
+        "https://conf.researchr.org/profile/issta-ecoop-2024/lingmingzhang"
+      ]
+    },
+    {
+      "name": "Yiling Lou",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering and AI, LLM (Large Language Model) for Code, AI Agents, Software Testing",
+      "email": "yilingl@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yilinglou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=FTf12C0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/344/2908",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "BAMAS on constructing budget-aware multi-agent system",
+        "TransAgent is a multi-agent system achieving stronger self-fixing capabilities"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined faculty in Spring 2026.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/yilingl",
+        "https://yilinglou.github.io/"
+      ]
+    },
+    {
+      "name": "Bo Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy Machine Learning, AI Security, LLM (Large Language Model) Safety, Robustness, Red-Teaming",
+      "email": "lbo@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aisecure.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=K8vJkTcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/50/3402-183",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Secure Learning Lab (SL^2)",
+      "funding": "Schmidt Sciences AI Safety Science Program",
+      "sample_publications": [
+        "Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses (2026, Preprint)",
+        "One Turn Too Late: Response-Aware Defense Against Hidden Malicious Intent in Multi-Turn Dialogue (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also affiliated with UChicago, but active primary faculty at UIUC.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/lbo",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Huan Zhang",
+      "department": "Department of Electrical and Computer Engineering; Computer Science (Affiliate)",
+      "research_focus": "Trustworthy AI, Formal Verification, LLM (Large Language Model) Safety, Agentic AI, Embodied Agents",
+      "email": "huanz@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.huan-zhang.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=LTa3GzEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for passionate students with strong technical backgrounds... submit application to ECE and/or CS PhD programs and email me",
+      "lab_or_projects": "alpha-beta-CROWN neural network verifier",
+      "funding": "NSF CAREER Award, Schmidt Futures AI2050 Early Career Fellowship",
+      "sample_publications": [
+        "On The Fragility of Benchmark Contamination Detection in Reasoning Models (2026, ICLR)",
+        "TrustLLM: Trustworthiness in Large Language Models (2024, ICML)",
+        "BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with CS (Computer Science) and CSL (Coordinated Science Laboratory).",
+      "sources": [
+        "https://ece.illinois.edu/about/directory/faculty/huanz",
+        "https://www.huan-zhang.com/"
+      ]
+    },
+    {
+      "name": "Gagandeep Singh",
+      "department": "Department of Computer Science",
+      "research_focus": "Formal Logic, Machine Learning, Certified AI, Deep Neural Network Verification, LLM (Large Language Model) Safety",
+      "email": "ggnds@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ggndpsngh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=m4b2ruEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF Grant (Large Graph Problems)",
+      "sample_publications": [
+        "Shared Certificates for Neural Network Verification (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/ggnds",
+        "https://grainger.illinois.edu/about/directory/faculty/ggnds"
+      ]
+    },
+    {
+      "name": "Tal August",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Computer Interaction (HCI), Natural Language Processing (NLP), LLMs (Large Language Models) for Law and Medicine",
+      "email": "taugust@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://talaugust.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=DkOW1PwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting students to join my group at UIUC Computer Science starting Fall 2027. List my name in the 'Faculty Interest' section",
+      "lab_or_projects": "Language Interaction Lab",
+      "funding": null,
+      "sample_publications": [
+        "TermSight: Making Service Contracts Approachable",
+        "Paper Plain: Making Medical Research Papers Approachable to Healthcare Consumers with Natural Language Processing"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/taugust",
+        "https://talaugust.github.io/"
+      ]
+    },
+    {
+      "name": "Ge Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning for Bioinformatics, Protein Language Models, Diffusion LLMs (Large Language Models), Geometric DL (Deep Learning)",
+      "email": "geliu@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mit.edu/~geliu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for highly-motivated Ph.D. students and interns... looking for PhD students starting in 2026 Fall (application due Dec 2025)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/geliu",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Jimeng Sun",
+      "department": "Department of Computer Science; Carle Illinois College of Medicine",
+      "research_focus": "Deep Learning for Healthcare, Clinical NLP (Natural Language Processing), Large Language Models (LLMs) for Clinical Decision Support",
+      "email": "jimeng@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://medicine.illinois.edu/research/hips/sun",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Projects Available for Carle Illinois College of Medicine Student Participation",
+      "lab_or_projects": "Sunlab",
+      "funding": null,
+      "sample_publications": [
+        "Prompt-based language models for generating multi-modal electronic records (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with College of Medicine.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/jimeng",
+        "https://neuroscience.illinois.edu/directory/profile/jimeng"
+      ]
+    },
+    {
+      "name": "Dong Wang",
+      "department": "School of Information Sciences; Computer Science (Affiliate)",
+      "research_focus": "Social Sensing and Intelligence, Agentic AI, AI for Science, Responsible AI",
+      "email": "dwang24@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.wangdong.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting students in Information Science, Computer Science, and Informatics at UIUC to work on Agentic AI",
+      "lab_or_projects": "Social Sensing & Intelligence (SSI) Lab",
+      "funding": "NSF CAREER Award, Amazon Research Award 2026, Snap Research Award 2026",
+      "sample_publications": [
+        "MASH: A Multiplatform and Multimodal Annotated Dataset for Societal Impact of Hurricane"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ischool.illinois.edu/people/dong-wang",
+        "https://www.wangdong.org/"
+      ]
+    },
+    {
+      "name": "Jiaqi Ma",
+      "department": "School of Information Sciences",
+      "research_focus": "Trustworthy Machine Learning, Graph Machine Learning, Data Foundations of AI, Data Attribution",
+      "email": "jiaqima@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiaqima.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — For students who want to work with me, please see here for more details",
+      "lab_or_projects": null,
+      "funding": "Google gift grant",
+      "sample_publications": [
+        "Towards Bridging the Gaps Between the Right to Explanation and the Right to be Forgotten (2023, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ischool.illinois.edu/people/jiaqi-ma",
+        "https://siebelschool.illinois.edu/about/people/faculty/jiaqima"
+      ]
+    },
+    {
+      "name": "ChengXiang Zhai",
+      "department": "Department of Computer Science; School of Information Sciences; Statistics",
+      "research_focus": "Intelligent Information Systems, Text Mining, Information Retrieval, Large Language Models (LLMs)",
+      "email": "czhai@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://czhai.cs.illinois.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=YU-baPIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/z/ChengXiangZhai",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "TINK: Text Information Navigation Kit (2025, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in multiple eligible departments.",
+      "sources": [
+        "https://siebelschool.illinois.edu/about/people/faculty/czhai",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Jiawei Han",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Mining, Text Mining, Information Networks, NLP (Natural Language Processing)",
+      "email": "hanj@cs.uiuc.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "http://dm1.cs.uiuc.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/h/JiaweiHan",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining Group",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email obtained manually from lab page structure.",
+      "sources": [
+        "http://dm1.cs.uiuc.edu/current-members.html",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Alexander Schwing",
+      "department": "Department of Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Machine Learning, Computer Vision, Multi-agent Reinforcement Learning, 3D Scene Understanding",
+      "email": "aschwing@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.alexander-schwing.de/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF IIS RI CAREER Award",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with ECE (Electrical and Computer Engineering) and CS (Computer Science).",
+      "sources": [
+        "https://csl.illinois.edu/directory/faculty/aschwing",
+        "https://ece.illinois.edu/about/directory/faculty/aschwing"
+      ]
+    },
+    {
+      "name": "Yue Guo",
+      "department": "School of Information Sciences",
+      "research_focus": "AI in Medicine, Natural Language Processing (NLP), Health Information Accessibility, LLM (Large Language Model) Reasoning",
+      "email": "yueg@illinois.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://ischool.illinois.edu/people/yue-guo",
+      "website": "https://yueguo-50.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Retrieval Augmentation of Large Language Models for Lay Language Generation (2023, JBI)",
+        "Explain Less, Understand More: Jargon Detection via Personalized Parameter-Efficient Fine-tuning"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email could not be firmly verified; marked as 'Not found'.",
+      "sources": [
+        "https://ischool.illinois.edu/people/yue-guo",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Jonathan Dunn",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Geographic Corpora, Syntactic Variation, LLMs' (Large Language Models) Impact on Language",
+      "email": "jedunn@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jdunn.name/",
+      "google_scholar": "https://scholar.google.com/citations?user=g3rS8dgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are a student interested in studying computational linguistics at Illinois, please send me an email!",
+      "lab_or_projects": "Computational Linguistics Lab",
+      "funding": null,
+      "sample_publications": [
+        "Syntactic Variation from Individuals to Populations: Language as a Complex System (2026, Cambridge University Press)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Linguistics department passes eligibility criteria due to specific computational linguistics focus.",
+      "sources": [
+        "https://linguistics.illinois.edu/directory/profile/jedunn",
+        "https://nlp.cs.illinois.edu/"
+      ]
+    },
+    {
+      "name": "Halil Kilicoglu",
+      "department": "School of Information Sciences",
+      "research_focus": "Biomedical NLP (Natural Language Processing), Computational Semantics, Literature-based Knowledge Discovery",
+      "email": "halil@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kilicogluh.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "COMBINI (connecting Complementary Medicine and Biological kNowledge to support Integrative Health)",
+      "funding": "National Institutes of Health (NIH)",
+      "sample_publications": [
+        "Towards Knowledge-Guided Biomedical Lay Summarization using Large Language Models (2025, NAACL)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ischool.illinois.edu/people/halil-kilicoglu",
+        "https://siebelschool.illinois.edu/about/people/all-faculty/halil"
+      ]
+    },
+    {
+      "name": "Jessie Chin",
+      "department": "School of Information Sciences",
+      "research_focus": "Cognitive Sciences, Conversational Agents, Human-AI Interaction, Health Communication",
+      "email": "chin5@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jessiechinlab.ischool.illinois.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Adaptive Cognition and Interaction Design (ACTION) Lab",
+      "funding": "NSF CAREER Award (2025 - 2030), NIH, National Multiple Sclerosis Society",
+      "sample_publications": [
+        "Responding to Hesitancy: A Theory-Driven LLM (Large Language Model) Agent to Support Dietary Intentions in Ambivalent Individuals"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ischool.illinois.edu/people/jessie-chin",
+        "https://education.illinois.edu/profile/jessie-chin"
+      ]
+    },
+    {
+      "name": "Ted Underwood",
+      "department": "School of Information Sciences; Department of English",
+      "research_focus": "Computational Literary Studies, Text Mining, Generative AI in the Humanities",
+      "email": "tunder@illinois.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://ischool.illinois.edu/people/ted-underwood",
+      "website": "https://tedunderwood.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "2025 Humanities and AI Virtual Institute (HAVI) award from Schmidt Sciences",
+      "sample_publications": [
+        "Using GPT-4 to measure the passage of time in fiction",
+        "Can Language Models Scale Down to Understand Local Context? (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Email missing from provided text.",
+      "sources": [
+        "https://ischool.illinois.edu/people/ted-underwood",
+        "https://en.wikipedia.org/wiki/Ted_Underwood"
+      ]
+    },
+    {
+      "name": "Suma Bhat",
+      "department": "Department of Electrical and Computer Engineering; Computer Science (Affiliate)",
+      "research_focus": "Natural Language Processing (NLP), Human-AI Interaction, Conversational AI",
+      "email": "spbhat2@illinois.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://publish.illinois.edu/sumapbhat/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.illinois.edu/about/directory/faculty/spbhat2",
+        "https://csl.illinois.edu/directory/faculty/spbhat2"
+      ]
+    },
+    {
+      "name": "Kevin C. Chang",
+      "department": "Department of Computer Science",
+      "research_focus": "Information Extraction, Web Search/Mining, Social Media Analytics",
+      "email": "kcchang@illinois.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://siebelschool.illinois.edu/about/people/faculty/kcchang",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Forward Data Lab group",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Email could not be explicitly confirmed. Borderline activity relative to explicit modern LLM (Large Language Model) focus.",
+      "sources": [
+        "https://dais.cs.illinois.edu/news/past-dais-seminars/",
+        "https://siebelschool.illinois.edu/research/areas/data-and-information-systems"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "university": "Emory University",
+  "short_name": "Emory",
+  "country": "United States",
+  "domain": "emory.edu",
+  "us_news_cs_rank": 80,
+  "collected": "2026-06-27",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Fei Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models (LLMs), Generative AI, Automatic Summarization, LLM Inference, Reasoning",
+      "email": "fei.liu@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.emory.edu/~fliu40/",
+      "google_scholar": "https://scholar.google.de/citations?user=22ohn6AAAAAJ&hl=de",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — leads AI/LLM Agents Research Group",
+      "lab_or_projects": "AI/LLM Agents Research Group — Advancing natural language understanding and generation with LLMs",
+      "funding": "National Science Foundation Faculty Early Career Development Program (NSF CAREER) Award (2022), Amazon AWS Machine Learning Research Award (2020)",
+      "sample_publications": [
+        "Learning as Conversation: Dialogue Systems Reinforced for Information Acquisition (2022, Annual Conference of the North American Chapter of the Association for Computational Linguistics / NAACL)",
+        "StreamHover: Livestream Transcript Summarization and Annotation (2021, Conference on Empirical Methods in Natural Language Processing / EMNLP)",
+        "Learning to Fuse Sentences with Transformers for Summarization (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published 100+ peer-reviewed papers; received SAC Highlights Award at ACL 2025 (representing the top 1% of over 8,000 paper submissions).",
+      "sources": [
+        "https://computerscience.emory.edu/research/major-areas/nlp.html",
+        "https://www.cs.emory.edu/~fliu40/"
+      ]
+    },
+    {
+      "name": "Jinho Choi",
+      "department": "Department of Computer Science, Data & Decision Sciences, and Linguistics",
+      "research_focus": "Conversational AI, Natural Language Processing (NLP), Large Language Models (LLMs)",
+      "email": "jinho.choi@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://emorynlp.org/people/jinho-choi/",
+      "google_scholar": "https://scholar.google.com/citations?user=xdddblAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Director of Graduate Studies for the Computer Science and Informatics PhD Program",
+      "lab_or_projects": "Emory NLP Research Lab (Director) — Dedicated to crafting intelligent chatbots for mental healthcare and education",
+      "funding": "Amazon Alexa Prize ($500,000 in 2020)",
+      "sample_publications": [
+        "Emora Chat (2020, Alexa Prize Socialbot Grand Challenge)",
+        "Tinker Tales (2026, Innovation of the Year)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Founder and Director of Emory NLP Lab. His exact Google Scholar URL was initially obscured in automated search results due to the platform's anti-bot rate-limiting mechanisms, which returned 'system cannot perform the operation now' errors during initial scraping.",
+      "sources": [
+        "https://emorynlp.org/people/jinho-choi/",
+        "https://computerscience.emory.edu/research/major-areas/nlp.html"
+      ]
+    },
+    {
+      "name": "Ali Emami",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), LLM Evaluation, Reasoning, Bias and Fairness, AI Interpretability",
+      "email": "ali.emami@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ali-emami.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Pjdq8cUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I'm always happy to hear from students whose interests align with the group, especially in evaluation...\"",
+      "lab_or_projects": "Emami Group — Builds benchmarks, evaluations, and interpretations for LLM reasoning and cultural competence",
+      "funding": "NSERC, New Frontiers in Research Fund",
+      "sample_publications": [
+        "The Dog the Cat Chased Stumped the Model: Measuring When Language Models Abandon Structure for Shortcuts (2026, ACL/EMNLP venues)",
+        "TALE: A Tool-Augmented Framework for Reference-Free Evaluation of Large Language Models (2025)",
+        "The World According to LLMs: How Geographic Origin Influences LLMs' Entity Deduction Capabilities (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Emory in Fall 2025.",
+      "sources": [
+        "https://ali-emami.com/",
+        "https://computerscience.emory.edu/research/major-areas/nlp.html"
+      ]
+    },
+    {
+      "name": "Eugene Agichtein",
+      "department": "Department of Computer Science",
+      "research_focus": "Information Retrieval, Web Search, Conversational AI, Natural Language Processing (NLP)",
+      "email": "yagicht@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.emory.edu/~eugene/",
+      "google_scholar": "https://scholar.google.com/citations?user=3BX3vWcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Leads the IR Lab",
+      "lab_or_projects": "Intelligent Information Access Laboratory (IR Lab) — Conversational Search and Recommendation",
+      "funding": "NSF, DARPA, IARPA, NIH, Sloan Research Fellow, Amazon Scholar",
+      "sample_publications": [
+        "User Intent Prediction for Conversational Intelligent Assistants (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email verified as yagicht@emory.edu on official CS page.",
+      "sources": [
+        "https://www.cs.emory.edu/~eugene/",
+        "https://computerscience.emory.edu/research/major-areas/nlp.html"
+      ]
+    },
+    {
+      "name": "Kai Shu",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, LLM Authorship Attribution, Misinformation Detection, Knowledge Editing in LLMs",
+      "email": "kai.shu@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.emory.edu/~kshu5/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HalluEditBench — Benchmarking knowledge editing methods in correcting real-world hallucinations",
+      "funding": "NSF CAREER Award (2024), Cisco Faculty Research Award (2025), NSF NAIRR Pilot (2025)",
+      "sample_publications": [
+        "From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge (2025, EMNLP)",
+        "Explainable Claim Verification via Knowledge-Grounded Reasoning with Large Language Models (2024, International Conference on Learning Representations / ICLR)",
+        "Can LLM-Generated Misinformation Be Detected? (2024, International Conference on Information and Knowledge Management / CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Emory in Fall 2024.",
+      "sources": [
+        "https://www.cs.emory.edu/~kshu5/",
+        "https://computerscience.emory.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "Shengpu Tang",
+      "department": "Department of Computer Science",
+      "research_focus": "Reinforcement Learning, LLM Reasoning, AI Agents, Healthcare AI",
+      "email": "shengpu.tang@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shengpu-tang.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=a_z5a5wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"Update Spring 2026: Students who are interested in working on a research project with me, please read this first: Reaching Out.\"",
+      "lab_or_projects": "Tang's AI Lab — Enhancing decision making in healthcare with RL and LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Slow-Fast Policy Optimization: Reposition-Before-Update for LLM Reasoning (2026, ICLR / Conference on Neural Information Processing Systems / NeurIPS)",
+        "Adwm: Autoregressive Diffusion World Model for LLM Agent Evaluation (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Emory in Fall 2024.",
+      "sources": [
+        "https://shengpu-tang.me/",
+        "https://computerscience.emory.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "Liang Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, LLM Agents, Retrieval-Augmented Generation (RAG), Graph Neural Networks, Spatial Data Mining",
+      "email": "liang.zhao@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.emory.edu/~lzhao41/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Intelligence for Complex Systems (MICS) Lab — GraphRAG and SparseLLM research",
+      "funding": "NSF CAREER Award (2020), Amazon, Meta, NVIDIA, Cisco",
+      "sample_publications": [
+        "Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey (2025)",
+        "Distilling Large Language Models for Text-Attributed Graph Learning (2024, CIKM)",
+        "Open-ended Commonsense Reasoning with Unrestricted Answer Candidates (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Winship Distinguished Research Professor.",
+      "sources": [
+        "https://cs.emory.edu/~lzhao41/",
+        "https://grokipedia.com/page/liang_zhao"
+      ]
+    },
+    {
+      "name": "Carl Yang",
+      "department": "Department of Computer Science; Joint: Public Health, Nursing, GaTech CSE",
+      "research_focus": "Multimodality Foundation Models, LLMs for Healthcare, Knowledge Graphs (KG), Federated Learning",
+      "email": "j.carlyang@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.emory.edu/~jyang71/",
+      "google_scholar": "https://scholar.google.com/citations?user=mOINlwcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/305/0254",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Unifying KG and LLM for Medicine and Healthcare",
+      "funding": "NSF CAREER Award (2025) on Expediting Next-Generation AI for Health via KG-LLM Co-Learning, National Institutes of Health Mentored Quantitative Research Development Award (NIH K25)",
+      "sample_publications": [
+        "EHRBench: An Automated and Reliable Electronic Health Record (EHR)-based Benchmark for Clinical Decision Making with LLMs (2024)",
+        "Multimodal Fusion of EHR in Structures and Semantics: Integrating Clinical Records and Notes with Hypergraph and LLM (2024, CoRR)",
+        "MuseGraph: Graph-oriented Instruction Tuning of Large Language Models (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Author of 250+ peer-reviewed publications with over 10,620 citations; 2025 ACM SIGKDD Rising Star Award winner and 2025 NIH/CDC 1% Grant Awardee.",
+      "sources": [
+        "https://www.cs.emory.edu/~jyang71/",
+        "https://openreview.net/profile?id=~Carl_Yang1"
+      ]
+    },
+    {
+      "name": "Sandeep Soni",
+      "department": "Department of Quantitative Theory and Methods; Associated Faculty in Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Cultural Analytics, Computational Social Science",
+      "email": "sandeep.soni@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sandeepsoni.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_OzUlMkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"as faculty, Sandeep aims to foster diverse collaborations for his students.\"",
+      "lab_or_projects": "Center for Africana Digital Humanities / AIAI Network",
+      "funding": null,
+      "sample_publications": [
+        "Speak, Memory: An Archaeology of Books Known to ChatGPT/GPT-4 (2023)",
+        "Grounding Characters and Places in Narrative Texts (2023, ACL)",
+        "Predicting Long-Term Citations using Short-Term Linguistic Influence (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment flag. QTM serves as a CS-adjacent data science department at Emory.",
+      "sources": [
+        "https://sandeepsoni.github.io/",
+        "https://computerscience.emory.edu/graduate-phd/csi-faculty.html"
+      ]
+    },
+    {
+      "name": "Abeed Sarker",
+      "department": "Department of Biomedical Informatics; Joint: Department of Computer Science",
+      "research_focus": "Medical NLP, Social Media Mining, Large Language Models for Social Determinants of Health",
+      "email": "abeed.sarker@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://winshipcancer.emory.edu/profiles/sarker-abeed.php",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP methods for leveraging social media data for substance use research",
+      "funding": "NIH, CDC",
+      "sample_publications": [
+        "Applications of Natural Language Processing (NLP) and Large Language Models for Social Determinants of Health: Systematic Review (2023)",
+        "Can NLP Detect Loneliness in Electronic Health Records? A Proof-of-Concept Study (2026, Studies in Health Technology and Informatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS.",
+      "sources": [
+        "https://winshipcancer.emory.edu/profiles/sarker-abeed.php",
+        "https://computerscience.emory.edu/research/major-areas/nlp.html"
+      ]
+    },
+    {
+      "name": "Joyce Ho",
+      "department": "Department of Computer Science",
+      "research_focus": "Healthcare Informatics, Data Mining, Medical NLP, EHR Benchmarking with LLMs",
+      "email": "joyce.c.ho@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://joyceho.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I am always looking for students (undergraduate, masters, and PhD).\"",
+      "lab_or_projects": "Practical Data Mining & Exploration Lab",
+      "funding": "NIH (Pragmatic and automated pressure injury detection)",
+      "sample_publications": [
+        "EHRBench: An Automated and Reliable EHR-based Benchmark for Clinical Decision Making with LLMs (2024)",
+        "AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced Self-Play (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of Graduate Studies, CS MS Program.",
+      "sources": [
+        "https://joyceho.github.io/",
+        "https://computerscience.emory.edu/research/major-areas/bio-health-informatics.html"
+      ]
+    },
+    {
+      "name": "Phillip Wolff",
+      "department": "Department of Psychology, Program in Linguistics; Associated Faculty: Department of Computer Science",
+      "research_focus": "Language Semantics, NLP, Digital Phenotyping of Mental Illness, LLMs",
+      "email": "pwolff@emory.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://languagebiomarkerlab.com/phillip-wolff",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language Biomarker Lab (LaBL) — using LLaMA 4, FLAN-UL2, and GPT to identify linguistic markers of mental illness",
+      "funding": "National Institutes of Health (NIH) including National Institute of Mental Health (NIMH) and National Institute on Aging (NIA), Accelerated Medicines Partnership in Schizophrenia (AMP SCZ)",
+      "sample_publications": [
+        "Natural Language Processing in Psychiatry: The Promises and Perils of a Transformative Approach (2023, British Journal of Psychiatry)",
+        "A machine learning approach to predicting psychosis using semantic density and latent content analysis (2019, npj Schizophr)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment flag. Eligible via CS association and computational linguistics research.",
+      "sources": [
+        "https://languagebiomarkerlab.com/phillip-wolff",
+        "https://computerscience.emory.edu/research/major-areas/nlp.html"
+      ]
+    }
+  ]
+}

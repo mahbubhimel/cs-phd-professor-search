@@ -1,0 +1,303 @@
+{
+  "university": "Iowa State University",
+  "short_name": "ISU",
+  "country": "United States",
+  "domain": "iastate.edu",
+  "us_news_cs_rank": 64,
+  "collected": "2026-06-27",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Yang Li",
+      "department": "Computer Science",
+      "research_focus": "LLM acceleration, code generation, Video LLM compression, on-device AI",
+      "email": "yangli1@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=mes7IkwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly states recruitment for Fall 2026/2027 (Note: cross-referenced with general CS admission timelines)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AutoMixer: Checkpoint Artifacts as Automatic Data Mixers (2025, ACL)",
+        "KiToke: Kernel-based Interval-aware Token Compression for Video Large Language Models (2026, arXiv/NeurIPS track)",
+        "Folding Attention: Memory and Power Optimization for On-Device Transformer-based Streaming Speech Recognition (2024, ICASSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Yang Li is an Assistant Professor of Computer Science whose research exists at the critical intersection of computer architecture, machine learning, and LLMs. With prior experience as a research scientist at Meta and a researcher at Microsoft, Dr. Li brings a highly applied, systems-level perspective to generative AI. His recent work explicitly targets the algorithmic and system-level acceleration of LLMs, as well as code generation and on-device AI. This systems-focused approach to NLP is highly relevant in the current era, where the sheer size of language models necessitates novel compression and memory optimization techniques. Dr. Li's laboratory is highly active. His recent ACL 2025 paper, 'AutoMixer,' introduces a novel data selection strategy to improve LLM pre-training across diverse tasks. Furthermore, his supervision of PhD students is evident; for example, his first-year student Haifeng Huang recently published on 'KiToke,' a training-free method for compressing video tokens in Video LLMs. For a prospective student interested in the systems and hardware-efficiency side of Large Language Models, Dr. Li represents a premier, Tier A advisor.",
+      "sources": [
+        "https://www.cs.iastate.edu/people/yang-li",
+        "https://openreview.net/profile?id=%7EYang_Li93",
+        "https://scholar.google.com/citations?user=mes7IkwAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Qi Li",
+      "department": "Computer Science",
+      "research_focus": "Information extraction, open relation extraction, weakly supervised NLP, LLM context faithfulness",
+      "email": "qli@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.sites.iastate.edu/qli/",
+      "google_scholar": "https://scholar.google.com/citations?user=gsV-g2wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/181/2688-2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly solicits PhD applicants with strong math/statistics backgrounds for Fall 2027 admission cycle.",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award ($499,948): Achieving Quality Information Extraction from Scientific Documents with Heterogeneous Weak Supervisions",
+      "sample_publications": [
+        "MixORE: Towards a More Generalized Approach in Open Relation Extraction (2025, ACL)",
+        "Investigating Context Faithfulness in Large Language Models: The Role of Memory Strength and Evidence Style (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Qi Li is an Assistant Professor of Computer Science with a pronounced focus on text mining, information extraction, and weakly supervised machine learning. Her work frequently addresses the challenge of deploying NLP in resource-scarce domains where large-scale annotated data is unavailable. Dr. Li is deeply embedded in the academic NLP community, serving as the instructor for the department's primary Natural Language Processing course (COMS 5790), which covers Transformers, LLMs, and Retrieval Augmented Generation (RAG). (Definition: RAG is a technique that enhances LLM accuracy by fetching relevant facts from an external database or knowledge base before generating an answer, anchoring the model in verifiable data). Dr. Li's receipt of the prestigious NSF CAREER award in 2023 provides her lab with stable funding through at least 2028. Her research trajectory is highly active in the LLM space; at ACL 2025, she presented multiple papers exploring how receptive LLMs are to external evidence under knowledge conflict scenarios, a critical subfield of LLM hallucination and reasoning. Her explicit call for motivated PhD students makes her an optimal target for the Fall 2027 admission cycle.",
+      "sources": [
+        "https://faculty.sites.iastate.edu/qli/",
+        "https://sites.google.com/iastate.edu/qili/",
+        "https://openreview.net/profile?id=~Qi_Li14"
+      ]
+    },
+    {
+      "name": "Wei Le",
+      "department": "Computer Science",
+      "research_focus": "Code generation, LLMs for software vulnerability detection, AI interpretability, neuro-symbolic software engineering",
+      "email": "weile@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://weile.work/",
+      "google_scholar": "https://scholar.google.com/citations?user=blTBHBsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Highly active publication record and recent lab expansions indicate ongoing recruitment",
+      "lab_or_projects": "Program Analysis & AI Lab; 'AI for obesity care' interdisciplinary project",
+      "funding": null,
+      "sample_publications": [
+        "CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning (2026, ICLR)",
+        "Prosecutor: Bayesian Counterfactual Fault Localization (2026, OOPSLA)",
+        "Closing the Gap: A User Study on the Real-world Usefulness of AI-powered Vulnerability Detection & Repair in the IDE (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Wei Le is a Professor of Computer Science whose research occupies the intersection of software engineering and artificial intelligence. Specifically, her Program Analysis & AI Lab focuses on neuro-symbolic software engineering (Definition: an approach that integrates the pattern-matching capabilities of neural networks with strict, rule-based logic to create more reliable and verifiable AI systems) and utilizing large language models for complex code reasoning tasks, such as automated vulnerability detection and repair. While many researchers treat LLMs as black boxes, Dr. Le's recent work seeks to introduce Concept Bottleneck models (Definition: neural network architectures designed to first predict high-level, human-understandable concepts before making a final prediction, thereby improving interpretability) into LLMs to improve their interpretability and safety, preventing the models from encoding undesired concepts. Dr. Le's lab is prolific, frequently collaborating with industry giants like Microsoft and national laboratories. Her 2026 ICLR paper introducing the 'CodeSense' benchmark illustrates a commitment to rigorously evaluating the semantic reasoning capabilities of code-focused LLMs. Prospective students interested in the safety, verification, and software engineering applications of generative AI will find her lab highly suitable.",
+      "sources": [
+        "https://weile.work/",
+        "https://www.cs.iastate.edu/people/wei-le",
+        "https://scholar.google.com/citations?user=blTBHBsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Ali Jannesari",
+      "department": "Computer Science",
+      "research_focus": "Code LLMs, LLM scaling laws, High-Performance Computing for AI",
+      "email": "jannesar@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://swapp.cs.iastate.edu/people/ali-jannesari",
+      "google_scholar": "https://scholar.google.com/citations?user=YhWnhQEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recently awarded major NSF funding in late 2024 supporting new graduate positions",
+      "lab_or_projects": "Laboratory for Software Analytics and Pervasive Parallelism (SwAPP)",
+      "funding": "NSF Formal Methods in the Field ($1,000,000 collaborative grant for LLM compiler verification); SPRIN-D Challenge Grant (€458,000)",
+      "sample_publications": [
+        "Dual-Distilled Heterogeneous Federated Learning with Adaptive Margins for Trainable Global Prototypes (2026, CCGrid)",
+        "Generalized Scaling Laws for Dense and Sparse Large Language Models (2025, arXiv)",
+        "Dynamic Detection of Inefficient Data Mapping Patterns in Heterogeneous OpenMP Applications (2026, PPoPP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Ali Jannesari is an Associate Professor and the director of the Laboratory for Software Analytics and Pervasive Parallelism (SwAPP). His research bridges High-Performance Computing (HPC) and AI, with a recent, aggressive pivot toward Code-based Large Language Models (such as StarCoder, WizardCoder, and CodeLlama). As LLMs scale exponentially in size, the computational cost to train them has become a critical bottleneck. Dr. Jannesari's research focuses on establishing generalized scaling laws for both dense and sparse LLMs, aiming to optimize resource allocation during the pre-training phase. In late 2024, Dr. Jannesari, alongside colleagues Dr. Myra Cohen and Dr. Liyi Li, was awarded a $1,000,000 NSF grant to verify LLM-based parallelizing compilers. This influx of funding strongly suggests that his laboratory is actively recruiting students capable of navigating both advanced compiler infrastructure and generative transformer models.",
+      "sources": [
+        "https://www.cs.iastate.edu/people/ali-jannesari",
+        "https://swapp.cs.iastate.edu/people/ali-jannesari",
+        "https://scholar.google.com/citations?user=YhWnhQEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Wallapak Tavanapong",
+      "department": "Computer Science",
+      "research_focus": "LLM reasoning evaluation, prompt engineering impacts, multimodal medical AI",
+      "email": "tavanapo@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Pnev7hAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Involvement in the NRT training grant indicates dedicated funding for interdisciplinary graduate trainees",
+      "lab_or_projects": "Director of Computational Media Lab",
+      "funding": "Co-PI on NSF NRT-HDR: Dependable Data-Driven Discovery ($2,998,973)",
+      "sample_publications": [
+        "Is Large Language Model Performance on Reasoning Tasks Impacted by Different Ways Questions Are Asked? (2025, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Wallapak Tavanapong is a Professor of Computer Science (recently named the Kingland Systems Professor in Data Analytics or Cognitive Machine Learning) who has historically focused on visual computing and medical informatics. Recently, however, she has actively expanded her portfolio to include the evaluation and benchmarking of Large Language Models, particularly regarding their deductive and quantitative reasoning capabilities. Her work investigates the vulnerabilities of LLMs, asking critical questions about how the formatting of prompts (e.g., multiple-choice versus short answer) fundamentally alters an LLM's reasoning accuracy. Dr. Tavanapong's role as a Co-PI on the NSF NRT (National Research Traineeship) grant for Dependable Data-Driven Discovery implies a strong institutional mandate to mentor graduate students. Her recent ACL 2025 Findings paper highlights an active, ongoing engagement with core NLP benchmarking methodologies.",
+      "sources": [
+        "https://www.cs.iastate.edu/people/wallapak-tavanapong",
+        "https://scholar.google.com/citations?user=Pnev7hAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Myra Cohen",
+      "department": "Computer Science",
+      "research_focus": "LLM-generated code verification, prompt engineering for compilers, AI in software engineering, Software Testing",
+      "email": "mcohen@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.sites.iastate.edu/mcohen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supported by the recent 2024 NSF collaborative grant",
+      "lab_or_projects": null,
+      "funding": "NSF Formal Methods in the Field ($1,000,000) for LLM compiler verification",
+      "sample_publications": [
+        "Large Language Model Based Mutations in Genetic Improvement (2025, ASE Journal)",
+        "Differential Testing for Sequential to Parallel Transformations (2025, SC Workshops)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Myra Cohen (Professor, Lanh & Oanh Nguyen Endowed Chair of Software Engineering) is a faculty member in the Computer Science department whose traditional domains lie in software engineering, formal methods, and software testing. Her inclusion in this report is predicated on her recent, massive integration of LLMs into her core research agenda. Alongside Dr. Ali Jannesari and Dr. Liyi Li, she secured a $1,000,000 NSF grant in August 2024 focused on 'Integrating Large Language Models in Compiler Technology'. The goal of their collaborative project is to formalize the reliability of parallelizing compilers by automatically verifying that LLM-translated code retains the original functionality of sequential programs. Because LLM transformations lack step-by-step traceability, their work in LLM verification is at the absolute bleeding edge of neuro-symbolic software engineering.",
+      "sources": [
+        "https://faculty.sites.iastate.edu/mcohen/publications",
+        "https://en.wikipedia.org/wiki/Myra_B._Cohen"
+      ]
+    },
+    {
+      "name": "Liyi Li",
+      "department": "Computer Science",
+      "research_focus": "LLM-generated code verification, formal methods, quantum computation",
+      "email": "liyili2@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Eeta1VYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/422/5543.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supported by the recent 2024 NSF collaborative grant",
+      "lab_or_projects": null,
+      "funding": "NSF Formal Methods in the Field ($1,000,000) for LLM compiler verification",
+      "sample_publications": [
+        "Differential Testing for Sequential to Parallel Transformations (2025, SC Workshops)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Dr. Liyi Li is an Assistant Professor in the Computer Science department whose traditional domains lie in software engineering, formal methods, and compiler technologies. Alongside Dr. Ali Jannesari and Dr. Myra Cohen, he secured a $1,000,000 NSF grant in August 2024 focused on 'Integrating Large Language Models in Compiler Technology'. The goal of their collaborative project is to formalize the reliability of parallelizing compilers by automatically verifying that LLM-translated code retains the original functionality of sequential programs. Because LLM transformations lack step-by-step traceability, their work in LLM verification is at the absolute bleeding edge of neuro-symbolic software engineering.",
+      "sources": [
+        "https://www.cs.iastate.edu/research-areas/software-engineering-and-programming-languages",
+        "https://scholar.google.com/citations?user=Eeta1VYAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Soumik Sarkar",
+      "department": "Mechanical Engineering (Courtesy Appointment: Computer Science)",
+      "research_focus": "Vision-Language Models (VLM), language-conditioned autonomous navigation, LLM uncertainty quantification, Embodied AI",
+      "email": "soumiks@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.me.iastate.edu/soumiks/principal-investigator.html",
+      "google_scholar": "https://scholar.google.com/citations?user=-rmRjqIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Directs TrAC, which actively recruits undergraduate and graduate researchers",
+      "lab_or_projects": "Translational AI Center (TrAC)",
+      "funding": "Extensive TrAC and AIIRA federal funding (NSF/USDA); NSF CAREER award in 2019",
+      "sample_publications": [
+        "LCLA: Language-Conditioned Latent Alignment for Vision-Language Navigation (2026, Preprint)",
+        "RLS3: RL-Based Synthetic Sample Selection to Enhance Spatial Reasoning in Vision-Language Models (2025, arXiv)",
+        "Directional Concentration Uncertainty: A representational approach to uncertainty quantification for generative models (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dr. Soumik Sarkar is a Professor in the Department of Mechanical Engineering and holds a Courtesy Appointment in the Department of Computer Science. Crucially, he serves as the Director of the Translational AI Center (TrAC) and the Associate Director of the AI Institute for Resilient Agriculture (AIIRA). His research agenda heavily features Vision-Language Models (VLMs) and Embodied AI. Unlike researchers who merely use off-the-shelf models, Dr. Sarkar's team actively fine-tunes VLMs for application-specific visual grounding (Definition: the process by which a multimodal AI model links abstract natural language words or concepts to specific pixels, objects, or spatial regions within an image or video environment). His recent 2025 and 2026 preprints demonstrate highly sophisticated integrations of LLMs and reinforcement learning. For example, his 'RLS3' framework uses an RL agent to generate synthetic indoor environments to actively fine-tune the spatial reasoning vulnerabilities of Vision-Language Models. For a student interested in Robotics, Embodied AI, and Multimodal LLMs, Dr. Sarkar is a premier contact.",
+      "sources": [
+        "https://web.me.iastate.edu/soumiks/principal-investigator.html",
+        "https://scslab.me.iastate.edu/team--contact.html",
+        "https://scholar.google.com/citations?user=-rmRjqIAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Wenli Zhang",
+      "department": "Information Systems and Business Analytics",
+      "research_focus": "Medical/Clinical NLP, LLMs for mental health detection, social media text analysis",
+      "email": "wlzhang@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ivybusiness.iastate.edu/directory/wlzhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Research Bootstrap Grant, Ivy College of Business ($6,000 per enrollment period)",
+      "sample_publications": [
+        "Detecting Mental Health Signals in Social Media Text: A Large Language Model-Based Approach with Knowledge-Informed Prompt Engineering (2026, Preprint)",
+        "Depression Detection Using Digital Traces on Social Media: A Knowledge-aware Deep Learning Approach (2024, JMIS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Dr. Wenli Zhang is an Assistant Professor in the Department of Information Systems and Business Analytics. Her inclusion is justified by the Department Eligibility Filter, which accepts Information Systems faculty who conduct ML/AI-facing research with CS-style publications. Her research revolves around data science, Natural Language Processing, and deep learning, applied primarily to healthcare. Dr. Zhang's 2026 research utilizing knowledge-informed prompt engineering to detect mental health signals in social media text demonstrates an active, modern engagement with Large Language Models in a clinical/behavioral context. She is an excellent fit for students interested in applied BioNLP and computational social science.",
+      "sources": [
+        "https://www.ivybusiness.iastate.edu/directory/wlzhang/",
+        "https://www.researchgate.net/publication/369116432_Depression_Detection_Using_Digital_Traces_on_Social_Media_A_Knowledge-aware_Deep_Learning_Approach"
+      ]
+    },
+    {
+      "name": "Baskar Ganapathysubramanian",
+      "department": "Mechanical Engineering (Courtesy Appointment: Computer Science)",
+      "research_focus": "Applied machine learning in agriculture, computational physics",
+      "email": "baskarg@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.sites.iastate.edu/rossmani/people/baskar-ganapathysubramanian",
+      "google_scholar": "https://scholar.google.com/citations?user=R1JIs4cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — AIIRA maintains a massive roster of graduate students",
+      "lab_or_projects": "AI Institute for Resilient Agriculture (AIIRA)",
+      "funding": "PI for AIIRA ($20 million NSF/USDA grant)",
+      "sample_publications": [
+        "Co-authored applied ML phenotyping papers (e.g., automated soybean nodule acquisition)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Dr. Baskar Ganapathysubramanian is the Joseph C. and Elizabeth A. Anderlik Professor in Mechanical Engineering, holding a Courtesy Professor appointment in Computer Science. He is the Principal Investigator and Director of the $20 million NSF AI Institute for Resilient Agriculture (AIIRA). Flag: Dr. Ganapathysubramanian is marked as 'Borderline — applied domain.' While he commands immense AI funding and directs a national institute, his personal research leans heavily toward computational fluid dynamics and image-based plant phenotyping rather than core NLP/LLM mechanics. However, students interested in Multimodal VLM applications in agriculture might still find alignment here.",
+      "sources": [
+        "https://aiira.iastate.edu/about-us/management-team/",
+        "https://eng.ua.edu/seminars/dr-baskar-ganapathysubramanian/",
+        "https://scholar.google.com/citations?user=R1JIs4cAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Forrest Sheng Bao",
+      "department": "Computer Science",
+      "research_focus": "Natural language generation metrics, medical NLP, AI democratization, AI for electronics design automation",
+      "email": "fsb@iastate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.co.uk/citations?user=WO80oyAAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Founder of Textea (an AI company democratizing NLP interfaces)",
+      "funding": null,
+      "sample_publications": [
+        "Historic publications in ACL, NAACL, EACL"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Dr. Forrest Sheng Bao holds an Affiliate Assistant Professor position within the Computer Science department. He has a long-standing history of publishing at premier NLP venues (such as AAAI, ACL, and NAACL) and currently teaches the spring instantiation of COMS 579: Natural Language Processing. He is flagged as 'Legacy/borderline' because his current primary professional focus appears to be his industry venture, Textea, a startup aimed at allowing users to leverage NLP without coding skills, and his recent applied work on AI for residential solar installations. While he remains an active instructor at ISU, prospective PhD students should manually verify his capacity to serve as a primary dissertation advisor before applying. Logistical Context: Under standard ISU Graduate College policies, Affiliate or Courtesy faculty typically cannot act as the sole Principal Investigator/Major Professor for a fully-funded PhD student; they generally require a permanent, core-faculty co-advisor from within the CS department to officially chair the dissertation committee and manage the funding line.",
+      "sources": [
+        "https://innovate.iastate.edu/going-solar-just-got-easier-with-ai-expertise/",
+        "https://scholar.google.co.uk/citations?user=WO80oyAAAAAJ&hl=zh-CN"
+      ]
+    }
+  ]
+}

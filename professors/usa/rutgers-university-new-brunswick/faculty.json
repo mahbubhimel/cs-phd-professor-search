@@ -1,0 +1,399 @@
+{
+  "university": "Rutgers University, New Brunswick",
+  "short_name": "Rutgers",
+  "country": "United States",
+  "domain": "rutgers.edu",
+  "us_news_cs_rank": 44,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Hao Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Bayesian Deep Learning, Trustworthy & Safe AI, Large Language Models (LLMs), Multimodal LLMs",
+      "email": "hogue.wang@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.wanghao.in/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students starting from Fall 2026 as well as interns",
+      "lab_or_projects": "Machine Learning Lab — Statistical machine learning, deep learning, and LLMs.",
+      "funding": "NSF CAREER Award on Robustifying AI with Bayesian Deep Learning; Microsoft Research AI & Society Fellowship; Amazon Research Award",
+      "sample_publications": [
+        "TokUR: Token-Level Uncertainty Estimation for Large Language Model Reasoning (2026, ICLR)",
+        "Probabilistic Conceptual Explainers: Towards Trustworthy Conceptual Explanations for Vision Foundation Models (2024, ICML)",
+        "Benchmarking Large Language Models on Communicative Medical Coaching: A Dataset and a Novel System (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/hao-wang",
+        "http://www.wanghao.in/"
+      ]
+    },
+    {
+      "name": "Ruixiang (Ryan) Tang",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, LLM Safety, Privacy, Explainability, Medical/Healthcare NLP",
+      "email": "ruixiang.tang@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ruixiangtang.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — always looking for outstanding PhD students and research interns",
+      "lab_or_projects": "Trustworthy and Reliable AI Lab (TRAIL) — Developing principled algorithms with measurable guarantees.",
+      "funding": "AMD University Program: AI & HPC (High-Performance Computing) Cluster Allocation Award; PanKbase AI Pilot Award; Rutgers SAS Research in Academic Themes (AI–Geoscience)",
+      "sample_publications": [
+        "When Backdoors Speak: Understanding LLM Backdoor Attacks Through Model-Generated Explanations (2025, Preprint)",
+        "Memory efficient LLM fine tuning method via instance-aware token ditching (2026, ICLR)",
+        "Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond (2024, TKDD - ACM Transactions on Knowledge Discovery from Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/ruixiang-tang",
+        "https://www.ruixiangtang.net/"
+      ]
+    },
+    {
+      "name": "Chengzhi Mao",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Reasoning, Vision-Language-Action, LLM-based Model Auditing, Controllable Perception",
+      "email": "chengzhi.mao@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chengzhi-mao.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=pTTEiHUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting highly self-motivated Ph.D. students, research interns, and postdocs",
+      "lab_or_projects": "Building reliable multimodal reasoning models for robots and computer agents.",
+      "funding": null,
+      "sample_publications": [
+        "Learning to Rewrite: Generalized LLM-Generated Text Detection (2025, ACL)",
+        "Diversity Helps Jailbreak Large Language Models (2025, NAACL-HLT)",
+        "Doubly Right Object Recognition: A Why Prompt for Visual Rationales (2023, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/chengzhi-mao",
+        "https://chengzhi-mao.github.io/"
+      ]
+    },
+    {
+      "name": "Sharon Levy",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Responsible AI, Fairness, Trustworthiness, Model Reasoning",
+      "email": "s.levy@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sharonlevy.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLMs are Biased Teachers: Evaluating LLM Bias in Personalized Education (2025, NAACL)",
+        "Evaluating Biases in Context-Dependent Sexual and Reproductive Health Questions (2024, EMNLP)",
+        "Gender Bias in Decision-Making with Large Language Models: A Study of Relationship Conflicts (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/sharon-levy",
+        "https://sharonlevy.github.io/"
+      ]
+    },
+    {
+      "name": "Hongyi Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Infrastructure, Efficient Machine Learning, MoE/RL (Mixture of Experts / Reinforcement Learning) Post-training, Distributed Optimization",
+      "email": "hw689@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hwang595.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students starting from Fall 2026 as well as interns",
+      "lab_or_projects": "Systems for Useful ML — LLM infrastructure training, post-training, serving, and evaluation under real system constraints.",
+      "funding": null,
+      "sample_publications": [
+        "K2-V2: A 360-Open, Reasoning-Enhanced LLM (2025, arXiv)",
+        "LLM360: Towards Fully Transparent Open-Source LLMs (2024, COLM)",
+        "Cuttlefish: Low-rank Model Training without All The Tuning (2023, MLSys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/hongyi-wang",
+        "https://hwang595.github.io/"
+      ]
+    },
+    {
+      "name": "Yongfeng Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Information Retrieval, Recommender Systems, Natural Language Processing, LLM for RecSys, AI Agents",
+      "email": "yongfeng.zhang@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yongfeng.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=A66WefUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WISE Lab (Web Intelligent Systems and Engineering) — Conversational Systems, Question Answering, and Knowledge-enhanced ML.",
+      "funding": "NSF CAREER Award; Facebook Faculty Research Award; eBay Faculty Research Award; Toyota Faculty Research Award",
+      "sample_publications": [
+        "A-Mem: an agentic memory system for LLM agents (2025, arXiv)",
+        "OpenAGI: When LLM Meets Domain Experts (2023, NeurIPS)",
+        "Prompt Distillation for Efficient LLM-based Recommendation (2023, CIKM - ACM International Conference on Information and Knowledge Management)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/yongfeng-zhang",
+        "https://yongfeng.me/",
+        "https://wise.cs.rutgers.edu/"
+      ]
+    },
+    {
+      "name": "Desheng Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Embedded AI, Cyber Physical Systems, LLMs in Urban Infrastructure, Data Science",
+      "email": "desheng@cs.rutgers.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.rutgers.edu/people/professors/details/desheng-zhang",
+      "website": "https://www.cs.rutgers.edu/~dz220/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'several' graduate RA positions available in my group starting 2025 Fall (Precise quantitative figures are unavailable; the exact number of positions is not specified on the profile)",
+      "lab_or_projects": "ARSENAL (AlgoRithms, SystEms, Networking, datA Lab)",
+      "funding": null,
+      "sample_publications": [
+        "AddrLLM: Address Rewriting via Large Language Model on Nationwide Logistics Data (2025, ACM KDD)",
+        "Variational Language Concepts for Interpreting Pretrained Language Models (2024, EMNLP)",
+        "Scalable Area Difficulty Assessment with Knowledge-enhanced AI for Nationwide Logistics Systems (2025, ACM KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Confirmed through only one source (personal page on CS server). Email not explicitly listed on profile.",
+      "sources": [
+        "https://www.cs.rutgers.edu/~dz220/"
+      ]
+    },
+    {
+      "name": "Hang Liu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "High-performance systems for large language models (inference/training), Data Mining, Graph Analytics",
+      "email": "hang.liu@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://asherliu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/43/6690-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — always looking for Undergraduate/Graduate Interns and Ph.D. students",
+      "lab_or_projects": "HPDA Lab — Utilizing supercomputers to develop high-performance systems for LLMs.",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "REALM: Recursive Relevance Modeling for LLM-based Document Re-Ranking (2025, EMNLP)",
+        "A Survey of Uncertainty Estimation Methods on Large Language Models (2025, ACL Findings)",
+        "Tao: Re-Thinking DL-based Microarchitecture Simulation (2024, SIGMETRICS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.rutgers.edu/hang-liu",
+        "https://asherliu.github.io/"
+      ]
+    },
+    {
+      "name": "Jorge Ortiz",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Cyber-physical systems, Multimodal Sensing, Vision-Language Models for Human-Robot Interaction, LLM Multi-agent Coordination",
+      "email": "jorge.ortiz@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jorgeortizphd.info/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sense & Reason Lab — Connecting formal methods, runtime monitoring, and multimodal sensing.",
+      "funding": "Rutgers Site Director for CRAIG (NSF IUCRC on Responsible AI & Governance); NSF ERC for Smart Streetscapes",
+      "sample_publications": [
+        "TraceFix: Repairing Agent Coordination Protocols with TLA+ (Temporal Logic of Actions, a formal specification language) Counterexamples (2026, ACM Conference on AI and Agentic Systems)",
+        "Using Vision-Language Models as Proxies for Social Intelligence in Human-Robot Interaction (2025, arXiv)",
+        "Explicit Abstention Knobs for Predictable Reliability in Video Question Answering (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.rutgers.edu/jorge-ortiz",
+        "https://jorgeortizphd.info/"
+      ]
+    },
+    {
+      "name": "Kaiyuan Zhang",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "AI agent safety, LLM agents secure and private foundations",
+      "email": "zhan4057@purdue.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://kaiyuanzhang.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for self-motivated students to join my research group",
+      "lab_or_projects": "Security and privacy foundations for real-world agentic AI systems.",
+      "funding": null,
+      "sample_publications": [
+        "Security Considerations for Artificial Intelligence Agents (2026, Preprint)",
+        "BrowseSafe: Understanding and Preventing Prompt Injection Within AI Browser Agents (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Tenure-track Assistant Professor. Confirmed through one source (personal page) indicating upcoming ECE appointment. Official Rutgers email not listed yet; personal contact is [personal email removed]. | email added manually; verify (off-domain)",
+      "sources": [
+        "https://kaiyuanzhang.com/"
+      ]
+    },
+    {
+      "name": "Matthew Stone",
+      "department": "Department of Computer Science; Center for Cognitive Science",
+      "research_focus": "AI-powered Conversational Agents, Image-Text Coherence, Natural Language Generation, Chatbot Design",
+      "email": "matthew.stone@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://matthewstone.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=3siz6_0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Matthew-Stone/144884556",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Design of AI-powered conversational agents with linguistic, psychological and philosophical research.",
+      "funding": "NSF NRT Grant: Socially Cognizant Robotics for a Technology Enhanced Society (SOCRATES); NSF Grant: The Role of Agency and Interactivity in Embodied Conversational Agents to Support Teacher Training in High Poverty Schools; NSF ReDDDoT Phase 1 Planning Grant; AFOSR, NEH, and Mellon Foundation (specific project titles unavailable)",
+      "sample_publications": [
+        "Image-Text Coherence relations to model image-text presentations in AI systems (2022, Frontiers in AI)",
+        "Common Ground for Robots (2022, Advances in Cognitive Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.rutgers.edu/people/professors/details/matthew-stone",
+        "https://matthewstone.ai/",
+        "https://radcollaboratory.rutgers.edu/profile/matthew-stone/"
+      ]
+    },
+    {
+      "name": "Patrick Shafto",
+      "department": "Department of Mathematics and Computer Science (Newark); Affiliate in Computer Science (New Brunswick)",
+      "research_focus": "Human-machine symbiosis, AI alignment, Mathematical foundations of learning agents, Cognitive Science",
+      "email": "patrick.shafto@rutgers.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.rutgers.edu/people/professors/details/patrick-shafto",
+      "website": "https://patrickshafto.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Redpoll (startup focused on human-centered AI)",
+      "funding": "DARPA SAIL-ON Award: Open world intelligence through composition of non-parametrics; DARPA XAI Award: Model explanation by optimal selection of teaching examples; NSF CAREER Award: A rational analysis of the implications of instruction for student learning; DoD; NIH MBRS Award",
+      "sample_publications": [
+        "Sequential cooperative Bayesian inference (2020, ICML)",
+        "A mathematical theory of cooperative communication (2020, NeurIPS)",
+        "The alignment problem in curriculum learning (Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment is at Rutgers-Newark; holds affiliate appointment at Rutgers-New Brunswick CS and RUCCS.",
+      "sources": [
+        "https://patrickshafto.com/",
+        "https://www.darpa.mil/about/people/patrick-shafto"
+      ]
+    },
+    {
+      "name": "Xing Zhou",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Large Language Models, Pre-trained Models (GPT, BERT), NLP",
+      "email": "Xing.Zhou@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Teaches Advanced Topics in Information Processing: Large Language Models (ECE 16:332:539:02 Spring 2025)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Confirmed through only one source (course syllabus). Role appears to be instructor/professor for a dedicated LLM course.",
+      "sources": [
+        "https://ece.rutgers.edu/sites/default/files/2025-11/539-LLMs-Syllabus-Spring-2025-XZ.pdf"
+      ]
+    },
+    {
+      "name": "Mengyu Li",
+      "department": "Department of Library and Information Science",
+      "research_focus": "Multimodal and cross-platform frameworks for analyzing digital communication, integrating Large Language Models",
+      "email": "mengyu.li@rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sci.rutgers.edu/li-mengyu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Investigating how platform design and algorithmic systems affect visibility and engagement via LLMs.",
+      "funding": "National Science Foundation; Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Part-Time Faculty. Confirmed through only one source (faculty page). Classified as Active despite lacking verified sample publications because her official profile explicitly lists integrating Large Language Models in multimodal digital communication as her current, active research focus.",
+      "sources": [
+        "https://sci.rutgers.edu/li-mengyu"
+      ]
+    },
+    {
+      "name": "Badri Nath",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Natural Language Processing",
+      "email": "badri@cs.rutgers.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rutgers.edu/~badri/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ML/NLP lead at USHUR",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Primary research appears to be networking/OS, but profile explicitly mentions an active ML/NLP leadership role.",
+      "sources": [
+        "https://www.cs.rutgers.edu/~badri/"
+      ]
+    }
+  ]
+}

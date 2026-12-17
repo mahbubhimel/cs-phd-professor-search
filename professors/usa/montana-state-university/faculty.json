@@ -1,0 +1,297 @@
+{
+  "university": "Montana State University",
+  "short_name": "MSU",
+  "country": "United States",
+  "domain": "montana.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Ann Marie Reinhold",
+      "department": "Gianforte School of School of Computing",
+      "research_focus": "Data Science, Cybersecurity, NLP for Risk Communication, LLM Prompt Engineering for narrative generation",
+      "email": "reinhold@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.amreinhold.com/",
+      "google_scholar": "https://orcid.org/0000-0003-0411-3486",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open positions in lab; seeking students! (US Persons only). Submit application via MSU Graduate School at www.montana.edu/gradschool/admissions/apply.html for Fall 2027 entry.",
+      "lab_or_projects": "Software Engineering and Cybersecurity Laboratory (SECL)",
+      "funding": "National Science Foundation (NSF): 'Using continuous soil solute signals to infer transport and reaction dynamics that regulate water quality'; US Department of Homeland Security (USDOHS): 'LRBAA 18-01-SEC CYB 06-01-0023-VP Type III Research Area: Securing Cyberspace SEC CYB 06-01'",
+      "sample_publications": [
+        "AI-Generated Messaging for Life Events Using Structured Prompts: A Comparative Study of GPT With Human Experts and Machine Learning (2025, IEEE Access)",
+        "Persuasion with Precision: Using Natural Language Processing to Improve Instrument Fidelity for Risk Communication Experimental Treatments (2023, Journal of Mixed Methods Research)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint Appointment with Pacific Northwest National Laboratory.",
+      "sources": [
+        "https://www.cs.montana.edu/directory/1722078/annmarie-reinhold",
+        "https://www.amreinhold.com/"
+      ]
+    },
+    {
+      "name": "Matthew (Matt) Revelle",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Computer security, program analysis, binary analysis, machine learning, applied LLMs for spam detection and vulnerability reasoning",
+      "email": "matthew.revelle@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hacrlab.org/team/matthew_revelle.html",
+      "google_scholar": "https://www.researchgate.net/profile/Matt-Revelle",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking students! Submit application via MSU Graduate School at www.montana.edu/gradschool/admissions/apply.html for Fall 2027 entry.",
+      "lab_or_projects": "Harnessing Automation in Cybersecurity Reasoning Laboratory (HACR)",
+      "funding": "DARPA Hardening Development Toolchains Against Emergent Execution Engines (at Kudu Dynamics / MSU)",
+      "sample_publications": [
+        "A Comparative Study of Program Graph Effectiveness for Binary Vulnerability Detection (2026, NDSS BAR (Network and Distributed System Security Symposium - Binary Analysis Research workshop))",
+        "Using Large Language Models to Mitigate Human-Induced Bias in SMS Spam: An Empirical Approach (2025, ICAIC (IEEE International Conference on AI in Cybersecurity))",
+        "Formalizing Cognitive Biases for Cybersecurity Defenses (2024, ACM CCS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Active in ML/LLMs for cybersecurity. Former Kudu Dynamics Senior Principal Research Scientist.",
+      "sources": [
+        "https://hacrlab.org/team/matthew_revelle.html",
+        "https://www.cs.montana.edu/izurieta/pubs/ICAIC_2025.pdf"
+      ]
+    },
+    {
+      "name": "Michael (Mike) Wojnowicz",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Probabilistic machine learning, scalable Bayesian inference, time series modeling, deep generative models",
+      "email": "michael.wojnowicz@montana.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.montana.edu/directory/2591077/michael-wojnowicz",
+      "website": "https://mikewojnowicz.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking students! Submit application via MSU Graduate School at www.montana.edu/gradschool/admissions/apply.html for Fall 2027 entry.",
+      "lab_or_projects": "ProbML lab",
+      "funding": "NSF EPSCoR SMART FIRES",
+      "sample_publications": [
+        "Discovering group dynamics in coordinated time series via hierarchical recurrent switching-state models (2025, Transactions in Machine Learning Research)",
+        "Rescaled influence functions (2025, NeurIPS)",
+        "Approximate inference by broadening the support of the likelihood (2023, AABI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Hambly Endowed Chair. Research incorporates ML models on NLP tasks. Contact Gianforte School of Computing graduate coordinator for introduction or via ProbML lab.",
+      "sources": [
+        "https://mikewojnowicz.github.io/",
+        "https://www.cs.montana.edu/directory/2591077/michael-wojnowicz"
+      ]
+    },
+    {
+      "name": "Fangtian Zhong",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Cybersecurity, software engineering, machine learning, Masked Language Models for API codeprints (sequences of API calls representing software behavior)",
+      "email": "fangtian.zhong@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fangtian-zhong.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF EPSCoR SMART FIRES Early Professional Career Development award",
+      "sample_publications": [
+        "Unveiling Malware Patterns: A Self-analysis Perspective (2025, arXiv/IEEE)",
+        "Enhancing Malware Classification via Self-Similarity Techniques (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Stated on personal site: 'I do not hire PhD students this year'.",
+      "sources": [
+        "https://fangtian-zhong.github.io/",
+        "https://arxiv.org/html/2501.06071v1"
+      ]
+    },
+    {
+      "name": "Laura Stanley",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Human Computer Interaction, Virtual & Mixed Reality, Human-AI Collab, conversational digital humans / LLMs in ophthalmology",
+      "email": "laura.stanley@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.humaninteractionlab.org/",
+      "google_scholar": "https://orcid.org/0000-0002-6680-7136",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking students! Submit application via MSU Graduate School at www.montana.edu/gradschool/admissions/apply.html for Fall 2027 entry.",
+      "lab_or_projects": "Human Interaction Lab",
+      "funding": "National Science Foundation (NSF) - Augmenting Human Cognition with Collaborative Robots",
+      "sample_publications": [
+        "AR-EyeLLAMA: Intelligent Conversational Digital Humans for Ophthalmology (2025, Invest. Ophthalmol. Vis. Sci)",
+        "Evaluating The Effects of Clinician Prescribing and Implementation Materials on Adoption of Virtual Reality Therapeutics: A Randomized Pilot Study (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Also holds appointment in Mechanical & Industrial Engineering. Recent work directly employs fine-tuned LLMs.",
+      "sources": [
+        "https://www.cs.montana.edu/directory/1524633/laura-stanley",
+        "https://iovs.arvojournals.org/article.aspx?articleid=2810478"
+      ]
+    },
+    {
+      "name": "Clemente (Clem) Izurieta",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Software engineering, cybersecurity, quality assurance, LLMs to mitigate bias in SMS spam detection",
+      "email": "clemente.izurieta@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/profile/Clemente-Izurieta",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Engineering and Cybersecurity Laboratory (SECL)",
+      "funding": null,
+      "sample_publications": [
+        "Using Large Language Models to Mitigate Human-Induced Bias in SMS Spam: An Empirical Approach (2025, ICAIC (IEEE International Conference on AI in Cybersecurity))",
+        "Persuasion with Precision: Using Natural Language Processing to Improve Instrument Fidelity for Risk Communication Experimental Treatments (2023, Journal of Mixed Methods Research)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Profile states 'NOT Seeking students'.",
+      "sources": [
+        "https://www.cs.montana.edu/izurieta/pubs/ICAIC_2025.pdf",
+        "https://www.cs.montana.edu/research.html"
+      ]
+    },
+    {
+      "name": "Bradley Whitaker",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Machine learning, AI applications, LLMs for mitigating bias in SMS spam",
+      "email": "bradley.whitaker1@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/profile/Bradley-Whitaker",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence and Machine Learning (AIML) team",
+      "funding": "NSF EPSCoR SMART FIRES",
+      "sample_publications": [
+        "Using Large Language Models to Mitigate Human-Induced Bias in SMS Spam: An Empirical Approach (2025, ICAIC (IEEE International Conference on AI in Cybersecurity))",
+        "Hyperspectral Band Selection for Ground Fuel Classification for Prescribed Fires (2026, Remote Sensing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "ECE primary but published directly in applied LLM.",
+      "sources": [
+        "https://www.mtnsfepscor.org/brad-whitaker",
+        "https://www.cs.montana.edu/izurieta/pubs/ICAIC_2025.pdf"
+      ]
+    },
+    {
+      "name": "John Sheppard",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Probabilistic graphical models, machine learning, explainable AI, ethical AI, fault diagnostics",
+      "email": "john.sheppard@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.montana.edu/sheppard/",
+      "google_scholar": "https://scholar.google.com/citations?user=gkIyoEQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/4422",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Numerical Intelligent Systems Laboratory",
+      "funding": "NSF QuBBD: Collaborative Research: Quantifying Morphologic Phenotypes in Prostate Cancer",
+      "sample_publications": [
+        "GESD (Group Counterfactual Explanation Invariance/Procedural Fairness metric): Beyond Outcome-Oriented Fairness (2026)",
+        "Group Counterfactual Integrated Gradients (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Profile states 'NOT seeking students'.",
+      "sources": [
+        "https://www.cs.montana.edu/directory/1524592/john-sheppard",
+        "https://www.cs.montana.edu/sheppard/"
+      ]
+    },
+    {
+      "name": "Neda Nazemi",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Data mining, machine learning, deep neural networks, AI adoption in education (LLM intersections)",
+      "email": "neda.nazemi@montana.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.montana.edu/directory/2375558/neda-nazemi",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=V1gGggUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking students! Submit application via MSU Graduate School at www.montana.edu/gradschool/admissions/apply.html for Fall 2027 entry.",
+      "lab_or_projects": null,
+      "funding": "NSF EPSCoR SMART FIRES Early Professional Career Development Award",
+      "sample_publications": [
+        "Factors influencing educators' AI adoption: A grounded meta-analysis review (2026)",
+        "A Review of Processing, Marketing, and Demographic Influence on Consumer Perception of Pulse Milk- Insights From Traditional and AI-Facilitated Research (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline alignment; mainly ML/Deep Learning applied to sustainability/decision making, but recently co-authored on AI/LLM adoption. Contact Gianforte School of Computing graduate coordinator for introduction.",
+      "sources": [
+        "https://www.cs.montana.edu/research.html",
+        "https://www.mtnsfepscor.org/news/2025-12-31/early-professional-career-development-awards"
+      ]
+    },
+    {
+      "name": "Jason Clark",
+      "department": "Montana State University Library",
+      "research_focus": "Research Informatics, Fairness Audit of Open Large Language Models, LLMs in library reference services",
+      "email": "jaclark@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Responsible Intelligence in Practice: A Fairness Audit of Open Large Language Models for Library Reference Services (2026, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Dept unverified — check manually. Library/Information Science department alignment. Has recent active LLM bias research.",
+      "sources": [
+        "https://arxiv.org/html/2602.18935v1",
+        "https://www.cs.montana.edu/seminars/2022.html"
+      ]
+    },
+    {
+      "name": "Iliana Castillon",
+      "department": "Gianforte School of Computing",
+      "research_focus": "Affective Computing, Machine Learning, Data Science",
+      "email": "iliana.castillon@montana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Northeastern University (NORUNI): 'Increasing Participation in Computing'",
+      "sample_publications": [
+        "CS Course: Artificial Intelligence for Everyone (2026, MSU Faculty Symposium)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Instructor position. Retained due to stated research in Affective Computing and Machine Learning.",
+      "sources": [
+        "https://www.cs.montana.edu/directory/2538523/iliana-castillon",
+        "https://www.cs.montana.edu/research.html"
+      ]
+    }
+  ]
+}

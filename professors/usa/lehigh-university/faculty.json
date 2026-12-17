@@ -1,0 +1,421 @@
+{
+  "university": "Lehigh University",
+  "short_name": "Lehigh",
+  "country": "United States",
+  "domain": "lehigh.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Lichao Sun",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Trustworthy AI, Generative AI, Large Language Models, Multimodal AI, Vision-Language-Action Models, Security and Privacy",
+      "email": "lis221@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lichao-sun.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=WhGUE7AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting Ph.D. students, undergraduate students, and visiting scholars/students",
+      "lab_or_projects": null,
+      "funding": "Microsoft Accelerate Foundation Models Research Award (2024); OpenAI Researcher Award (2024); NSF CRII (National Science Foundation Computer and Information Science and Engineering Research Initiation Initiative) (2023)",
+      "sample_publications": [
+        "TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models (2026, ICLR - International Conference on Learning Representations)",
+        "Dismantling the Illusion of Vision-Language-Action Models Competence via Explicit Distributional Shifts (2026, ICML - International Conference on Machine Learning)",
+        "OpenSkill: Open-World Self-Evolution for LLM Agents (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core LLM/VLM areas. Published 3 Tier A foundation model papers in 2026 and secured dual Microsoft/OpenAI awards.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/lichao-sun",
+        "https://lichao-sun.github.io/",
+        "https://openreview.net/profile?id=~Lichao_Sun1"
+      ]
+    },
+    {
+      "name": "Lifang He",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Foundation Models, Text Analysis, Medical AI, Brain Graph Foundation Models, Tensor Analysis",
+      "email": "lih319@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.lehigh.edu/~lifanghe/",
+      "google_scholar": "https://scholar.google.com/citations?user=obgTcyoAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/129/8146",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders (2026, ICLR - International Conference on Learning Representations)",
+        "TTT-UNet: Enhancing U-Net with Test-Time Training Layers for Biomedical Image Segmentation (2026, MIDL - Medical Imaging with Deep Learning)",
+        "EfficientLLM: Evaluating Large Language Models Efficiency (2026, ICLR submission)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Stated research interest includes Foundation Models and Text Analysis since 2022.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/lifang-he",
+        "https://openreview.net/profile?id=~Lifang_He1",
+        "https://dblp.org/pid/129/8146"
+      ]
+    },
+    {
+      "name": "Aparna Bharati",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Media Forensics, Vision-Language Models (VLMs), Generative AI, Text-to-Image Generation, Diffusion Models",
+      "email": "apb220@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.aparnabharati.com/",
+      "google_scholar": "https://www.newx.sg/scholar/2yVgYPAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for motivated M.S., Ph.D. students (per personal website)",
+      "lab_or_projects": "Computer Vision Research Group — Focuses on biometrics and media forensics including GenAI evaluation.",
+      "funding": null,
+      "sample_publications": [
+        "Right Looks, Wrong Reasons: Compositional Fidelity in Text-to-Image Generation (2026, AAAI)",
+        "StyleProtect: Safeguarding Artistic Identity in Fine-tuned Diffusion Models (2026, CVPR)",
+        "Understanding Human-like Biases in VLMs via Subjective Face Analytics (2026, WACV - Winter Conference on Applications of Computer Vision)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organizing the workshop on Visual Art, GenAI and the Legal/Ethical Dilemma (VALED) at WACV 2026.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/aparna-bharati",
+        "https://www.aparnabharati.com/"
+      ]
+    },
+    {
+      "name": "Yu Yang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "LLM-based Autonomous Agents, Cyber-Physical Systems, Generative Agent-based Simulation, LLMs for Human Mobility",
+      "email": "yuyang@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.yyang.site/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/16/4505",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for motivated PhD/Master/undergraduate students (per lab page)",
+      "lab_or_projects": "Co-hosting the First Workshop on Proactive Embodied Assistants in Context-aware Environments (PEACE 2026) at UbiComp.",
+      "funding": null,
+      "sample_publications": [
+        "Bridging Policy and Real-World Dynamics: LLM-Augmented Rebalancing for Shared Micromobility Systems (2026, ICRA)",
+        "Design and Evaluation of Generative Agent-based Platform for Human-Assistant Interaction Research: A Tale of 10 User Studies (2026, IMWUT/UbiComp)",
+        "Guiding LLM-Based Human Mobility Simulation with Mobility Measures from Shared Data (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies LLMs meaningfully for embodied agents and urban mobility simulation. Integrates LLMs into embodied agents, specifically utilizing LLM-augmented rebalancing architectures for shared micromobility systems to bridge policy and real-world dynamics.",
+      "sources": [
+        "https://www.yyang.site/",
+        "https://dblp.org/pid/16/4505"
+      ]
+    },
+    {
+      "name": "Mooi Choo Chuah",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Vision-Language Models, Language-Guided Segmentation, Multimodal Reasoning, Culturally Adaptive LLM-Guided Care",
+      "email": "mcc7@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WiNS Laboratory (Wireless Information Network Systems); CALLM-Care project (Culturally Adaptive LLM-Guided Care)",
+      "funding": "Lehigh OVPR (Office of the Vice President for Research) Fund to Integrate Artificial Intelligence in Research (CALLM-Care project)",
+      "sample_publications": [
+        "From Semantic to Reasoning: A Survey of Language-Guided Segmentation in the Multimodal Era (2026, TechRxiv)",
+        "DiSa: Saliency-Aware Foreground-Background Disentangled Framework for Open-Vocabulary Semantic Segmentation (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently co-leading a 2026 grant for Culturally Adaptive LLM-Guided Care.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/mooi-choo-chuah",
+        "https://grokipedia.com/page/mooi_choo_chuah",
+        "https://ed.lehigh.edu/news/2026/lehigh-professors-receive-grant-help-address-mental-health-care-language-gap-ai-training"
+      ]
+    },
+    {
+      "name": "Jeffrey D. Heflin",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Semantic Web, Neurosymbolic AI, LLM-Symbolic Solvers (LLM-SS), Natural Language Reasoning",
+      "email": "jeh3@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.lehigh.edu/~heflin/",
+      "google_scholar": "https://scholar.google.com/citations?user=IKKQHqkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "I-DISC (Institute for Data, Intelligent Systems, and Computation) LLM Research Group — Foundation Models Advancement (FMA) subgroup leader",
+      "funding": null,
+      "sample_publications": [
+        "General Logical Reasoning with Large Language Models (2025, arXiv)",
+        "Learning a more efficient backward-chaining reasoner (2022, ACS)",
+        "StruBERT: Structure-aware BERT for Table Search and Matching (2022, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the Foundation Models Advancement (FMA) subgroup under Lehigh's I-DISC.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/jeffrey-d-heflin",
+        "https://idisc.lehigh.edu/research/large-language-models",
+        "https://arxiv.org/html/2508.03366v1"
+      ]
+    },
+    {
+      "name": "Héctor Muñoz-Avila",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Agentic AI, LLM-based Agents, Interleaving LLM and Symbolic HTN (Hierarchical Task Network) Planning, AI Grounding and Alignment",
+      "email": "hem4@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.lehigh.edu/~munoz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/HectorMunozAvila",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ChatHTN: Interleaving Approximate (LLM) and Symbolic HTN Planning (2025, NeuS)",
+        "Online Learning of HTN Methods for integrated LLM-HTN Planning (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Returned from NSF to teach 'Leveraging Large Language Models' and focuses heavily on Agentic AI.",
+      "sources": [
+        "https://www.cse.lehigh.edu/~munoz/research.html",
+        "https://dblp.org/pid/m/HectorMunozAvila",
+        "https://www.researchgate.net/publication/391878153_ChatHTN_Interleaving_Approximate_LLM_and_Symbolic_HTN_Planning"
+      ]
+    },
+    {
+      "name": "Dominic DiFranzo",
+      "department": "Computer Science & Engineering",
+      "research_focus": "HCI (Human-Computer Interaction), AI Mediated Communication, Multilingual LLM Governance, Agentic System Alignment",
+      "email": "dod217@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://difranzo.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=33gQbMEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Alignment in Time: Peak-Aware Orchestration for Long-Horizon Agentic Systems (2026, Preprint)",
+        "Multilingual large language models: Governance Challenges and Sociocultural Risks (2026, arXiv)",
+        "Artificial intelligence in communication impacts language and social relationships (2023, Sci Rep)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official CSE directory lists email as dod217@lehigh.edu, but personal site uses djd219@lehigh.edu. Official directory email prioritized.",
+      "sources": [
+        "https://difranzo.com/",
+        "https://engineering.lehigh.edu/faculty/dominic-difranzo",
+        "https://arxiv.org/html/2602.00497"
+      ]
+    },
+    {
+      "name": "Brian D. Davison",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Data Science, Web Search, Information Retrieval, Text Mining, Dataset Search, Multimodal Vision-Language Foundation Models",
+      "email": "bdd3@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.lehigh.edu/~brian/",
+      "google_scholar": "https://scholar.google.com/citations?user=wk3PBXn5pgoJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Web Understanding, Modeling, and Evaluation (WUME) laboratory",
+      "funding": "NSF (Domain-Agnostic Dataset Search, PRAISys)",
+      "sample_publications": [
+        "A generalist vision-language foundation model for diverse biomedical tasks (2024, Nature Medicine)",
+        "BiomedGPT: A Unified and Generalist Biomedical Generative Pre-trained Transformer for Vision, Language, and Multimodal Tasks (2023, arXiv)",
+        "StruBERT: Structure-aware BERT for Table Search and Matching (2022, Web Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy Data Science focus, but historically involved in NLP applications and recently co-authored BiomedGPT.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/brian-d-davison",
+        "https://www.cse.lehigh.edu/~brian/"
+      ]
+    },
+    {
+      "name": "Eric Obeysekare",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Medical LLM Agents, Retrieval-Augmented Generation (RAG) for Healthcare, ICT4D",
+      "email": "ero324@lehigh.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.lehigh.edu/faculty/eric-obeysekare",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=3MBiOFAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "EHR Environment to Benchmark Medical LLM Agents (2025, NEJM AI)",
+        "PhaseInjectRAG (PI-RAG), a multi-turn multi-agent system (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Teaching Assistant Professor with active 2025 publications applying LLMs/RAG in medical settings.",
+      "sources": [
+        "https://preserve.lehigh.edu/system/files/derivatives/coverpage/500331.pdf",
+        "https://scholar.google.com/citations?user=3MBiOFAAAAAJ&hl=en",
+        "https://engineering.lehigh.edu/cse/cse-faculty"
+      ]
+    },
+    {
+      "name": "Meng Zhao",
+      "department": "Industrial and Systems Engineering",
+      "research_focus": "AI/ML Methodologies, High-Dimensional Data Mining, Multimodal Data Integration, Precision Health, Tensor Analytics",
+      "email": "m.zhao@lehigh.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.lehigh.edu/faculty/meng-zhao",
+      "website": "https://www2.lehigh.edu/academics/faculty/profiles/meng-zhao",
+      "google_scholar": "https://scholar.google.com/citations?user=rdsRdt0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for highly motivated Ph.D. students and postdoctoral researchers with a strong interest in applied statistics and data science",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "BiomedGPT: A Unified and Generalist Biomedical Generative Pre-trained Transformer for Vision, Language, and Multimodal Tasks (2023, arXiv)",
+        "MedualTime: A Dual-Adapter Language Model for Medical Time Series-Text Multimodal Learning (2025, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Lehigh ISE in July 2025. Co-authored BiomedGPT and publishes heavily in multimodal language models for medical time series.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/meng-zhao",
+        "https://scholar.google.com/citations?user=rdsRdt0AAAAJ&hl=en",
+        "https://engineering.lehigh.edu/news/article/lehigh-ise-hired-meng-zhao-columbia-university-irving-medical-center"
+      ]
+    },
+    {
+      "name": "Parv Venkitasubramaniam",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "Privacy in Networks, Statistical Signal Processing, LLMs for Cyber Physical Systems and Robotics, Differentially Private Deep Learning",
+      "email": "pav309@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lehigh.edu/~pav309/parv.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "I-DISC LLM Research Group — LLMs for CPS / Robotics (LCPS) subgroup leader",
+      "funding": null,
+      "sample_publications": [
+        "Spectral-DP: Differentially Private Deep Learning through Spectral Perturbation and Filtering (2023)",
+        "Unifying Explainable Anomaly Detection and Root Cause Analysis in Dynamical Systems (2025, arXiv)",
+        "Analyzing and Defending against Membership Inference Attacks in Natural Language Processing Classification (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the LLMs for CPS / Robotics (LCPS) subgroup under Lehigh's I-DISC, applying VLMs to robots with formal guarantees.",
+      "sources": [
+        "https://engineering.lehigh.edu/faculty/parv-venkitasubramaniam",
+        "https://idisc.lehigh.edu/research/large-language-models",
+        "https://www.researchgate.net/publication/372988257_Spectral-DP_Differentially_Private_Deep_Learning_through_Spectral_Perturbation_and_Filtering"
+      ]
+    },
+    {
+      "name": "Bilal Khan",
+      "department": "Computer Science & Engineering",
+      "research_focus": "LLM Navigation Summaries, Language Models for Time-Series Forecasting, Network Systems",
+      "email": "bik221@lehigh.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A novel approach to leveraging pre-trained language models (LMs) for early forecasting of academic trajectories in STEM students (2025, arXiv)",
+        "Bunaai: Exploratory navigation by attaching LLM-generated, multi-resolution summaries to nodes (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Serves as a critical faculty advisor for thesis projects integrating large language models into navigation systems and education tracking.",
+      "sources": [
+        "https://preserve.lehigh.edu/system/files/derivatives/coverpage/500328.pdf",
+        "https://arxiv.org/html/2503.21617v1",
+        "https://nemo.asee.org/mobile/icp/session/19594?conference=365"
+      ]
+    },
+    {
+      "name": "Maryam Rahnemoonfar",
+      "department": "Computer Science & Engineering (Joint with Civil and Environmental Engineering)",
+      "research_focus": "Vision Language Models (VLMs), Natural Disaster Resiliency, Post-Disaster Damage Assessment, Remote Sensing",
+      "email": "maryam@lehigh.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.lehigh.edu/faculty/maryam-rahnemoonfar",
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/profile/Maryam-Rahnemoonfar",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation ($160,000 Lehigh sub-award for Vision Language Models in flood mapping, 2024)",
+      "sample_publications": [
+        "Think First, Assign Next (ThiFAN-VQA): A Two-stage Chain-of-Thought Framework for Post-Disaster Damage Assessment (2024)",
+        "Flood simulation: Integrating UAS imagery and AI-generated data with diffusion model (2024, IGARSS)",
+        "GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently building vision language models into robots for first responders to map flood damage under a 2024 NSF grant.",
+      "sources": [
+        "https://engineering.lehigh.edu/news/article/lehigh-partners-north-carolina-enhance-flood-damage-mapping-ai-and-advanced-radar",
+        "https://arxiv.org/html/2501.06932v1"
+      ]
+    },
+    {
+      "name": "Mushu Li",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Network Virtualization, NetGPT, LLM-based Digital Twins, Split Learning, Collaborative Edge Computing",
+      "email": "mul224@lehigh.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.lehigh.edu/faculty/mushu-li",
+      "website": null,
+      "google_scholar": "https://www.semanticscholar.org/author/Mushu-Li",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "NetGPT: A Native-AI Network Architecture Beyond Provisioning Personalized Generative Services (2023)",
+        "Two-Timescale Digital Twin Assisted Model Interference and Retraining over Wireless Network (2024)",
+        "Holistic network virtualization and pervasive network intelligence for 6G (2021, IEEE Communications Surveys & Tutorials)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering the integration of LLMs into network architectures (NetGPT) and LLM-assisted digital twin frameworks.",
+      "sources": [
+        "https://www.researchgate.net/publication/372313112_NetGPT_A_Native-AI_Network_Architecture_Beyond_Provisioning_Personalized_Generative_Services",
+        "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.173386065.57486944"
+      ]
+    }
+  ]
+}

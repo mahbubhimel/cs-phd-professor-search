@@ -1,0 +1,500 @@
+{
+  "university": "École de technologie supérieure",
+  "short_name": "ÉTS",
+  "country": "Canada",
+  "domain": "etsmtl.ca",
+  "collected": "2026-07-02",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Samira Ebrahimi Kahou",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM), Reinforcement Learning, AI Interpretability, Concept Bottleneck Models",
+      "email": "Samira.Ebrahimi-Kahou@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair (Mila)",
+      "sample_publications": [
+        "Learning to play Atari in a world of tokens (2024, Conference)",
+        "Adaptive Group Robust Ensemble Knowledge Distillation (2025, Preprint)",
+        "Importance of pruning training data for NLP (2022, NeurIPS ENLSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong Mila affiliation and CIFAR AI Chair; critical NLP/LLM alignment.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/sebrahimi-kahou",
+        "https://arxiv.org/html/2411.14984v2"
+      ]
+    },
+    {
+      "name": "Ulrich Aïvodji",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Trustworthy AI, LLM/Foundation Model Fairness, Privacy, In-Context Learning (ICL)",
+      "email": "ulrich.aivodji@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aivodji.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy Information Systems Lab (TISL)",
+      "funding": "Institute for Data Valorization (IVADO) grant",
+      "sample_publications": [
+        "Fairness in tabular in-context learning (2026, Transactions on Machine Learning Research - TMLR)",
+        "Adaptive Group Robust Ensemble Knowledge Distillation (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM fairness and trustworthy AI.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/uaivodji",
+        "https://aivodji.github.io/"
+      ]
+    },
+    {
+      "name": "Mohammed Sayagh",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Agentic-AI for DevOps, LLM-based Systems, Software Engineering AI",
+      "email": "Mohammed.Sayagh@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://msayagh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=c2P4vhIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly on personal site: 'I am currently looking for motivated and hard working PhD and Masters students.'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "An empirical study on Hugging Face trends, topics and challenges on stack overflow (2025, Computers, Software, and Applications Conference - COMPSAC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly researching the integration of LLM agents in software systems.",
+      "sources": [
+        "https://www.etsmtl.ca/en/study-at-ets/professors/msayagh",
+        "https://msayagh.github.io/"
+      ]
+    },
+    {
+      "name": "Manel Abdellatif",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Trustworthy AI, Software Engineering AI, Machine Learning",
+      "email": "manel.abdellatif@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Ig-GtTMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "From legacy to microservices: A type-based approach for microservices identification using machine learning and semantic analysis (2023, Journal of Software: Evolution and Process)",
+        "A search-based testing approach for deep reinforcement learning agents (2023, IEEE Transactions on Software Engineering)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily in applied SE and Trustworthy AI.",
+      "sources": [
+        "https://www.etsmtl.ca/en/study-at-ets/professors/maabdellatif",
+        "https://scholar.google.com/citations?user=Ig-GtTMAAAAJ"
+      ]
+    },
+    {
+      "name": "Héber H. Arcolezi",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Trustworthy AI, Differential Privacy, Responsible AI",
+      "email": "heber.hwang-arcolezi@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hharcolezi.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=VJgSocwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy Information Systems Lab (co-lead)",
+      "funding": null,
+      "sample_publications": [
+        "Revisiting Locally Differentially Private Protocols: Towards Better Trade-offs in Privacy, Utility, and Attack Resistance (2026, IEEE ICDE)",
+        "Private frequency estimation via residue number systems (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent tenure-track hire (Feb 2026); highly active in AI privacy.",
+      "sources": [
+        "https://hharcolezi.github.io/",
+        "https://arxiv.org/pdf/2503.01482"
+      ]
+    },
+    {
+      "name": "Marco Pedersoli",
+      "department": "Department of Systems Engineering",
+      "research_focus": "Efficient Deep Learning, Multimodal Vision, Weakly Supervised Learning",
+      "email": "Marco.Pedersoli@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://profs.etsmtl.ca/mpedersoli/",
+      "google_scholar": "https://scholar.google.com/citations?user=aVfyPAoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIVIA (Imaging, Vision and Artificial Intelligence Laboratory)",
+      "funding": "Co-chairing an industrial Chair on Embedded Neural Networks",
+      "sample_publications": [
+        "Attention-Based Class-Conditioned Alignment for Multi-Source Domain Adaptation of Object Detectors (2025, Winter Conference on Applications of Computer Vision - WACV)",
+        "A realistic protocol for evaluation of weakly supervised object localization (2025, WACV)",
+        "Domain generalization by rejecting extreme augmentations (2024, WACV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila affiliate.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/mpedersoli",
+        "https://pure.etsmtl.ca/en/persons/marco-pedersoli/"
+      ]
+    },
+    {
+      "name": "Jose Dolz",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Medical Image Segmentation, Weakly Supervised Learning, Multimodal Learning",
+      "email": "Jose.Dolz@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=yHQIFFMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIVIA (Imaging, Vision and Artificial Intelligence Laboratory)",
+      "funding": null,
+      "sample_publications": [
+        "Regularized low-rank adaptation for few-shot organ segmentation (2026)",
+        "Advancing Brain MRI Assessment Using Generative Models (2023, Medical Image Analysis)",
+        "Self-paced and self-consistent co-training for semi-supervised image segmentation (2021, Medical Image Analysis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on generative models and multimodal learning applied to medical domains.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/jdolz",
+        "https://scholar.google.com/citations?user=yHQIFFMAAAAJ"
+      ]
+    },
+    {
+      "name": "Sylvain Bouix",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Neuroinformatics, Multimodal Data, Deep Learning for Medical Imaging",
+      "email": "sylvain.bouix@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pnl.bwh.harvard.edu/index.php/sylvain-bouix-ph-d/",
+      "google_scholar": "https://scholar.google.com/citations?user=W9SGf20AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair in Neuroinformatics for Multimodal Data; Canadian Institutes of Health Research (CIHR) CAD 45M grant",
+      "sample_publications": [
+        "Contrôle de qualité automatisé de l'imagerie par résonance magnétique (IRM) du cerveau humain par l'apprentissage profond (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extremely well-funded researcher combining deep learning, multimodal vision, and clinical application.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/sbouix",
+        "https://www.eurekalert.org/news-releases/1063727"
+      ]
+    },
+    {
+      "name": "Rita Noumeir",
+      "department": "Department of Electrical Engineering",
+      "research_focus": "Medical Decision Support Systems, Medical NLP, Radiology Report Systems, AI in Healthcare",
+      "email": "rita.noumeir@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Research Chair on the Development and Validation of Clinical Decision Support Systems using artificial intelligence",
+      "sample_publications": [
+        "Development of Machine-learning-based Natural Language Processing to Detect Concept Labels in Clinical Narratives (2023)",
+        "Arterial Partial Pressures of Carbon Dioxide Estimation Using Non-Invasive Parameters (2021, IEEE TBME)",
+        "Vision-Based Fall Detection using Spatial Temporal Graph Convolutional Networks (ST-GCN) (2021, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works on the intersection of deep learning and medical NLP/decision support systems. Co-supervised clinical narratives NLP thesis.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/rnoumeir",
+        "https://www.chusj.org/Biography?id=8ed4f912-4cdb-40db-a5cb-06abf91be8a4"
+      ]
+    },
+    {
+      "name": "Alessandro Lameiras Koerich",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Affective Computing, Multimodal Machine Learning, Adversarial Audio/Vision",
+      "email": "alessandro.lameiras-koerich@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=kaUy9GEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIVIA (Imaging, Vision and Artificial Intelligence Laboratory)",
+      "funding": null,
+      "sample_publications": [
+        "Extended bio-inspired texture (E-BiT) descriptor for image texture characterization (2023, Electronics)",
+        "Adversarial audio attacks (2019/2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Active in affective computing and multimodal learning.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/akoerich",
+        "https://espace2.etsmtl.ca/id/eprint/26457/1/Lameiras-Koerich-A-2023-26457.pdf"
+      ]
+    },
+    {
+      "name": "Pierre-André Ménard",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "NLP, LLM, Generative AI, Clinical Discourse Analysis",
+      "email": "pierre-andre.menard@etsmtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.etsmtl.ca/nous-joindre/bottin-repertoire",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8Z7MD7cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LiNCS (Laboratoire d'ingénierie cognitive et sémantique)",
+      "funding": null,
+      "sample_publications": [
+        "Simulating person with aphasia speech with large language model adapters (2025)",
+        "Analyse de marqueurs syntaxiques pour la classification automatique de l'Alzheimer (2025/2026, Association francophone pour le savoir - Acfas)",
+        "UsAge: maturation et perspectives d'un outil d'analyse de discours clinique (2025/2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email could not be strictly verified on the official profile; older papers reference [personal email removed]. Very active in clinical NLP.",
+      "sources": [
+        "https://pure.etsmtl.ca/en/persons/pierre-andr%C3%A9-m%C3%A9nard/",
+        "https://www.etsmtl.ca/actualites/lets-action-93e-congres-lacfas"
+      ]
+    },
+    {
+      "name": "Matthew Toews",
+      "department": "Department of Systems Engineering",
+      "research_focus": "Medical Image Analysis, Computer Vision, AI feature modeling",
+      "email": "matthew.toews@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=CebI4YoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Representative scale-invariant characteristics of male and female brains in magnetic resonance images (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works on modeling complex multimodal images for AI classification.",
+      "sources": [
+        "https://www.etsmtl.ca/en/study-at-ets/professors/mtoews",
+        "https://scholar.google.com/citations?user=CebI4YoAAAAJ"
+      ]
+    },
+    {
+      "name": "Hervé Lombaert",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Medical Image Analysis, Shape Analysis, Graph Convolutional Networks",
+      "email": "herve.lombaert@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://profs.etsmtl.ca/hlombaert",
+      "google_scholar": "https://scholar.google.com/citations?user=KQbyRzIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair in Shape Analysis in Medical Imaging",
+      "sample_publications": [
+        "Real-time simulation of viscoelastic tissue behavior with physics-guided deep learning (2023, Comput Med Imaging Graph)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses heavily on deep learning techniques combined with shape/geometry mapping.",
+      "sources": [
+        "https://prof-ets.etsmtl.ca/bienvenue-au-professeur-herve-lombaert-departement-de-genie-logiciel-et-des-technologies-de-linformation/",
+        "https://pubmed.ncbi.nlm.nih.gov/36599223/"
+      ]
+    },
+    {
+      "name": "Pablo Piantanida",
+      "department": "Department of Systems Engineering",
+      "research_focus": "NLP, Machine Learning, Safe AI, Information Theory, Multimodal Systems",
+      "email": "pablo.piantanida@cnrs.fr",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://sites.google.com/mila.quebec/pablo-piantanida/home",
+      "google_scholar": "https://scholar.google.com/citations?user=QyBEFv0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly on lab site: 'If you are interested in an intership, doctoral or postdoctoral position in my group, please contact me directly'",
+      "lab_or_projects": "Director, International Laboratory on Learning Systems (ILLS)",
+      "funding": null,
+      "sample_publications": [
+        "Few-shot segmentation without meta-learning: A good transductive inference is all you need? (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with CentraleSupélec and ÉTS. Associate Academic Member at Mila. Directs major ILLS lab.",
+      "sources": [
+        "https://mila.quebec/en/directory/pablo-piantanida?page=0%2C1",
+        "https://sites.google.com/mila.quebec/pablo-piantanida/people"
+      ]
+    },
+    {
+      "name": "Sylvie Ratté",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "NLP, Medical NLP, LLM Adapters, Alzheimer's Detection, Aphasia Speech",
+      "email": "sylvie.ratte@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LQW4_ZoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIVE (Laboratoire d'imagerie interventionnelle); itechsanté",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating ASR for aphasia: a framework for clinically relevant transcription performance (2026)",
+        "Simulating person with aphasia speech with large language model adapters (2025)",
+        "'Eye-tracking' with words for Alzheimer's disease detection (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active; teaching in 2025/2026 and publishing directly on LLM adapters for clinical speech.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/sratte",
+        "https://www.researchgate.net/profile/Sylvie-Ratte"
+      ]
+    },
+    {
+      "name": "Aris Leivadeas",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "LLMs for Code Generation, NLP for Intent Expression, Networking AI",
+      "email": "aris.leivadeas@etsmtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Energy-aware code generation with LLMs: Benchmarking small vs. Large language models for sustainable AI programming (2025, FLLM)",
+        "Intent-driven smart manufacturing integrating knowledge graphs and large language models (2025, ICKG)",
+        "Intent expression through natural language processing in an enterprise network (2023, IEEE HPSR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applying LLMs and NLP to networking, code generation, and intent expression frameworks.",
+      "sources": [
+        "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/aleivadeas"
+      ]
+    },
+    {
+      "name": "Christian Desrosiers",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "NLP, Language Models, Point Cloud Vision, Medical Image Transport",
+      "email": "christian.desrosiers@etsmtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/cdesrosiers",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LIVIA (Imaging, Vision and Artificial Intelligence Laboratory)",
+      "funding": null,
+      "sample_publications": [
+        "Latent Goal Prediction from Language for Model-Based Planning (2026, Preprint)",
+        "State Space Models for point-cloud data (2025)",
+        "Reflect: Rectified flows for efficient brain anomaly correction transport (2026, MICCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Expanding from deep learning vision architectures into language model integration for planning and NLP.",
+      "sources": [
+        "https://arxiv.org/html/2503.04953v2",
+        "https://espace2.etsmtl.ca/id/eprint/30956/1/Desrosiers-C-2025-30956.pdf"
+      ]
+    },
+    {
+      "name": "Alain April",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "Clinical NLP, Electronic Health Records, Text Mining",
+      "email": "alain.april@etsmtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/aapril",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Natural language processing (NLP) techniques are widely used for clinical concept extraction... (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Focuses on NLP implementation for clinical concept extraction in bilingual/French contexts.",
+      "sources": [
+        "https://www.researchgate.net/scientific-contributions/Alain-April-2272825396"
+      ]
+    },
+    {
+      "name": "Rafael Menelau Oliveira e Cruz",
+      "department": "Department of Software and IT Engineering",
+      "research_focus": "NLP, Multiple Classifiers Systems, Meta-learning",
+      "email": "Rafael.Menelau-Cruz@etsmtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.etsmtl.ca/etudier-a-lets/corps-professoral/rcruz",
+      "website": "https://menelau.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly on personal site: 'I am currently looking for excellent PhD students and postdoctoral fellows in machine learning.'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Actively recruiting PhDs; explicitly lists NLP as a main research interest.",
+      "sources": [
+        "https://menelau.github.io/"
+      ]
+    }
+  ]
+}

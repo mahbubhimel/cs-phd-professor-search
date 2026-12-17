@@ -1,0 +1,643 @@
+{
+  "university": "Yale University",
+  "short_name": "Yale",
+  "country": "United States",
+  "domain": "yale.edu",
+  "us_news_cs_rank": 21,
+  "collected": "2026-06-28",
+  "professor_count": 24,
+  "professors": [
+    {
+      "name": "Arman Cohan",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, LLMs for Science, Representation Learning, Reasoning",
+      "email": "arman.cohan@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://armancohan.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=baI7IY0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website notes 'For current areas of focus, my research group, Ph.D. student openings, and other available opportunities, please visit our lab website'",
+      "lab_or_projects": "Yale NLP Lab - Advancing language modeling, retrieval, and applications in specialized domains",
+      "funding": "NSF CAREER Award; NIH $1.5 Million Grant to Improve Factual Correctness in Large Language Models in Health Care",
+      "sample_publications": [
+        "SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature (2025, EMNLP)",
+        "From Scores to Steps: Diagnosing and Improving LLM Performance in Evidence-Based Medical Calculations (2025, EMNLP)",
+        "ReIFE: Re-evaluating Instruction-Following Evaluation (2025, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Principal Investigator of the Yale NLP Lab.",
+      "sources": [
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/arman-cohan",
+        "https://armancohan.com/",
+        "https://nlp.cs.yale.edu/team/"
+      ]
+    },
+    {
+      "name": "Tom McCoy",
+      "department": "Linguistics, Computer Science (Joint/Affiliated)",
+      "research_focus": "Computational linguistics, neural network language models, language learning, linguistic representations",
+      "email": "tom.mccoy@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rtmccoy.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly mentions recruiting PhD students through either Linguistics or Computer Science",
+      "lab_or_projects": "Computational Linguistics at Yale (CLAY) Lab (co-affiliated)",
+      "funding": "Wu Tsai Investigator (Center for Neurocomputation and Machine Intelligence)",
+      "sample_publications": [
+        "Modeling rapid language learning by distilling Bayesian priors into artificial neural networks (2025, Nature Communications)",
+        "Embers of autoregression show how large language models are shaped by the problem they are trained to solve (2024, PNAS)",
+        "Does syntax need to grow on trees? (2020, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://ling.yale.edu/profile/tom-mccoy",
+        "https://rtmccoy.com/"
+      ]
+    },
+    {
+      "name": "Rex (Zhitao) Ying",
+      "department": "Computer Science",
+      "research_focus": "Graph neural networks, multimodal foundation models, non-Euclidean representation learning, LLM fine-tuning",
+      "email": "rex.ying@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.yale.edu/homes/ying-rex/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — instructs applicants to use 'PhD Application' as the title in their email",
+      "lab_or_projects": "Graph and Geometric Learning Lab",
+      "funding": "NSF Grant 2403317 ($0.80M, Co-PI with Smita Krishnaswamy); Roberts Innovation Fund ($500K) to develop automated domain-expert LLM 'ExpBuddy'; Amazon Research Award; Snap Research; Gordon and Betty Moore Foundation",
+      "sample_publications": [
+        "HELM: Hyperbolic Large Language Models (HELM) via Mixture-of-Curvature Experts (2025, arXiv)",
+        "Quantum parameter reduction for fine-tuning LLMs (2025, ICLR)",
+        "Quantumnas: Noise-adaptive search for robust quantum circuits (2022, HPCA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.yale.edu/homes/ying-rex/",
+        "https://medicine.yale.edu/profile/rex-ying/"
+      ]
+    },
+    {
+      "name": "Tesca Fitzgerald",
+      "department": "Computer Science",
+      "research_focus": "Interactive robot learning, Vision-Language-Action (VLA, models integrating visual inputs, natural language, and robotic control) models, LLM-enabled human-robot collaboration",
+      "email": "tesca.fitzgerald@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tescafitzgerald.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=UTmj6K4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Inquisitive Robotics Lab",
+      "funding": "Office of Naval Research award N00014-24-1-2124",
+      "sample_publications": [
+        "INSIGHT: INference-time Sequence Introspection for Generating Help Triggers in Vision-Language-Action Models (2025, arXiv)",
+        "Resolving Ambiguities in LLM-enabled Human-Robot Collaboration (2023, CoRL)",
+        "Abstraction in Data-Sparse Task Transfer (2021, AIJ)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/tesca-fitzgerald",
+        "https://www.tescafitzgerald.com/"
+      ]
+    },
+    {
+      "name": "Marynel Vázquez",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction (HRI, the study of how people and robots communicate and collaborate), Bidirectional Action-Language Inference (BALI), Vision-and-Language Navigation",
+      "email": "marynel.vazquez@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.marynel.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — states 'please read this note about open positions at Yale IMG before contacting me'",
+      "lab_or_projects": "Yale Interactive Machines Group (IMG)",
+      "funding": "NSF CAREER Award, AFOSR YIP Award, Amazon Research Award, Google Research Scholar Award",
+      "sample_publications": [
+        "Open-Ended Goal Inference through Actions and Language for Human-Robot Collaboration (2026, HRI)",
+        "Translating Navigation Instructions in Natural Language to a High-Level Plan for Behavioral Robot Navigation (2021, CVPR)",
+        "Learning Gaze Behaviors for Balancing Participation in Group Human-Robot Interactions (2022, HRI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.marynel.net/",
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/marynel-vazquez"
+      ]
+    },
+    {
+      "name": "Katerina Sotiraki",
+      "department": "Computer Science",
+      "research_focus": "LLM Security, Backdoor attacks in large language models, AI for Law, Red-teaming",
+      "email": "aikaterini.sotiraki@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sotiraki.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=FlLj9gIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Yale CyberSecurity Lab / AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "CourtReasoner: Can LLM Agents Reason Like Judges? (2024, ACL)",
+        "Injecting Undetectable Backdoors in Obfuscated Neural Networks and Language Models (2024, NeurIPS)",
+        "Operationalizing a Threat Model for Red-Teaming Large Language Models (LLMs) (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works closely with the Yale Law School AI lab on applications of LLMs to legal reasoning. Department eligibility confirmed through engineering directory and personal site, but lacks an official Yale CS departmental directory staff page.",
+      "sources": [
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/katerina-sotiraki",
+        "https://sotiraki.com/"
+      ]
+    },
+    {
+      "name": "Manolis Zampetakis",
+      "department": "Computer Science",
+      "research_focus": "Theoretical Machine Learning, LLM Security, Backdoor attacks in LLMs, Mechanism Design",
+      "email": "emmanouil.zampetakis@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mzampet.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/138/8059",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Algorithms, Data, and Market Design at Yale (CADMY)",
+      "funding": "Google Ph.D. Fellowship (Past)",
+      "sample_publications": [
+        "Injecting Undetectable Backdoors in Obfuscated Neural Networks and Language Models (2024, NeurIPS)",
+        "Operationalizing a Threat Model for Red-Teaming Large Language Models (LLMs) (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Often uses the first name Emmanouil.",
+      "sources": [
+        "https://mzampet.com/",
+        "https://cowles.yale.edu/people/manolis-zampetakis"
+      ]
+    },
+    {
+      "name": "Alex Lew",
+      "department": "Computer Science",
+      "research_focus": "Probabilistic programming, Language Model Probabilistic Programming (LLaMPPL), Sequential Monte Carlo for LLMs",
+      "email": "alexander.lew@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/alex-lew",
+      "website": "https://alexlew.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GenLM consortium",
+      "funding": "NSF Graduate Research Fellowship, Facebook Probability and Programming Award",
+      "sample_publications": [
+        "Fast controlled generation from language models with adaptive weighted rejection sampling (2025, COLM)",
+        "Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo (2025)",
+        "ADEV: Sound automatic differentiation of expected values of probabilistic programs (2023, POPL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://alexlew.net/",
+        "https://wti.yale.edu/profile/alex-lew"
+      ]
+    },
+    {
+      "name": "Zhuoran Yang",
+      "department": "Statistics and Data Science, Computer Science",
+      "research_focus": "Reinforcement learning, large language models pre-training/post-training, emergent behaviors of LLMs, multi-agent systems",
+      "email": "zhuoran.yang@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhuoranyang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website states 'I am looking for self-motivated Ph.D. students and postdocs with a strong mathematical and/or programming background'",
+      "lab_or_projects": "Center for Algorithms, Data, and Market Design at Yale (CADMY)",
+      "funding": "NSF DMS 2413243",
+      "sample_publications": [
+        "Unveiling induction heads: Provable training dynamics and feature learning in transformers (2024, NeurIPS)",
+        "From words to actions: Unveiling the theoretical underpinnings of LLM-driven autonomous systems (2024, ICML)",
+        "On the Mechanism and Dynamics of Modular Addition: Fourier Features, Lottery Ticket, and Grokking (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zhuoranyang.github.io/",
+        "https://wti.yale.edu/profile/zhuoran-yang"
+      ]
+    },
+    {
+      "name": "Lin Zhong",
+      "department": "Computer Science",
+      "research_focus": "AI Systems, LLM serving stacks, low-latency inference, operating systems",
+      "email": "lin.zhong@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.linzhong.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly mentions 'Graduate research opportunities available in a broad range of experimental topics'",
+      "lab_or_projects": "Efficient Computing Lab",
+      "funding": "NSF AI Institute, NSF CAREER Award",
+      "sample_publications": [
+        "Pie: a programmable serving system for emerging LLM applications (2025, SOSP)",
+        "Prompt Cache: Modular attention reuse for low-latency inference (2024, MLSys)",
+        "Cacheback: speculative decoding with nothing but cache (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.linzhong.org/",
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/lin-zhong"
+      ]
+    },
+    {
+      "name": "Smita Krishnaswamy",
+      "department": "Genetics, Computer Science (Joint)",
+      "research_focus": "Machine learning for biomedical data, Hyperbolic Large Language Models, Embedding Condensation in Small Language Models",
+      "email": "smita.krishnaswamy@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://medicine.yale.edu/profile/smita-krishnaswamy/",
+      "website": "https://www.researchgate.net/lab/Smita-Krishnaswamy-Lab",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Krishnaswamy Lab",
+      "funding": "NSF Grant 2403317 ($0.80M, Co-PI with Rex Ying); NSF CAREER Award; Sloan Faculty Fellowship; Blavatnik fund for Innovation",
+      "sample_publications": [
+        "Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models (2026, ICLR/arXiv)",
+        "HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/smita-krishnaswamy",
+        "https://www.technologynetworks.com/proteomics/editor/smita-krishnaswamy-phd"
+      ]
+    },
+    {
+      "name": "Hua Xu",
+      "department": "Biomedical Informatics and Data Science, Computer Science (Secondary)",
+      "research_focus": "Biomedical natural language processing (BioNLP, specialized NLP applications for clinical and biological data), large language models (LLMs), AI agents, clinical NLP",
+      "email": "hua.xu@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://medicine.yale.edu/profile/hua-xu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OHDSI NLP working group, CLAMP clinical NLP toolkit",
+      "funding": "NIMH Grant ($7.88M) for IMPACT-MH Program (AI/ML for mental health); PCORI Grant ($210K) for Federated Trial Emulation Framework; NIH R01 Grants for Social Determinants of Health extraction using LLMs",
+      "sample_publications": [
+        "CancerLLM: a large language model in cancer domain (2026, Npj Digital Medicine)",
+        "Benchmarking large language models for biomedical natural language processing applications and recommendations (2025, Nature Communications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://medicine.yale.edu/profile/hua-xu/",
+        "https://www.ohdsi.org/spotlight-hua-xu/"
+      ]
+    },
+    {
+      "name": "Robert Frank",
+      "department": "Linguistics, Computer Science (Secondary/Affiliated)",
+      "research_focus": "Computational models of language learning, formal languages in neural networks, Transformer architectures, sequence-to-sequence models",
+      "email": "robert.frank@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bobfrank1.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics at Yale (CLAY) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Formal language recognition by hard attention transformers: Perspectives from circuit complexity (2022, TACL)",
+        "Coloring the Blank Slate: Pre-training Imparts a Hierarchical Inductive Bias to Sequence-to-sequence Models (2021, Findings of ACL)",
+        "Sequence-to-Sequence Networks Learn the Meaning of Reflexive Anaphora (2020, CRAC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://bobfrank1.github.io/",
+        "https://ling.yale.edu/profile/robert-frank"
+      ]
+    },
+    {
+      "name": "Alex Wong",
+      "department": "Computer Science",
+      "research_focus": "Multimodal 3D reconstruction, Unsupervised depth estimation using VLM / text-to-image diffusion models, Vision-language",
+      "email": "alex.wong@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vision.cs.yale.edu/members/alex-wong/",
+      "google_scholar": "https://scholar.google.com/citations?user=K9_XuM8AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/39/6537-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "Iris: language can enhance monocular depth estimation (2025)",
+        "CLAP: Unsupervised 3D Representation Learning for Fusion 3D Perception via Curvature Sampling and Prototype Learning (2026, ICLR)",
+        "WeatherProof: leveraging CLIP-based language guidance for semantic segmentation maps (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://vision.cs.yale.edu/members/alex-wong/",
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/alex-wong"
+      ]
+    },
+    {
+      "name": "Anurag Khandelwal",
+      "department": "Computer Science",
+      "research_focus": "Computer Systems, Security, LLM side-channel attacks, Network memory for AI",
+      "email": "anurag.khandelwal@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://anuragkhandelwal.com",
+      "google_scholar": "https://scholar.google.com/citations?user=LlfHFqUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PromptCache, SCALO",
+      "funding": "NSF CAREER Award (MIND project, Athena AI Institute), NetApp Faculty Fellowship",
+      "sample_publications": [
+        "Wiretapping LLMs: Network side-channel attacks on interactive LLM services (2025, Cryptology ePrint)",
+        "Found in Translation: A Generative Language Modeling Approach to Memory Access Pattern Attacks (2025, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://anuragkhandelwal.com",
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/jia-grace"
+      ]
+    },
+    {
+      "name": "Yongshan Ding",
+      "department": "Computer Science",
+      "research_focus": "Quantum computing, LLMs for quantum architecture design, Unconventional Hardware Neural Architecture Search",
+      "email": "yongshan.ding@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/yongshan-ding",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Unconventional Hardware Neural Architecture Search (UH-NAS): an LLM-guided NAS framework (2026, ICLR/arXiv)",
+        "Quantum parameter reduction for fine-tuning LLMs (2025, ICLR)",
+        "UNLEASHING THE POTENTIAL OF LLMS FOR QUANTUM COMPUTING: A STUDY IN QUANTUM ARCHITECTURE DESIGN (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/pdf/2606.10294",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/7a9d48d13056b6b6a7f5bce1c3ba8f2d-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "name": "Zhong Shao",
+      "department": "Computer Science",
+      "research_focus": "LLM-based Automated Proof Generation, Formal Verification of System Software, Code auditing via LLMs",
+      "email": "zhong.shao@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/zhong-shao",
+      "website": "https://sites.google.com/view/fcai-lab/members",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "FCAI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Integrating Symbolic Methods and Large Language Models for Automated Theorem Proving (2025)",
+        "LLMs for repository-level code auditing (2025, POPL/arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/view/fcai-lab/members",
+        "https://arxiv.org/html/2508.18587v1"
+      ]
+    },
+    {
+      "name": "Ruzica Piskac",
+      "department": "Computer Science",
+      "research_focus": "Neurosymbolic Pipelines, LLM-guided specification mining, CourtReasoner, AI for Law",
+      "email": "ruzica.piskac@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.yale.edu/homes/piskac/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Yale Law School AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "CourtReasoner: Can LLM Agents Reason Like Judges? (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-founder of the Yale Law School AI Lab and co-teaches Law and Large Language Models. Department eligibility confirmed through engineering directory and personal site, but lacks an official Yale CS departmental directory staff page.",
+      "sources": [
+        "https://www.cs.yale.edu/homes/piskac/",
+        "https://engineering.yale.edu/research-and-faculty/faculty-directory/ruzica-piskac"
+      ]
+    },
+    {
+      "name": "Brian Scassellati",
+      "department": "Computer Science, Mechanical Engineering",
+      "research_focus": "Human-robot interaction, Zero-Knowledge Task Planning via LLM, Open-Ended Goal Inference through Actions and Language",
+      "email": "brian.scassellati@yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scazlab.yale.edu/people/brian-scassellati",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/32/818",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Robotics Lab",
+      "funding": "NSF Expedition on Socially Assistive Robotics, Office of Naval Research",
+      "sample_publications": [
+        "Towards Zero-Knowledge Task Planning via a Language-based Approach (2026, CoRR/ICRA)",
+        "Open-Ended Goal Inference through Actions and Language for Human-Robot Collaboration (2026, HRI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://scazlab.yale.edu/people/brian-scassellati",
+        "https://medicine.yale.edu/profile/brian-scassellati/"
+      ]
+    },
+    {
+      "name": "Daniel Rakita",
+      "department": "Computer Science",
+      "research_focus": "Task planning, Zero-Knowledge Task Planning using LLMs, Human-Robot interaction",
+      "email": "daniel.rakita@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/daniel-rakita",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/165/9994",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Office of Naval Research",
+      "sample_publications": [
+        "Towards Zero-Knowledge Task Planning via a Language-based Approach (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/abs/2601.03398",
+        "https://www.researchgate.net/profile/Daniel-Rakita"
+      ]
+    },
+    {
+      "name": "Julian Jara-Ettinger",
+      "department": "Psychology, Computer Science (Joint/Affiliated)",
+      "research_focus": "Computational social cognition, Theory of Mind with LLM-Augmented Inverse Planning, LLM reasoning",
+      "email": "julian.jara-ettinger@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://psychology.yale.edu/people/julian-jara-ettinger",
+      "website": "https://compdevlab.yale.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Cognition Lab",
+      "funding": null,
+      "sample_publications": [
+        "Towards Machine Theory of Mind with Large Language Model-Augmented Inverse Planning (2025)",
+        "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://psychology.yale.edu/people/julian-jara-ettinger",
+        "https://wti.yale.edu/profile/julian-jara-ettinger"
+      ]
+    },
+    {
+      "name": "Mark Gerstein",
+      "department": "Molecular Biophysics and Biochemistry, Statistics & Data Science, Computer Science (Secondary)",
+      "research_focus": "Biomedical data science, Bioinformatics, LLMs for genomics, BioNLP (Biomedical Natural Language Processing)",
+      "email": "mark@gersteinlab.org",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GersteinLab",
+      "funding": "NIH grant DA051906-04",
+      "sample_publications": [
+        "FAVOR-GPT: A knowledge-guided Large Language Model for multi-faceted variant functional annotation (2024, Bioinformatics)",
+        "MolLM: A Unified Language Model for Integrating Biomedical Text with 2D and 3D Molecular Representations (2024, Bioinformatics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://medicine.yale.edu/biomedical-data-science-fellowship/current-mentors/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11461909/"
+      ]
+    },
+    {
+      "name": "Y. Richard Yang",
+      "department": "Computer Science, Electrical Engineering",
+      "research_focus": "AI infrastructures for LLMs, Programmable networking",
+      "email": "yry@cs.yale.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.yale.edu/homes/yry/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Systems Lab",
+      "funding": "NSF Edge AI Institute",
+      "sample_publications": [
+        "Keynote: Scaling AI Infrastructures for Large Language Models (2025, ICIN)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research centers on network and AI infrastructure scaling for LLMs.",
+      "sources": [
+        "https://www.cs.yale.edu/homes/yry/",
+        "https://www.icin-conference.org/2025/keynotes/"
+      ]
+    },
+    {
+      "name": "John Lafferty",
+      "department": "Statistics and Data Science, Computer Science (Secondary)",
+      "research_focus": "Information Retrieval, Language Modeling approach to IR",
+      "email": "john.lafferty@yale.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://medicine.yale.edu/profile/john-lafferty/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Document language models, query models, and risk minimization for information retrieval (2001, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Pioneer in Language Modeling for IR, but recent NLP/LLM activity is unclear.",
+      "sources": [
+        "https://experts.illinois.edu/en/publications/model-based-feedback-in-the-language-modeling-approach-to-informa/"
+      ]
+    }
+  ]
+}

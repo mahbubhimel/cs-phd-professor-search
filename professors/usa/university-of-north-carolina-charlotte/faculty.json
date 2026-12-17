@@ -1,0 +1,395 @@
+{
+  "university": "University of North Carolina, Charlotte",
+  "short_name": "UNC Charlotte",
+  "country": "United States",
+  "domain": "charlotte.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Srijan Das",
+      "department": "Department of Computer Science",
+      "research_focus": "Video Representation Learning, Vision-Language Models (VLM), Robotic Vision, Embodied AI",
+      "email": "sdas24@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://srijandas07.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab co-director currently active in mentoring and publishing with PhD students",
+      "lab_or_projects": "Charlotte Vision Lab — Building multimodal AI and robotics systems that learn from everyday human behavior",
+      "funding": null,
+      "sample_publications": [
+        "LLAVIDAL: A Large Language Vision Model for Daily Activities of Living (2025, CVPR)",
+        "VisCoP, Ego2Exo VLM, 3D FaceShell, and DnA (2026, ECCV)",
+        "UniLACT: Depth-Aware RGB Latent Action Learning for Vision-Language-Action Models (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of Charlotte Vision Lab; published over 4 papers since 2024 in top venues like CVPR and ECCV on Vision-Language Models (VLMs) and Embodied AI, including recent works like UniLACT and LLAVIDAL.",
+      "sources": [
+        "https://srijandas07.github.io/",
+        "https://cci.charlotte.edu/directory/srijan-das/"
+      ]
+    },
+    {
+      "name": "Guanchu Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy AI, Foundation Models, LLM Evaluation, Reasoning, Routing",
+      "email": "gwang16@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://guanchuwang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The LLM Data Auditor: A Metric-oriented Survey on Quality and Trustworthiness in Evaluating Synthetic Data (2026, ICLR AIWILD)",
+        "Confident or Seek Stronger: Exploring Uncertainty-Based Small LM Routing From Benchmarking to Generalization (2025, NeurIPS)",
+        "Think Before You Prune: Self-Reflective Structured Pruning for Reasoning Language Models (2026, DAC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Newly appointed Assistant Professor (2025-2030); published 3 recent Tier A papers at ICLR 2026, NeurIPS 2025, and DAC 2026 on trustworthy AI and language models.",
+      "sources": [
+        "https://guanchuwang.github.io/",
+        "https://openreview.net/profile?id=~Guanchu_Wang1"
+      ]
+    },
+    {
+      "name": "Wenwen Dou",
+      "department": "Department of Computer Science",
+      "research_focus": "Visual Text Analytics, Natural Language Processing, LLM Explainability, NL2VIS",
+      "email": "wdou1@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://webpages.charlotte.edu/wdou1/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Ribarsky Center for Visual Analytics — Co-director",
+      "funding": "NSF — I/UCRC Phase II UNCC Site - Center for Visual and Decision Informatics (CVDI) 2018-2022",
+      "sample_publications": [
+        "Generating Analytic Specifications for Data Visualization from Natural Language Queries using Large Language Models (2024, IEEE VIS)",
+        "Visual Text Analytics and Topic Rose Tree (2013, IEEE TVCG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published recent works bridging Human-Computer Interaction (HCI), Visualization, and NLP, including a 2024 IEEE VIS NLVIZ workshop paper on LLM-based NL2VIS frameworks (NL4DV-LLM).",
+      "sources": [
+        "https://cci.charlotte.edu/directory/wenwen-dou/",
+        "https://leadershipscience.charlotte.edu/directory/wenwen-dou/"
+      ]
+    },
+    {
+      "name": "Wlodek Zadrozny",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Causality Extraction, LLMs, Deep Learning, Dialog Systems",
+      "email": "wzadrozn@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=PwdKImsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Wlodek_W_Zadrozny1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Causality extraction from text using deep learning methods",
+      "funding": null,
+      "sample_publications": [
+        "Causality Extraction from Medical Text Using Large Language Models (LLMs) (2025, Information)",
+        "Large Language Models (LLMs) and Causality Extraction from Text (2025, FLAIRS)",
+        "Advancing Medical Video Question Answering Through Large Language Models, Temporal Localization and Causal Reasoning (2024, MedVidQA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Flagged as 'Emeritus as of 1.1.26' on Google Scholar but maintains continuous publication of multiple LLM causality papers in 2024 and 2025; retained as active.",
+      "sources": [
+        "https://cci.charlotte.edu/directory/wlodek-zadrozny/",
+        "https://scholar.google.com/citations?user=PwdKImsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Chenglong Fu",
+      "department": "Department of Computer Science",
+      "research_focus": "Cyber-Physical Systems Security, Generative AI / LLMs for IoT Security",
+      "email": "chenglong.fu@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://webpages.charlotte.edu/cfu6/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Smart Home IoT Lab — Co-directs campus living-lab",
+      "funding": "UNC Charlotte Core Facilities Program — Building Customizable Large Language Model Services for Education and Research ($250K, 2024-2026)",
+      "sample_publications": [
+        "TAPAssure: Safe Automation in Smart Homes with LLMs and Formal Verification (2025, EAI SmartSP)",
+        "LLM-assisted physical invariant extraction for cyber-physical systems anomaly detection (2024, arXiv)",
+        "TAPChecker: Model Checking in Trigger-Action Rules Generation Using Large Language Models (2024, ACM CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies LLMs centrally to Internet of Things (IoT) security and automation verification; published 3 papers since 2024 in venues like ACM CCS and EAI SmartSP.",
+      "sources": [
+        "https://webpages.charlotte.edu/cfu6/",
+        "https://arxiv.org/html/2411.10918v1"
+      ]
+    },
+    {
+      "name": "Samira Shaikh",
+      "department": "Department of Computer Science; Joint with Cognitive Science and School of Data Science",
+      "research_focus": "Natural Language Processing, Computational Sociolinguistics, Conversational AI",
+      "email": "samirashaikh@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=IM-64IoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DARPA, ONR, ARO, NSF, AFRL — various NLP and Data Science grants",
+      "sample_publications": [
+        "A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective (2022, arXiv)",
+        "Can we generate shellcodes via natural language? An empirical study (2022, Automated Software Engineering)",
+        "MPC: A Multi-Party Chat Corpus for Modeling Social Phenomena in Discourse (2010, LREC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Also holds a role as Director of Data Science at Ally; maintains active university affiliations.",
+      "sources": [
+        "https://sds.charlotte.edu/directory/samira-shaikh/",
+        "https://scholar.google.com/citations?user=IM-64IoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Xiang Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical Time Series, Foundation Models, Multi-modal Learning, Graph Neural Networks",
+      "email": "xiang.zhang@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xiangzhang.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=YcwH0ioAAAAJ&hl=ja",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Charlotte Machine Learning Lab (CharMLab) — Director",
+      "funding": "NSF — CRII award on Self-Supervised Contrastive Representation Learning",
+      "sample_publications": [
+        "Medformer: A Multi-Granularity Patching Transformer for Medical Time-Series Classification (2024, NeurIPS)",
+        "Image Corruption-Inspired Membership Inference Attacks against Large Vision-Language Models (2024, EACL)",
+        "Large language models (LLMs) combined with tool learning (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Authored multiple recent Tier A papers in NeurIPS and ACL (2023-2024) focusing on medical foundation models and adversarial properties of large vision-language models.",
+      "sources": [
+        "https://xiangzhang.info/",
+        "https://charlotteml.github.io/"
+      ]
+    },
+    {
+      "name": "Dongsong Zhang",
+      "department": "Business Information Systems & Operations Management; Joint with Department of Computer Science and School of Data Science",
+      "research_focus": "Social Computing, Mental Health NLP, Social Media Analytics",
+      "email": "dzhang15@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://belkcollege.charlotte.edu/directory/dongsong-zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF, NIH, CDC, Google Inc.",
+      "sample_publications": [
+        "AI-powered Chatbots for Mental Health Support: Challenges, Concerns, and Research Issues (2025, AMCIS)",
+        "KETCH: A Knowledge-Enhanced Transformer-Based Approach to Suicidal Ideation Detection from Social Media Content (2024, Information Systems Research)",
+        "D-FaST: Cognitive Signal Decoding With Disentangled Frequency–Spatial–Temporal Attention (2024, IEEE TCDS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; CS Affiliate Professor and Executive Director of SDS. Published 2025 NLP paper at Americas Conference on Information Systems (AMCIS).",
+      "sources": [
+        "https://sds.charlotte.edu/directory/dongsong-zhang/",
+        "https://cci.charlotte.edu/directory/dongsong-zhang/"
+      ]
+    },
+    {
+      "name": "Lina Zhou",
+      "department": "Business Information Systems & Operations Management; Joint with School of Data Science",
+      "research_focus": "Chatbots and Mental Health, Generative AI Safety, Fake Review Detection",
+      "email": "lzhou8@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Chatbots and mental health: Insights into the safety of generative AI (2023, Journal of Consumer Psychology)",
+        "KETCH: A Knowledge-Enhanced Transformer-Based Approach to Suicidal Ideation Detection from Social Media Content (2024, Information Systems Research)",
+        "AI-powered Chatbots for Mental Health Support: Challenges, Concerns, and Research Issues (2025, AMCIS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in Business but actively conducts NLP/LLM applied research in mental health. Joint appt. Co-authored 2025 AMCIS (Americas Conference on Information Systems) paper.",
+      "sources": [
+        "https://www.researchgate.net/scientific-contributions/Lina-Zhou-2184558878"
+      ]
+    },
+    {
+      "name": "Benjamin J. Radford",
+      "department": "Political Science and Public Administration; Joint with School of Data Science",
+      "research_focus": "NLP, Anomaly Detection, Cyber Vulnerability via LLMs, Political Event Coding",
+      "email": "bradfor7@uncc.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://pages.charlotte.edu/bradfor7/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Software Vulnerability Detection Using Large Language Models (2023, ISSRE)",
+        "Automated Dictionary Generation for Political Event Coding (2021, Political Science Research and Methods)",
+        "Multitask Models for Supervised Protest Detection in Texts (2019, CLEF)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment with Data Science. Co-authored key LLM vulnerability detection papers.",
+      "sources": [
+        "https://pages.charlotte.edu/bradfor7/",
+        "https://cyberdna.charlotte.edu/benjamin-j-radford/"
+      ]
+    },
+    {
+      "name": "Bill Chu",
+      "department": "Software and Information Systems",
+      "research_focus": "Software Vulnerability Detection, Cybersecurity, Large Language Models",
+      "email": "billchu@charlotte.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cci.charlotte.edu/directory/bill-chu/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CyberDNA Center — Managing Director",
+      "funding": null,
+      "sample_publications": [
+        "Software Vulnerability Detection using Large Language Models (2023, ISSRE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied LLM domain. Official email omitted from directory profiles but affiliation is verified.",
+      "sources": [
+        "https://cyberdna.charlotte.edu/faculty-members/",
+        "https://www.researchgate.net/publication/375272438_Software_Vulnerability_Detection_using_Large_Language_Models"
+      ]
+    },
+    {
+      "name": "Minwoo Jake Lee",
+      "department": "Department of Computer Science",
+      "research_focus": "Reinforcement Learning, Human-AI Interactions",
+      "email": "minwoo.lee@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://webpages.charlotte.edu/mlee173",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Advised current PhD students like Benjamin Poole (RL & human feedback)",
+      "lab_or_projects": null,
+      "funding": "NSF, NIH",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline/Emerging intersection: Reinforcement Learning (RL) combined with Human-AI feedback loops relevant to LLM alignment strategies.",
+      "sources": [
+        "https://charlotteml.github.io/member/"
+      ]
+    },
+    {
+      "name": "Razvan Bunescu",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Biomedical Informatics",
+      "email": "rbunescu@charlotte.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://webpages.charlotte.edu/rbunescu/",
+      "google_scholar": "https://scholar.google.com/citations?user=fi4HWW8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF, NIH, US Air Force",
+      "sample_publications": [
+        "A Machine Learning Approach to Predicting Blood Glucose Levels for Diabetes Management (2014, AAAI Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy NLP researcher with highly cited older NLP works; current efforts appear more focused on applied ML and biomedical informatics.",
+      "sources": [
+        "https://cci.charlotte.edu/directory/razvan-bunescu/",
+        "https://webpages.charlotte.edu/rbunescu/"
+      ]
+    },
+    {
+      "name": "Min Shin",
+      "department": "Department of Computer Science",
+      "research_focus": "Human Language Processing, Natural Language Processing",
+      "email": "mcshin@charlotte.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cci.charlotte.edu/directory/min-shin/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Listed specifically under the 'Human Language Processing' research area on the official UNC Charlotte CS department research page (https://cci.charlotte.edu/departments/computer-science-cs/cs-research/), satisfying the stage 2A/2B borderline retention mandate despite lack of verified recent NLP publication strength.",
+      "sources": [
+        "https://cci.charlotte.edu/departments/computer-science-cs/cs-research/"
+      ]
+    },
+    {
+      "name": "Mohammad Atif",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Computational Linguistics",
+      "email": "amoham19@charlotte.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cci.charlotte.edu/directory/mohammad-farid-atif/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Listed specifically under the 'Human Language Processing' research area on the official UNC Charlotte CS department research page (https://cci.charlotte.edu/departments/computer-science-cs/cs-research/), satisfying the stage 2A/2B borderline retention mandate despite lack of verified recent NLP publication strength.",
+      "sources": [
+        "https://cci.charlotte.edu/departments/computer-science-cs/cs-research/"
+      ]
+    }
+  ]
+}

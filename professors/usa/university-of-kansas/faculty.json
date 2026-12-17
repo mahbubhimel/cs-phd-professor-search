@@ -1,0 +1,403 @@
+{
+  "university": "University of Kansas",
+  "short_name": "KU",
+  "country": "United States",
+  "domain": "ku.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Dongjie Wang",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Data-Centric AI, Large Language Models (LLM), LLM Agents, Automated Urban Planning",
+      "email": "wangdongjie@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wangdongjie100.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=K428NRsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — TA/RA positions available for motivated Ph.D. students (listed on personal page for Fall 2026/2027 cycle)",
+      "lab_or_projects": "AI for Data Editing (KDD 2025 Workshop) — hosting workshop on generative AI for data editing",
+      "funding": null,
+      "sample_publications": [
+        "RePrompT: Recurrent Prompt Tuning for Integrating Structured Electronic Health Record (EHR) Encoders with Large Language Models (2026, arXiv)",
+        "OntoFAR: Hierarchical Multi-Ontology Fusion Better Augments EHR Representation (2025, ICLR)",
+        "Human-instructed Deep Hierarchical Generative Learning for Automated Urban Planning (2023, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM and Agent-based research with top-tier submissions in 2025/2026.",
+      "sources": [
+        "https://research.ku.edu/people/dongjie-wang",
+        "https://wangdongjie100.github.io/",
+        "https://scholar.google.com/citations?user=K428NRsAAAAJ"
+      ]
+    },
+    {
+      "name": "Zijun Yao",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models (LLMs), AI-Generated Content (AIGC) Detection, Health Informatics",
+      "email": "zyao@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ittc.ku.edu/~zyao/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RA/TA positions available; actively recruiting self-motivated PhD students",
+      "lab_or_projects": "Harnessing Zero- and Few-Shot Predictive Capabilities of LLMs in Healthcare Analytics (KU Emerging Scholar Program 2024)",
+      "funding": "NSF: Enhancing Trust in Healthcare Decisions with Data-Resilient Learning Methods",
+      "sample_publications": [
+        "RePrompT: Recurrent Prompt Tuning for Integrating Structured Electronic Health Record (EHR) Encoders with Large Language Models (2026, arXiv)",
+        "AgentOS: From Application Silos to a Natural Language-Driven Data Ecosystem (2026, Preprint)",
+        "DLRover-LM: LLM Pre-Training Framework with Thousands of Accelerators in AntGroup (2026, ICDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mentions utilizing LLMs for AI-Generated Content (AIGC) detection and LLM-in-the-loop algorithm development as current core interests.",
+      "sources": [
+        "https://ittc.ku.edu/~zyao/",
+        "https://eecs.ku.edu/people/zijun-yao"
+      ]
+    },
+    {
+      "name": "Zitao Chen",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Trustworthy Machine Learning, LLM Security, Membership Inference Attacks, LLM Privacy",
+      "email": "zitaoc@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zitaoc.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=6-lD3OgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AttenMIA: LLM Membership Inference Attack through Attention Signals (2026, Preprint)",
+        "CatShift: Token-Only Dataset Inference for Large Language Models (2026, arXiv)",
+        "SOLID: A Secure On-Premises Deployment Framework for Semi-Open LLMs (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined KU in 2025. Prolific recent output (2025-2026) specifically targeting LLM safety, privacy, and membership inference attacks.",
+      "sources": [
+        "https://eecs.ku.edu/people/zitao-chen",
+        "https://zitaoc.github.io/",
+        "https://scholar.google.com/citations?user=6-lD3OgAAAAJ"
+      ]
+    },
+    {
+      "name": "Han Wang",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Trustworthy Machine Learning, LLM Privacy, Differential Privacy, Adversarial ML",
+      "email": "han.wang@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hwangcsiit.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=LI8-yJoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for undergraduate and masters in KU with strong mathematical and programming skills",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A differentially private framework for LLM (2025, CCS)",
+        "An {LLM-Assisted}{Easy-to-Trigger} backdoor attack on code completion models (2024, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core focus on AI privacy with explicit recent focus on large language models.",
+      "sources": [
+        "https://hwangcsiit.github.io/",
+        "https://eecs.ku.edu/people/han-wang"
+      ]
+    },
+    {
+      "name": "Bo Luo",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "AI Security, Trustworthy Machine Learning, Deepfake Defense, LLM-generated Content Detection",
+      "email": "bluo@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ittc.ku.edu/~bluo/",
+      "google_scholar": "https://scholar.google.com/citations?user=roY9L1oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — invites prospective students to drop an email if interested",
+      "lab_or_projects": "High Assurance and Secure Systems (HASS) Research Center — Center director",
+      "funding": "NSF CyberCorps: Scholarship for Service program at KU (PI)",
+      "sample_publications": [
+        "Benchmarking and detection of ChatGPT-generated text (2024, CCS)",
+        "SLM security/safety benchmarks (2026, ESORICS)",
+        "Proactive deepfake defense (2026, CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leading multiple recent top-tier papers directly addressing ChatGPT/LLM content detection and deepfake defenses.",
+      "sources": [
+        "https://www.ittc.ku.edu/~bluo/",
+        "https://eecs.ku.edu/people/bo-luo"
+      ]
+    },
+    {
+      "name": "Fengjun Li",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Adversarial Machine Learning, Generative AI Security, Deepfake Text Detection, Privacy-preserving ML",
+      "email": "fli@eecs.ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.ku.edu/people/fengjun-li",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Adversarial AI-Art: Understanding, Generation, Detection, and Benchmarking (2024, ESORICS)",
+        "CheckGPT: detecting LLM-generate academic writing (2023, arXiv/conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works closely with Bo Luo on CheckGPT and LLM-generated text detection.",
+      "sources": [
+        "https://eecs.ku.edu/people/fengjun-li",
+        "https://www.researchgate.net/profile/Fengjun-Li"
+      ]
+    },
+    {
+      "name": "Shian Wang",
+      "department": "Civil, Environmental & Architectural Engineering; Courtesy Appointment in Electrical Engineering and Computer Science",
+      "research_focus": "Order-Aware Hypergraph Retrieval-Augmented Generation (RAG), Language Models, Cyber-Physical Systems",
+      "email": "shian.wang@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ceae.ku.edu/people/shian-wang",
+      "google_scholar": "https://scholar.google.com/citations?user=hhec7jwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Knowledge Is Not Static: Order-Aware Hypergraph RAG for Language Models (2026, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Primary appointment outside CS, but courtesy appointment in EECS qualifies them. Recent 2026 core LLM paper (OKH-RAG).",
+      "sources": [
+        "https://ceae.ku.edu/people/shian-wang",
+        "https://arxiv.org/html/2604.12185v1"
+      ]
+    },
+    {
+      "name": "Alexandru G. Bardas",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Usable Security, LLMs for Cybersecurity Operations, Security Operations Centers (SOC)",
+      "email": "alexbardas@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ittc.ku.edu/~alexbardas/",
+      "google_scholar": "https://scholar.google.com/citations?user=ulpPgb0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-based SOC companion platform — co-creating LLM tools with cybersecurity practitioners",
+      "funding": "NSF CAREER: Security Operations Centers (SOC)",
+      "sample_publications": [
+        "A Sociotechnical, Practitioner-Centered Approach to Technology Adoption in Cybersecurity Operations: An LLM Case (2026, arXiv)",
+        "Fuzzing BusyBox: Leveraging LLM and Crash Reuse for Embedded Bug Unearthing (2024, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying LLMs deeply into practical cybersecurity SOC workflows.",
+      "sources": [
+        "https://www.ittc.ku.edu/~alexbardas/",
+        "https://arxiv.org/html/2604.21679v1"
+      ]
+    },
+    {
+      "name": "Heechul Yun",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Embedded Real-Time Systems, LLM Accelerator Development, LLMs for Mobile Task Automation",
+      "email": "heechul.yun@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fires.im/publications/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Mobilegpt: Augmenting LLM with human-like app memory for mobile task automation (2024, MobiCom)",
+        "An Agile Framework for Efficient LLM Accelerator Development and Model Inference (2024, ICCAD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research intersection focuses on deploying LLMs effectively on hardware/mobile systems.",
+      "sources": [
+        "https://eecs.ku.edu/people/heechul-yun",
+        "https://fires.im/publications/"
+      ]
+    },
+    {
+      "name": "Cuncong Zhong",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Bioinformatics, Protein Language Models, Machine Learning in Biology",
+      "email": "cczhong@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.ku.edu/people/cuncong-zhong",
+      "google_scholar": "https://scholar.google.com/citations?user=BIecQXQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award (2020) for developing new techniques to research and analyze microbes",
+      "sample_publications": [
+        "NbBayesLM: bayesian prediction of nanobody thermostability using protein language model (2026, Frontiers in Bioinformatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Utilizing specialized protein language models (PLMs).",
+      "sources": [
+        "https://eecs.ku.edu/people/cuncong-zhong",
+        "https://scholar.google.com/citations?user=BIecQXQAAAAJ"
+      ]
+    },
+    {
+      "name": "Sumaiya Shomaji",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Internet of Things (IoT) Cybersecurity, Deep Transformer Models for Bioinformatics, NLP for Environmental, Social, and Governance (ESG) Disclosures",
+      "email": "shomaji@ku.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://eecs.ku.edu/people/sumaiya-shomaji",
+      "website": "https://eecs.ku.edu/people/sumaiya-shomaji",
+      "google_scholar": "https://scholar.google.com/citations?user=97h8d4cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A machine learning and NLP pipeline for analyzing ESG and sustainability disclosures in the textile and apparel industry (2026, Scientific Reports)",
+        "MetaLLM: residue-wise metal ion prediction using deep transformer model (2023, IWBBIO)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Integrates NLP pipelines and transformer models into security and applied tracking.",
+      "sources": [
+        "https://eecs.ku.edu/people/sumaiya-shomaji",
+        "https://scholar.google.com/citations?user=97h8d4cAAAAJ"
+      ]
+    },
+    {
+      "name": "Dinesh Pal Mudaranthakam",
+      "department": "Biostatistics & Data Science",
+      "research_focus": "Medical NLP, Retrieval-Augmented Generation (RAG) LLMs for Clinical Trials, Biomedical Data Extraction",
+      "email": "dmudaranthakam@kumc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://edwardscampus.ku.edu/people/dinesh-pal-i-mudaranthakam",
+      "website": "https://www.researchgate.net/profile/Dinesh-Pal-Mudaranthakam",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Cancer Institute (supported RAG LLM research)",
+      "sample_publications": [
+        "Utilizing natural language processing to identify cancer-relevant publications at a National Cancer Institute-designated cancer center (2025, JAMIA Open)",
+        "Leveraging a RAG empowered LLM for Natural Language Processing on ClinicalTrials.gov (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Department is eligible via Data Science focus, actively publishing RAG and NLP implementations in healthcare.",
+      "sources": [
+        "https://www.researchgate.net/profile/Dinesh-Pal-Mudaranthakam",
+        "https://pubmed.ncbi.nlm.nih.gov/41394549/"
+      ]
+    },
+    {
+      "name": "Nayana Pampapura Madali",
+      "department": "Information Technology (School of Professional Studies)",
+      "research_focus": "Natural Language Processing, Social Media Misinformation, Large Language Models",
+      "email": "nayana@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://edwardscampus.ku.edu/people/nayana-pampapura-madali",
+      "google_scholar": "https://scholar.google.com/citations?user=tpdwVi8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Social Noise on Social Media and Users Perception of Global Warming (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Stated research interests explicitly include Large Language Models and NLP.",
+      "sources": [
+        "https://edwardscampus.ku.edu/people/nayana-pampapura-madali",
+        "https://directory.ku.edu/details/XQhnrEY2ORLAczh66UZ0ig"
+      ]
+    },
+    {
+      "name": "Morteza Hashemi",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Cloud and Edge Computing, LLM Edge Inference, Multimodal AI Healthcare Assistants",
+      "email": "mhashemi@ku.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.ku.edu/people/morteza-hashemi",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ASTA: Adaptive speech-to-action routing for LLMs at edge — balances on-device NLP vs cloud-based LLM processing",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Therapist: A RAG-Based Multimodal Behavioral Therapist as Healthcare Assistant (2024, GLOBECOM)",
+        "Bayes-Split-Edge: Bayesian Optimization for Constrained Collaborative Inference in Wireless Edge Systems (2024, SEC)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily a wireless edge researcher, but increasingly publishing on LLM edge routing and RAG healthcare systems.",
+      "sources": [
+        "https://eecs.ku.edu/people/morteza-hashemi",
+        "https://globecom2024.ieee-globecom.org/program/technical-program-day-2"
+      ]
+    },
+    {
+      "name": "Robert Fiorentino",
+      "department": "Linguistics",
+      "research_focus": "Neurolinguistics, Psycholinguistics, Computational Linguistics",
+      "email": "fiorentino@ku.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://linguistics.ku.edu/people/robert-fiorentino",
+      "website": "https://neuroling.ku.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neurolinguistics & Language Processing Lab — PI",
+      "funding": null,
+      "sample_publications": [
+        "Maternal Input Quality and Early Language Outcomes... A Longitudinal Analysis of Lexical and Syntactic Development (2025, BUCLD)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline/Legacy. Primarily a traditional psycholinguist, but co-supervises PhD students (e.g., Xinyi Wang) utilizing NLP and LLM-based analyses for discourse processing.",
+      "sources": [
+        "https://linguistics.ku.edu/faculty",
+        "https://neuroling.ku.edu/"
+      ]
+    }
+  ]
+}

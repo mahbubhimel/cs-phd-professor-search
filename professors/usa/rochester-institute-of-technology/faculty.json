@@ -1,0 +1,324 @@
+{
+  "university": "Rochester Institute of Technology",
+  "short_name": "RIT",
+  "country": "United States",
+  "domain": "rit.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Zhiqiang Tao",
+      "department": "School of Information",
+      "research_focus": "Large Language Models (LLMs), Large Vision-Language Models (LVLMs), Reliable Multimodal Understanding",
+      "email": "zxtics@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ztao.cc/",
+      "google_scholar": "https://scholar.google.com/citations?user=sEKglOkAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/135/5229",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly-motivated graduate (PhD/MS) and undergraduate students",
+      "lab_or_projects": "ZTao Group - VLA (Vision-Language-Action) for Autonomous Navigation",
+      "funding": "NSF, NIH, ARL awards; NVIDIA Academic Grant Program Award (2026)",
+      "sample_publications": [
+        "Self-Training Large Language and Vision Assistant for Medical Question Answering (2024, EMNLP)",
+        "Token Pruning for Efficient LVLM (2026, CVPR)",
+        "Visual Reasoning for LVLM (2026, ECCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core LVLM/LLM research with numerous top-tier publications in 2025-2026.",
+      "sources": [
+        "https://ztao.cc/",
+        "https://www.rit.edu/program-directory/6860412"
+      ]
+    },
+    {
+      "name": "Ashique KhudaBukhsh",
+      "department": "Department of Software Engineering",
+      "research_focus": "NLP, AI for Social Impact, LLM Bias Auditing, Misinformation, Hate Speech Detection",
+      "email": "khudabukhsh@mail.rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.cmu.edu/~akhudabu/",
+      "google_scholar": "https://scholar.google.com/citations?user=mWyMp38AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — lists current PhD students in his lab, implying active mentoring",
+      "lab_or_projects": "Social Insight Lab - Investigating LLM guardrails (PaLM 2) and misinformation",
+      "funding": "PI of the Social Insight Lab",
+      "sample_publications": [
+        "Down the Toxicity Rabbit Hole: A Framework to Bias Audit Large Language Models (2024, IJCAI)",
+        "A Survival Guide for Iranian Women... Participatory AI (2024, IJCAI)",
+        "For Women, Life, Freedom: A Participatory AI-Based Social Web Analysis (2023, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP researcher with a strong focus on LLM safety, bias, and computational social science.",
+      "sources": [
+        "https://www.se.rit.edu/~axkvse/index.html",
+        "https://www.rit.edu/computing/program-directory/327032"
+      ]
+    },
+    {
+      "name": "Cecilia Ovesdotter Alm",
+      "department": "Department of Psychology; Affiliated with CS and CIS",
+      "research_focus": "Computational Linguistics, Natural Language Processing, Affective Computing, Multimodal Sensing",
+      "email": "cecilia.o.alm@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.rit.edu/clasp/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Cecilia-Ovesdotter-Alm/118290409",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — oversees REU and actively mentors graduate students in computational linguistics",
+      "lab_or_projects": "Computational Linguistics and Speech Processing Lab",
+      "funding": "NSF REU Site: Computational Sensing for Human-centered AI",
+      "sample_publications": [
+        "FUSE - FrUstration and Surprise Expressions: A Subtle Emotional Multimodal Language Corpus (2024, LREC-COLING)",
+        "MULTICOLLAB: A Multimodal Corpus of Dialogues for Analyzing Collaboration and Frustration in Language (2024, LREC-COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Department of Psychology primary but directs the Computational Linguistics and Speech Processing Lab. Eligible.",
+      "sources": [
+        "https://www.rit.edu/academicaffairs/facultyscholarship/featured_faculty.php?year=2019&id=Cecilia-Alm",
+        "https://www.researchgate.net/lab/Cecilia-Ovesdotter-Alm-Lab"
+      ]
+    },
+    {
+      "name": "Christopher Homan",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Grammatical Error Correction, Machine Translation for Low-Resource Languages, Computational Social Science",
+      "email": "cmhvcs@rit.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.rit.edu/directory/cmhvcs-christopher-homan",
+      "website": "https://www.rit.edu/lpi/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Christopher_M._Homan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently advising PhD students (e.g., Deepak Pandita) in NLP",
+      "lab_or_projects": "Diversity-preserving supervised learning; Predicting public health risks from first-person narratives",
+      "funding": null,
+      "sample_publications": [
+        "Proceedings of the 3rd Workshop on Perspectivist Approaches to NLP (2024, LREC-COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP researcher with recent publications in MT (Machine Translation) and LLM evaluation.",
+      "sources": [
+        "https://www.rit.edu/lpi/",
+        "https://sites.google.com/view/deepakpandita/"
+      ]
+    },
+    {
+      "name": "Richard Zanibbi",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Search, Math Formula Graph Retrieval, Information Retrieval",
+      "email": "rxzvcs@rit.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.rit.edu/directory/rxzvcs-richard-zanibbi",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=k6xVb1QAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Richard_Zanibbi1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MathSeer: Creating a system to make finding mathematical information easier",
+      "funding": null,
+      "sample_publications": [
+        "Targeted Multi-Modal Passage Search for Molecules and their Synthesis Pathways (2025, SIGIR)",
+        "Math Formula Graph Retrieval Using Contrastive Learning Over Visual and Semantic Embeddings (2025, ICTIR)",
+        "Local and Global Graph Modeling with Edge-weighted Graph Attention Network for Handwritten Mathematical Expression Recognition (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on document analysis, OCR (Optical Character Recognition), and multimodal retrieval.",
+      "sources": [
+        "https://openreview.net/profile?id=~Richard_Zanibbi1",
+        "https://www.rit.edu/computing/phd-computing-and-information-sciences/research/artificial-intelligence"
+      ]
+    },
+    {
+      "name": "Alexander Ororbia",
+      "department": "Department of Computer Science",
+      "research_focus": "Neural Generative Coding, Brain-Inspired Reinforcement Learning, Language Models, Cognitive Science",
+      "email": "agovcs@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rit.edu/~ago/",
+      "google_scholar": "https://scholar.google.com/citations?user=IAFscrMAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/160/1683",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neural Adaptive Computing (NAC) Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "The neural coding framework for learning generative models (2022, Nature Communications)",
+        "Intrinsic Vicarious Conditioning for Deep Reinforcement Learning (2026, Preprint)",
+        "Enhancing Eye Feature Estimation from Event Data Streams through Adaptive Inference State Space Modeling (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on foundational/brain-inspired AI with applications to language models and generative AI.",
+      "sources": [
+        "https://www.researchgate.net/profile/Alexander-Ororbia",
+        "https://www.rit.edu/computing/program-directory/327089"
+      ]
+    },
+    {
+      "name": "Lingwei Chen",
+      "department": "School of Information",
+      "research_focus": "Trustworthy AI, LLM Security, NLP Security, Generative AI Security",
+      "email": "lwcics@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lgchen.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Lingwei-Chen-2081867581",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings: I am looking for self-motivated Ph.D. students to work with me on various cool projects",
+      "lab_or_projects": "Developing structured methods (e.g., GNNs (Graph Neural Networks), NLP, and LLMs) for practical security problems",
+      "funding": null,
+      "sample_publications": [
+        "When Signals Bend: Curvature-Guided Selective Graph Rewiring for Few-Shot Bot Detection (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on security intersections with NLP and LLMs.",
+      "sources": [
+        "https://lgchen.org/",
+        "https://www.researchgate.net/scientific-contributions/Lingwei-Chen-2081867581"
+      ]
+    },
+    {
+      "name": "Dukka KC",
+      "department": "Department of Computer Science",
+      "research_focus": "Protein Language Models, Bioinformatics, Deep Learning",
+      "email": "dkcvcs@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kclabmtu.github.io/team/",
+      "google_scholar": "https://scholar.google.com/citations?user=iyaxgQQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentoring multiple PhD students in the KC Lab",
+      "lab_or_projects": "KC Lab - Leveraging deep learning and protein language models to address biomedical challenges",
+      "funding": "NSF Grant Numbers 1901793, 2210356, 2215734",
+      "sample_publications": [
+        "CaLMPhosKAN: Prediction of General Phosphorylation Sites in Proteins via Fusion of Codon Aware Embeddings with Amino Acid Aware Embeddings (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research heavily relies on generative language models for bioinformatics (Protein LLMs).",
+      "sources": [
+        "https://kclabmtu.github.io/team/",
+        "https://www.rit.edu/computing/contact"
+      ]
+    },
+    {
+      "name": "Hakyung Sung",
+      "department": "Department of Psychology; Joint in Cognitive Science",
+      "research_focus": "Computational Linguistics, Corpus Linguistics, LLM Evaluation",
+      "email": "hksgla@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hksung.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=o-mWVF4AAAAJ",
+      "dblp_or_semantic_scholar": "https://aclanthology.org/people/hakyung-sung/unverified/",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating language models for syntactic tagging and parsing; ASC analyzer",
+      "funding": null,
+      "sample_publications": [
+        "UD-KSL Treebank v1.3: A semi-automated framework for aligning XPOS-extracted units with UPOS tags (2025, LAW-XIX)",
+        "Leveraging pre-trained language models for linguistic analysis: A case of argument structure constructions (2024)",
+        "ASC analyzer: A Python package for measuring argument structure construction usage in English texts (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in Cognitive Science. Focuses heavily on NLP. Personal website indicates a likely upcoming transition to Univ of Hawaii in mid-to-late 2026, but is currently active at RIT.",
+      "sources": [
+        "https://www.rit.edu/liberalarts/language-science-group",
+        "https://hksung.github.io/"
+      ]
+    },
+    {
+      "name": "Matt Huenerfauth",
+      "department": "School of Information",
+      "research_focus": "HCI (Human-Computer Interaction), Natural Language Processing, Accessibility, ASL (American Sign Language) Animation",
+      "email": "matt.huenerfauth@rit.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.rit.edu/directory/mphics-matt-huenerfauth",
+      "website": "https://huenerfauth.ist.rit.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Linguistic and Assistive Technologies Laboratory (LATLab)",
+      "funding": "NSF CAREER Award; Microsoft Artificial Intelligence for Accessibility (AI4A) grant",
+      "sample_publications": [
+        "A Dataset of Word-Complexity Judgements from Deaf and Hard-of-Hearing Adults for Text Simplification (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dean of the Golisano College of Computing and Information Sciences. Strong historical and active NLP/Accessibility work.",
+      "sources": [
+        "https://huenerfauth.ist.rit.edu/",
+        "https://www.sigaccess.org/welcome-to-sigaccess/leadership/"
+      ]
+    },
+    {
+      "name": "Reynold Bailey",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Sensing, Applied Visual Perception, Eye Tracking",
+      "email": "reynold.bailey@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-8964-9663",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimodal sensing and language analysis in collaboration with C. O. Alm",
+      "funding": null,
+      "sample_publications": [
+        "MULTICOLLAB: A Multimodal Corpus of Dialogues for Analyzing Collaboration and Frustration in Language (2024, LREC-COLING)",
+        "Deep Domain Adaptation: A Sim2Real Neural Approach for Improving Eye-Tracking Systems (2024, ACM CGIT)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Relevant due to active multimodal and dialogue collaboration research (e.g., MULTICOLLAB corpus).",
+      "sources": [
+        "https://orcid.org/0000-0001-8964-9663",
+        "https://www.rit.edu/computing/program-directory/327089"
+      ]
+    },
+    {
+      "name": "Justus Robertson",
+      "department": "School of Interactive Games and Media",
+      "research_focus": "Interactive Narrative, AI Agents, Human-Centered AI",
+      "email": "jjrigm@rit.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.justusrobertson.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-3836-717X",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Building AI agents that create dynamic interactive stories based on computational models of narrative theory",
+      "funding": null,
+      "sample_publications": [
+        "Automatic generation of text for match recaps using esport caster commentaries",
+        "Bardic: Generating multimedia narratives for game logs"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Borderline — applied domain. Focus is on generative narrative and game text generation. Recent publication venues mostly outside core NLP.",
+      "sources": [
+        "https://www.justusrobertson.com/",
+        "https://orcid.org/0000-0002-3836-717X"
+      ]
+    }
+  ]
+}

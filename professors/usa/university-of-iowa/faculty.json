@@ -1,0 +1,99 @@
+{
+  "university": "University of Iowa",
+  "short_name": "Iowa",
+  "country": "United States",
+  "domain": "uiowa.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-28",
+  "professor_count": 4,
+  "professors": [
+    {
+      "name": "Weiran Wang",
+      "department": "Computer Science",
+      "research_focus": "Audio comprehension within Large Language Models",
+      "email": "weiran-wang@uiowa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://weiranwang19.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=O9djN1AAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD openings available for Fall 2026",
+      "lab_or_projects": "FACET Team",
+      "funding": "Google",
+      "sample_publications": [
+        "Streaming RNN (Recurrent Neural Network)-Transducer by Non-autoregressive Decoding (2024, NAACL (North American Chapter of the Association for Computational Linguistics))",
+        "Representation Learning for Sequence Data with Deep Autoencoding Predictive Components (2021, ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": null,
+      "activity": null,
+      "notes": null,
+      "sources": [
+        "https://cs.uiowa.edu/people/weiran-wang"
+      ]
+    },
+    {
+      "name": "Rishab Nithyanand",
+      "department": "Computer Science",
+      "research_focus": "Auditing methodologies and recommendation systems",
+      "email": "rishab-nithyanand@uiowa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sparta.cs.uiowa.edu/people/rishab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPARTA Lab — Sentinels for Privacy-Aware and Responsible Technological Advancement",
+      "funding": null,
+      "sample_publications": [
+        "Apophanies or Epiphanies? How Auditing Methodologies Can Impact Our Understanding of YouTube's Recommendation Systems (2024, ICWSM (International AAAI Conference on Web and Social Media))",
+        "Pathways to Radical Misogyny: How Participation, Interaction, and Perception in Online Communities Increase Radical Behavior (2022, CSCW (Computer-Supported Cooperative Work and Social Computing))"
+      ],
+      "venue_tier": null,
+      "activity": null,
+      "notes": null,
+      "sources": []
+    },
+    {
+      "name": "Tyler Bell",
+      "department": "Engineering",
+      "research_focus": "Knowledge extraction from complex unstructured data, particularly in biomedical informatics",
+      "email": "tyler-bell@uiowa.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.uiowa.edu/directory/tyler-bell",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Iowa Initiative for Artificial Intelligence — Teaches 'HawkAI-C1: ChatGPT, Copilot, and Beyond'",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": null,
+      "notes": null,
+      "sources": []
+    },
+    {
+      "name": "Milan Sonka",
+      "department": "Engineering",
+      "research_focus": null,
+      "email": "milan-sonka@uiowa.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.uiowa.edu/directory/milan-sonka",
+      "website": "https://engineering.uiowa.edu/directory/milan-sonka",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Iowa Initiative for Artificial Intelligence (IIAI) — Director",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": null,
+      "notes": null,
+      "sources": []
+    }
+  ]
+}

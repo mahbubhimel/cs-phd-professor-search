@@ -1,0 +1,321 @@
+{
+  "university": "University of Tasmania",
+  "short_name": "UTAS",
+  "country": "Australia",
+  "domain": "utas.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Xiwei (Sherry) Xu",
+      "department": "CSIRO Data61 (Adjunct Professor at School of Information and Communication Technology)",
+      "research_focus": "Foundation Models, Large Language Models (LLM), Retrieval-Augmented Generation (RAG), AI Agents, Software Engineering for AI",
+      "email": "xiwei.xu@data61.csiro.au",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://people.csiro.au/X/S/Xiwei-Xu",
+      "google_scholar": "https://scholar.google.com/citations?user=CdWzzhoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/12/3597-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible AI Pattern Catalogue; Data Lifecycle Copilot Project",
+      "funding": "CSIRO CERC Postdoctoral Fellowship (2021-2023) / CSIRO Julius Career Award (2019-2022)",
+      "sample_publications": [
+        "Foundation Models for Anomaly Detection: Vision and Challenges (2025, AI Magazine)",
+        "Architectural Patterns for Designing Quantum Artificial Intelligence Systems (2025, Journal of Systems and Software)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: CSIRO Data61 Principal Research Scientist and UTAS Adjunct Professor.",
+      "sources": [
+        "https://people.csiro.au/X/S/Xiwei-Xu",
+        "https://www.computer.org/csdl/magazine/co/2025/06/11014280/26WY0oCyjqo"
+      ]
+    },
+    {
+      "name": "Quan Bai",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Multi-agent systems, Agentic AI, LLM-driven Bots Detection, Text Summarisation",
+      "email": "quan.bai@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Quan.Bai",
+      "google_scholar": "https://scholar.google.com/citations?user=V6p5hfkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/26/4097-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for a PhD project investigating large multimodal AI systems (LLMs/VLMs - Vision-Language Models) for geological materials (deadline Oct 1, 2026).",
+      "lab_or_projects": "Automated interpretation of geological materials using multimodal AI systems",
+      "funding": "ARC Discovery / UTAS research funding (Secured over $4.3M AUD historically)",
+      "sample_publications": [
+        "LLM-BotGuard: A Novel Framework for Detecting LLM-Driven Bots With Mixture of Experts and Graph Neural Networks (2025, IEEE Transactions on Computational Social Systems)",
+        "Focus-Based Text Summarisation with Hybrid Embeddings (2022, AI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong current recruitment signal for LLM/VLM research.",
+      "sources": [
+        "https://discover.utas.edu.au/Quan.Bai",
+        "https://www.utas.edu.au/research/degrees/available-projects?id=12105"
+      ]
+    },
+    {
+      "name": "Wenli Yang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Generative AI, Large Language Models (LLM), Explainable AI, Knowledge Representation, Multimodal Learning",
+      "email": "yang.wenli@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/yang.wenli",
+      "google_scholar": "https://scholar.google.com/citations?user=4lLJBYIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing AI models integrating LLMs with structured knowledge bases and RAG",
+      "funding": "Natural Hazards Research Australia — Feasibility study for RAG-based LLM chatbot",
+      "sample_publications": [
+        "A Comprehensive Survey on Integrating Large Language Models with Knowledge-Based Methods (2026, Knowledge-Based Systems)",
+        "Adapting GenAI Strategies: Understanding Models, Aims, and Challenges in Different Targeted Data and Domains (2025, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in LLM and GenAI research spanning 2025-2026.",
+      "sources": [
+        "https://discover.utas.edu.au/yang.wenli",
+        "https://www.researchgate.net/publication/388395627_A_Comprehensive_Survey_on_Integrating_Large_Language_Models_with_Knowledge-Based_Methods"
+      ]
+    },
+    {
+      "name": "Byeong Ho Kang",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Expert Systems, Agentic AI, NLP, Language Models, Hybrid AI",
+      "email": "Byeong.Kang@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Byeong.Kang",
+      "google_scholar": "https://scholar.google.com/citations?user=QC1WpRAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/95/118",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-assisted Vector Database (VDB) meta-data management and NLP integration",
+      "funding": "Australian Antarctic Division ($120,000) - AI-assisted meta-data management",
+      "sample_publications": [
+        "A comprehensive survey on integrating large language models with knowledge-based methods (2026, Knowledge-Based Systems)",
+        "Trustworthy Orchestration Artificial Intelligence by the Ten Criteria with Control-Plane Governance (2025, arXiv)",
+        "Intelligent Conversation System using Multiple Classification Ripple Down Rules and Conversational Context (2018, Expert Systems with Applications)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Senior faculty member deeply involved in integrating LLMs with knowledge bases.",
+      "sources": [
+        "https://discover.utas.edu.au/Byeong.Kang",
+        "https://scholar.google.com/citations?user=QC1WpRAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Soonja Yeom",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Natural Language Processing (NLP), Multilingual Information Extraction, Affective Computing, Generative AI",
+      "email": "Soonja.Yeom@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Soonja.Yeom",
+      "google_scholar": "https://scholar.google.com/citations?user=-1wbVCUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising MS/PhD students; active projects in generative AI and education.",
+      "lab_or_projects": "Multilingual Information Extraction using LLMs/NLP",
+      "funding": null,
+      "sample_publications": [
+        "A Smart Framework for Multilingual Information Extraction (2024, International Conference on Convergent and Smart Systems)",
+        "Adapting GenAI Strategies: Understanding Models, Aims, and Challenges in Different Targeted Data and Domains (2025, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Actively co-authoring multiple recent papers on GenAI and LLM NLP applications.",
+      "sources": [
+        "https://discover.utas.edu.au/Soonja.Yeom",
+        "https://www.researchgate.net/lab/Soonja-Yeom-Lab"
+      ]
+    },
+    {
+      "name": "James Montgomery",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "NLP for Electronic Health Records, Open Relation Extraction, Information Extraction",
+      "email": "James.Montgomery@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/James.Montgomery",
+      "google_scholar": "https://scholar.google.com/citations?user=vXDUGU8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/78/977",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP applications for risk assessment in clinical narratives",
+      "funding": null,
+      "sample_publications": [
+        "Using Natural Language Processing to Predict Risk in Electronic Health Records (2024, Stud Health Technol Inform)",
+        "Unsupervised Pretraining Approach for Open Relation Extraction (2024, Authorea Preprints)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works at the intersection of applied NLP and health/medical informatics.",
+      "sources": [
+        "https://discover.utas.edu.au/James.Montgomery",
+        "https://pubmed.ncbi.nlm.nih.gov/38269874/"
+      ]
+    },
+    {
+      "name": "Israel Fianyi",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Natural Language Processing (NLP), Multilingual Information Extraction, Deep Learning, Cybersecurity",
+      "email": "israel.fianyi@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Israel.Fianyi",
+      "google_scholar": "https://scholar.google.com/citations?user=AtbMW2YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cross-domain and Cross-lingual Transfer Learning for NLP",
+      "funding": null,
+      "sample_publications": [
+        "A Smart Framework for Multilingual Information Extraction (2024, International Conference on Convergent and Smart Systems)",
+        "Unsupervised Pretraining Approach for Open Relation Extraction (2024, Authorea Preprints)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent active publications focusing on LLM-era architectures (Attention-sequence Bidirectional Long Short-Term Memory [ABiLSTM], unsupervised pretraining).",
+      "sources": [
+        "https://trls.org.au/about/",
+        "https://www.researchgate.net/profile/Israel-Fianyi"
+      ]
+    },
+    {
+      "name": "Adnan Rafique",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Natural Language Processing (NLP), Fake News Detection, Generative Models, Hate Speech Detection",
+      "email": "Adnan.Rafique@utas.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://discover.utas.edu.au/Adnan.Rafique",
+      "website": "https://discover.utas.edu.au/Adnan.Rafique",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative Models to enhance content authenticity assessment",
+      "funding": null,
+      "sample_publications": [
+        "Roman urdu hate speech detection using hybrid machine learning models and hyperparameter optimization (2024, Scientific Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Listed as PhD Researcher / Academic Staff since 2025. Strong ongoing NLP/LLM focus. While his direct email is unpublished, prospective PhD students targeting the 2026 deadline should contact him via the ICT department administrative desk (ict.admin@utas.edu.au) or through his official UTAS directory profile contact form at https://discover.utas.edu.au/Adnan.Rafique.",
+      "sources": [
+        "https://discover.utas.edu.au/Adnan.Rafique",
+        "https://pubmed.ncbi.nlm.nih.gov/39562608/"
+      ]
+    },
+    {
+      "name": "David Herbert",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Conversational Agents (Chatbots), Natural Language Understanding, Generative AI",
+      "email": "David.Herbert@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/David.Herbert",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes co-supervising Master's/PhD students investigating generative AI",
+      "lab_or_projects": "Evaluating Conversational Agents and GenAI's cybersecurity impacts",
+      "funding": null,
+      "sample_publications": [
+        "Adapting GenAI Strategies: Understanding Models, Aims, and Challenges in Different Targeted Data and Domains (2025, IEEE Access)",
+        "Intelligent Conversation System using Multiple Classification Ripple Down Rules and Conversational Context (2018, Expert Systems with Applications)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "ICT Cybersecurity Coordinator researching GenAI impacts and chatbots.",
+      "sources": [
+        "https://discover.utas.edu.au/David.Herbert",
+        "https://www.researchgate.net/profile/David-Herbert-2"
+      ]
+    },
+    {
+      "name": "Muhammad Bilal Amin",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Distributed Systems, LLM Integration with Knowledge Bases",
+      "email": "Bilal.Amin@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Bilal.Amin",
+      "google_scholar": "https://scholar.google.com/citations?user=gIJoJlcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile states 'welcomes inquiries from potential candidates'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A comprehensive survey on integrating large language models with knowledge-based methods (2026, Knowledge-Based Systems)",
+        "Trustworthy Orchestration Artificial Intelligence by the Ten Criteria with Control-Plane Governance (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Primary background in distributed systems/software architecture, but recently co-authoring core LLM papers.",
+      "sources": [
+        "https://discover.utas.edu.au/Bilal.Amin",
+        "https://scholar.google.com/citations?user=gIJoJlcAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Shuxiang Xu",
+      "department": "School of Information and Communication Technology",
+      "research_focus": "Deep Learning, NLP, Text Representation, Computer Vision",
+      "email": "Shuxiang.Xu@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Shuxiang.Xu",
+      "google_scholar": "https://scholar.google.com/citations?user=t7JahsUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile states 'If you are interested in studying for a research degree, please contact Shuxiang'",
+      "lab_or_projects": "Machine Learning and Deep Learning applications",
+      "funding": "UTAS internal funding - A Machine Learning Approach for Predicting the Locations of Tasmanian Threatened Plant Species",
+      "sample_publications": [
+        "Contextualised Text Representation for Fake Review Detection (2021, arXiv)",
+        "Deep shared learning and attentive domain mapping for cross-domain recommendation (2024, User Modeling and User-Adapted Interaction)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Lists NLP as a core field of research, though recent heavy activity skews toward ML and recommender systems.",
+      "sources": [
+        "https://discover.utas.edu.au/Shuxiang.Xu",
+        "https://www.researchgate.net/profile/Shuxiang-Xu"
+      ]
+    },
+    {
+      "name": "Joel Scanlan",
+      "department": "Faculty of Law / School of Information and Communication Technology",
+      "research_focus": "Cybersecurity, Applied NLP for Risk Prediction, Machine Learning",
+      "email": "Joel.Scanlan@utas.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.utas.edu.au/Joel.Scanlan",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CSAM (Child Sexual Abuse Material) Deterrence Centre (working with industry partners to implement safety by design)",
+      "funding": "Jesuit Social Services ($799,590) - The CSAM Message Centre",
+      "sample_publications": [
+        "Using Natural Language Processing to Predict Risk in Electronic Health Records (2024, Stud Health Technol Inform)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment: primary profile says Adjunct Senior Lecturer in Law, but has CS PhD, teaches in ICT, and publishes applied NLP.",
+      "sources": [
+        "https://discover.utas.edu.au/Joel.Scanlan",
+        "https://www.researchgate.net/profile/Joel-Scanlan"
+      ]
+    }
+  ]
+}

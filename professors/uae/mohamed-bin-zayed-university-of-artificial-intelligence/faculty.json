@@ -1,0 +1,1044 @@
+{
+  "university": "Mohamed bin Zayed University of Artificial Intelligence",
+  "short_name": "MBZUAI",
+  "country": "United Arab Emirates",
+  "domain": "mbzuai.ac.ae",
+  "collected": "2026-07-03",
+  "professor_count": 39,
+  "professors": [
+    {
+      "name": "Preslav Nakov",
+      "department": "Natural Language Processing",
+      "research_focus": "Fake news detection, fact-checking, disinformation, LLM hallucinations, machine-generated text detection, Arabic LLMs (Jais).",
+      "email": "preslav.nakov@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/preslav-nakov/",
+      "google_scholar": "https://scholar.google.com/citations?user=3600-1510",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Tanbih / Jais LLM / LLM360 — fact-checking and open-source Arabic-centric LLMs.",
+      "funding": "Tanbih project (collaboration with MIT); LLM360 / Jais family model leadership.",
+      "sample_publications": [
+        "Jais and jais-chat: Arabic-centric foundation and instruction-tuned open generative large language models (2023, arXiv)",
+        "FinChain : A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning (2026, ACL)",
+        "DP-Fusion: Token-Level Differentially Private Inference for Large Language Models (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Chair of NLP.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/preslav-nakov/",
+        "https://apac.wiley.com/contributor/dr-preslav-nakov",
+        "https://orcid.org/0000-0002-3600-1510"
+      ]
+    },
+    {
+      "name": "Timothy Baldwin",
+      "department": "Natural Language Processing",
+      "research_focus": "Natural language processing, deep learning, algorithmic fairness, computational social science, social media analytics.",
+      "email": "timothy.baldwin@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/timothy-baldwin/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Are Human-Like Internally (2025, arXiv)",
+        "LLM360: Towards Fully Transparent Open-Source LLMs (2024, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Provost of MBZUAI; senior leadership role may limit supervision capacity.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/timothy-baldwin/",
+        "https://www.computerspeak.co/p/inside-the-worlds-first-ai-university"
+      ]
+    },
+    {
+      "name": "Fahad Shahbaz Khan",
+      "department": "Computer Vision",
+      "research_focus": "Vision-Language Models (VLMs), Multimodal LLMs, pixel grounding, object detection, remote sensing.",
+      "email": "fahad.khan@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/fahadkhans/home",
+      "google_scholar": "https://scholar.google.com/citations?user=zvaeYnUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GLaMM / GeoChat — Developing grounded large multimodal models and geospatial VLMs.",
+      "funding": null,
+      "sample_publications": [
+        "GLaMM: Pixel Grounding Large Multimodal Model (2024, CVPR)",
+        "GeoChat: Grounded Large Vision-Language Model for Remote Sensing (2024, CVPR)",
+        "All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages (ALM-Bench) (2025, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Department Chair of Computer Vision.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/fahad-khan/",
+        "https://sites.google.com/view/fahadkhans/home",
+        "https://arxiv.org/html/2506.07032v3"
+      ]
+    },
+    {
+      "name": "Salman Khan",
+      "department": "Computer Vision",
+      "research_focus": "Vision-language models, geospatial AI, multimodal AI, climate foundation models.",
+      "email": "salman.khan@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://salman-h-khan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=M59O9lkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BiMediX / GeoChat+ — Bilingual medical LMMs and temporal remote sensing VLMs.",
+      "funding": "Meta Llama Impact Innovation Award (2024); Google Research Award; ADIA Lab; Silal and ADQ project grants.",
+      "sample_publications": [
+        "GeoChat: Grounded Large Vision-Language Model for Remote Sensing (2024, CVPR)",
+        "GLaMM: Pixel Grounding Large Multimodal Model (2024, CVPR)",
+        "LlamaV-o1: Rethinking Step-by-Step Visual Reasoning in LLMs (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://salman-h-khan.github.io/",
+        "https://mbzuai.ac.ae/study/faculty/salman-khan/",
+        "https://www.adialab.ae/bios/dr-salman-khan"
+      ]
+    },
+    {
+      "name": "Hisham Cholakkal",
+      "department": "Computer Vision",
+      "research_focus": "Multimodal large language models (LMMs), healthcare foundation models, omnimodal AI companions.",
+      "email": "hisham.cholakkal@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/hisham-cholakkal/",
+      "google_scholar": "https://scholar.google.com/citations?user=bZ3YBRcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Project OMER / LLMVoX — Equipping LLMs with real-time text-to-speech for multimodal conversational assistants.",
+      "funding": "Meta Llama Impact Innovation Award (2024), NVIDIA Academic Grant (2025), Meta Regional Research Grant (2025).",
+      "sample_publications": [
+        "MAviS: An Audio-visual Conversational Assistant for Avian Species (2025, EMNLP)",
+        "LLM post-training: A deep dive into reasoning large language models (2025, arXiv)",
+        "Xraygpt: Chest radiographs summarization using large medical vision-language models (2024, BioNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/hisham-cholakkal/",
+        "https://mbzuai.ac.ae/news/text-to-speech-system-brings-real-time-speech-to-llms/"
+      ]
+    },
+    {
+      "name": "Qirong Ho",
+      "department": "Machine Learning",
+      "research_focus": "Software systems for industrialization of machine learning, LLM serving systems, efficient deep learning infrastructure, AI Operating Systems.",
+      "email": "qirong.ho@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/qirong-ho/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Operating System (AIOS) / K2 Think Platform — Building systems to improve compute efficiency of GPUs for LLM training and reasoning.",
+      "funding": "CASL Open-Source Consortium; Petuum Inc. (Co-founder & CTO).",
+      "sample_publications": [
+        "LLM360: Towards Fully Transparent Open-Source LLMs (2024, COLM)",
+        "Pollux: Co-adaptive cluster scheduling for goodput-optimized deep learning (2021, OSDI)",
+        "Improving through argument: A symbolic approach to fake news detection (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/qirong-ho/",
+        "https://jianshu-she.github.io/",
+        "https://www.computerspeak.co/p/inside-the-worlds-first-ai-university"
+      ]
+    },
+    {
+      "name": "Martin Takáč",
+      "department": "Machine Learning",
+      "research_focus": "Optimization algorithms, scientific AI, reliable LLM reasoning, multi-agent systems, prompting.",
+      "email": "martin.takac@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mtakac.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively lists 'Join' options on personal website. Centralized Fall intake opens Sept; priority deadline Nov 15, final Dec 15.",
+      "lab_or_projects": "LLM Reasoning Lab — Reasoning, prompting, multi-agent systems, and evaluation.",
+      "funding": "U.S. NSF TRIPODS Institute grant; Weizmann Institute of Science partnerships.",
+      "sample_publications": [
+        "CoRe: Collaborative Reasoning via Cross Teaching (2026, ICML)",
+        "Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive Potential Energy (2026, ICML Workshop)",
+        "Value-Gradient Hypothesis of RL for LLMs (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Dean for Academic Affairs and Deputy Department Chair of ML.",
+      "sources": [
+        "https://mtakac.com/",
+        "https://mbzuai.ac.ae/study/faculty/martin-takac/",
+        "https://www.researchgate.net/profile/Martin-Takac-2"
+      ]
+    },
+    {
+      "name": "Le Song",
+      "department": "Machine Learning",
+      "research_focus": "AI for Science, protein language models, multiscale foundation models for biology, reasoning LLMs.",
+      "email": "le.song@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dasongle.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-Driven Digital Organism (AIDO) — Developing a 100-billion parameter protein language model and multiscale foundation models.",
+      "funding": "GenBio AI (CTO).",
+      "sample_publications": [
+        "A Comprehensive Survey of Multimodal LLMs for Scientific Discovery (2025, VLM4RWD)",
+        "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners (2026, ICLR)",
+        "Accurate RNA 3D Structure Prediction via Language Model-Augmented AlphaFold 3 (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dasongle.github.io/",
+        "https://deeplearn.irdta.eu/2026/blog/speakers/le-song/",
+        "https://openreview.net/profile?id=~Le_Song1"
+      ]
+    },
+    {
+      "name": "Salem Lahlou",
+      "department": "Machine Learning",
+      "research_focus": "LLM reasoning, Generative Flow Networks (GFlowNets, a class of generative models based on flow networks for probabilistic modeling), sample-efficient reinforcement learning, AI for science.",
+      "email": "salem.lahlou@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lahlou.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students section explicitly states to apply to MBZUAI and mention him as supervisor after reaching out by email. Deadlines: Nov 15/Dec 15.",
+      "lab_or_projects": "GFlowNets and LLM Reasoning / torchgfn library.",
+      "funding": "MBZUAI research grant (PI) for advancing GFlowNet research; Co-PI on EnergyAI flagship research project.",
+      "sample_publications": [
+        "CoRe: Collaborative Reasoning via Cross Teaching (2026, ICML)",
+        "FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning (2026, ACL)",
+        "Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://lahlou.org/",
+        "https://mbzuai.ac.ae/study/faculty/salem-lahlou/",
+        "https://lahlou.org/assets/files/CV.pdf"
+      ]
+    },
+    {
+      "name": "Nils Lukas",
+      "department": "Machine Learning",
+      "research_focus": "Machine learning security, privacy in large language models, LLM jailbreak attacks, deep neural network watermarking to detect machine-generated content.",
+      "email": "nils.lukas@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/nils-lukas/",
+      "google_scholar": "https://scholar.google.com/citations?user=fmlEab4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy ML systems — Auditing differentially private language models and watermarking methods.",
+      "funding": null,
+      "sample_publications": [
+        "SPIRIT: Patching Speech Language Models against Jailbreak Attacks (2025, EMNLP)",
+        "DP-Fusion: Token-Level Differentially Private Inference for Large Language Models (2026, ICLR)",
+        "Analyzing Leakage of Personally Identifiable Information in Language Models (2023, IEEE S&P)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/nils-lukas/",
+        "https://scholar.google.com/citations?user=fmlEab4AAAAJ",
+        "https://uwaterloo.ca/computer-science/news/nils-lukas-receives-waterloos-2024-alumni-gold-medal"
+      ]
+    },
+    {
+      "name": "Zhiqiang Shen",
+      "department": "Machine Learning",
+      "research_focus": "Vision-language models (VLMs), parameter-efficient fine-tuning, large language models, knowledge distillation.",
+      "email": "zhiqiang.shen@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhiqiangshen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=DGr0fVoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly states on personal page: 'Multiple positions are available, including PhD... Please send me your CV'. Fall intake priority deadline Nov 15.",
+      "lab_or_projects": "VILA Lab — Ongoing projects include MBZUAI-LLM Project (SlimPajama-DC, Mobile-MMLU, LLM360) and OptiML.",
+      "funding": null,
+      "sample_publications": [
+        "LLM360: Towards Fully Transparent Open-Source LLMs (2024, COLM)",
+        "Time Blindness: Why Video-Language Models Can't See What Humans Can? (2026, CVPR)",
+        "Weakly Supervised Dense Video Captioning (CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zhiqiangshen.com/",
+        "https://mbzuai.ac.ae/study/faculty/zhiqiang-shen/",
+        "https://mbzuai.ac.ae/news/a-new-approach-to-improve-vision-language-models/"
+      ]
+    },
+    {
+      "name": "Imran Razzak",
+      "department": "Computer Vision",
+      "research_focus": "Multimodal AI in healthcare, vision-language models for clinical reasoning, radiology report generation, spatial grounding, medical VQA.",
+      "email": "imran.razzak@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://imranrazzak.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly looking for 'PhD students and postdocs for Medical Foundation Models, VLMs for clinical reasoning' on personal page. Fall priority deadline Nov 15.",
+      "lab_or_projects": "GenMI (Generative AI for Genomics and Medical Imaging) — Building multimodal AI systems (vision + language) for clinical reasoning.",
+      "funding": "Over $15 million in funding; GenMI research lab leader.",
+      "sample_publications": [
+        "Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning (2025, NeurIPS)",
+        "SelfAI: Building a Self-Training AI System with LLM Agents (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Listed under Computational Biology/Computer Vision.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/imran-razzak/",
+        "https://imranrazzak.github.io/",
+        "https://openreview.net/profile?id=~Imran_Razzak2"
+      ]
+    },
+    {
+      "name": "Abdalla Swikir",
+      "department": "Robotics",
+      "research_focus": "Vision-Language-Action (VLA) models, LLMs for behavior tree generation, robot task planning, safe learning for control.",
+      "email": "Abdalla.Swikir@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.airocslab.com/people.html",
+      "google_scholar": "https://scholar.google.com/citations?user=SRX1SmMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AIRoCS Lab — Vision-Language-Action models and safe multi-robot control.",
+      "funding": null,
+      "sample_publications": [
+        "LLM-as-BT-Planner: Leveraging LLMs for behavior tree generation in robot task planning (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/abdalla-swikir/",
+        "https://scholar.google.com/citations?user=SRX1SmMAAAAJ",
+        "https://www.airocslab.com/people.html"
+      ]
+    },
+    {
+      "name": "Dezhen Song",
+      "department": "Robotics",
+      "research_focus": "Vision-Language-Action (VLA) models, robot perception, visual navigation, geometrically-aware vision encoders for embodied AI.",
+      "email": "dezhen.song@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/dezhen-song/",
+      "google_scholar": "https://scholar.google.com/citations?user=jdSlREMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing LLMs/VLA models for natural robotic interaction and zero-shot generalization across viewpoint shifts.",
+      "funding": null,
+      "sample_publications": [
+        "GeoAware-VLA: Implicit Geometry Aware Vision-Language-Action Model (2026, arXiv)",
+        "Encoder-Camera-Ground Penetrating Radar Sensor Fusion (2021, T-RO)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vice Provost for Student and Postdoctoral Affairs; leadership role may limit supervision bandwidth.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/dezhen-song/",
+        "https://arxiv.org/html/2509.14117v4",
+        "https://mbzuai.ac.ae/news/at-robotics-take-off-moment-dezhen-song-is-helping-shape-the-future-at-mbzuai/"
+      ]
+    },
+    {
+      "name": "Gus Xia",
+      "department": "Machine Learning",
+      "research_focus": "Music AI, controlling and fine-tuning music LLMs, foundation models for music generation, interpretability and human-centered LLM-agent UI.",
+      "email": "gus.xia@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.musicxlab.com/members/gus/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly states 'I am always looking for passionate, self-motivated students to join Music X Lab'. Centralized Fall intake opens Sept, priority deadline Nov 15.",
+      "lab_or_projects": "Music X Lab — Projects include 'Foundation models and benchmarks (MERT, MARBLE)' and 'Controlling and fine-tuning music LLMs'.",
+      "funding": null,
+      "sample_publications": [
+        "A Multimodal Framework For Automated Background Music Generation In Japanese Manga Using Large Language Models (2026, IJFMA)",
+        "Audio-to-symbolic Arrangement via Cross-modal Music Representation Learning (2022, ICASSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.musicxlab.com/members/gus/",
+        "https://mbzuai.ac.ae/study/faculty/dr-gus-xia/",
+        "https://revistas.ulusofona.pt/index.php/ijfma/article/view/10913"
+      ]
+    },
+    {
+      "name": "Kun Zhang",
+      "department": "Machine Learning",
+      "research_focus": "Causal discovery and inference, multi-agent LLM communication, logical reasoning and consistency in LLMs.",
+      "email": "kun.zhang@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/kun-zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Investigating causal reasoning constraints and latent thought discovery in multi-agent LLM systems.",
+      "funding": "Director of the Center for Integrative Artificial Intelligence (CIAI).",
+      "sample_publications": [
+        "ThoughtComm: Multiagent Communication via Thought (2025, arXiv)",
+        "Logical Question Answering and Consistency in Large Language Models (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Department Chair of Machine Learning (Research).",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/kun-zhang/",
+        "https://arxiv.org/html/2510.20733v1",
+        "https://mbzuai.ac.ae/news/solving-a-fundamental-problem-in-causal-discovery/"
+      ]
+    },
+    {
+      "name": "Zangir Iklassov",
+      "department": "Machine Learning",
+      "research_focus": "Reinforcement learning for combinatorial optimization, Large Language Models (LLMs) and reasoning, prompt engineering, agent-based architectures.",
+      "email": "zangir.iklassov@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/zangir-iklassov/",
+      "google_scholar": "https://scholar.google.com/citations?user=SuLVY5oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applying LLMs to combinatorial optimization via self-guided exploration and metaheuristic integration.",
+      "funding": "ADNOC's EnergyAI LLM-powered industrial framework (Lead AI Researcher).",
+      "sample_publications": [
+        "Self-Guiding Exploration for Combinatorial Problems (2024, NeurIPS)",
+        "LLM-BabyBench: Understanding and Evaluating Grounded Planning and Reasoning in LLMs (2025, NeurIPS Submitted)",
+        "Library-Like Behavior in Language Models is Enhanced by Self-Referencing Causal Cycles (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Teaching Professor; typically teaching-track faculty may have different supervision limits, verify eligibility for primary supervision.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/zangir-iklassov/",
+        "https://arxiv.org/html/2505.17950",
+        "https://mbzuai.ac.ae/news/solving-complex-problems-with-llms-a-new-prompting-strategy-presented-at-neurips/"
+      ]
+    },
+    {
+      "name": "Souhaib Ben Taieb",
+      "department": "Statistics and Data Science",
+      "research_focus": "Probabilistic machine learning, time series forecasting, alignment of LLMs with human cognitive and neurophysiological data.",
+      "email": "souhaib.bentaieb@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty-directory/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Are Human-Like Internally (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Interim Associate Department Chair of Statistics and Data Science.",
+      "sources": [
+        "https://virtual.aistats.org/virtual/2026/organizers",
+        "https://arxiv.org/html/2502.01615v1",
+        "https://mbzuai.ac.ae/study/faculty-directory/"
+      ]
+    },
+    {
+      "name": "Monojit Choudhury",
+      "department": "Natural Language Processing",
+      "research_focus": "Cross-cultural communication gaps in LLMs, linguistic diversity, evaluation of multimodal LLMs across low-resource languages.",
+      "email": "monojit.choudhury@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/monojit-choudhury/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ALM Bench (All Languages Matter Benchmark) — Evaluating multimodal LLMs across 100 culturally diverse languages.",
+      "funding": null,
+      "sample_publications": [
+        "Reading between the lines: Can LLMs identify cross-cultural communication gaps (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/news/advancing-cultural-diversity-through-ai/",
+        "https://mbzuai.ac.ae/study/faculty-directory/"
+      ]
+    },
+    {
+      "name": "Alham Fikri Aji",
+      "department": "Natural Language Processing",
+      "research_focus": "Multilingual LLMs, cross-lingual transfer, NLP for low-resource languages, language modeling entropy.",
+      "email": "alham.fikri@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/alham-fikri-aji/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Language Surgery in Multilingual Large Language Models (2025, MRL at EMNLP)",
+        "Evaluating Vision-Language and Large Language Models for Automated Student Assessment in Indonesian Classrooms (2026, AIED)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/",
+        "https://www.fajrikoto.com/publications"
+      ]
+    },
+    {
+      "name": "Fajri Koto",
+      "department": "Natural Language Processing",
+      "research_focus": "Indonesian NLP, multilingual large language models, LLM cultural commonsense knowledge graphs, summarization.",
+      "email": "Fajri.Koto@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.fajrikoto.com/cv",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Language Surgery in Multilingual Large Language Models (2025, MRL at EMNLP)",
+        "Vision Language Models are Confused Tourists (2026, CVPR)",
+        "LLMs as Cultural Archives: Cultural Commonsense Knowledge Graph Extraction (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.fajrikoto.com/cv",
+        "https://www.fajrikoto.com/publications",
+        "https://mbzuai.ac.ae/study/faculty/fajri-koto/"
+      ]
+    },
+    {
+      "name": "Hanan Aldarmaki",
+      "department": "Natural Language Processing",
+      "research_focus": "Speech and language models, NLP security, patching speech LLMs against jailbreak attacks.",
+      "email": "hanan.aldarmaki@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/hanan-aldarmaki/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SPIRIT: Patching Speech Language Models against Jailbreak Attacks (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director for Center of Teaching and Learning.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/",
+        "https://scholar.google.com/citations?user=fmlEab4AAAAJ"
+      ]
+    },
+    {
+      "name": "Xiuying Chen",
+      "department": "Natural Language Processing",
+      "research_focus": "Fake news detection via agent symbolic learning, adversarial frameworks with LLM agents, multi-agent debate.",
+      "email": "Xiuying.Chen@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/xiuying-chen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SALF (Symbolic Adversarial Learning Framework) — Training LLM-powered agents to debate and detect factual inconsistencies.",
+      "funding": null,
+      "sample_publications": [
+        "Improving through argument: A symbolic approach to fake news detection (2025, EMNLP)",
+        "Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive Potential Energy (2026, ICML Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/news/improving-through-argument-a-symbolic-approach-to-fake-news-detection/",
+        "https://mbzuai.ac.ae/study/faculty-directory/"
+      ]
+    },
+    {
+      "name": "Kentaro Inui",
+      "department": "Natural Language Processing",
+      "research_focus": "Cognitive plausibility of LLMs, patching language models, state-space models for non-stationary signals.",
+      "email": "kentaro.inui@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/kentaro-inui/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Are Human-Like Internally (2025, arXiv)",
+        "SPIRIT: Patching Speech Language Models against Jailbreak Attacks (2025, EMNLP)",
+        "WaveSSM: Multiscale State-Space Models for Non-stationary Signal Attention (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/",
+        "https://arxiv.org/html/2502.01615v1"
+      ]
+    },
+    {
+      "name": "Thamar Solorio",
+      "department": "Natural Language Processing",
+      "research_focus": "Natural language processing, peer review automation via NLP.",
+      "email": "thamar.solorio@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/thamar-solorio/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "What Can Natural Language Processing Do for Peer Review? (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vice Provost of Faculty Excellence and Advancement; leadership role may limit supervision.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/",
+        "https://irep.mbzuai.ac.ae/bitstreams/e944a61d-fb59-4bc7-acad-3bdca4d43a43/download"
+      ]
+    },
+    {
+      "name": "Ted Briscoe",
+      "department": "Natural Language Processing",
+      "research_focus": "Natural language processing, educational Arabic NLP, automated assessment, and investigating which word orders facilitate length generalization in LLMs.",
+      "email": "ted.briscoe@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/ted-briscoe/",
+      "google_scholar": "https://scholar.google.com/citations?user=qNP6lAwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ARWI (Arabic Write and Improve) — AI writing assistant for Modern Standard Arabic literacy. Abu Dhabi Global Market QA system.",
+      "funding": "English Language iTutoring (co-founder); RegGenome Ltd.",
+      "sample_publications": [
+        "Which Word Orders Facilitate Length Generalization in LMs? An Investigation with GCG-Based Artificial Languages (2025, Preprint)",
+        "What Kind of Language is Easy to Language-Model Under Curriculum Learning? (2026, Preprint)",
+        "ARWI: Arabic Write and Improve (2025, In2Writing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Department Chair of NLP.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/",
+        "https://www.researchgate.net/institution/Mohamed_bin_Zayed_University_of_Artificial_Intelligence/members"
+      ]
+    },
+    {
+      "name": "Yova Kementchedjhieva",
+      "department": "Natural Language Processing",
+      "research_focus": "Conditional text generation, image captioning prompted with retrieval augmentation, visually grounded speech synthesis, and evaluation metrics for multimodal LLMs.",
+      "email": "Yova.Kementchedjhieva@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/yova-kementchedjhieva/",
+      "google_scholar": "https://scholar.google.com/citations?user=Br-FqfIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPECS (Specificity-Enhanced CLIPScore) — developing reference-free metrics tailored to long image captioning evaluation.",
+      "funding": null,
+      "sample_publications": [
+        "Pixel-TTS: Image based Text Rendering for Robust Text-to-Speech (2026, Preprint)",
+        "SmallCap: lightweight image captioning prompted with retrieval augmentation (2023, CVPR)",
+        "An Exploration of Encoder-Decoder Approaches to Multi-Label Classification for Legal and Biomedical Text (2023, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty-directory/"
+      ]
+    },
+    {
+      "name": "Bashar Alhafni",
+      "department": "Natural Language Processing",
+      "research_focus": "Arabic NLP, human-centered language technologies, educational Arabic NLP, automated essay scoring, grammatical error correction, and adapting open-source LLMs for dialectal Arabic.",
+      "email": "Bashar.Alhafni@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/bashar-alhafni/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Arabic AI Modeling (Aram) Lab — Leading research in personalized LLMs and educational Arabic NLP systems.",
+      "funding": null,
+      "sample_publications": [
+        "MBZUAI at AMIYA Shared Task 2026: Adapting Open-Source LLMs for Dialectal Arabic (2026, VarDial@EAC)",
+        "Enhancing Arabic Automated Essay Scoring with Synthetic Data and Error Injection (2025, BEA)",
+        "Benchmarking Arabic Authorship Attribution and Style Transfer with Large Language Models (2024, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://mbzuai.ac.ae/research-department/natural-language-processing-department/"
+      ]
+    },
+    {
+      "name": "Tatsuki Kuribayashi",
+      "department": "Natural Language Processing",
+      "research_focus": "Cognitive modeling and NLP, evaluating LLMs' cognitive plausibility against human behavior.",
+      "email": "Tatsuki.Kuribayashi@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/tatsuki-kuribayashi/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bridging cognitive modeling and mechanistic interpretability of LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Are Human-Like Internally (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2502.01615v1",
+        "https://mbzuai.ac.ae/research-department/natural-language-processing-department/"
+      ]
+    },
+    {
+      "name": "Zhengzhong (Hector) Liu",
+      "department": "Institute of Foundation Models (IFM)",
+      "research_focus": "Foundation models, open-source LLM training, Arabic language models (Jais).",
+      "email": "Hector.Liu@mbzuai.ac.ae",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/html/2509.07604v2",
+      "website": "https://hunterhector.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=S9E-hMwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — IFM is explicitly hiring across research and internships; potential conversion route.",
+      "lab_or_projects": "LLM360 / K2 — Fully transparent open-source framework and models; Jais LLM.",
+      "funding": "Director of IFM Silicon Valley Lab; leads LLM360 and K2 open models.",
+      "sample_publications": [
+        "LLM360: Towards Fully Transparent Open-Source LLMs (2024, COLM)",
+        "LLM360 K2: Building a 65B 360-Open-Source Large Language Model from Scratch (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research staff — verify supervision rights. Director of IFM SV Lab.",
+      "sources": [
+        "https://hunterhector.github.io/",
+        "https://luma.com/96nday0j"
+      ]
+    },
+    {
+      "name": "Ivan Laptev",
+      "department": "Computer Vision",
+      "research_focus": "Action recognition, vision-language navigation, embodied AI, learning from narrated instructional videos.",
+      "email": "Ivan.Laptev@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.di.ens.fr/~laptev/",
+      "google_scholar": "https://scholar.google.com/citations?user=OKvgizMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Stated 'I am starting a new lab at MBZUAI' on personal page; centralized intake priority mid-Nov.",
+      "lab_or_projects": "Establishing a new lab at MBZUAI for embodied AI and vision-language integration.",
+      "funding": null,
+      "sample_publications": [
+        "Learning from Unlabeled 3D Environments for Vision-and-Language Navigation (2022, Book Chapter)",
+        "LlamaV-o1: Rethinking Step-by-Step Visual Reasoning in LLMs (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile. Associate Dean for Research. On leave from INRIA.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/ivan-laptev/",
+        "https://www.di.ens.fr/~laptev/"
+      ]
+    },
+    {
+      "name": "Xiaodan Liang",
+      "department": "Computer Vision",
+      "research_focus": "Multi-modal understanding and generation, Embodied AI, vision-language navigation, instruction-based image editing.",
+      "email": "xiaodan.liang@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sysu-hcp.net/faculty/xiaodanliang.html",
+      "google_scholar": "https://scholar.google.com/citations?user=voxznZAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting ('I am looking for self-motivated Ph.D. students...').",
+      "lab_or_projects": "Embodied AI / Vision Language Action projects.",
+      "funding": null,
+      "sample_publications": [
+        "FireEdit: Fine-grained Instruction-based Image Editing via Region-aware Vision Language Model (2025, CVPR)",
+        "Navcot: Boosting llm-based vision-and-language navigation via learning disentangled reasoning (2025, TPAMI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated/Joint appointment with Sun Yat-sen Univ — verify residency.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/xiaodan-liang/",
+        "https://www.sysu-hcp.net/faculty/xiaodanliang.html"
+      ]
+    },
+    {
+      "name": "Tianyi Zhou",
+      "department": "Natural Language Processing",
+      "research_focus": "LLMs, multi-modal agents, MoE (Mixture of Experts, a machine learning technique dividing tasks into sub-tasks handled by expert networks) routing, vision-language models, generative AI curriculum training.",
+      "email": "Tianyi.Zhou@mbzuai.ac.ae",
+      "email_status": "double-check",
+      "email_source_url": "https://mbzuai.ac.ae/study/faculty/tianyi-zhou/",
+      "website": "https://tianyizhou.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Expert Alignment in Generalist AI, Human-AI Teaming, Synthetic data for post-training.",
+      "funding": null,
+      "sample_publications": [
+        "Your Mixture-of-Experts LLM Is Secretly an Embedding Model For Free (2025, ICLR)",
+        "WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents (2025, NeurIPS)",
+        "HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct/Visiting — verify supervision & residency. Listed as Visiting Assistant Professor.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/tianyi-zhou/",
+        "https://tianyizhou.github.io/"
+      ]
+    },
+    {
+      "name": "Iryna Gurevych",
+      "department": "Natural Language Processing",
+      "research_focus": "Large-scale language understanding, LLMs for science, AI support for peer-review, combatting misleading content via NLP.",
+      "email": "iryna.gurevych@mbzuai.ac.ae",
+      "email_status": "double-check",
+      "email_source_url": "https://mbzuai.ac.ae/study/faculty/iryna-gurevych/",
+      "website": "https://mbzuai.ac.ae/study/faculty/iryna-gurevych/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "InterText — Modeling Text as a Living Object in a Cross-Document Context.",
+      "funding": "ERC Advanced Grant (InterText).",
+      "sample_publications": [
+        "Please meet AI, Our Dear New Colleague (2026, ACM)",
+        "What Can Natural Language Processing Do for Peer Review? (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct/Affiliated — verify supervision & residency. Primary appointment at TU Darmstadt.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/iryna-gurevych/",
+        "https://mbzuai.ac.ae/news/mbzuais-iryna-gurevych-wins-2025-royal-society-milner-award/"
+      ]
+    },
+    {
+      "name": "Artem Shelmanov",
+      "department": "Natural Language Processing",
+      "research_focus": "Uncertainty quantification (UQ) for LLMs, hallucination detection, agentic workflows, multi-step reasoning, and robust text classification.",
+      "email": "Artem.Shelmanov@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/artem-shelmanov/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LM-Polygraph — Core developer of the comprehensive Python library for uncertainty quantification and hallucination detection in LLMs.",
+      "funding": "MBZUAI–ETH / Swiss AI Initiative Research Grant (2026).",
+      "sample_publications": [
+        "Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search (2026, ICLR)",
+        "Neural Entity Linking: A Survey of Models based on Deep Learning (2022, Semantic Web Journal)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Professor of Practice. Leads team on UQ methods and hallucination detection.",
+      "sources": [
+        "https://mbzuai.ac.ae/research-department/natural-language-processing-department/"
+      ]
+    },
+    {
+      "name": "Hilal AlQuabeh",
+      "department": "Natural Language Processing",
+      "research_focus": "Natural Language Processing.",
+      "email": "Hilal.Alquabeh@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/hilal-alquabeh/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "WaveSSM: Multiscale State-Space Models for Non-stationary Signal Attention (2026, ICML)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Teaching Professor and Research Scientist. Verify primary supervision rights.",
+      "sources": [
+        "https://mbzuai.ac.ae/research-department/natural-language-processing-department/"
+      ]
+    },
+    {
+      "name": "Chaoyang Song",
+      "department": "Robotics",
+      "research_focus": "Robophysics, visual learning, multimodal information structuring.",
+      "email": "Chaoyang.Song@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mbzuai.ac.ae/study/faculty/chaoyang-song/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Multimodal information structuring with single-layer soft (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Multimodal learning used in soft robotics control.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/chaoyang-song/",
+        "https://assets-eu.researchsquare.com/files/rs-8887464/v1_covered_6a141135-1c8d-4964-af58-b7a860ec3cdb.pdf"
+      ]
+    },
+    {
+      "name": "Huan Xiong",
+      "department": "Machine Learning",
+      "research_focus": "Spiking Neural Networks (SNNs, artificial neural networks that more closely mimic biological neural networks), optimizing energy efficiency for large language models.",
+      "email": "huan.xiong@mbzuai.ac.ae",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eurotecknia.com/study.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Designing energy-efficient neural networks to support power-heavy applications like ChatGPT.",
+      "funding": null,
+      "sample_publications": [
+        "Local Zeroth Order (LOCALZO) training method for Spiking Neural Networks (2023, NeurIPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Work explicitly targets improving infrastructure/energy efficiency for LLMs.",
+      "sources": [
+        "https://mbzuai.ac.ae/news/emulating-the-energy-efficiency-of-the-brain/",
+        "https://eurotecknia.com/study.html"
+      ]
+    },
+    {
+      "name": "Yoshihiko Nakamura",
+      "department": "Robotics",
+      "research_focus": "Humanoid robotics, human-robot interaction via symbolic and linguistic interpretation of movement.",
+      "email": "yoshihiko.nakamura@mbzuai.ac.ae",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/html/2603.16180v1",
+      "website": "https://mbzuai.ac.ae/study/faculty/yoshihiko-nakamura/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively 'looking for postdoctoral researchers and research collaborations' (ResearchGate).",
+      "lab_or_projects": "Establishing a new lab at MBZUAI for humanoid robotics and human digital twins.",
+      "funding": null,
+      "sample_publications": [
+        "Motion Description Model: learns relation between human motion and language (Older)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Department Chair. Language-to-motion work dates back, but retained due to alignment with embodied language.",
+      "sources": [
+        "https://mbzuai.ac.ae/study/faculty/yoshihiko-nakamura/",
+        "https://www.researchgate.net/profile/Yoshihiko-Nakamura-2"
+      ]
+    }
+  ]
+}

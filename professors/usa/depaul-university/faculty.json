@@ -1,0 +1,292 @@
+{
+  "university": "DePaul University",
+  "short_name": "DePaul",
+  "country": "United States",
+  "domain": "depaul.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Bamshad Mobasher",
+      "department": "School of Computing",
+      "research_focus": "Recommender Systems, Web Personalization, LLMs for temporal user context, AI Ethics",
+      "email": "mobasher@cs.depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bmobasher.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Web Intelligence (Director) — integration of context-awareness into intelligent personalization algorithms using large language models",
+      "funding": "NSF — AI-Enabled Support Services for Migrants (ReDDDoT) (NSF Award #2427713)",
+      "sample_publications": [
+        "Using LLMs to Capture Users' Temporal Context for Recommendation (2025, arXiv)",
+        "Recommender Systems Meet Large Language Model Agents: A Survey (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Founding Director of the DePaul AI Institute. Secured a $299,022 NSF Planning grant starting in October 2024.",
+      "sources": [
+        "https://www.depaul.edu/faculty/bamshad-mobasher",
+        "https://bmobasher.com/"
+      ]
+    },
+    {
+      "name": "Jay Cunningham",
+      "department": "School of Computing",
+      "research_focus": "Human-Centered AI, Responsible AI, NLP, Generative AI / Large Language Models, Technology Equity",
+      "email": "jcunni37@depaul.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.depaul.edu/faculty/jay-cunningham",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Students interested in joining can reach out to lab director Jay Cunningham",
+      "lab_or_projects": "RAISE Lab (Director) — Responsible AI Systems & Societal Experiences",
+      "funding": "NSF Graduate Research Fellowship Program, SSRC Just Tech Fellowship",
+      "sample_publications": [
+        "Methods of Designing Justice-Oriented Interactive AI Systems (2023, Dissertation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email address not found on official university pages or lab page.",
+      "sources": [
+        "https://www.depaul.edu/faculty/jay-cunningham",
+        "https://cdm.depaul.edu/academics/research-and-creative-activity/labs-and-facilities/research-labs"
+      ]
+    },
+    {
+      "name": "DJ Kim",
+      "department": "School of Computing",
+      "research_focus": "LLM-driven software engineering, fault localization, software testing",
+      "email": "dkim121@depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=wbkVpgYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Order Bias in LLM-Based Fault Localization (2024, arXiv)",
+        "RobuNFR: Evaluating the Robustness of Large Language Models on Non-Functional Requirements Aware Code Generation (2025, arXiv)",
+        "A First Look at the Inheritance-Induced Redundant Test Execution (2024, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequently goes by Dongjin Kim in publications.",
+      "sources": [
+        "https://www.depaul.edu/faculty/dj-kim",
+        "https://scholar.google.com/citations?user=wbkVpgYAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jamshid Sourati",
+      "department": "School of Computing",
+      "research_focus": "Machine Learning, NLP, Scientific Discovery with LLMs, Active Learning",
+      "email": "jsourati@depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jsourati.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=JeVyxh4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social MIND project — utilizes AI models and NLP to explain, predict and influence a simulated urban world",
+      "funding": null,
+      "sample_publications": [
+        "Deep Ideation: Designing LLM Agents to Generate Novel Research Ideas on Scientific Concept Network (2024, arXiv)",
+        "LLM Voting: Human Choices and AI Collective Decision Making (2024, arXiv)",
+        "Accelerating science with human-aware artificial intelligence (2023, Nature Human Behaviour)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds prior postdoctoral affiliations with University of Chicago Knowledge Lab but is currently full-time active faculty at DePaul.",
+      "sources": [
+        "https://www.depaul.edu/faculty/jamshid-sourati",
+        "https://jsourati.github.io/"
+      ]
+    },
+    {
+      "name": "Casey Bennett",
+      "department": "School of Computing",
+      "research_focus": "Conversational AI (LLMs), Human-Robot Interaction, Robotics in Healthcare",
+      "email": "cbenne33@depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.caseybennett.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conversational AI for dementia patients using RAGs (Retrieval-Augmented Generation) to create personalized user profiles",
+      "funding": "PI on AI-driven clinical decision support technology (Grant not listed in NSF/NIH databases; lab page omits sponsor)",
+      "sample_publications": [
+        "Artificial intelligence framework for simulating clinical decision-making: A Markov decision process approach (2013, Artificial Intelligence in Medicine)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Serves as Chair of the Health Informatics program. Justified as 'Active' due to current lab focus on conversational AI (LLMs) and RAGs for dementia patients, despite lacking recent Tier A/B NLP publications on Google Scholar.",
+      "sources": [
+        "https://www.depaul.edu/faculty/casey-bennett",
+        "https://www.caseybennett.com/"
+      ]
+    },
+    {
+      "name": "Roselyne Tchoua",
+      "department": "School of Computing",
+      "research_focus": "Human-Centered Machine Learning, NLP for Scientific Information Extraction, Medical NLP",
+      "email": "rtchoua@depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cds.cdm.depaul.edu/teachers/roselyne-tchoua/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hybrid Human Machine Scientific Information Extraction",
+      "funding": "NSF ReDDDoT Phase 1 Planning Grant (NSF Award #2427713)",
+      "sample_publications": [
+        "Mamba-BTS: Boundary-Aware Mamba Segmentation for Multimodal Brain Tumor MRI (2026, SPIE (Society of Photo-Optical Instrumentation Engineers))"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.depaul.edu/faculty/roselyne-tchoua",
+        "https://scholars.depaul.edu/en/persons/roselyne-barreto-tchoua/"
+      ]
+    },
+    {
+      "name": "Noriko Tomuro",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, Machine Learning, Information Retrieval, Text-based games",
+      "email": "tomuro@cs.depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://condor.depaul.edu/~ntomuro",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Sentiment Analysis with Cognitive Attention Supervision (2021)",
+        "Using large language models (LLMs) to create open-ended text-based game content (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.depaul.edu/faculty/noriko-tomuro",
+        "https://condor.depaul.edu/~ntomuro"
+      ]
+    },
+    {
+      "name": "Peter Hastings",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, Cognitive Science, Intelligent Tutoring Systems",
+      "email": "peterh@cdm.depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://reed.cs.depaul.edu/peterh",
+      "google_scholar": "https://scholar.google.com/citations?user=r-U50JwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DePaul Quality of Instruction Council Collaborative Instruction grant",
+      "sample_publications": [
+        "Stratified learning for reducing training set size (2018, Intelligent Tutoring Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most recent target-area signals predate 2020.",
+      "sources": [
+        "https://www.depaul.edu/faculty/peter-hastings-2",
+        "https://reed.cs.depaul.edu/peterh"
+      ]
+    },
+    {
+      "name": "Jacob D. Furst",
+      "department": "School of Computing",
+      "research_focus": "Medical Informatics, Computer Vision, Data Mining, Clinical NLP",
+      "email": "jfurst@cdm.depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cds.cdm.depaul.edu/teachers/jacob-furst/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical Informatics and Intelligent Multimedia Processing Laboratories (Co-Director)",
+      "funding": "NSF (via DePaul Data Mining and Predictive Analytics Center)",
+      "sample_publications": [
+        "Multimodal Ranked Search over Integrated Repository of Radiology Data Sources (2019, KDIR)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Integrates clinical NLP tools (e.g., CTAKES (Clinical Text Analysis and Knowledge Extraction System)) but primary focus is medical imaging.",
+      "sources": [
+        "https://cds.cdm.depaul.edu/teachers/jacob-furst/",
+        "http://facweb.cs.depaul.edu/research/vc/faculty.html"
+      ]
+    },
+    {
+      "name": "Daniela Stan Raicu",
+      "department": "School of Computing",
+      "research_focus": "Medical Imaging, Multimedia Retrieval, Data Mining",
+      "email": "draicu@cdm.depaul.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining and Predictive Analytics Center (Director)",
+      "funding": "NSF, Argonne National Laboratory, MacArthur Foundation",
+      "sample_publications": [
+        "Biomedical heterogeneous data categorization and schema mapping toward data integration (2023, Frontiers in Big Data)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Employs NLP preprocessing on medical ontologies but core focus is data mining/imaging.",
+      "sources": [
+        "http://facweb.cs.depaul.edu/research/vc/faculty.html",
+        "http://facweb.cs.depaul.edu/research/vc/medix/2017/2017%20REU%20Program%20Mentors.pdf"
+      ]
+    },
+    {
+      "name": "Alexander Rasin",
+      "department": "School of Computing",
+      "research_focus": "Cybersecurity, Database Forensics, NLP for Software Engineering",
+      "email": "arasin@cdm.depaul.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.depaul.edu/faculty/alexander-rasin",
+      "website": "https://www.depaul.edu/faculty/alexander-rasin",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Systems and Optimization Lab (Co-Director)",
+      "funding": "NSF, NIST",
+      "sample_publications": [
+        "Using Natural Language Processing to Translate Software Project Queries into Structured Form (2016)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is databases, with legacy NLP application to requirements engineering.",
+      "sources": [
+        "https://www.depaul.edu/faculty/alexander-rasin",
+        "http://facweb.cs.depaul.edu/research/vc/faculty.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "university": "Portland State University",
+  "short_name": "PSU",
+  "country": "United States",
+  "domain": "pdx.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-28",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Ameeta Agrawal",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Multilingual Summarization, Affective Modeling, Bias Mitigation",
+      "email": "ameeta@cs.pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cecs.pdx.edu/~ameeta/",
+      "google_scholar": "https://scholar.google.com/citations?user=1XYgV6kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/130/8114",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervising at least 4 current PhD students (e.g., Pokharel, Nezhad) based on 2025-2026 publication co-authorships.",
+      "lab_or_projects": "PortNLP Research Lab (Director) - Efficient, diverse, and multilingual summarization",
+      "funding": "NSF (CRII: Computer and Information Science and Engineering Research Initiation Initiative - Socially-diverse multi-document summarization; SAI-P: Strengthening American Infrastructure - Planning - Infrastructure Planning with NLP)",
+      "sample_publications": [
+        "No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation (2026, ACL)",
+        "ThreadSumm: Summarization of Nested Discourse Threads Using Tree of Thoughts (2026, ACL)",
+        "Multilingual Evaluation of Long Context Retrieval and Reasoning (2024, MRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Lab director for PortNLP and founder of Compassionate Computing (CoCo) Lab. Highly active in core NLP and LLMs, having published 8+ Tier A papers in 2024-2026.",
+      "sources": [
+        "https://www.pdx.edu/profile/ameeta-agrawal",
+        "https://nlp.cs.pdx.edu/"
+      ]
+    },
+    {
+      "name": "Banafsheh Rekabdar",
+      "department": "Computer Science",
+      "research_focus": "Generative Artificial Intelligence (GenAI), Diffusion Models, LLMs, Multimodal Machine Learning, Reinforcement Learning (RL)",
+      "email": "rekabdar@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/banafsheh1rekabdar/",
+      "google_scholar": "https://scholar.google.com/citations?user=Z3qBAFgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/45/11189",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Currently supervising 5 active PhD students (Izadkhah, Alshanan, Golchin, Jalalipour, Kotthapalli) but homepage explicitly notes recruiting 1+ BS/MS students in RL/GenAI; does not explicitly mention open PhD slots for the upcoming cycle.",
+      "lab_or_projects": "Artificial Intelligence Lab (Director) - Focuses on reinforcement learning and generative AI",
+      "funding": "TREC (Transportation Research and Education Center: Machine Learning for Pedestrian and Bicycle Volume Estimates)",
+      "sample_publications": [
+        "Dynamic & Adaptive Feature Generation with LLMs (2024, AAAI)",
+        "Understanding Adversarial Vulnerabilities and Emergent Patterns in Multimodal RL (2026, ICSC)",
+        "DAFF: Multispectral Pedestrian Detection (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('mylastname [at] pdx [dot] edu').",
+      "sources": [
+        "https://www.pdx.edu/profile/banafsheh-rekabdar",
+        "https://sites.google.com/site/banafsheh1rekabdar/"
+      ]
+    },
+    {
+      "name": "Feng Liu",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Generative AI, Image Generation, Multimedia",
+      "email": "fliu@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.cs.wisc.edu/~fliu/",
+      "google_scholar": "https://scholar.google.com/citations?user=uiqXutMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Graphics & Vision Lab",
+      "funding": null,
+      "sample_publications": [
+        "WP-CLIP: Leveraging CLIP to Predict Wölfflin's Principles in Visual Art (2025, Conference Paper)",
+        "DiffC: A principled algorithm for lossy compression using pretrained diffusion models (2025, Preprint)",
+        "Fingerprints of Super Resolution Networks (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds joint positions as Professor at PSU and Principal Research Scientist at Adobe Research.",
+      "sources": [
+        "https://pages.cs.wisc.edu/~fliu/",
+        "https://trec.pdx.edu/research/researcher/Liu/5401"
+      ]
+    },
+    {
+      "name": "Melanie Mitchell",
+      "department": "Computer Science",
+      "research_focus": "LLM Evaluation, AI Cognitive Capabilities, Abstraction, Analogy-making, Multimodal VLM",
+      "email": "mm@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://melaniemitchell.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Situate project - active object localization in visual situations",
+      "funding": "NSF (Robust Intelligence program: Situate architecture)",
+      "sample_publications": [
+        "Six principles for evaluating cognitive capabilities in AI models (2026, AI Magazine)",
+        "Can large language models generalize analogy solving like children can? (2026, TACL)",
+        "Large Language Models and Emergence: A Complex Systems Perspective (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('mm-AT-pdx-DOT-edu'). Highly cited AI researcher; also holds a joint position at the Santa Fe Institute.",
+      "sources": [
+        "https://melaniemitchell.me/",
+        "https://www.santafe.edu/people/profile/melanie-mitchell"
+      ]
+    },
+    {
+      "name": "Suresh Singh",
+      "department": "Computer Science",
+      "research_focus": "Sustainable Natural Language Processing, Machine Learning, Deep Learning",
+      "email": "singhsp@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://web.cecs.pdx.edu/~singh/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/21/3471-1.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Currently supervises at least 1 undergraduate thesis student (Ambika Vyas) applying machine learning to mental health; specific open PhD slots are unlisted.",
+      "lab_or_projects": "Affiliated with PortNLP Lab",
+      "funding": null,
+      "sample_publications": [
+        "Corpus Complexity Matters in Pretraining Language Models (2023, SustaiNLP @ ACL)",
+        "On the Role of Corpus Ordering in Language Modeling (2021, SustaiNLP @ EMNLP)",
+        "The Impact of Model Scaling on Seen and Unseen Language Performance (2023, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary research covers Terahertz and networks, but actively collaborates on Sustainable NLP via the PortNLP group.",
+      "sources": [
+        "https://www.pdx.edu/profile/suresh-singh",
+        "http://web.cecs.pdx.edu/~singh/"
+      ]
+    },
+    {
+      "name": "Wu-chang Feng",
+      "department": "Computer Science",
+      "research_focus": "Generative Security Application Engineering, LLMs in Cybersecurity, Cloud Computing Security",
+      "email": "wuchang@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cecs.pdx.edu/~wuchang/",
+      "google_scholar": "https://scholar.google.com/citations?user=jFVekyIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Currently advising 2 PhD students (Naaktgeboren, Wu) in security, but LLM use is strictly secondary. Unlikely to recruit for a core NLP/LLM dissertation.",
+      "lab_or_projects": "Generative Security Application Engineering Codelabs",
+      "funding": "NSF SaTC (Secure and Trustworthy Cyberspace: Re-imagining the Role of Humans in Security Education with Generative AI)",
+      "sample_publications": [
+        "SaTC: EDU: Curricula and CTF Exercises for Teaching Smart Fuzzing and Symbolic Execution (2021, NSF Award Output)",
+        "Protecting the Internet with Public Work (2007, Technical Report)",
+        "No further relevant NLP/LLM publications since 2020 (Focus is on curriculum and applications rather than core NLP/LLM publications)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Integrates GenAI directly into cybersecurity education and applications. LLM use is strictly a secondary utility tool for cybersecurity education frameworks; he is highly unlikely to serve as a primary advisor for a core NLP/LLM algorithmic dissertation.",
+      "sources": [
+        "https://www.pdx.edu/profile/wu-chang-feng",
+        "https://web.cecs.pdx.edu/~wuchang/"
+      ]
+    },
+    {
+      "name": "Primal Pappachan",
+      "department": "Computer Science",
+      "research_focus": "Data & Internet Privacy, Generative AI-based Privacy Assistants",
+      "email": "primal.pappachan@pdx.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.pdx.edu/engineering/profile/primal-pappachan",
+      "website": "https://primalpappachan.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DIPr (Database & Internet Privacy) Lab",
+      "funding": "NSF (CRII: SaTC: Preventing inferences in databases)",
+      "sample_publications": [
+        "GenAIPABench: A Benchmark for Generative AI-based Privacy Assistants (2024, PETS / Proceedings on Privacy Enhancing Technologies)",
+        "PrivacyLens: A Framework to Collect and Analyze the Landscape of Past, Present, and Future Smart Device Privacy Policies (2023, Preprint)",
+        "No further relevant NLP/LLM publications since 2020 (Primary publication focus remains Database Systems rather than AI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Recent work involves benchmarking LLMs and GenAI models for reading and processing privacy policies (GenAIPABench). LLMs are evaluated as utility tools within his core focus on database and internet privacy; he is unlikely to be the primary advisor for a foundational NLP/LLM architecture dissertation unless it strictly centers on privacy constraints.",
+      "sources": [
+        "https://www.pdx.edu/engineering/profile/primal-pappachan",
+        "https://primalpappachan.com/"
+      ]
+    },
+    {
+      "name": "Christof Teuscher",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "AI Hardware, Large Language Models simulating social group dynamics, Complex Systems",
+      "email": "teuscher@pdx.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.teuscher-lab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=qUpC6TEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "teuscher.:Lab - Hardware for AI and ML",
+      "funding": "NSF REU Site on Computational Modeling",
+      "sample_publications": [
+        "Exploring the Potential of Large Language Models (LLMs) to Simulate Social Group Dynamics: A Case Study Using the Board Game 'Secret Hitler' (2025, Northeast Journal of Complex Systems)",
+        "Coarse-Graining Spiking Reservoirs: Reducing Reservoir Size While Preserving Critical Dynamics (2025, NEJCS)",
+        "No further relevant NLP/LLM publications since 2020 (Primary research focuses on hardware, neuromorphic computing, and non-classical computation)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Focuses on hardware mapping for transformers/LLMs and using LLMs for social/behavioral simulation. These insights contribute to computational social science, agent-based modeling, and game theory, advancing our understanding of the potential of LLMs to simulate complex social interaction and revealing limitations in their capacity for nuanced strategic deception and fluid conversational dynamics in real-world applications.",
+      "sources": [
+        "https://www.pdx.edu/profile/christof-teuscher",
+        "https://www.teuscher-lab.com/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "university": "Kent State University",
+  "short_name": "KSU",
+  "country": "United States",
+  "domain": "kent.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Yuzhi Guo",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models (LLMs), Bioinformatics, Protein Structure Prediction, Machine Learning",
+      "email": "yguo30@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://yuzhiguo07.github.io/",
+      "website": "https://yuzhiguo07.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=UNgRbboAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Starting Fall 2026 as Tenure-track Assistant Professor, likely recruiting for the upcoming cycle.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Guidelines as Environments: A World Model Approach to Rule Following (2026, ACL)",
+        "Self-supervised Pretraining for Protein Embeddings Using Tertiary Structures (2022, AAAI)",
+        "Deep learning for protein secondary structure prediction (2026, Deep Learning in Drug Design)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Tenure-track Assistant Professor starting Fall 2026. Highly active in Tier A NLP/AI venues with an H-index of 11, an i10-index of 14, and exactly 360 citations on Google Scholar since 2020.",
+      "sources": [
+        "https://yuzhiguo07.github.io/",
+        "https://scholar.google.com/citations?user=UNgRbboAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Ruoming Jin",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep Learning, LLMs for Compilers, NLP for Mental Health Discourse Analysis, Graph Mining",
+      "email": "rjin1@kent.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.kent.edu/~jin/",
+      "google_scholar": "https://scholar.google.com/citations?user=lNQmMTMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award (Historical)",
+      "sample_publications": [
+        "Can Large Language Models Understand Intermediate Representations in Compilers? (2024, arXiv)",
+        "User Dynamics and Thematic Exploration in r/Depression During the COVID-19 Pandemic (2024, JMIR - Journal of Medical Internet Research)",
+        "Unsupervised Adversarial Network Alignment with Reinforcement Learning (2021, ACM TKDD - Association for Computing Machinery Transactions on Knowledge Discovery from Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies NLP and LLMs to source code and mental health domain text analysis.",
+      "sources": [
+        "https://www.kent.edu/node/ruoming-jin",
+        "https://scholar.google.com/citations?user=lNQmMTMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Deepshikha Bhati",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, Large Language Models (LLMs), Explainable AI, Retrieval-Augmented Generation (RAG)",
+      "email": "dbhati@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.kent.edu/cs/deepshikha-bhati",
+      "website": "https://sciprofiles.com/profile/3744730",
+      "google_scholar": "https://scholar.google.com/citations?user=FrODSEAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models: A Survey of Architectures, Training Paradigms, and Alignment Methods (2026, AI)",
+        "Mapping the LLM Landscape: A Cross-Family Survey of Architectures (2026, AI)",
+        "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review (2026, AI)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Currently a Lecturer (FTNTT - Full Time Non-Tenure Track) while pursuing her PhD at KSU. Heavily focused on LLM architecture surveys and RAG applications.",
+      "sources": [
+        "https://www.kent.edu/cs/deepshikha-bhati",
+        "https://sciprofiles.com/profile/3744730"
+      ]
+    },
+    {
+      "name": "Arvind Bansal",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Artificial Intelligence, Deep Learning",
+      "email": "akbansal@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.kent.edu/cs/profile/arvind-k-bansal",
+      "website": "https://www.researchgate.net/lab/Arvind-Bansal-Lab-2",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Founding director of the Kent State Master's program in AI — leads capstone projects in NLP and deep learning.",
+      "funding": null,
+      "sample_publications": [
+        "Applying Deep Learning Techniques in Automated Analysis of Echocardiograms, CMRs and Phonocardiograms (2022, INTELLI - International Conference on Intelligent Systems and Applications)",
+        "Impact analysis of feature selection techniques on cyberstalking detection (2022, i-manager's Journal on Image Processing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Founding director of the AI master's program. Directs student projects actively involving NLP.",
+      "sources": [
+        "https://www.osc.edu/press/kent_state_students_prepare_for_growing_artificial_intelligence_industry",
+        "https://www.kent.edu/sh/news/kent-states-masters-program-artificial-intelligence-ranked-sixth-nationally-techguide"
+      ]
+    },
+    {
+      "name": "Yi Zhu",
+      "department": "Department of Information Systems and Business Analytics",
+      "research_focus": "Health IT, Natural Language Processing, Deep Learning, Network Science",
+      "email": "yzhu37@kent.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kent.edu/business/yi-zhu",
+      "google_scholar": "https://scholar.google.com/citations?user=Aggbk-4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF — Grant 2334058 (via co-authors)",
+      "sample_publications": [
+        "A Deep Learning Approach for Predicting FDA's 510(k) Medical Device Recalls Using Device Citation Relationships (2025, Information Systems Research)",
+        "Using NLP to Extract Predicate History from Medical Device Approvals (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline department (Information Systems within the Business School). Retained because research explicitly involves NLP and Deep Learning for healthcare.",
+      "sources": [
+        "https://www.kent.edu/business/yi-zhu",
+        "https://pubsonline.informs.org/doi/abs/10.1287/isre.2024.1351"
+      ]
+    },
+    {
+      "name": "Michael Carl",
+      "department": "Department of Modern & Classical Language Studies",
+      "research_focus": "Machine Translation, Computational Linguistics, Cognitive Translation Studies",
+      "email": "mcarl6@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.kent.edu/mcls/profile/michael-carl",
+      "website": "https://www.kent.edu/mcls/michael-carl",
+      "google_scholar": "https://scholar.google.com/citations?user=Ubt1EuUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Research and Innovation in Translation and Translation Technology (CRITT) — Director",
+      "funding": null,
+      "sample_publications": [
+        "Studying Human Translation Behavior with User-activity Data (2020)",
+        "Natural Language Processing at the School of Information Studies for Africa (2005, ACL Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible via computational linguistics. Co-developed the CS 6XXXX Natural Language Processing course for the CS department.",
+      "sources": [
+        "https://www.kent.edu/mcls/michael-carl",
+        "https://scholar.google.com/citations?user=Ubt1EuUAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jianfeng Zhu",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Mental Health, Large Language Models",
+      "email": "jzhu10@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/pdf/2501.07532?",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ahYftK8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Differential Analysis of Age, Gender, Race, Sentiment, and Emotion in Substance Use Discourse on X (2025, JMIR)",
+        "Psychometric Evaluation of Large Language Model Embeddings for Personality Trait Prediction (2025, JMIR)",
+        "Can Large Language Models Understand Intermediate Representations in Compilers? (2024, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Role unverified — may be a PhD student, postdoc, or non-tenure track faculty. Actively publishes in LLMs and NLP at KSU CS, with exactly 10 articles and 251 total citations (217 since 2021). Flagged for manual check regarding supervisory eligibility.",
+      "sources": [
+        "https://scholar.google.com/citations?user=ahYftK8AAAAJ&hl=en",
+        "https://www.jmir.org/2025/1/e75347/authors"
+      ]
+    },
+    {
+      "name": "Rui Liu",
+      "department": "College of Aeronautics and Engineering",
+      "research_focus": "Cognitive Robotics, Human-Robot Interaction, AI-Powered Robot Cognition Modeling (LLMs)",
+      "email": "rliu11@kent.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kent.edu/aeronautics/rui-liu-phd",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Robotics and AI Lab (CRAI) — Administrator",
+      "funding": "U.S. Air Force (AF) STTR grant 'Intelligent Air Laser System for Mission Support w/ Multi-UAVs Equipped with Laser Beams' ($50,000, 2021); KSU Cross-Disciplinary Integrations Grant 'Intelligent Robotic Masonry Arch Construction with Human Verbal Guidance' ($5000, 2021); OFRN Round 7 'Developing a Trustworthy AI Coordination Module to Enable Failure Resilient High- Volume Drone Dispatching at Low Altitude' ($1,240,000, Selected to Finalist 04/2025). Specific grant numbers for NSF, ARL, and NASA are explicitly unavailable in the provided data.",
+      "sample_publications": [
+        "AI-Powered Robot Cognition Modeling (2024, Talk)",
+        "Trust-Aware Learning Control Model for Multi-Robot Systems (2024, ICRA/IROS - International Conference on Robotics and Automation / International Conference on Intelligent Robots and Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline department (Aeronautics/Engineering). Works on embodied AI and recently modeling cognition using LLMs.",
+      "sources": [
+        "https://www.kent.edu/aeronautics/rui-liu-phd",
+        "https://www.wpi.edu/news/calendar/events/robotics-engineering-colloquium-series-professor-rui-liu"
+      ]
+    },
+    {
+      "name": "Ye Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Visual Analytics, Spatial Multimedia Data Visualization, Natural-language-based visual queries",
+      "email": "yzhao6@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.kent.edu/node/ye-zhao",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=SFSwXqMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/72/6144-3",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Classifying crime places by neighborhood visual appearance and police geonarratives: A machine learning approach (2021, J. Comput. Soc. Sci.)",
+        "A natural-language-based visual query approach of uncertain human trajectories (2021, IEEE VIS)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Borderline — applied domain. NLP usage appears incidental to visualization/visual query work.",
+      "sources": [
+        "https://scholar.google.com/citations?user=SFSwXqMAAAAJ&hl=en",
+        "https://dblp.org/pid/72/6144-3"
+      ]
+    },
+    {
+      "name": "Gokarna Sharma",
+      "department": "Department of Computer Science",
+      "research_focus": "Distributed Systems, Learning-Augmented Algorithms, Machine Learning",
+      "email": "gsharma2@kent.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.kent.edu/cs/profile/gokarna-p-sharma",
+      "website": "https://www.researchgate.net/profile/Gokarna-Sharma",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Learning-Augmented Online TRP on a Line (2026, arXiv)",
+        "Learning-Augmented Distributed Directories (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Primary research is distributed algorithms, but exactly 3 students (Swapnil Guragain, Ethan Hicks, Joseph Oglio) were supervised between 2025-2026 utilizing learning-augmented models and NLP techniques.",
+      "sources": [
+        "https://www.researchgate.net/profile/Gokarna-Sharma",
+        "https://sciprofiles.com/profile/1045799"
+      ]
+    }
+  ]
+}

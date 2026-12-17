@@ -1,0 +1,291 @@
+{
+  "university": "University of Nevada, Reno",
+  "short_name": "UNR",
+  "country": "United States",
+  "domain": "unr.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Niusen Chen",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Cybersecurity, IoT, LLM-based malware detection, LLM hallucination mitigation, Autonomous vehicle security",
+      "email": "niusenc@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://niusenc.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — seeking self-motivated Ph.D. students with a strong interest in cybersecurity research (explicitly noted for current cycle)",
+      "lab_or_projects": "Secure and Privacy (SnP) lab — Focusing on LLM-empowered cyber-physical systems and malware detection",
+      "funding": "NSF SaTC core program; GLRC/ICC Rapid Seedling Research Funding; GRLC CEESIM seed funding for LLM research",
+      "sample_publications": [
+        "Towards Mitigation of Hallucination for LLM-empowered Agents: Progressive Generalization Bound Exploration and Watchdog Monitor (2025, ECAI)",
+        "Leveraging Large Language Models for Detecting OS-level Ransomware (2025, IEEE S&P)",
+        "Developing MCP-based LLM Agents for Secure Autonomous Vehicle Planning (2025, SmartSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in applying LLMs to system security and physical infrastructure.",
+      "sources": [
+        "https://www.unr.edu/cse/people/niusen-chen",
+        "https://niusenc.github.io/",
+        "https://snp.cs.mtu.edu/research/"
+      ]
+    },
+    {
+      "name": "Xiaoxue (Eira) Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Computer networks, security, blockchain, decentralized LLM serving (PlanetServe)",
+      "email": "xiaoxuez@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xzhan330z.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/14/10138-1.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently looking for self-motivated students (Ph.D.) interested in networks and security research",
+      "lab_or_projects": "PlanetServe — Decentralized LLM Serving overlay research",
+      "funding": null,
+      "sample_publications": [
+        "PlanetServe: A Decentralized, Scalable, and Privacy-Preserving Overlay for Democratizing Large Language Model Serving (2026, NSDI)",
+        "Towards Aggregated Payment Channel Networks (2024, TON)",
+        "A Distributed Learned Hash Table (2026, IEEE/ACM Transactions on Networking)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UNR recently (2024); actively publishing top-tier systems/LLM infrastructure research.",
+      "sources": [
+        "https://www.unr.edu/cse/people/xiaoxue-zhang",
+        "https://xzhan330z.github.io/",
+        "https://www.usenix.org/conference/nsdi26/presentation/fang"
+      ]
+    },
+    {
+      "name": "Lei Yang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Parameter-efficient fine-tuning (PEFT), LLM adaptation, Big data analytics, Federated Learning",
+      "email": "leiy@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.unr.edu/~lyang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/50/2484",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RA positions are always available for highly self-motivated Ph.D. students",
+      "lab_or_projects": null,
+      "funding": "NSF (NeTS, MRI, RET Site)",
+      "sample_publications": [
+        "SOLAR: Communication-Efficient Model Adaptation via Subspace-Oriented Reparametrization (2026, ICLR)",
+        "Speed up federated learning in heterogeneous environment: A dynamic tiering approach (2023, IEEE Internet of Things Journal)",
+        "FedCust: Offloading hyperparameter customization for federated learning (2023, Performance Evaluation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Multiple researchers named Lei Yang exist in the scraped data; carefully disambiguated to UNR CSE faculty working on parameter adaptation.",
+      "sources": [
+        "https://www.unr.edu/cse/people/lei-yang",
+        "https://openreview.net/submissions?page=361&venue=ICLR.cc%2F2026%2FConference",
+        "https://www.cse.unr.edu/~lyang/"
+      ]
+    },
+    {
+      "name": "Hung (Jim) La",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Robotics, Embodied AI, Reinforcement Learning, Jailbreaking LLM-based Embodied AI, Vision-Language Models (VLM)",
+      "email": "hla@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://ara.cse.unr.edu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Advanced Robotics and Automation (ARA) Lab — LLM-based embodied AI and multi-agent systems",
+      "funding": "NSF CAREER award; FHWA grants; NASA Space Grant",
+      "sample_publications": [
+        "BadRobot: Jailbreaking LLM-based Embodied AI in the Physical World (2026, arXiv)",
+        "Conditional Representation Learning for Customized Few-shot Learning using LLM and VLM (2025, NeurIPS)",
+        "Concrete spalling detection system based on semantic segmentation using deep architectures (2024, Elsevier)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong recent pivot into LLM/VLM for physical robotics and embodied AI safety.",
+      "sources": [
+        "https://www.unr.edu/cse/people/hung-la",
+        "https://www.researchgate.net/profile/Hung-La-3",
+        "https://ara.cse.unr.edu/?page_id=28"
+      ]
+    },
+    {
+      "name": "Ankita Shukla",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Deep learning, multimodal data, geometric media, Vision-Language Models, AI for Science, Generative Modeling",
+      "email": "ankitas@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ankita-shukla.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=c-S0ouYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting 1-2 PhD students for Spring 2026 in the Computer Science department",
+      "lab_or_projects": "MAGI Lab (Machine learning and deep learning for visual, multimodal, and time series data)",
+      "funding": null,
+      "sample_publications": [
+        "Concept-Guided Multimodal Mixture of Experts for Interpretable Computational Pathology (2026, arXiv)",
+        "PathMoE: Interpretable Multimodal Interaction Experts for Pediatric Brain Tumor Classification (2026, arXiv)",
+        "Hyperbolic Embeddings Improve Narrative Quality in Retrieval-Augmented Generation Models (2026, WACV)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Highly active in multimodal interaction modeling and applying language/vision fusion to computational pathology.",
+      "sources": [
+        "https://www.unr.edu/cse/people/ankita-shukla",
+        "https://ankita-shukla.github.io/",
+        "https://www.newx.sg/scholar/c-S0ouYAAAAJ"
+      ]
+    },
+    {
+      "name": "Michael Wilson",
+      "department": "Department of English (Computational Linguistics)",
+      "research_focus": "Computational linguistics, Syntax-semantics interface, linguistic generalization in Large Language Models",
+      "email": "mwilson3@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.udel.edu/michaelwilson/",
+      "google_scholar": "https://scholar.google.com.gt/citations?user=DwaGjigAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "How abstract is linguistic generalization in large language models? Experiments with argument structure (2023, TACL)",
+        "Subject-verb agreement with Seq2Seq transformers: Bigger is better, but still not best (2023, SCiL)",
+        "Inductive bias in the eye of the beholder (2023, GenBench/ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UNR in 2025. Primary department is English but leads the computational linguistics program (eligible).",
+      "sources": [
+        "https://www.unr.edu/english/people/michael-wilson",
+        "https://websites.umass.edu/linguist/2025/05/16/michael-wilson-to-university-of-nevada-reno/",
+        "https://www.unr.edu/nevada-today/news/2025/atp-computational-linguistics-vs-traditional-linguistics"
+      ]
+    },
+    {
+      "name": "Rui Hu",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Federated Learning, Foundation Models (FMs), LoRA fine-tuning, Security and Privacy",
+      "email": "ruihu@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=3o5dRvsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Optimal Client Sampling in Federated Learning With Client-Level Heterogeneous Differential Privacy (2025, IEEE Internet of Things Journal)",
+        "Fed-pilot: Optimizing lora assignment for efficient federated foundation model fine-tuning (2024, arXiv)",
+        "Model-Decoupled Federated Learning: Exploring Database Adaptability and Neural Architectural Dynamic (2024, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Disambiguated from a mathematician with the same name. Focuses heavily on federated fine-tuning of LLMs/Foundation Models.",
+      "sources": [
+        "https://scholar.google.com/citations?user=3o5dRvsAAAAJ",
+        "https://www.researchgate.net/scientific-contributions/Rui-Hu-2146039724",
+        "https://www.siam.org/publications/siam-news/articles/preserving-data-security-with-federated-learning-differential-privacy-and-sparsification/"
+      ]
+    },
+    {
+      "name": "Emily Hand",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Vibe coding, AI-assisted software development, Human-AI collaboration, LLM code generation",
+      "email": "emhand@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.unr.edu/~ehand/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Perception Lab (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Vibe Coding: A Multivocal Systematic Mapping Study (2025, IEEE/ACIS)",
+        "Predicting Facial Attributes in Video using Temporal Coherence and Motion-Attention (2018, WACV)",
+        "Doing the Best We Can with What We Have: Multi-Label Balancing with Selective Learning for Attribute Prediction (2018, AAAI)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Pioneering recent mapping work on 'Vibe Coding' (LLM-assisted software development paradigms).",
+      "sources": [
+        "https://www.researchgate.net/profile/Emily-Hand-2",
+        "https://www.unr.edu/cse/people/emily-hand",
+        "https://www.cse.unr.edu/~ehand/"
+      ]
+    },
+    {
+      "name": "Sergiu Dascalu",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Software Engineering, AI-assisted tooling, Vibe coding",
+      "email": "dascalus@cse.unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Systems Lab (Co-director)",
+      "funding": "NSF; NASA; DoD-ONR",
+      "sample_publications": [
+        "Vibe Coding: A Multivocal Systematic Mapping Study (2025, IEEE/ACIS)",
+        "CYBEX-P: Dashboard Design and User Experience (2021, MS Thesis Advised)",
+        "WOPR: A Dynamic Cybersecurity Detection and Response Framework (2022, PhD Dissertation Advised)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Co-authoring recent literature on LLM-based coding paradigms alongside Emily Hand.",
+      "sources": [
+        "https://www.unr.edu/cse/people/sergiu-dascalu",
+        "https://www.researchgate.net/profile/Sergiu-Dascalu",
+        "https://www.cse.unr.edu/~dascalus/CV_Sergiu_Dascalu_2022.pdf"
+      ]
+    },
+    {
+      "name": "David Feil-Seifer",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Socially Assistive Robotics, Human-Robot Interaction, AI in Education",
+      "email": "dfseifer@unr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.unr.edu/~dave/",
+      "google_scholar": "https://scholar.google.com/citations?user=m1VxcKcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Autonomous Robotics Center of Nevada (ARCoN)",
+      "funding": "NSF AI Institute for Advancing Education (AI4EE) — Co-PI",
+      "sample_publications": [
+        "Materials for Enabling Hands-On Robotics and STEM Education (2021, ASEE)",
+        "Socially Assistive Robotics for Post-Stroke Rehabilitation (2007, JNER)",
+        "The role of physical embodiment in human-robot interaction (2007, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Major involvement in an NSF AI Institute, likely involving NLP/dialogue for speech-language pathologists, but primarily an HRI/Robotics researcher.",
+      "sources": [
+        "https://www.unr.edu/cse/people/david-feil-seifer",
+        "https://www.cse.unr.edu/~dave/",
+        "https://rrl.cse.unr.edu/en/pubs/?pub=7"
+      ]
+    }
+  ]
+}

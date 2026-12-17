@@ -1,0 +1,403 @@
+{
+  "university": "Washington University in St. Louis",
+  "short_name": "WashU",
+  "country": "United States",
+  "domain": "wustl.edu",
+  "us_news_cs_rank": 45,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Jiaxin Huang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Language model reasoning, test-time scaling, LLM efficiency, retrieval augmentation, alignment, and factuality.",
+      "email": "jiaxinh@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://teapot123.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am looking for PhD students and interns!' indicated on personal website",
+      "lab_or_projects": "WashU NLP Group — Research on LLM reasoning and trustworthiness",
+      "funding": "National Science Foundation — NSF CAREER Award: Adaptive Knowledge Synthesis for Language Model Reasoning; WashU AI for Health Grant",
+      "sample_publications": [
+        "Divide, Reweight, and Conquer (LARA) (2026, EACL - European Chapter of the Association for Computational Linguistics)",
+        "Training Data Efficiency in Multimodal Process Reward Models (2026, ICML - International Conference on Machine Learning)",
+        "Self-Calibration (2026, ICLR - International Conference on Learning Representations)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (jiaxinh@nospam.wustl.edu -> jiaxinh@wustl.edu).",
+      "sources": [
+        "https://engineering.washu.edu/faculty/Jiaxin-Huang.html",
+        "https://teapot123.github.io/"
+      ]
+    },
+    {
+      "name": "Chongjie Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Deep reinforcement learning, multi-agent systems, human-AI interaction, LLM-based Actor-Critic for complex decision-making.",
+      "email": "chongjie@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.csail.mit.edu/chongjie/publications.html",
+      "google_scholar": "https://scholar.google.com/citations?user=LjxqXycAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Decision-Making of Large Language Models via Actor-Critic (2025, ICML - International Conference on Machine Learning / ICLR - International Conference on Learning Representations)",
+        "Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models (2024, TMLR - Transactions on Machine Learning Research)",
+        "Learning to Plan Before Answering: Self-Teaching LLMs to Learn Abstract Plans for Problem Solving (2025, ICLR - International Conference on Learning Representations)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.washu.edu/faculty/Chongjie-Zhang.html",
+        "https://openreview.net/forum?id=J5YGi2LzI7"
+      ]
+    },
+    {
+      "name": "Fuhai Li",
+      "department": "Computer Science & Engineering; Pediatrics (Joint)",
+      "research_focus": "LLM-Graph AI foundation models, agentic AI for large-scale data integration, and precision medicine.",
+      "email": "fuhai.li@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/FuhaiLiAiLab/BioMedGraphica",
+      "google_scholar": "https://scholar.google.com/citations?user=rVZfU9sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Fuhai Li AI Lab — Automating graph understanding and reasoning via LLM-graph foundation models",
+      "funding": null,
+      "sample_publications": [
+        "GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine (2026, ICLR - International Conference on Learning Representations)",
+        "Large Language Models Meet Graph Neural Networks for Text-Numeric Graph Reasoning (2025, CoRR - Computing Research Repository)",
+        "Large language model for knowledge synthesis and AI-enhanced biomanufacturing (2025, Trends Biotechnol)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment across CS&E and Pediatrics.",
+      "sources": [
+        "https://engineering.washu.edu/faculty/Fuhai-Li.html",
+        "https://arxiv.org/abs/2509.20935"
+      ]
+    },
+    {
+      "name": "Ning Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Computer security, AI safety, adversarial machine learning, prompt injection attacks against LLMs, secure agentic systems.",
+      "email": "zhang.ning@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ningzhang.info",
+      "google_scholar": "https://scholar.google.com/citations?user=gwB_pJcAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/181/2597-17",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AgentSys: Indirect Prompt Injection Threats to LLM Agents (2026, Preprint)",
+        "Data Exposure from LLM Apps: An In-depth Investigation of OpenAI's GPTs (2024, CoRR - Computing Research Repository)",
+        "Symbolic Guidance for LLM Agents in Distributed Multiagent Coordination (2026, AAMAS - International Conference on Autonomous Agents and Multiagent Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.washu.edu/faculty/Ning-Zhang.html",
+        "https://arxiv.org/html/2602.07398v1"
+      ]
+    },
+    {
+      "name": "Yevgeniy Vorobeychik",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Adversarial AI, LLM watermarking, unauthorized distillation prevention, multiagent systems, conformal finetuning for LLM robot planning.",
+      "email": "yvorobeychik@wustl.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.washu.edu/faculty/Yevgeniy-Vorobeychik.html",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ptI-HHkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation (NSF) — CAREER Award: Adversarial Artificial Intelligence for Social Good (Started 2017, ongoing research extensions); Simons Foundation",
+      "sample_publications": [
+        "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting (2026, Preprint)",
+        "Symbolic Guidance for LLM Agents in Distributed Multiagent Coordination (2026, AAMAS - International Conference on Autonomous Agents and Multiagent Systems)",
+        "CoFineLLM: Conformal Finetuning of LLMs for Language-Instructed Robot Planning (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official WUSTL email is hidden/not publicly available on indexed pages; previously at Vanderbilt.",
+      "sources": [
+        "https://engineering.washu.edu/faculty/Yevgeniy-Vorobeychik.html",
+        "https://arxiv.org/abs/2511.06575"
+      ]
+    },
+    {
+      "name": "William Yeoh",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Explainable AI, combining symbolic logic with LLMs (neuro-symbolic AI) for scheduling and reasoning, multiagent systems.",
+      "email": "wyeoh@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wyeoh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=HdLFmroAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TRACE-cs — Hybrid system combining symbolic reasoning with LLMs for explainable scheduling",
+      "funding": null,
+      "sample_publications": [
+        "TRACE-CS: A Hybrid Logic–LLM System for Explainable Course Scheduling (2025, KR - International Conference on Principles of Knowledge Representation and Reasoning)",
+        "Symbolic Guidance for LLM Agents in Distributed Multiagent Coordination (2026, AAMAS - International Conference on Autonomous Agents and Multiagent Systems)",
+        "Natural Language Reasoning in Large Language Models: Analysis and Evaluation (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.washu.edu/faculty/William-Yeoh.html",
+        "https://proceedings.kr.org/2025/63/"
+      ]
+    },
+    {
+      "name": "Chien-Ju Ho",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Human-AI interaction, algorithmic decision making, LLM evaluation, and eliciting/aggregating human-generated data for AI models.",
+      "email": "chienju.ho@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://chienjuho.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=yoExm_UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "OpenAI Superalignment Fast Grants — Leveraging Weak Human Supervisions to Improve Strong Machine Learning Models (2024-2026); OpenAI Research Access Program — Hypothesis Generation for Human-LLM Interactions",
+      "sample_publications": [
+        "From Fallback to Frontline: When Can LLMs be Superior Annotators of Human Perspectives? (2026, ACL - Association for Computational Linguistics)",
+        "Who Needs What Explanation? How User Traits Affect Explanation Effectiveness in AI-Assisted Decision-Making (2026, IUI - Intelligent User Interfaces)",
+        "The consequences of AI training on human decision-making (2024, PNAS - Proceedings of the National Academy of Sciences)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.washu.edu/faculty/Chien-Ju-Ho.html",
+        "http://chienjuho.com/CV.pdf"
+      ]
+    },
+    {
+      "name": "Nathan Jacobs",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Vision-Language Models, multimodal learning, geospatial AI, learning from concepts in text for composed image retrieval.",
+      "email": "jacobsn@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jacobsn.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimodal Vision Research Laboratory",
+      "funding": "NSF, NIH, DARPA, IARPA, NGA",
+      "sample_publications": [
+        "ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval (2025, CoRR - Computing Research Repository)",
+        "Canopy height mapping in the Western Himalayas, Pakistan: A deep learning approach using GEDI and Sentinel-2 fusion (2026, IJAEOG - International Journal of Applied Earth Observation and Geoinformation)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serves as Vice Provost for Artificial Intelligence at WashU.",
+      "sources": [
+        "https://engineering.washu.edu/faculty/Nathan-Jacobs.html",
+        "https://openreview.net/profile?id=~Nathan_Jacobs1"
+      ]
+    },
+    {
+      "name": "Yiannis Kantaros",
+      "department": "Electrical & Systems Engineering",
+      "research_focus": "LLMs for language-instructed robot planning, conformal prediction finetuning for LLMs, formal methods, autonomous systems.",
+      "email": "ioannisk@wustl.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.washu.edu/faculty/Yiannis-Kantaros.html",
+      "website": "https://sites.wustl.edu/kantaroslab/",
+      "google_scholar": "https://scholar.google.com/citations?user=HuCTrEEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Kantaros Lab",
+      "funding": null,
+      "sample_publications": [
+        "CoFineLLM: Conformal Finetuning of LLMs for Language-Instructed Robot Planning (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.wustl.edu/kantaroslab/",
+        "https://arxiv.org/abs/2511.06575"
+      ]
+    },
+    {
+      "name": "Umar Iqbal",
+      "department": "Computer Science & Engineering",
+      "research_focus": "AI system security, securing LLM-based agents, web privacy.",
+      "email": "umar.iqbal@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://umariqbal.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IsolateGPT — Framework for securing LLM-based agents",
+      "funding": null,
+      "sample_publications": [
+        "IsolateGPT: Traditional computer security principles can help develop secure agentic systems (2025, News/Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.washu.edu/faculty/Umar-Iqbal.html",
+        "https://umariqbal.com/"
+      ]
+    },
+    {
+      "name": "Thomas Kannampallil",
+      "department": "Computer Science & Engineering; Medicine (Joint)",
+      "research_focus": "Clinical Informatics, NLP, evaluating and finetuning LLMs for predicting postoperative risks using clinical notes and EHR (Electronic Health Record) audit logs.",
+      "email": "thomas.k@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Institute of Aging, National Library of Medicine, Agency for Healthcare Research and Quality",
+      "sample_publications": [
+        "Modeling clinician-EHR interaction sequences using large language models (2026, medRxiv)",
+        "The foundational capabilities of large language models in predicting postoperative risks using clinical notes (2025, npj Digital Medicine)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment across CS&E and School of Medicine.",
+      "sources": [
+        "https://datasciences.wustl.edu/people/",
+        "https://www.medrxiv.org/content/10.64898/2026.06.24.26356449v1"
+      ]
+    },
+    {
+      "name": "Albert M. Lai",
+      "department": "Computer Science & Engineering; Medicine (Joint)",
+      "research_focus": "Clinical Research Informatics, Natural Language Processing, applied LLMs for extracting complex clinical phenotypes from text.",
+      "email": "amlai@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.wustl.edu/mtisapply/people/albert-lai-phd/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NCATS, NLM, NCI, AHRQ, PCORI",
+      "sample_publications": [
+        "The foundational capabilities of large language models in predicting postoperative risks using clinical notes (2025, npj Digital Medicine)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (amlai@nospam.wustl.edu -> amlai@wustl.edu). Chief Research Information Officer for WashU Medicine.",
+      "sources": [
+        "https://generalmedicinegeriatrics.wustl.edu/people/albert-m-lai-phd-facmi-famia/",
+        "https://i2db.wustl.edu/people/albert-lai/"
+      ]
+    },
+    {
+      "name": "Linying Zhang",
+      "department": "Institute for Informatics, Data Science and Biostatistics (I2DB)",
+      "research_focus": "Health AI, utilizing LLMs and multimodal data for clinical NLP (Natural Language Processing), EHR (Electronic Health Record) analysis, and cancer etiology research.",
+      "email": "linyingz@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CausAI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Toward AI-Powered Cancer Etiology Research (2026, Cancer Discovery)",
+        "A Survey on Large Language Model-based Agents for Statistics and Data Science (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Primary appointment is in the affiliated medical AI institute (I2DB).",
+      "sources": [
+        "https://i2db.wustl.edu/type/faculty/",
+        "https://aacrjournals.org/cancerdiscovery/article/16/5/841/784382/Toward-AI-Powered-Cancer-Etiology-ResearchCancer"
+      ]
+    },
+    {
+      "name": "Zachary Abrams",
+      "department": "Institute for Informatics, Data Science and Biostatistics (I2DB)",
+      "research_focus": "Translational bioinformatics, AI, Clinical Informatics, NLP (Natural Language Processing), and medical entity extraction using GPT (Generative Pre-trained Transformer) models.",
+      "email": "abramsz@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://i2db.wustl.edu/people/zachary-abrams-phd/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Generative pre-trained transformer (GPT) models have shown promise in clinical entity and relation extraction tasks (Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (abramsz@nospam.wustl.edu -> abramsz@wustl.edu). Instructor rank in an eligible AI/Data Science institute.",
+      "sources": [
+        "https://i2db.wustl.edu/people/zachary-abrams-phd/",
+        "https://i2db.wustl.edu/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Brendan Juba",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Explainable planning and scheduling, algorithm robustness, testing whether LLM decisions align with verbal confidence.",
+      "email": "bjuba@wustl.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LVL-kmUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for an REU (Research Experiences for Undergraduates) project on 'Explainable Planning and Scheduling' using LLMs",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Are LLM Decisions Faithful to Verbal Confidence? (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — LLM application is recent and primarily seen through an REU project on neuro-symbolic AI and explainability.",
+      "sources": [
+        "https://engineering.washu.edu/faculty/Brendan-Juba.html",
+        "https://sites.wustl.edu/csereu/projects/"
+      ]
+    }
+  ]
+}

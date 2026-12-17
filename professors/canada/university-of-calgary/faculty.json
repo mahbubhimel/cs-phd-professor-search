@@ -1,0 +1,511 @@
+{
+  "university": "University of Calgary",
+  "short_name": "UCalgary",
+  "country": "Canada",
+  "domain": "ucalgary.ca",
+  "collected": "2026-07-03",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Samira Ebrahimi Kahou",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "Vision-Language Models (VLM) & Multimodal Learning, LLM Safety & Interpretability, Reinforcement Learning",
+      "email": "samira.ebrahimikahou@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://saebrahimi.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=F99FuaAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students: please send an email directly to samira.ebrahimi.kahou.lab at gmail dot com. Start the subject with [MSc/PhD/Postdoc/Internship] followed by topic of interest and attach your CV.",
+      "lab_or_projects": "Clinical Decision Support Systems Lab",
+      "funding": "Canada CIFAR AI Chair at Mila",
+      "sample_publications": [
+        "Explainability in Machine Learning: Foundational Concepts to Advanced Methods for Large Language Models (2025, DeepLearn)",
+        "Unsupervised Word Translation with Adversarial Autoencoder (2020, Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds a Canada CIFAR AI Chair (representing a $1 million CAD research funding allocation and highly competitive national selection process) at Mila. Email recovered from EACL 2026 tutorial bio.",
+      "sources": [
+        "https://saebrahimi.github.io/",
+        "https://mila.quebec/en/directory/samira-ebrahimi-kahou",
+        "https://aclanthology.org/2026.eacl-tutorials.pdf"
+      ]
+    },
+    {
+      "name": "Yani Ioannou",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "Efficient Inference with Large Language Models, Sparse Neural Network Training, Computer Vision",
+      "email": "yani.ioannou@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yani.ai/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/119/5087",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — The project will create unique opportunities for UCalgary and ENS students, including recruitment, international exchanges and joint training programs.",
+      "lab_or_projects": "Calgary Machine Learning Lab",
+      "funding": "NSERC and ANR joint research initiative (Canada-France AI research collaboration) - GHOST project",
+      "sample_publications": [
+        "REAP the experts: Why pruning prevails for one-shot moe compression (2026, ICLR)",
+        "Dynamic Sparse Training with Structured Sparsity (2024, ICLR)",
+        "SparseOpt: Addressing Normalization-induced Gradient Skew in Sparse Training (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Schulich Research Chair. Directs the Calgary Machine Learning Lab. Email verified via GitHub lab page.",
+      "sources": [
+        "https://yani.ai/",
+        "https://www.calgaryml.com/",
+        "https://profiles.ucalgary.ca/yani-ioannou"
+      ]
+    },
+    {
+      "name": "Steve Drew",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "LLM-based Autonomous Agents & Planning, Multi-Agent Simulation, Federated Learning",
+      "email": "steve.drew@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/steve-drew",
+      "website": "https://denoslab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — DENOS Lab is recruiting motivated MSc, PhD, and post-doctoral researchers in machine learning, distributed systems, and AI + Health. Apply to grad program and mention Dr. Drew.",
+      "lab_or_projects": "DENOS Lab (Distributed Learning and Orchestration) / ED Sim: Multi-Agent AI for Emergency Department Operations",
+      "funding": "NFRF Exploration grant for emergency department AI",
+      "sample_publications": [
+        "SelfXit: An Unsupervised Early Exit Mechanism for Deep Neural Networks (2024, TMLR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research explicitly puts LLM agents to work on health problems (e.g., simulating ED operations).",
+      "sources": [
+        "https://denoslab.com/",
+        "https://profiles.ucalgary.ca/steve-drew"
+      ]
+    },
+    {
+      "name": "Richard Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, LLM Integration in Procedural Content Generation (PCG), AI in Serious Games",
+      "email": "richard.zhao1@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Serious Games Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Procedural Content Generation in Games: A Survey with Insights on Emerging LLM Integration (2024, AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment)",
+        "Diffusion Large Language Model extends the success of diffusion models to texts (2025, OpenReview)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Teaches CPSC 586 (AI in Games) covering LLMs.",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AIIDE/article/view/31877/34044",
+        "https://www.ucalgary.ca/ai/ai-researchers",
+        "https://cspages.ucalgary.ca/~richard.zhao1/courses/cpsc586.pdf"
+      ]
+    },
+    {
+      "name": "Jonathan Hudson",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI & Dialogue Systems, LLM-based Agents, Generative AI in Education, RAG",
+      "email": "jwhudson@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/jonathan-hudson",
+      "website": "https://cspages.ucalgary.ca/~jwhudson/research.php",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems (2024, Conference Paper)",
+        "Talk2Care: An LLM-based Voice Assistant for Communication between Healthcare Providers and Older Adults (2024, Article)",
+        "Enhancing educational efficiency: Generative AI chatbots and DevOps in Education 4.0 (2024, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Supervises 4+ undergraduate LLM/RAG research students annually (CPSC 502/503).",
+      "sources": [
+        "https://cspages.ucalgary.ca/~jwhudson/research.php",
+        "https://profiles.ucalgary.ca/jonathan-hudson",
+        "https://www.researchgate.net/publication/393467154_PaperPal_An_AI-Powered_Platform_for_Collaborative_Reading_and_Discussion"
+      ]
+    },
+    {
+      "name": "Ehud Sharlin",
+      "department": "Department of Computer Science",
+      "research_focus": "Robotics & Embodied AI with Language, Human-Robot Interaction, LLM-driven eHMIs for Autonomous Vehicles",
+      "email": "ehud@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/ehud-sharlin",
+      "website": "https://thecdm.ca/people/faculty/ehud-sharlin",
+      "google_scholar": "https://scholar.google.com/citations?user=eAFxlZIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "uTouch research group, Interactions Lab",
+      "funding": "NSERC Discovery Accelerator Award",
+      "sample_publications": [
+        "Exploring LLMs for Generating Communicational Actions of External Interfaces on Autonomous Vehicles (2026, Conference Paper)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies LLMs to model context-aware communications in autonomous vehicle scenarios.",
+      "sources": [
+        "https://ilab.ucalgary.ca/people/ehud-sharlin/",
+        "https://profiles.ucalgary.ca/ehud-sharlin",
+        "https://www.researchgate.net/publication/407103114_Exploring_LLMs_for_Generating_Communicational_Actions_of_External_Interfaces_on_Autonomous_Vehicles"
+      ]
+    },
+    {
+      "name": "Mahmoud Alfadel",
+      "department": "Department of Computer Science",
+      "research_focus": "Code Generation & Software Engineering AI, Automated Vulnerability Repair with LLMs, Bug Localization",
+      "email": "mahmoud.alfadel@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rebels.cs.uwaterloo.ca/member/mahmoud.html",
+      "google_scholar": "https://scholar.google.com/citations?user=KkmbVn4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "On the Evaluation of Large Language Models in Multilingual Vulnerability Repair (2025, FSE)",
+        "Hallucination Detection in Large Language Models with Metamorphic Relations (2025, FSE)",
+        "BLAZE: Bug Localization with Zero-Shot Large Language Models (2025, IEEE TSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active (averaging 3+ publications per year) in Software Engineering + LLM research; multiple recent FSE/TSE papers evaluating and improving LLMs.",
+      "sources": [
+        "https://profiles.ucalgary.ca/mahmoud-alfadel",
+        "https://arxiv.org/html/2508.03470v1",
+        "https://conf.researchr.org/details/fse-2025/fse-2025-research-papers/48/Hallucination-Detection-in-Large-Language-Models-with-Metamorphic-Relations"
+      ]
+    },
+    {
+      "name": "Peng Seng Benjamin Tan",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "Code Generation & Software Engineering AI, LLM Safety & Security, Hardware Security",
+      "email": "benjamin.tan1@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/peng-seng-benjamin-tan",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GOjr_RAAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-7642-3638",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Calgary Intelligent Secure Hardware Group",
+      "funding": null,
+      "sample_publications": [
+        "VeriGen: A Large Language Model for Verilog Code Generation (2024, ACM TODAES)",
+        "Pop Quiz! Can a Large Language Model Help With Reverse Engineering? (2022, arXiv/Conference)",
+        "In Need of 'Pair' Review: Vulnerable Code Contributions by GitHub Copilot (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on the intersection of Large Language Models and hardware security / code generation.",
+      "sources": [
+        "https://profiles.ucalgary.ca/peng-seng-benjamin-tan",
+        "https://scholar.google.com/citations?user=GOjr_RAAAAAJ",
+        "https://www.calgaryai.org/labs/"
+      ]
+    },
+    {
+      "name": "Farhad Maleki",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical & Clinical NLP, BioNLP, Deep Learning for Medical Data Analysis, Precision Agriculture AI",
+      "email": "farhad.maleki1@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/farhad-maleki",
+      "website": "https://farhadmaleki.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=AwVmn8gAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Research Lab",
+      "funding": null,
+      "sample_publications": [
+        "Prognostic data extraction harnessing a privacy-preserving large language model: a clinician-AI collaborative retrospective evaluation in head and neck oncology (2026, npj Precision Oncology)",
+        "Risk of bias assessment of LLM question-answer (QA) studies (2026, JMIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on privacy-preserving LLMs for medical data and validation frameworks for medical LLM studies.",
+      "sources": [
+        "https://www.vision-research.ca/farhad-maleki-1",
+        "https://profiles.ucalgary.ca/farhad-maleki",
+        "https://pubmed.ncbi.nlm.nih.gov/41741419/"
+      ]
+    },
+    {
+      "name": "Gouri Ginde (Deshpande)",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "Code Generation & Software Engineering AI, Machine Learning, Data Analytics",
+      "email": "gouri.ginde@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/gouri-ginde",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=pf18racAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large language model: A comparative analysis for bug report priority and severity prediction (2024, PROMISE)",
+        "LLM-Driven Active Learning for Dependency Analysis of Mobile App Requirements Through Contextual Reasoning and Structural Relationships (2025, Article)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applying LLMs directly to Software Engineering analytics (e.g., bug reports, dependency analysis).",
+      "sources": [
+        "https://scholar.google.com/citations?user=pf18racAAAAJ",
+        "https://www.calgaryai.org/people/"
+      ]
+    },
+    {
+      "name": "Katie Ovens",
+      "department": "Department of Computer Science",
+      "research_focus": "Document Understanding & OCR, Medical Imaging, Data Science",
+      "email": "katie.ovens@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://klovens.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Research Lab",
+      "funding": null,
+      "sample_publications": [
+        "A Small-Scale Evaluation of Large Language Models Used for Grammatical Error Correction in a German Children's Literature Corpus: A Comparative Study (2025, Applied Sciences)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Using LLMs for grammatical error correction on OCR datasets.",
+      "sources": [
+        "https://profiles.ucalgary.ca/katie-ovens",
+        "https://sciprofiles.com/profile/3495789"
+      ]
+    },
+    {
+      "name": "Novarun Deb",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "LLM Safety, Fairness & Interpretability, Generative AI Sustainability, Green AI",
+      "email": "novarun.deb@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://profiles.ucalgary.ca/sites/default/files/2024-08/CV_Novarun.pdf",
+      "google_scholar": "https://scholar.google.com/citations?user=VwkAoigAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/21/10044",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking industry and academic partners for collaborative research to secure funding and involve students in real-world projects.",
+      "lab_or_projects": "MESSI Lab (Memory Empowerment and Sustainable Software Intelligence)",
+      "funding": null,
+      "sample_publications": [
+        "Sustainability Analysis of Prompt Strategies for SLM (2026, arXiv/Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Directs a lab focusing explicitly on 'Responsible GenAI' and the sustainability/energy-efficiency of prompt strategies.",
+      "sources": [
+        "https://profiles.ucalgary.ca/novarun-deb",
+        "https://dblp.org/pid/21/10044"
+      ]
+    },
+    {
+      "name": "Aditya Shekhar Nittala",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-based Autonomous Agents & Planning, Human-Computer Interaction",
+      "email": "anittala@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucalgary.ca/aditya-nittala",
+      "website": "https://ilab.ucalgary.ca/labs/data-experience/",
+      "google_scholar": "https://scholar.google.com/citations?user=pDSbjBsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DiffLab at the iLab",
+      "funding": null,
+      "sample_publications": [
+        "MapStory: Prototyping Editable Map Animations with LLM Agents (2025, UIST)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Integrates LLM-powered animation prototyping tools using dual-agent architectures.",
+      "sources": [
+        "https://science.ucalgary.ca/computer-science/about/our-department/ta-recognition",
+        "https://sayannath.tech/",
+        "https://profiles.ucalgary.ca/aditya-shekhar-nittala"
+      ]
+    },
+    {
+      "name": "Henry Leung",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "LLM Safety, Fairness & Interpretability, Clinical Summarization",
+      "email": "leungh@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Systems and Devices Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Metamorphic Testing of Large Language Models to Expose Subtle Social Biases (2025, arXiv)",
+        "Distillation through Reasoning Path Compression (D-RPC) (2026, arXiv)",
+        "Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians (2025, CSM AI Symposium)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Heavily focused on bias mitigation via Metamorphic Relations in LLMs and clinical applications of LLMs.",
+      "sources": [
+        "https://schulich.ucalgary.ca/research/research-themes/hyperconnected-world-and-our-digital-future/intelligent-systems-and-devices",
+        "https://arxiv.org/html/2512.00556v1"
+      ]
+    },
+    {
+      "name": "Usman Alim",
+      "department": "Department of Computer Science",
+      "research_focus": "Affective Computing & Sentiment Analysis, Multimodal Learning",
+      "email": "ualim@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gziajGcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Bridging Emotional Understanding: A Multimodal Audio-Visual Approach for Emotion Detection (2024, ACHRI & OCEC)",
+        "ALF: An Automated Low-code Flexible Framework for Data Workflows (2024, ACHRI & OCEC)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Works on multimodal emotion detection using machine learning and affective computing.",
+      "sources": [
+        "https://profiles.ucalgary.ca/usman-alim",
+        "https://science.ucalgary.ca/computer-science/about/our-department/ta-recognition"
+      ]
+    },
+    {
+      "name": "Mea Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Affective Computing & Sentiment Analysis, Multimodal Learning",
+      "email": "meawang@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://networks.cpsc.ucalgary.ca/mea/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/96/6774",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Bridging Emotional Understanding: A Multimodal Audio-Visual Approach for Emotion Detection (2024, ACHRI & OCEC)",
+        "Guiding Interactive Film With Emotion-Profiling Chatbots (2023, ICNC)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Integrates multimodal interaction and emotion-profiling chatbots into media and affective computing.",
+      "sources": [
+        "https://networks.cpsc.ucalgary.ca/mea/research/others",
+        "https://science.ucalgary.ca/computer-science/about/our-department/ta-recognition"
+      ]
+    },
+    {
+      "name": "Joel Reardon",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Safety, App Privacy, Malicious Package Detection",
+      "email": "joel.reardon@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC (Democratizing IoT Security), Volt-Age",
+      "sample_publications": [
+        "Evaluating LLM-Based Detection of Malicious Package Updates in npm (2025, RAID)",
+        "Harnessing Language Models to Analyze Android App Permission Fidelity (2025, PST)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Utilizes LLMs for dynamic analysis and security auditing of software packages.",
+      "sources": [
+        "https://ldklab.github.io/assets/docs/cv.pdf",
+        "https://www.researchgate.net/publication/382271028_The_Medium_is_the_Message_How_Secure_Messaging_Apps_Leak_Sensitive_Data_to_Push_Notification_Services"
+      ]
+    },
+    {
+      "name": "Guenther Ruhe",
+      "department": "Department of Electrical and Software Engineering",
+      "research_focus": "Software Engineering AI, Dependency Analysis",
+      "email": "ruhe@ucalgary.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://old.ruhe.cpsc.ucalgary.ca/contact.html",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=pf18racAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLM-Driven Active Learning for Dependency Analysis of Mobile App Requirements Through Contextual Reasoning and Structural Relationships (2025, Article)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Applies Machine Learning and LLMs specifically to requirements engineering.",
+      "sources": [
+        "https://scholar.google.com/citations?user=pf18racAAAAJ"
+      ]
+    },
+    {
+      "name": "Reda Elhajj",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Sentiment Analysis, Text Mining",
+      "email": "alhajj@ucalgary.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Text-Based Analysis of Emotion by Considering Tweets (2019, Springer)",
+        "Predicting Future with Social Media Based on Sentiment and Quantitative Analysis (2018, Springer)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Involved historically with NLP text mining groups but lacks clear post-2020 LLM/NLP momentum in available data.",
+      "sources": [
+        "https://profiles.ucalgary.ca/reda-elhajj",
+        "https://facweb.ischool.illinois.edu/siglan-l/2015-February/000410.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "university": "University of Delaware",
+  "short_name": "UDel",
+  "country": "United States",
+  "domain": "udel.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Xi Peng",
+      "department": "Computer and Information Sciences",
+      "research_focus": "Vision-Language Models (VLM), Trustworthy AI, Safe Learning Systems, Multimodal Representation Learning",
+      "email": "xipeng@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://deep-real.github.io/dr_xipeng.html",
+      "google_scholar": "https://scholar.google.com/citations?user=DWw4v0kAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DeepREAL (Deep Robust & Explainable AI Lab) - developing trustworthy AI for science and autonomous systems",
+      "funding": "NSF CAREER Award (2024); DOD DEPSCoR (Defense Established Program to Stimulate Competitive Research) (2023)",
+      "sample_publications": [
+        "Beyond Accuracy: On the Effects of Fine-Tuning Towards Vision-Language Model's Prediction Rationality (2025, AAAI)",
+        "SeafloorAI: A Large-scale Vision-Language Dataset for Seafloor Geological Survey (2024, NeurIPS)",
+        "DEAL: Disentangle and Localize Concept-level Explanations for VLMs (2024, ECCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in VLM/Multimodal research with multiple recent top-tier publications.",
+      "sources": [
+        "https://www.cis.udel.edu/people/faculty/xi-peng/",
+        "https://deep-real.github.io/dr_xipeng.html"
+      ]
+    },
+    {
+      "name": "Rahmatollah (Rahmat) Beheshti",
+      "department": "Computer & Information Sciences; Joint appointment in Epidemiology",
+      "research_focus": "Medical & Clinical NLP, Large Language Models for Clinical Decision Support, Health AI",
+      "email": "rbi@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.udel.edu/rbi/",
+      "google_scholar": "https://scholar.google.com/citations?user=hi0U4RwAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/126/6311",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Future Students – I'm looking for You!' actively posted on lab website",
+      "lab_or_projects": "healthy lAIfe lab - advanced machine learning for health and reliable clinical LLMs",
+      "funding": null,
+      "sample_publications": [
+        "AgenticSum: An Agentic Inference-Time Framework for Faithful Clinical Text Summarization (2025, AAAI)",
+        "Tell Me You're Biased Without Telling Me You're Biased–Toward Revealing Implicit Biases in Medical LLMs (2025, arXiv)",
+        "ConTextual: Improving Clinical Text Summarization in LLMs with Context-preserving Token Filtering and Knowledge Graphs (2025, MLHC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP/LLM applied to medicine. Highly active in the 2025-2026 cycle.",
+      "sources": [
+        "https://sites.udel.edu/rbi/",
+        "https://dblp.org/pid/126/6311"
+      ]
+    },
+    {
+      "name": "Ilya Safro",
+      "department": "Computer and Information Sciences; Joint appointment in Physics and Astronomy",
+      "research_focus": "Natural Language Processing, Text Mining, Quantum Computing (LLMs for Quantum Circuit Synthesis), Graph Algorithms",
+      "email": "isafro@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecis.udel.edu/~isafro/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am always actively looking for highly motivated students to work with (both undergraduate and graduate)'",
+      "lab_or_projects": "Safro Research Group - ML, NLP, and Quantum optimization",
+      "funding": "NSF - Large Scale QAOA (Quantum Approximate Optimization Algorithm) Quantum Simulator (2020); NSF - Automated discovery of COVID-19 related hypotheses (2020)",
+      "sample_publications": [
+        "QAOA-GPT: A Generative Approach for Quantum Circuit Synthesis (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies generative AI (GPT/Transformers) to quantum computing and text mining.",
+      "sources": [
+        "https://www.cis.udel.edu/people/faculty/ilya-safro/",
+        "https://www.eecis.udel.edu/~isafro/"
+      ]
+    },
+    {
+      "name": "K. Vijay-Shanker",
+      "department": "Computer and Information Sciences",
+      "research_focus": "Natural Language Processing, Text Mining, Information Extraction, Biomedical LLMs",
+      "email": "vijay@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.udel.edu/people/faculty/vijay-shanker/",
+      "google_scholar": "https://scholar.google.com/citations?user=O1l6JGkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Pretraining effective T5 generative models for clinical and biomedical applications (2026, PLOS One)",
+        "Enhanced Adverse-Event Detection and Drug-Event Relation Extraction from Clinical Notes (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in clinical/biomedical NLP utilizing large language models (T5-EHR).",
+      "sources": [
+        "https://www.cis.udel.edu/people/faculty/vijay-shanker/",
+        "https://scholar.google.com/citations?user=O1l6JGkAAAAJ"
+      ]
+    },
+    {
+      "name": "Cathy Wu",
+      "department": "Computer and Information Sciences; Center for Bioinformatics and Computational Biology",
+      "research_focus": "BioNLP, Semantic Knowledge, Biomedical Large Language Models",
+      "email": "wuc@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=eiRdbhsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Bioinformatics and Computational Biology (CBCB) - Director",
+      "funding": null,
+      "sample_publications": [
+        "Boosting Social Determinants of Health Extraction with Semantic Knowledge Augmented Large Language Model (2025, AMIA (American Medical Informatics Association) Annu Symp Proc)",
+        "Pretraining effective T5 generative models for clinical and biomedical applications (2026, PLOS One)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with K. Vijay-Shanker on BioNLP and clinical LLM applications.",
+      "sources": [
+        "https://scholar.google.com/citations?user=eiRdbhsAAAAJ",
+        "https://pubmed.ncbi.nlm.nih.gov/40417469/"
+      ]
+    },
+    {
+      "name": "Cecilia Arighi",
+      "department": "Computer and Information Sciences",
+      "research_focus": "Text Mining, BioNLP, Biocuration, Ontologies",
+      "email": "arighi@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bioinformatics.udel.edu/people/cecilia-arighi-phd/",
+      "google_scholar": "https://scholar.google.es/citations?user=NUIAfUwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iTextMine - automated workflow for integration of text mining tools",
+      "funding": "NIH BioCreative Conference grant (PI)",
+      "sample_publications": [
+        "Scalable literature integration and biocuration at the Protein Information Resource (2022, NLM Curation Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research Associate Professor. Applied domain researcher in BioNLP.",
+      "sources": [
+        "https://www.cis.udel.edu/people/faculty/cecilia-arighi/",
+        "https://bioinformatics.udel.edu/people/cecilia-arighi-phd/"
+      ]
+    },
+    {
+      "name": "Matthew Mauriello",
+      "department": "Computer and Information Sciences",
+      "research_focus": "Affective Computing, Mental Health Chatbots, Conversational Agents",
+      "email": "mlm@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ud-hci-edu.cis.udel.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sensify Lab / Computing for Social Good - Human-Computer Interaction",
+      "funding": null,
+      "sample_publications": [
+        "SAD: A Stress Annotated Dataset for Recognizing Everyday Stressors in SMS-like Conversational Systems (2021, CHI)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research touches upon NLP for sentiment analysis and mental health chatbots.",
+      "sources": [
+        "https://www.researchgate.net/profile/Matthew-Mauriello",
+        "https://vip.udel.edu/project/computing-for-social-good/"
+      ]
+    },
+    {
+      "name": "Sunita Chandrasekaran",
+      "department": "Computer and Information Sciences",
+      "research_focus": "High Performance Computing (HPC), AI Infrastructure, LLM scaling",
+      "email": "schandra@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://first-state-ai.udel.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "First State AI Institute (Lead) - investing in state-of-the-art AI infrastructure to develop LLMs",
+      "funding": null,
+      "sample_publications": [
+        "LLM4VV: Evaluating Cutting-Edge LLMs for Generation and Evaluation of Directive-Based Parallel Programming Model Compiler Tests (2025, IEEE HiPC)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Leads the new AI institute focused on scaling open LLM models, primarily an HPC (High Performance Computing) researcher.",
+      "sources": [
+        "https://dsi.udel.edu/faculty/",
+        "https://first-state-ai.udel.edu/"
+      ]
+    },
+    {
+      "name": "Kathleen McCoy",
+      "department": "Computer and Information Sciences",
+      "research_focus": "Natural Language Generation, Accessibility, Computational Linguistics",
+      "email": "mccoy@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.udel.edu/people/faculty/kathleen-mccoy/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-Director of the University of Delaware Artificial Intelligence Center of Excellence (AICoE)",
+      "funding": null,
+      "sample_publications": [
+        "Multimodal Deep Learning using Images and Text for Information Graphic Classification (2018, ASSETS)",
+        "Topic Model Stability for Hierarchical Summarization (2017, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Historically a prominent NLP/NLG researcher, now co-director of AICoE. Recent first-author NLP activity is limited.",
+      "sources": [
+        "https://www.cis.udel.edu/people/faculty/kathleen-mccoy/",
+        "https://www.researchgate.net/profile/Kathleen-Mccoy-2"
+      ]
+    },
+    {
+      "name": "Austin J. Brockmeier",
+      "department": "Electrical and Computer Engineering; Joint appointment in Computer and Information Sciences",
+      "research_focus": "Text Mining, Machine Learning for Biomedical Signals",
+      "email": "ajbrock@udel.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Local and sparse linear causal models for fMRI resting-state signals (2021, NER)",
+        "Distributed document and phrase co-embeddings for descriptive clustering (2017, EACL)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Focus is applied ML and older text mining without recent clear LLM/NLP momentum.",
+      "sources": [
+        "https://dsi.udel.edu/faculty/",
+        "https://dsi.udel.edu/news/page/7/?el_dbe_page"
+      ]
+    }
+  ]
+}

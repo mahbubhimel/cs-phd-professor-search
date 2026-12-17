@@ -1,0 +1,26 @@
+{
+  "name": "Finland",
+  "institutes": {
+    "aalto.fi": "FCAI (Finnish Center for Artificial Intelligence, https://fcai.fi) / Aalto Department of Computer Science / HIIT (Helsinki Institute for Information Technology, joint Aalto-UH institute)",
+    "helsinki.fi": "FCAI (Finnish Center for Artificial Intelligence, https://fcai.fi) / HIIT (Helsinki Institute for Information Technology) / University of Helsinki Language Technology research group",
+    "oulu.fi": "CMVS (Center for Machine Vision and Signal Analysis), University of Oulu",
+    "utu.fi": "TurkuNLP research group, University of Turku"
+  },
+  "institute_hint": "\"{university} AI research institute\" OR \"{short} NLP group\" (search for it; also check whether the university is a member or partner of FCAI, the Finnish Center for Artificial Intelligence)",
+  "affiliate_domains": {
+    "aalto.fi": [
+      "helsinki.fi"
+    ],
+    "helsinki.fi": [
+      "aalto.fi"
+    ],
+    "tuni.fi": [
+      "tut.fi",
+      "uta.fi"
+    ]
+  },
+  "email_extra_rules": [
+    "FINLAND-SPECIFIC: Finnish university pages often display the GENERIC placeholder \"etunimi.sukunimi@{dom}\" (\"etunimi.sukunimi\" is Finnish for \"firstname.lastname\"). That is NOT the person's real address — do NOT substitute their name into it. If a page shows only that placeholder, keep searching other authoritative pages; if nothing concrete is found, return \"Not found\" and say \"placeholder pattern only\" in the basis.",
+    "University pages may be in Finnish or Swedish; use the English (/en/) version when available, but read Finnish-only pages too rather than skipping a person."
+  ]
+}

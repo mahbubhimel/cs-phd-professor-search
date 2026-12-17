@@ -1,0 +1,296 @@
+{
+  "university": "University of New Mexico",
+  "short_name": "UNM",
+  "country": "United States",
+  "domain": "unm.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Zhu Wang",
+      "department": "Computer Science",
+      "research_focus": "Extended Reality (XR), Human-Computer Interaction (HCI), Artificial Intelligence, generating empathetic responses via integrated figurative language and semantic context signals.",
+      "email": "zhuwang@unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.unm.edu/~zhuwang/",
+      "google_scholar": "https://scholar.google.com/citations?user=mMyQX4oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Priority given to applicants with experience in AI, Graphics, HCI, XR, or Robotics. Prerequisites: Requires skills in Unity/Unreal engine, PyTorch, C++, and HCI methodologies.",
+      "lab_or_projects": "UNM MIRAI Lab - XR, HCI, robotics, and data-driven content generation",
+      "funding": null,
+      "sample_publications": [
+        "From heart to words: Generating empathetic responses via integrated figurative language and semantic context signals (2025, Findings of the Association for Computational Linguistics)",
+        "EmpatheticFIG at WASSA 2024 Empathy and Personality Shared Task: Predicting Empathy and Emotion in Conversations with Figurative Language (2024, ACL Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly relevant NLP/LLM application in affective computing and conversational AI.",
+      "sources": [
+        "https://www.cs.unm.edu/directory/zhu-wang.html",
+        "https://cs.unm.edu/~zhuwang/"
+      ]
+    },
+    {
+      "name": "Afsah Anwar",
+      "department": "Computer Science",
+      "research_focus": "Cyber Security, Threat Intelligence, Malware Analysis, and Vulnerability Reasoning using Multimodal Large Language Models (LLMs for Code).",
+      "email": "Afsah@unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cahsi.utep.edu/expert/afsah-anwar/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/220/2422",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires proficiency in reverse engineering, Python, C/C++, and applied cryptography/threat intelligence.",
+      "lab_or_projects": "Beyond Defense Lab - Investigating malicious activities on the Internet",
+      "funding": "National Science Foundation (NSF) CAREER Award — Robust, Platform-Agnostic Defense Against VPN Misconfiguration Abuse in Malware Campaigns",
+      "sample_publications": [
+        "LLaVul: A Multimodal LLM for Interpretable Vulnerability Reasoning about Source Code (2025, ICSC)",
+        "A Recent Year On the Internet: Measuring and Understanding the Threats to Everyday Internet Devices (2022, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works explicitly on LLaVul, a multimodal LLM for interpreting code vulnerabilities.",
+      "sources": [
+        "https://www.cs.unm.edu/directory/index.html",
+        "https://arxiv.org/html/2509.17337v1"
+      ]
+    },
+    {
+      "name": "Trilce Estrada",
+      "department": "Computer Science",
+      "research_focus": "Big Data Analytics, Machine Learning, Protein Language Models, LLM applications for workforce impact analysis.",
+      "email": "Estrada@cs.unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unm.edu/~estrada/trilce/pmwiki.php",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Trilce-Estrada",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires background in High-Performance Computing (HPC), MapReduce/distributed systems, and applied machine learning.",
+      "lab_or_projects": "RobustScience - High-throughput applications for scientific discovery",
+      "funding": "NSF — The RobustScience project",
+      "sample_publications": [
+        "AI-OCI: A Novel Framework for Assessing AI's Workforce Impact Using LLMs (2025, AIES)",
+        "Polynomial Trajectory Compression for Protein Language Model Embeddings (2026, bioRxiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in applying LLMs to workforce capability indices and compressing Protein Language Models. Case Study in Polynomial Trajectory Compression: Protein Language Models (PLMs) such as ESM-3B generate massive layer-wise embeddings that severely bottleneck standard hardware. This mathematical technique models the trajectory of protein embeddings across transformer layers as compact cubic polynomial functions, achieving a 96% to 99% reduction in storage while retaining 0.91-0.99 cosine similarity. This breakthrough allows researchers to perform complex downstream predictions (such as protein-protein interaction) without requiring an enterprise supercomputer.",
+      "sources": [
+        "https://www.cs.unm.edu/directory/index.html",
+        "https://ojs.aaai.org/index.php/AIES/article/view/36545"
+      ]
+    },
+    {
+      "name": "Abdullah Mueen",
+      "department": "Computer Science",
+      "research_focus": "Data mining, machine learning, time series analysis, and iterative language models for anomaly detection in short text.",
+      "email": "mueen@cs.unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unm.edu/~mueen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/63/7047",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires strong mathematical foundation in time series analysis, graph algorithms, and anomaly detection.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLaVul: A Multimodal LLM for Interpretable Vulnerability Reasoning about Source Code (2025, ICSC)",
+        "Detecting Anomalies in Sequences of Short Text Using Iterative Language Models (2021, FLAIRS)",
+        "Matrix Profile XXIV: Scaling Time Series Anomaly Detection to Trillions of Datapoints (2022, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-authored recent work on LLaVul (Multimodal LLM) and NLP anomaly detection.",
+      "sources": [
+        "https://www.cs.unm.edu/~mueen/CV.pdf",
+        "https://arxiv.org/html/2509.17337v1"
+      ]
+    },
+    {
+      "name": "Shuang (Sean) Luan",
+      "department": "Computer Science",
+      "research_focus": "Biomedical engineering, computational medicine, and multi-LLM frameworks for long-horizon robotics.",
+      "email": "Sluan@cs.unm.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.unm.edu/directory/faculty-profiles/shuang-luan.html",
+      "website": "https://cs.unm.edu/directory/faculty-profiles/shuang-luan.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires knowledge of radiation therapy optimization, multi-agent frameworks, and robotics.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Triple-S: A Collaborative Multi-LLM Framework for Solving Long-Horizon Implicative Tasks in Robotics (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Department Chair. Recent 2025 paper leverages collaborative multi-LLM frameworks.",
+      "sources": [
+        "https://cs.unm.edu/directory/faculty-profiles/shuang-luan.html",
+        "https://www.researchgate.net/publication/398055272_Triple-S_A_Collaborative_Multi-LLM_Framework_for_Solving_Long-Horizon_Implicative_Tasks_in_Robotics"
+      ]
+    },
+    {
+      "name": "Xin Chen",
+      "department": "Computer Science",
+      "research_focus": "Cyber-Physical Systems, formal methods, safety verification, and Protein Language Models.",
+      "email": "chenxin@unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shinchern.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=fDvCpnEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires background in formal methods, cyber-physical systems (CPS), and safety verification.",
+      "lab_or_projects": "Trustworthy AI Level 1 Grand Challenge Team - Provably Trustworthy AI",
+      "funding": null,
+      "sample_publications": [
+        "Polynomial Trajectory Compression for Protein Language Model Embeddings (2026, bioRxiv)",
+        "Model Predictive Real-Time Monitoring of Linear Systems (2017, RTSS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Warning: Do not confuse with Cynthia Xin Chen (ETH Zurich) who publishes heavily on LLMs. UNM's Xin Chen focuses primarily on formal methods and recently co-authored a paper on Protein Language Models. Case Study in Polynomial Trajectory Compression: (See Trilce Estrada's profile for the biological application of this compression math).",
+      "sources": [
+        "https://www.cs.unm.edu/directory/faculty-profiles/xin-chen.html",
+        "https://shinchern.github.io/"
+      ]
+    },
+    {
+      "name": "Rafael Fierro",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Robotics, heterogeneous multivehicle coordination, cooperative control of multi-agent systems, and Vision-Language-Action (VLA) models.",
+      "email": "rfierro@unm.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://ece.unm.edu/faculty-staff/electrical-and-computer/rafael-fierro.html",
+      "website": "https://ece.unm.edu/faculty-staff/electrical-and-computer/rafael-fierro.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires expertise in nonlinear control systems, Deep Deterministic Policy Gradients (DDPG), ROS, and aerial robotics.",
+      "lab_or_projects": "RAISE - Autonomous systems engineering",
+      "funding": "NSF National Research Traineeship (NRT) — Responsive and Resilient AI for Autonomous Systems Engineering (RAISE)",
+      "sample_publications": [
+        "Neural Implicit Vision-Language Feature Fields (2023, IROS)",
+        "Adaptive neural network visual control of closed-architecture robots with prescribed-time constraints (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Actively publishing in Vision-Language integrations for robotic systems.",
+      "sources": [
+        "https://ece.unm.edu/faculty-staff/electrical-and-computer/rafael-fierro.html",
+        "https://www.proceedings.com/content/071/071082webtoc.pdf"
+      ]
+    },
+    {
+      "name": "Melanie Moses",
+      "department": "Computer Science; Biology",
+      "research_focus": "Swarm robotics, complex adaptive systems, and trustworthy AI assistants for mental health.",
+      "email": "melaniem@cs.unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.unm.edu/directory/faculty-profiles/melanie-moses.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires background in complex adaptive systems, Python/NetLogo, and computational modeling.",
+      "lab_or_projects": "ARIA Institute - Developing trustworthy, context-aware AI tools and LLMs for mental health",
+      "funding": "NSF National AI Institute Grant — AI Research Institute on Interaction for AI Assistants (ARIA) ($20 million)",
+      "sample_publications": [
+        "LLM-Foraging: Large Language Models for Decentralized Swarm Robot Foraging (2026, Preprint)",
+        "Investigation of cue-based aggregation in static and dynamic environments with a mobile robot swarm (2016, Adaptive Behavior)",
+        "AI's challenge of understanding the world (2023, Science)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment. Co-PI for UNM's branch of the massive NSF ARIA institute focusing heavily on evaluating and interacting with LLM AI Assistants.",
+      "sources": [
+        "https://trustworthyai.unm.edu/news/2025/12/unm-joins-brown-in-ai-research-institute-on-interaction-for-ai-assistants-aria.html",
+        "https://www.cs.unm.edu/directory/faculty-profiles/melanie-moses.html"
+      ]
+    },
+    {
+      "name": "Christophe G. Lambert",
+      "department": "Internal Medicine; Computer Science",
+      "research_focus": "Clinical research informatics, bioinformatics, and natural language processing for biomedical applications.",
+      "email": "cglambert@salud.unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://datascience.unm.edu/faculty/christophe-g-lambert/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0003-1994-2893",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires background in clinical informatics, biomedical NLP, and R/Python data science stacks.",
+      "lab_or_projects": "Translational Informatics Division - Natural language processing (NLP) and text mining on biomedical datasets",
+      "funding": "NIH Common Fund Data Ecosystem (CFDE)",
+      "sample_publications": [
+        "Detecting Opioid Use Disorder in Health Claims Data With Positive Unlabeled Learning (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment. Serves as Chief of Translational Informatics and actively supervises NLP/text-mining research in the division. Definitions: CFDE stands for the Common Fund Data Ecosystem. Positive Unlabeled Learning (PUL): 1) Core definition: A semi-supervised machine learning approach trained using only positive cases and completely unlabeled data, circumventing the need for confirmed negative labels. 2) Analogy: It is akin to training an inspector to identify all counterfeit bills in a massive vault when they only have a handful of confirmed fakes, treating the rest as 'unverified' rather than confirmed real. 3) Relevance: In medical NLP (like extracting Opioid Use Disorder from EHR text), the vast majority of patients are undiagnosed (unlabeled). PUL allows LLMs to accurately estimate true condition prevalence without the biased assumption that 'undiagnosed' equals 'negative'.",
+      "sources": [
+        "https://datascience.unm.edu/faculty/christophe-g-lambert/",
+        "https://datascience.unm.edu/isbds-project-ideas-and-templates/"
+      ]
+    },
+    {
+      "name": "Eirini Eleni Tsiropoulou",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "5G/6G networks, game theory, resource management, and Large Language Models / Agentic AI in wireless communications.",
+      "email": "eirini@unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://ece-research.unm.edu/tsiropoulou",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Eirini-Eleni-Tsiropoulou",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Director of Recruiting and Admissions; actively chairs WIE affinity groups and recruits for PROTON Lab. Prerequisites: Requires background in 5G/6G wireless communications, game theory, and distributed resource allocation.",
+      "lab_or_projects": "Performance and Resource Optimization in Networks (PROTON) Lab",
+      "funding": "NSF SOTERIA ($300,000); NSF CRII Award",
+      "sample_publications": [
+        "Dynamic Spectrum Management in 5G Wireless Networks: A Real-Life Modeling Approach (2019, IEEE INFOCOM)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Organizes and presents on 'Large Language Models and Agentic AI in Wireless Communication' at flagship IEEE conferences (ICC 2026, Globecom 2025).",
+      "sources": [
+        "https://ece-research.unm.edu/tsiropoulou/files/CV.pdf",
+        "https://www.researchgate.net/profile/Eirini-Eleni-Tsiropoulou"
+      ]
+    },
+    {
+      "name": "Marios Pattichis",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Computer Vision, video activity recognition, bilingual speech recognition, and translanguaging in STEM.",
+      "email": "pattichi@unm.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://ivpcl.unm.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/03/1589",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Prerequisites: Requires background in digital signal processing, dynamically reconfigurable architectures (FPGAs), and computer vision.",
+      "lab_or_projects": "Image and video Processing and Communications Lab (ivPCL)",
+      "funding": "AFRL; DARPA seed funding",
+      "sample_publications": [
+        "Translanguaging in Computer Programming: ¿Qué no es un cereal? (2025, International Journal of Multicultural Education)",
+        "Bilingual Speech Recognition by Estimating Speaker Geometry from Video Data (2021, arXiv/IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Works on Speech Recognition and video understanding, which are adjacent to VLM/NLP. Of his 200+ publications, 0% focus on foundational LLM architecture; his work is applied primarily to video analytics and speech geometry. Definitions: AFRL stands for Air Force Research Laboratory. Translanguaging: 1) Core definition: The fluid, dynamic use of multiple languages or dialects within a single, integrated communicative context by bilingual individuals. 2) Analogy: It is like a jazz musician seamlessly switching between a piano and a saxophone mid-song to hit the perfect emotional note. 3) Relevance: Modern NLP and VLM models must be explicitly trained to decode and semantically process code-switched audio/text rather than crashing or hallucinating, making this a critical frontier in equitable language AI.",
+      "sources": [
+        "http://ivpcl.unm.edu/",
+        "https://ece.unm.edu/faculty-staff/electrical-and-computer/marios-pattichis.html"
+      ]
+    }
+  ]
+}

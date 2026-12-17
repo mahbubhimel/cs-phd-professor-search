@@ -1,0 +1,274 @@
+{
+  "university": "University of Nevada, Las Vegas",
+  "short_name": "UNLV",
+  "country": "United States",
+  "domain": "unlv.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Bryar Shareef",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Deep Learning, Automated Radiology Report Generation, Agentic AI",
+      "email": "bryar.shareef@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bryarshareef.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=oEUnccAAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Bryar-Shareef",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Advanced AI Research Lab (AAR Lab)",
+      "funding": null,
+      "sample_publications": [
+        "Automated radiology report generation (RRG) for breast ultrasound (BUS) without paired image-report supervision (2024, Preprint/Under Review)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strongly matches core VLM/multimodal targets. Actively recruiting for the upcoming cycle.",
+      "sources": [
+        "https://www.unlv.edu/people/bryar-shareef",
+        "https://bryarshareef.com/"
+      ]
+    },
+    {
+      "name": "Zuobin Xiong",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, Machine Unlearning in LLMs, Privacy and Security, Diffusion Models",
+      "email": "zuobin.xiong@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zuobinxiong.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=a92n-HkAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Zuobin_Xiong1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Information and Intelligent Security (IIS) Lab",
+      "funding": "National Science Foundation (NSF) HSI: ELPSE: EI — $199,413; NSF EPSCoR RII Track-2 FEC AI SUSTEIN Seed Grant — $30,000; NSF REU Site: Undergraduate Research Experience via Red Team Versus Blue Team Exercises in Federated Learning Cybersecurity Range",
+      "sample_publications": [
+        "How Well Do LLMs Unlearn Facts? - A Knowledge Graph Perspective (2025, WiML @ NeurIPS)",
+        "It is Hard to Unlearn Dogged Backdoor Samples in Diffusion Models (2025, NeurIPS Reliable ML Workshop)",
+        "A Survey of Machine Unlearning in Generative AI Models: Methods, Applications, Security, and Challenges (2025, IEEE Internet of Things Journal)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM safety, unlearning, and generative AI.",
+      "sources": [
+        "https://www.unlv.edu/people/zuobin-xiong",
+        "https://zuobinxiong.github.io/",
+        "https://openreview.net/profile?id=~Zuobin_Xiong1"
+      ]
+    },
+    {
+      "name": "Shaikh Arifuzzaman",
+      "department": "Computer Science",
+      "research_focus": "NLP, Large Language Models (LLM) for Graph Reasoning, Social Network Mining, Large-scale Data Intensive Computing",
+      "email": "shaikh.arifuzzaman@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.fi/citations?user=_DSRMYIAAAAJ",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-6893-2475",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DiSC Lab — Data-intensive Scalable Computing and Algorithms",
+      "funding": "National Science Foundation (NSF) — Award #2323533; US Department of Energy (DoE) — Subaward #7551418; UNLV FOA/OSP/OED Internal — SII Catalyst Grant 2025",
+      "sample_publications": [
+        "ComGPT: Detecting Local Community Structure with Large Language Models (2024, Preprint/Journal)",
+        "Extraction of Traffic Crash Locations from Text Narratives: A Zero-Shot Approach Using Large Language Models (2025, Computing in Civil Engineering)",
+        "Benchmarking the Performance of Pre-Trained LLMs across Urdu NLP Tasks (2025, Preprint/Journal)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Active research intersection mapping LLMs to graph neural networks and structural reasoning.",
+      "sources": [
+        "https://www.unlv.edu/people/shaikh-arifuzzaman",
+        "https://www.unlv.edu/news/expert/shaikh-arifuzzaman"
+      ]
+    },
+    {
+      "name": "Kazem Taghva",
+      "department": "Computer Science",
+      "research_focus": "Medical/Clinical NLP, Named Entity Recognition, LLM-based Annotation, Information Retrieval, OCR text processing",
+      "email": "kazem.taghva@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=HyKT_cgAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/35/5977.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automatic Annotation of Clinicaltrials.gov Entities Using Large Language Models (2026, Pending/Dissertation advising)",
+        "VANER: Leveraging Large Language Model for Versatile and Adaptive Biomedical Named Entity Recognition (2024, Book Chapter/Preprint)",
+        "Text Classification Using Neural Network Language Model (NNLM) and BERT: An Empirical Comparison (2021, IntelliSys)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Directly supervising recent (2025/2026) PhD work utilizing LLMs for biomedical NER and clinical trials.",
+      "sources": [
+        "https://www.unlv.edu/people/kazem-taghva",
+        "https://openreview.net/profile?id=~Kazem_Taghva1"
+      ]
+    },
+    {
+      "name": "Jorge Fonseca Cacho",
+      "department": "Computer Science",
+      "research_focus": "Medical NLP, Large Language Models for Alzheimer's clinical trial data, OCR Post Processing, Artificial Intelligence",
+      "email": "jorge.fonsecacacho@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://jorge-fonseca.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-7917-5169",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Alzheimer's Disease Biomarker Observatory",
+      "funding": "National Institutes of Health (NIH) — $3,000,000 grant for Data Analytics on Alzheimer's Disease",
+      "sample_publications": [
+        "Biomarkers in Alzheimer's disease clinical trials: 2025 (2026, Alzheimer's & Dementia: Translational Research)",
+        "Aligning ground truth text with OCR degraded text (2019, Intelligent Computing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strongly leverages LLMs for bio-medical text processing and biomarker discovery.",
+      "sources": [
+        "https://www.unlv.edu/people/jorge-fonseca-cacho",
+        "http://jorge-fonseca.com/",
+        "https://www.unlv.edu/engineering/research/big-data"
+      ]
+    },
+    {
+      "name": "John Businge",
+      "department": "Computer Science",
+      "research_focus": "Code Generation & Software Engineering AI, ChatGPT for Software Patch Decision-Making, Mining Software Repositories",
+      "email": "john.businge@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://johnxu21.github.io/",
+      "google_scholar": "https://scholar.google.fr/citations?user=n9RFi3sAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~John_Businge1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Evolution (EVOL) Lab",
+      "funding": "NASA EPSCoR — $50,000 grant; National Science Foundation (NSF) — Grant Award No. #2519136",
+      "sample_publications": [
+        "PatchTrack: Analyzing ChatGPT's Impact on Software Patch Decision-Making in Pull Requests (2024, ASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is empirical software engineering, but actively publishing on the intersection of LLMs (ChatGPT) and code review/patching.",
+      "sources": [
+        "https://www.unlv.edu/people/john-businge",
+        "https://johnxu21.github.io/"
+      ]
+    },
+    {
+      "name": "Junggab Son",
+      "department": "Computer Science",
+      "research_focus": "Cybersecurity AI, LLMs for Malware Analysis, Cryptography, Privacy",
+      "email": "junggab.son@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/junggabson/",
+      "google_scholar": "https://scholar.google.com/citations?user=5xaIVQ0AAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Junggab-Son",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "AI-Driven Malware Binary Analysis and Report Generation with Large Language Models / Decentralized Science Lab (dSL)",
+      "funding": "National Science Foundation (NSF) HSI: ELPSE: EI — $199,413",
+      "sample_publications": [
+        "Encrypted malicious traffic detection based on natural language processing and deep learning (2024, Computer Networks)",
+        "It is Hard to Unlearn Dogged Backdoor Samples in Diffusion Models (2025, NeurIPS Reliable ML Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses NLP and LLMs heavily for cybersecurity, malware binary analysis, and adversarial training.",
+      "sources": [
+        "https://www.unlv.edu/people/junggab-son",
+        "https://iis.sites.unlv.edu/"
+      ]
+    },
+    {
+      "name": "Ju-Yeon Jo",
+      "department": "Computer Science",
+      "research_focus": "Cybersecurity, LLM-assisted Automation, Code Translation, NLP for Log Analysis",
+      "email": "juyeon.jo@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://solarnexus.epscorspo.nevada.edu/ju-yeon-jo/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Ju-Yeon-Jo-34524586",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Nevada Institute of Cybersecurity (NIC)",
+      "funding": "National Science Foundation (NSF) / National Security Agency (NSA) — $100,000 for GenCyber program; AT&T Donation — $6,450 for UNLV Cyber Clinic",
+      "sample_publications": [
+        "Self-Hosted Workflow Automation for AI-Based Cybersecurity Operation (2026, Journal of The Colloquium for Information Systems Security Education)",
+        "LLM-Based Translation of Ethereum Solidity Contracts to Algorand Python (2025, IEEE DAPPS)",
+        "Text mining for security threat detection discovering hidden information in unstructured log messages (2016, IEEE CNS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Integrates commercial LLMs into cybersecurity workflows and contract translation.",
+      "sources": [
+        "https://www.unlv.edu/people/ju-yeon-jo",
+        "https://www.researchgate.net/scientific-contributions/Ju-Yeon-Jo-34524586"
+      ]
+    },
+    {
+      "name": "Mingon Kang",
+      "department": "Computer Science",
+      "research_focus": "Bioinformatics, Trustworthy AI, Interpretable Transformers for sequence analysis",
+      "email": "mingon.kang@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kang.dataxlab.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Mingon-Kang",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DataX Lab",
+      "funding": "South Korea ICT Promotion — $132,000; Oracle — $100,000; Centers for Medicare & Medicaid Services (CMS) — $245,000; National Science Foundation (NSF) MRI — $432,269; National Science Foundation (NSF) HSI: ELPSE: EI — $199,413; OVPR Pilot/Seed Grant — $11,634",
+      "sample_publications": [
+        "Trustworthy prediction of enzyme commission numbers using a hierarchical interpretable transformer (2026, Nature Communications)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core methods involve Transformer architectures applied to biological sequences rather than human language.",
+      "sources": [
+        "https://www.unlv.edu/people/mingon-kang",
+        "https://kang.dataxlab.org/"
+      ]
+    },
+    {
+      "name": "Fatma Nasoz",
+      "department": "Computer Science",
+      "research_focus": "Sentiment Analysis, NLP for E-commerce, Affective Computing, Deep Learning",
+      "email": "fatma.nasoz@unlv.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ZEitNiIAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Fatma-Nasoz",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Genomics Acquisition and Analysis (GAA) Core",
+      "funding": "National Institutes of Health (NIH) COBRE (GR08954) — Co-investigator supporting genomics research for the $11,400,000 grant awarded to the Nevada Institute of Personalized Medicine (NIPM)",
+      "sample_publications": [
+        "Using Deep Learning and Sentiment Analysis to Identify Mismatches between Online Courses' Reviews and Ratings (2021, IMITEC)",
+        "Deep Learning Sentiment Analysis of Amazon.com Reviews and Ratings (2019, arXiv/Thesis)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — primarily engaged in deep learning for bioinformatics and general ML in recent years. Older direct NLP/Sentiment Analysis work pre-2022.",
+      "sources": [
+        "https://www.unlv.edu/people/fatma-nasoz",
+        "https://www.researchgate.net/profile/Fatma-Nasoz"
+      ]
+    }
+  ]
+}

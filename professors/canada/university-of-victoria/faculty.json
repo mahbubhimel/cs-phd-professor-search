@@ -1,0 +1,221 @@
+{
+  "university": "University of Victoria",
+  "short_name": "UVic",
+  "country": "Canada",
+  "domain": "uvic.ca",
+  "collected": "2026-07-03",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Ekaterina Kochmar",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Artificial Intelligence in Education, Intelligent Tutoring Systems, Large Language Models",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": "https://ekochmar.github.io/about/",
+      "google_scholar": "https://scholar.google.com/citations?user=e2HTYnkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Korbit AI - AI-powered dialogue-based tutoring system",
+      "funding": null,
+      "sample_publications": [
+        "How Teachers Can Use Large Language Models and Bloom's Taxonomy to Create Educational Quizzes (2024, AAAI)",
+        "Deep Discourse Analysis for Generating Personalized Feedback in Intelligent Tutor Systems (2021, AAAI)",
+        "Automated Data-Driven Generation of Personalized Pedagogical Interventions in Intelligent Tutoring Systems (2021, International Journal of Artificial Intelligence in Education)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UVic in July 2026. President of SIGEDU (Special Interest Group on Building Educational Applications) under ACL (Association for Computational Linguistics). Official UVic email not publicly displayed on directory.",
+      "sources": [
+        "https://www.uvic.ca/ecs/computerscience/people/faculty/profiles/kochmar-ekaterina.php",
+        "https://ekochmar.github.io/about/"
+      ]
+    },
+    {
+      "name": "Shengyao Lu",
+      "department": "Department of Computer Science",
+      "research_focus": "Explainable AI (XAI), Graph Neural Networks (GNNs), Large Language Models (LLMs) toward AGI, Reinforcement Learning for reasoning",
+      "email": "shengyaolu@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sluxsr.github.io/",
+      "google_scholar": "https://scholar.google.co.uk/citations?user=C_85NNwAAAAJ&hl=ja",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "PerfCoder: Large Language Models for Interpretable Code Performance Optimization (2024)",
+        "EiG-Search: Generating Edge-Induced Subgraphs for GNN Explanation in Linear Time (2024, ICML)",
+        "GOAt: Explaining Graph Neural Networks via Graph Output Attribution (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published 3 high-tier papers in 2024 (including ICLR and ICML) at the intersection of GNNs and LLMs, with 8 recent research works and 21 citations.",
+      "sources": [
+        "https://www.uvic.ca/ecs/computerscience/people/faculty/profiles/lu-shengyao.php",
+        "https://sluxsr.github.io/"
+      ]
+    },
+    {
+      "name": "Margaret-Anne Storey",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI in Software Engineering, Developer Experience (DevEx) with AI tools, AI-assisted collaborative practices",
+      "email": "mstorey@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://margaretstorey.com/about/",
+      "google_scholar": "https://scholar.google.com/citations?user=WhjQewkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPACE framework and DevEx (Developer Experience) research (collaborations with Microsoft, Google, DX)",
+      "funding": "Canada Research Chair, Tier I, Social Aspects of Software Engineering (2015-2028)",
+      "sample_publications": [
+        "ChatGPT: Friend or Foe When Comprehending and Changing Unfamiliar Code (2026, Preprint)",
+        "How Developers and Managers Define and Trade Quality for Productivity (2022, CHASE - Cooperative and Human Aspects of Software Engineering)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Fellow of the Royal Society of Canada (2025).",
+      "sources": [
+        "https://www.uvic.ca/ecs/software/research/our-researchers/storeymargaret-anne.php",
+        "https://margaretstorey.com/about/"
+      ]
+    },
+    {
+      "name": "Neil Ernst",
+      "department": "Department of Computer Science",
+      "research_focus": "Code Generation & Software Engineering AI, LLMs for SE, LLM-assisted code reviews, Empirical guidelines for LLMs",
+      "email": "nernst@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://neilernst.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicit instructions for prospective Master's and PhD students provided on his prospective students page, requests CV, GPA, statement of fit",
+      "lab_or_projects": "llm-guidelines.org - Community guidelines for reporting empirical studies in SE involving LLMs",
+      "funding": "NSERC Discovery Grant",
+      "sample_publications": [
+        "Human and Machine: How Software Engineers Perceive and Engage with AI-Assisted Code Reviews Compared to Their Peers (2025, arXiv)",
+        "SENAI: Towards Software Engineering Native Generative Artificial Intelligence (2025, arXiv)",
+        "LLM Guidelines for SE: Guidelines for Empirical Studies in Software Engineering involving Large Language Models (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Matrix Institute for Data Science. Published at least 3 preprints/papers in 2025 focusing on LLM guidelines and integration into software engineering.",
+      "sources": [
+        "https://www.uvic.ca/ecs/software/research/our-researchers/ernst-neil.php",
+        "https://neilernst.net/"
+      ]
+    },
+    {
+      "name": "Alex Thomo",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models and NLP, Retrieval-Augmented Generation (RAG) Pipelines, Information Retrieval, LLM Safety/Fairness",
+      "email": "thomo@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://webhome.cs.uvic.ca/~thomo/",
+      "google_scholar": "https://scholar.google.com/citations?user=szORzAoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/t/AlexThomo",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Discovery Grant (# RGPIN-2016-04022)",
+      "sample_publications": [
+        "Gender and Race Bias in Consumer Product Recommendations by Large Language Models (2026, AINA - Advanced Information Networking and Applications)",
+        "The Reasoning Bottleneck in Graph-RAG: Structured Prompting and Context Compression for Multi-Hop QA (2026, CoRR - Computing Research Repository)",
+        "PubMed Retrieval with RAG Techniques (2024, Stud Health Technol Inform)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Currently on leave (1Jul26-31Dec26). Published at least 3 papers between 2024 and 2026 focusing on RAG and LLM biases.",
+      "sources": [
+        "https://www.uvic.ca/ecs/computerscience/people/faculty/profiles/thomo-alex.php",
+        "https://webhome.cs.uvic.ca/~thomo/",
+        "https://dblp.org/pid/t/AlexThomo"
+      ]
+    },
+    {
+      "name": "Alexandra Branzan Albu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Vision-Language Models, Computer Vision, Text-to-Image Generation, Document Understanding",
+      "email": "aalbu@ece.uvic.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uvic.ca/ecs/ece/faculty-and-staff/home/faculty/branzan-albualexandra.php",
+      "website": "https://www.branzanalbu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ne6NvkcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC / Industry collaborations (ASL Environmental Sciences, Open Ocean Robotics)",
+      "sample_publications": [
+        "Exploring text-to-image generation for historical document image retrieval (2025, SCIA - Scandinavian Conference on Image Analysis)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary focus is computer vision with recent active work in text-to-image/multimodal domains.",
+      "sources": [
+        "https://www.uvic.ca/ecs/biomedical/faculty-staff/faculty/branzan-albualexandra.php",
+        "https://www.branzanalbu.com/"
+      ]
+    },
+    {
+      "name": "Ashery Mbilinyi",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Machine Learning, Medical Image Retrieval, Medical Computer Vision",
+      "email": "ashery@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://asherymbilinyi.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical Computer Vision (MCV) lab - multimodal machine learning for healthcare",
+      "funding": null,
+      "sample_publications": [
+        "Cross-modality medical image retrieval with deep features (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Integrates multimodal methods but primary focus is medical computer vision.",
+      "sources": [
+        "https://www.uvic.ca/ecs/computerscience/people/faculty/profiles/mbilinyi-ashery.php",
+        "https://asherymbilinyi.github.io/"
+      ]
+    },
+    {
+      "name": "Jens Weber",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical & Clinical NLP, Health Informatics, Software Engineering",
+      "email": "jens@uvic.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://onlineacademiccommunity.uvic.ca/jensweb/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/w/JensHWeberJahnke",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "L.E.A.D. Lab - interdisciplinary research facility",
+      "funding": null,
+      "sample_publications": [
+        "Engineering natural language processing solutions for structured information from clinical text: extracting sentinel events from palliative care consult letters (2013, MedInfo - World Congress on Medical and Health Informatics)",
+        "Finding Defects in Natural Language Confidentiality Requirements (2009, RE - Requirements Engineering)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. NLP work is highly cited but predates 2018.",
+      "sources": [
+        "https://www.uvic.ca/ecs/computerscience/people/faculty/index.php",
+        "https://onlineacademiccommunity.uvic.ca/jensweb/"
+      ]
+    }
+  ]
+}

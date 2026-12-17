@@ -1,0 +1,391 @@
+{
+  "university": "University of Louisiana, Lafayette",
+  "short_name": "ULL",
+  "country": "United States",
+  "domain": "louisiana.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-28",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Songyang Zhang",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Large Language Models, LLM Evaluation, Generative Learning, Reinforcement Learning for LLMs",
+      "email": "songyang.zhang@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/sydzhang",
+      "google_scholar": "https://scholar.google.com/citations?user=cZI11G4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Communication and Information Technologies Laboratory (ICIT-Lab) — focusing on generative learning and LLMs",
+      "funding": null,
+      "sample_publications": [
+        "OpenCompass: A Universal Evaluation Platform for Large Language Models (2023, arXiv)",
+        "Knowledge-to-Verification: Exploring RLVR for LLMs in Knowledge-Intensive Domains (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM evaluation frameworks (OpenCompass).",
+      "sources": [
+        "https://sites.google.com/view/sydzhang",
+        "https://www.catalyzex.com/author/Songyang%20Zhang"
+      ]
+    },
+    {
+      "name": "Sheng Chen",
+      "department": "School of Computing and Informatics",
+      "research_focus": "LLMs for Reasoning, Software Engineering, Boolean Satisfiability (SAT) with LLMs",
+      "email": "sheng.chen@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cmix.louisiana.edu/schen/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZbTPDyMAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/34/1910",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Satisfiability Solving with LLMs: A Matched-Pair Evaluation of Reasoning Capability (2026, FSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/pdf/2605.28602",
+        "https://people.cmix.louisiana.edu/schen/"
+      ]
+    },
+    {
+      "name": "Li Chen",
+      "department": "School of Computing and Informatics",
+      "research_focus": "LLM-based Recommendation Systems, Agentic Recommenders, Deep Learning Clusters",
+      "email": "li.chen@louisiana.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://sciences.louisiana.edu/node/365",
+      "website": "https://lichenut.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=-2tpbVgAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/c/LiChen19",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Federated Deep Learners for Medical Image Analysis and Treatment Guidance (funded by Louisiana BORSF)",
+      "funding": "NSF EPSCoR Research Infrastructure Improvement (RII) Track-4 — HEAL: Heterogeneity-aware Efficient and Adaptive Learning at Clusters and Edges",
+      "sample_publications": [
+        "MemRec: Collaborative Memory-Augmented Agentic Recommender System (2026, ACL)",
+        "Prompt Distillation for Efficient LLM-based Recommendation (2023, CIKM)",
+        "Causality-Inspired Fair Representation Learning for Multimodal Recommendation (2025, TOIS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email could not be definitively verified from sources.",
+      "sources": [
+        "https://lichenut.github.io/",
+        "https://www.comp.hkbu.edu.hk/~lichen/Publications.html"
+      ]
+    },
+    {
+      "name": "Aminul Islam",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Natural Language Processing (NLP), Vision-Language Models, Text Analytics, LLMs for DNA/Protein modeling",
+      "email": "aminul@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dadlull.pythonanywhere.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=GZWObWoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab site explicitly lists 5 active incoming/recent PhD students (Mustakin Alam, Mithun Ranjan Kar, Faias Satter, Gabriel Trahan, and one co-supervised student, Azwaad Labiba Mohiuddin), implying ongoing robust recruitment.",
+      "lab_or_projects": "Data Analytics & Deep Learning (DADL) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Vision Language: transforming image pixels into sequences of alphanumeric characters (2024, Lab Website)",
+        "Second Order Co-occurrence PMI for Determining the Semantic Similarity of Words (2012, ACL)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Also serves as Graduate Coordinator (Admissions) for CSCE Masters/PhD.",
+      "sources": [
+        "https://dadlull.pythonanywhere.com/",
+        "https://louisiana.edu/directory/people/aminul-islam"
+      ]
+    },
+    {
+      "name": "Min Shi",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Vision-Language Models in Healthcare, Multimodal Fairness, Medical AI",
+      "email": "min.shi@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.medai-lab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=NoA9KFIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'JOIN US NOW!' posted on Medical AI Lab page",
+      "lab_or_projects": "Medical AI Lab (MedAI) — focusing on multimodal learning and AI fairness",
+      "funding": "NSF ERF 2531324 for exactly $285,122 and Louisiana BoRSF-RCS LEQSF(2025-28)-RD-A-19.",
+      "sample_publications": [
+        "MultiFair: Multimodal Balanced Fairness-Aware Medical Classification with Dual-Level Gradient Modulation (2025, IEEE)",
+        "Fairness-Aware Multimodal Learning (2025, arXiv)",
+        "Deriving OCT-Equivalent Retinal Nerve Fiber Layer Thickness Maps from Fundus Photos for Glaucoma Diagnosis (2026, IOVS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.medai-lab.com/",
+        "https://sciences.louisiana.edu/node/616"
+      ]
+    },
+    {
+      "name": "Hao Zheng",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Vision-Language Models Fairness, Trustworthy Medical AI, Multi-Modal Biomedical Data",
+      "email": "hao.zheng@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hzaoheng123.github.io/HZ/",
+      "google_scholar": "https://scholar.google.com/citations?user=43iRyc8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'I am constantly looking for highly motivated students and interns to join my lab!'",
+      "lab_or_projects": "Intelligent Biomedical Data Analytics Lab",
+      "funding": "NSF ERF 2531324 and Louisiana BoRSF-RCS LEQSF(2025-28)-RD-A-19 (Shared)",
+      "sample_publications": [
+        "Fairness-Aware Multimodal Learning (2025, arXiv)",
+        "Cell Instance Segmentation: The Devil Is in the Boundaries (2025, TMI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://hzaoheng123.github.io/HZ/",
+        "https://arxiv.org/abs/2510.07328v1"
+      ]
+    },
+    {
+      "name": "Ravi Teja Bhupatiraju",
+      "department": "Informatics Research Institute",
+      "research_focus": "Clinical Decision-Making using LLMs, Biomedical Information Retrieval, NLP for Drug-Drug Interaction",
+      "email": "ravi-teja.bhupatiraju@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Accessible Healthcare Through AI-Augmented Decisions Center",
+      "funding": "NIH AIM-AHEAD Grant — Using Trustworthy AI for Personalized Diabetes Care",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Research Scientist; non-tenure track but directly supervises medical NLP/LLM projects.",
+      "sources": [
+        "https://informaticsinstitute.louisiana.edu/about-us/staff-directory/research-team",
+        "https://nsfahead.org/2025/12/17/tulane-ul-lafayette-receive-nih-aim-ahead-grant-using-trustworthy-ai-for-personalized-diabetes-care/"
+      ]
+    },
+    {
+      "name": "Beenish Moalla Chaudhry",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Vision-Language Models (VLM) for Healthcare Professionals, NLP for Ethical Reviews, Mental Health Chatbots",
+      "email": "beenish.chaudhry@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Surgeons Are Indian Males and Speech Therapists Are White Females: Auditing Biases in Vision-Language Models for Healthcare Professionals (2025, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://louisiana.edu/directory/people/beenish-moalla-chaudhry",
+        "https://sciprofiles.com/profile/1974939"
+      ]
+    },
+    {
+      "name": "Michael W. Totaro",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Prompt Engineering, LLM Chatbot Responses, Intelligent Systems",
+      "email": "michael.totaro@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/dr-michael-w-totaro-op/bio",
+      "google_scholar": "https://scholar.google.com/citations?user=q7mnH1IAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Systems, Modeling, and Simulation (iSMS) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Analyzing the Effects of Prompt Styles on Large Language Model Chatbot Responses (2026, Conference Paper)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on system modeling but recently published on LLM prompting.",
+      "sources": [
+        "https://www.researchgate.net/profile/Michael-Totaro",
+        "https://sites.google.com/view/dr-michael-w-totaro-op/bio"
+      ]
+    },
+    {
+      "name": "Raju Gottumukkala",
+      "department": "Mechanical Engineering; School of Computing and Informatics",
+      "research_focus": "LLM-based Text-to-SQL, Multimodal Medical AI, Human-centric Intelligent Systems",
+      "email": "raju@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://userweb.ucs.louisiana.edu/~nrg0821/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Accessible Healthcare through AI-Augmented Decisions (AHeAD)",
+      "funding": "NSF (VAStream), NIH AIM-AHEAD Grant",
+      "sample_publications": [
+        "From natural language to sql: Review of llm-based text-to-sql systems (2024, arXiv)",
+        "MultiFair: Multimodal Balanced Fairness-Aware Medical Classification with Dual-Level Gradient Modulation (2025, IEEE)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment with Mechanical Engineering and Informatics Research Institute. Director of Center for Applied AI.",
+      "sources": [
+        "https://userweb.ucs.louisiana.edu/~nrg0821/",
+        "https://www.researchgate.net/publication/396374200_MultiFair_Multimodal_Balanced_Fairness-Aware_Medical_Classification_with_Dual-Level_Gradient_Modulation"
+      ]
+    },
+    {
+      "name": "Anthony S. Maida",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Drug-Drug Interaction Prediction via LLM Embeddings (ChemBERTa), LLM-based Text-to-SQL, Deep Learning",
+      "email": "anthony.maida@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=yCwFNtMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Biological Artificial Intelligence Laboratory (BAIL)",
+      "funding": null,
+      "sample_publications": [
+        "ChemBERTaDDI: Drug-drug interaction prediction using contextual embeddings (2025, bioRxiv)",
+        "From natural language to sql: Review of llm-based text-to-sql systems (2024, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on biological neural modeling but active in NLP/LLMs for biomedical applications.",
+      "sources": [
+        "https://www.biorxiv.org/content/10.1101/2025.01.22.634309v2.full-text",
+        "https://scholar.google.com/citations?user=yCwFNtMAAAAJ"
+      ]
+    },
+    {
+      "name": "Arun Lakhotia",
+      "department": "School of Computing and Informatics",
+      "research_focus": "LLMs for Code and Software Auditing, Automated Code Vulnerability Catching using LLM Assessors",
+      "email": "arun@louisiana.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://computing.louisiana.edu/about-us/faculty-staff-0",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Unknown Cyber Inc. (CTO)",
+      "funding": null,
+      "sample_publications": [
+        "Your LLM and Supply Chain (2024, Technical Report)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Explicitly utilizes LLMs for cybersecurity/code audits.",
+      "sources": [
+        "https://web.unknowncyber.com/wp-content/uploads/2025/03/7.-UnknownCyber_Your_LLM_and_Supply_Chain.pdf",
+        "https://www.researchgate.net/publication/3556867_Rule-based_approach_to_computing_module_cohesion"
+      ]
+    },
+    {
+      "name": "Sercan Aygun",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Fine-tuned BERT for Text Classification, Hyperdimensional Computing, Tiny Machine Learning",
+      "email": "sercan.aygun@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sercanaygun.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Open Positions in tML-EC Lab'; applications accepted via submission link",
+      "lab_or_projects": "tiny Machine Learning and Embedded Computing (tML-EC) Lab",
+      "funding": null,
+      "sample_publications": [
+        "A Hybrid Classical-Quantum Fine Tuned BERT for Text Classification (2025, CoRR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy hardware focus, but actively researching BERT models.",
+      "sources": [
+        "https://www.sercanaygun.com/",
+        "https://openreview.net/profile?id=~Sercan_Aygun1"
+      ]
+    },
+    {
+      "name": "Mehmet E. Tozal",
+      "department": "School of Computing and Informatics",
+      "research_focus": "NLP Pipelines, LLM Theme Labeling, Complex Systems",
+      "email": "metozal@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://metozal.gitlab.io/public/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Eigen/Lab — Data science and artificial intelligence",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — supervised an AI/NLP pipeline for analyzing PhD dissertations via LLMs.",
+      "sources": [
+        "https://leandro-dbb.com/",
+        "https://computing.louisiana.edu/cacs-research/labs-groups"
+      ]
+    },
+    {
+      "name": "Vijay Raghavan",
+      "department": "School of Computing and Informatics",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM), Information Retrieval",
+      "email": "vijay.raghavan@louisiana.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cmix.louisiana.edu/vijay/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/r/VVRaghavan1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Visual and Decision Informatics (CVDI)",
+      "funding": "NSF (Past CVDI Funding)",
+      "sample_publications": [
+        "SSE-TSR: An Approach to Integrate Secondary Structure Elements into Triangular Spatial Relationships for Protein Classification (2026, IEEE TCBB)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Professor Emeritus, but still actively co-authoring publications through 2026 and lists NLP/LLM as current active research interests.",
+      "sources": [
+        "https://people.cmix.louisiana.edu/vijay/",
+        "https://sciprofiles.com/profile/3812831"
+      ]
+    }
+  ]
+}

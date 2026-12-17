@@ -1,0 +1,550 @@
+{
+  "university": "Cornell University",
+  "short_name": "Cornell",
+  "country": "United States",
+  "domain": "cornell.edu",
+  "us_news_cs_rank": 7,
+  "collected": "2026-06-27",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "Tanya Goyal",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, LLM evaluation, factuality assessment, alignment strategies",
+      "email": "tanyagoyal@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tagoyal.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking to admit multiple PhD students in the next admissions cycle.",
+      "lab_or_projects": "Reliable and sustainable evaluation frameworks for large language models (LLMs)",
+      "funding": null,
+      "sample_publications": [
+        "Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities (2025, NeurIPS ER Workshop)",
+        "SNaC: Coherence Error Detection for Narrative Summarization (2022, EMNLP)",
+        "Evaluating Factuality in Generation with Dependency-level Entailment (2020, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Cornell in Fall 2024 after postdoc at Princeton.",
+      "sources": [
+        "https://www.cs.cornell.edu/people/tanya-goyal",
+        "https://tagoyal.github.io/"
+      ]
+    },
+    {
+      "name": "Yoav Artzi",
+      "department": "Computer Science; Cornell Tech",
+      "research_focus": "Natural language understanding and generation, interactive systems, LLM pre-training and post-training",
+      "email": "yoav@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yoavartzi.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are a Cornell student, please email me. If not, I encourage you to apply.",
+      "lab_or_projects": "LM-class: an education resource for contemporary language modeling",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "Touchdown: Natural language navigation and spatial reasoning in visual street environments (2019, CVPR)",
+        "Weakly Supervised Learning of Semantic Parsers for Mapping Instructions to Actions (2013, TACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Cornell Tech.",
+      "sources": [
+        "https://www.cs.cornell.edu/people/yoav-artzi",
+        "https://yoavartzi.com/"
+      ]
+    },
+    {
+      "name": "John Thickstun",
+      "department": "Computer Science",
+      "research_focus": "Generative models, machine learning, NLP, controlling LLMs, music technologies",
+      "email": "jthickstun@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://johnthickstun.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=RkuzIZMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Backpack language model, Diffusion-LM",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Human-Language Model Interaction (2023, TMLR)",
+        "An Information Bottleneck Approach for Controlling Conciseness in Rationale Extraction (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.cornell.edu/people/john-thickstun",
+        "https://johnthickstun.com/"
+      ]
+    },
+    {
+      "name": "Cristian Danescu-Niculescu-Mizil",
+      "department": "Information Science",
+      "research_focus": "NLP, conversational behavior, social computing",
+      "email": "cristian@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "Antisocial Behavior in Online Discussion Communities (2015, ICWSM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recipient of 2025 ICWSM Test-of-Time Award.",
+      "sources": [
+        "https://nlp.cornell.edu/people/",
+        "https://www.cs.cornell.edu/directory"
+      ]
+    },
+    {
+      "name": "Lillian Lee",
+      "department": "Computer Science",
+      "research_focus": "NLP, semantics, sentiment analysis, opinion mining",
+      "email": "llee@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "Test-of-Time award paper (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited foundational NLP researcher.",
+      "sources": [
+        "https://nlp.cornell.edu/people/",
+        "https://www.cs.cornell.edu/directory"
+      ]
+    },
+    {
+      "name": "David Mimno",
+      "department": "Information Science",
+      "research_focus": "NLP, text mining, topic modeling, digital humanities",
+      "email": "dm655@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mimno.infosci.cornell.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=uBFV6SUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I supervise PhD students in Information Science and Computer Science.",
+      "lab_or_projects": "LLMs as Research Tools",
+      "funding": "NSF CAREER, Sloan Foundation, NEH",
+      "sample_publications": [
+        "Bayesian checking for topic models (2011, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Chair of Information Science.",
+      "sources": [
+        "https://infosci.cornell.edu/people/david-mimno",
+        "https://mimno.infosci.cornell.edu/"
+      ]
+    },
+    {
+      "name": "Marten van Schijndel",
+      "department": "Linguistics; Cognitive Science",
+      "research_focus": "Computational psycholinguistics, incremental language processing, neural language models",
+      "email": "mv443@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vansky.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=AtmDLewAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Psycholinguistics Discussions research group (C.Psyd)",
+      "funding": null,
+      "sample_publications": [
+        "All Bark and No Bite: Rogue Dimensions in Transformer Language Models Obscure Representational Quality (2025, Underline)",
+        "Disentangling language change: sparse autoencoders quantify the semantic evolution of indigeneity in French (2025, Underline)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment across Linguistics and Cognitive Science. Work is highly CS/NLP-facing.",
+      "sources": [
+        "https://linguistics.cornell.edu/marten-van-schijndel",
+        "https://vansky.github.io/"
+      ]
+    },
+    {
+      "name": "Christopher De Sa",
+      "department": "Computer Science",
+      "research_focus": "LLM quantization, model compression, memory-efficient finetuning",
+      "email": "cmd353@cornell.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.cornell.edu/people/christopher-de-sa",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ModuLoRA (modular low-rank adaptation)",
+      "funding": null,
+      "sample_publications": [
+        "Extracting memorized pieces of (copyrighted) books from open-weight language models (2025, ICML Workshop)",
+        "QuIP: 2-bit quantization of large language models with guarantees (2023, NeurIPS)",
+        "Less is more: Task-aware layer-wise distillation for language model compression (2023, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2309.16119v2",
+        "https://aclanthology.org/2024.tacl-1.85.pdf"
+      ]
+    },
+    {
+      "name": "Claire Cardie",
+      "department": "Computer Science; Information Science",
+      "research_focus": "NLP, information extraction, summarization, argumentation",
+      "email": "cardie@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.cornell.edu/home/cardie/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/c/ClaireCardie",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "CornellNLP at CheckThat! 2025: Hybrid LLaMA-GPT-4 Ensembles with Confidence Filtering (2025, CLEF)",
+        "Template filling with generative transformers (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS and Information Science.",
+      "sources": [
+        "https://www.cs.cornell.edu/people/claire-cardie",
+        "https://www.cs.cornell.edu/home/cardie/"
+      ]
+    },
+    {
+      "name": "Matthew Wilkens",
+      "department": "Information Science",
+      "research_focus": "Text mining, human-centered NLP, digital humanities",
+      "email": "wilkens@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Text mining for History and Literature",
+      "funding": null,
+      "sample_publications": [
+        "Automate or Assist? The Role of Computational Models in Identifying Gendered Discourse in US Capital Trial Transcripts (2025, Communications of the ACM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://infosci.cornell.edu/research/human-centered-natural-language-processing",
+        "https://koenecke.infosci.cornell.edu/"
+      ]
+    },
+    {
+      "name": "Volodymyr Kuleshov",
+      "department": "Computer Science; Cornell Tech",
+      "research_focus": "Generative models, probabilistic methods, diffusion-based language models",
+      "email": "vk379@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.cornell.edu/~kuleshov/",
+      "google_scholar": "https://scholar.google.com/citations?user=RY_t8XAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Inception AI (diffusion language models startup)",
+      "funding": "NSF CAREER Award, NIH MIRA Award",
+      "sample_publications": [
+        "Simple and Effective Masked Diffusion Language Models (2024, NeurIPS)",
+        "Calibrated Model-Based Deep Reinforcement Learning (2019, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Cornell Tech.",
+      "sources": [
+        "https://tech.cornell.edu/people/volodymyr-kuleshov/",
+        "https://www.cs.cornell.edu/~kuleshov/"
+      ]
+    },
+    {
+      "name": "Bharath Hariharan",
+      "department": "Computer Science",
+      "research_focus": "Vision-language models for satellite images, multimodal understanding",
+      "email": "bharathh@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://home.bharathh.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=TpglobcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Admissions at Cornell are done through a committee. If you are interested in working with me, please directly apply through the application website and mention my name.",
+      "lab_or_projects": "GRAFT (Remote Sensing Vision-Language Foundation Models)",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Remote sensing vision-language foundation models without annotations via ground remote alignment (2024, ICLR)",
+        "Tracking Everything Everywhere All at Once (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.cornell.edu/people/bharath-hariharan",
+        "http://home.bharathh.info/"
+      ]
+    },
+    {
+      "name": "Kuan Fang",
+      "department": "Computer Science",
+      "research_focus": "Robotics, Vision-Language-Action Models, LLMs for Robot Control",
+      "email": "kuanfang@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kuanfang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=BZBkjNYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We will continuously admit new PhD students in the upcoming application cycles. Please apply to the CS PhD Program and/or the Robotics PhD Program",
+      "lab_or_projects": "Generalizable Robot Intelligence and Learning Lab (GRILL)",
+      "funding": "Amazon Research Award",
+      "sample_publications": [
+        "KALIE: Fine-Tuning Vision-Language Models for Open-World Manipulation without Robot Data (2025, ICRA)",
+        "Blox-Net: Generative Design-for-Robot-Assembly using VLM Supervision (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.cornell.edu/people/kuan-fang",
+        "https://kuanfang.github.io/"
+      ]
+    },
+    {
+      "name": "Noah Snavely",
+      "department": "Computer Science; Cornell Tech",
+      "research_focus": "Vision-Language, Text-to-3D, multimodal image understanding",
+      "email": "snavely@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.cornell.edu/~snavely/",
+      "google_scholar": "https://scholar.google.com/citations?user=Db4BCX8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell Graphics and Vision Group",
+      "funding": "NSF CAREER Award, Sloan Fellowship",
+      "sample_publications": [
+        "Towers of Babel: Combining Images, Language, and 3D Geometry for Learning Multimodal Vision (2021, ICCV)",
+        "Touchdown: Natural language navigation and spatial reasoning in visual street environments (2019, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Cornell Tech.",
+      "sources": [
+        "https://tech.cornell.edu/people/noah-snavely/",
+        "https://www.cs.cornell.edu/~snavely/"
+      ]
+    },
+    {
+      "name": "Hadar Averbuch-Elor",
+      "department": "Computer Science; Cornell Tech",
+      "research_focus": "Vision-Language, multimodal perception systems, 3D world generation",
+      "email": "hadarelor@cornell.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://tech.cornell.edu/people/hadar-averbuch-elor/",
+      "website": "https://www.hadarelor.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Zuckerman Postdoctoral Scholar Fellowship",
+      "sample_publications": [
+        "Towers of Babel: Combining Images, Language, and 3D Geometry for Learning Multimodal Vision (2021, ICCV)",
+        "Who's Waldo? Linking People Across Text and Images (2021, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Cornell Tech from Tel Aviv University.",
+      "sources": [
+        "https://tech.cornell.edu/people/hadar-averbuch-elor/",
+        "https://www.hadarelor.com/"
+      ]
+    },
+    {
+      "name": "Aditya Vashistha",
+      "department": "Information Science",
+      "research_focus": "NLP fairness, LLM bias mitigation, globally equitable AI",
+      "email": "adityav@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.adityavashistha.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ku5gTYQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I advise students in Information Science and Computer Science.",
+      "lab_or_projects": "Cornell Global AI Initiative",
+      "funding": "NSF CAREER Award, Microsoft Research Faculty Advisor Fellowship",
+      "sample_publications": [
+        "LLMs Homogenize Values in Constructive Arguments on Value-Laden Topics (2026, CHI)",
+        "Beyond Semantics: Examining Gender Bias in LLMs Deployed within Low-resource Contexts in India (2025, FAccT)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://bowers.cornell.edu/people/aditya-vashistha",
+        "https://www.adityavashistha.com/"
+      ]
+    },
+    {
+      "name": "Allison Koenecke",
+      "department": "Information Science; Cornell Tech",
+      "research_focus": "Algorithmic fairness, NLP fairness, disparities in automated speech recognition and LLMs",
+      "email": "koenecke@cornell.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.cornell.edu/people/allison-koenecke",
+      "website": "https://koenecke.infosci.cornell.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=gzHLTVwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are emailing me about research opportunities or your application to one of Cornell Tech's programs, please include the phrase 'Accent Bias' in your subject line.",
+      "lab_or_projects": "Fairness Audits of Language Models and Recommendation Systems",
+      "funding": "NSF grants, Sloan Fellow",
+      "sample_publications": [
+        "Addressing Pitfalls in Auditing Practices of Automatic Speech Recognition Technologies (2026, FAccT)",
+        "Racial disparities in automated speech recognition (2020, PNAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment at Cornell Tech.",
+      "sources": [
+        "https://koenecke.infosci.cornell.edu/",
+        "https://tech.cornell.edu/people/allison-koenecke/"
+      ]
+    },
+    {
+      "name": "Tapomayukh Bhattacharjee",
+      "department": "Computer Science",
+      "research_focus": "Assistive robotics, decision-making in physical robot caregiving using LLMs",
+      "email": "tapomayukh@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://emprise.cs.cornell.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=X1zsXTgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EmPRISE Lab, CareEval benchmark",
+      "funding": "NSF CAREER Award, TRI Young Faculty Researcher Award",
+      "sample_publications": [
+        "CareEval: Evaluating Large Language Models for Decision-Making in Physical Robot Caregiving (2026, HRI)",
+        "Towards robotic feeding: Role of haptics in fork-based food manipulation (2019, RA-L)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.cornell.edu/~tapo/",
+        "https://emprise.cs.cornell.edu/"
+      ]
+    },
+    {
+      "name": "Thorsten Joachims",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, NLP",
+      "email": "tj@cs.cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell NLP Group",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Listed as affiliated faculty for Cornell NLP. Strong legacy ML/NLP profile.",
+      "sources": [
+        "https://www.cs.cornell.edu/directory",
+        "https://nlp.cornell.edu/"
+      ]
+    },
+    {
+      "name": "Kilian Weinberger",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Vision, NLP",
+      "email": "kqw6@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cornell NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "Reward Finetuning for Faster and More Accurate Unsupervised Object Discovery (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Listed as affiliated faculty for Cornell NLP.",
+      "sources": [
+        "https://www.cs.cornell.edu/directory",
+        "https://nlp.cornell.edu/"
+      ]
+    },
+    {
+      "name": "Qian Yang",
+      "department": "Information Science",
+      "research_focus": "Human-AI interaction, LLM applications",
+      "email": "qianyang@cornell.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://qianyang.co/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Students facing challenges, please reach out.",
+      "lab_or_projects": "DesignAI Group",
+      "funding": "Schmidt Futures' Inaugural AI2050 Fellowship",
+      "sample_publications": [
+        "Profiling AI as a design material (2020, ACM)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://qianyang.co/",
+        "https://bowers.cornell.edu/people/qian-yang"
+      ]
+    }
+  ]
+}

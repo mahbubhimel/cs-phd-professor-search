@@ -1,0 +1,428 @@
+{
+  "university": "Michigan Technological University",
+  "short_name": "Michigan Tech",
+  "country": "United States",
+  "domain": "mtu.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Jie JW Wu",
+      "department": "Computer Science",
+      "research_focus": "AI for Software Engineering (AI4SE) (Artificial Intelligence for Software Engineering), Software Engineering for AI (SE4AI) (Software Engineering for Artificial Intelligence), Large Language Models for Code, Trustworthy AI, Agentic SE",
+      "email": "jie.jw.wu@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jie-jw-wu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=vmXOZKwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring PhD Position (Fall 2026). Specific qualifications: Practical experiences as a software engineer or contributor to open-source software",
+      "lab_or_projects": "Trustworthy AIware — Agentic Software Engineering and practical software engineering with large language models",
+      "funding": null,
+      "sample_publications": [
+        "HumanEvalComm: Benchmarking the Communication Competence of Code Generation for LLMs and LLM Agent (2026, ESEC/FSE)",
+        "A Survey on LLM-based Code Generation for Low-Resource and Domain-Specific Programming Languages (2026, AIware)",
+        "Can Code Language Models Learn Clarification-Seeking Behaviors? (2024, IEEE/ACM CAIN)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined MTU in 2025. Listed as 'Jie JW Wu' in publications. Worked as a software engineer in industry for nearly a decade at Snap Inc., Microsoft, and a startup.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/wu/",
+        "https://jie-jw-wu.github.io/"
+      ]
+    },
+    {
+      "name": "Evan Lucas",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Model Memorization and Watermarking, Educational Chatbots",
+      "email": "eglucas@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=6CwYqO0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Using Curriculum Masking Based on Child Language Development to Train a Large Language Model with Limited Training Data (2024, BabyLM Challenge / CoNLL)",
+        "GPTs Don't Keep Secrets: Searching for Backdoor Watermark Triggers in Autoregressive Language Models (2023, ACL TrustNLP)",
+        "Extra Global Attention Designation Using Keyword Detection in Sparse Transformer Architectures (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Transitioned from Research Scientist to Assistant Professor.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/lucas/",
+        "https://blogs.mtu.edu/computing/2025/10/21/from-ai-expertise-to-high-powered-computing-innovation-meet-the-new-faculty-driving-computingmtu-forward/"
+      ]
+    },
+    {
+      "name": "Jianhui Yue",
+      "department": "Computer Science",
+      "research_focus": "Computer Architecture and System Optimizations for Machine Learning, LLM Inference Accelerators",
+      "email": "jyue@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.mtu.edu/~jyue/",
+      "google_scholar": "https://scholar.google.com/citations?user=NaDu7DcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference (2026, DAC)",
+        "HillInfer: Efficient Long-Context LLM Inference on the Edge with Hierarchical KV Eviction (Key-Value cache eviction mechanism to manage memory in LLMs) using SmartSSD (Smart Solid State Drives with built-in processing capabilities) (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in hardware/systems-level LLM optimization.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/yue/",
+        "https://pages.mtu.edu/~jyue/"
+      ]
+    },
+    {
+      "name": "Keith Vertanen",
+      "department": "Computer Science",
+      "research_focus": "Speech and Language Processing, Intelligent Interactive Systems, Text Entry, NLP",
+      "email": "vertanen@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.keithv.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=ItRAq1sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CAMBI team — Brain-Computer Interface (BCI) (Brain-Computer Interface) multimodal text input",
+      "funding": "NSF CAREER award — Intelligent Interactive Systems",
+      "sample_publications": [
+        "Mining, Analyzing, and Modeling Text Written on Mobile Devices (2022, CHI)",
+        "The Impact of Word, Multiple Word, and Sentence Input on Virtual Keyboard Decoding Performance (2022, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Dave House Professor of Computing.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/vertanen/",
+        "https://www.keithv.com/"
+      ]
+    },
+    {
+      "name": "Zhenlin Wang",
+      "department": "Computer Science",
+      "research_focus": "Computer Architecture, Cloud Computing, Distributed Dynamic Fine-Tuning for Foundation Models",
+      "email": "zlwang@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "US National Science Foundation — CNS-2225424, CNS-1928349",
+      "sample_publications": [
+        "You Don't Need All Attentions: Distributed Dynamic Fine-Tuning for Foundation Models (2025, arXiv / CoRR)",
+        "GRAPHSPY: Fused Program Semantic Embedding through Graph Neural Networks for Memory Efficiency (2021, DAC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Chair of Computer Science. Co-authored recent foundational LLM fine-tuning paper.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/zlwang/",
+        "https://arxiv.org/abs/2504.12471"
+      ]
+    },
+    {
+      "name": "Neerav Kaushal",
+      "department": "Applied Computing",
+      "research_focus": "AI/ML-based Drug Discovery, Chemical Language Modeling, Molecular Generation",
+      "email": "kaushal@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kaushallab.mtu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=D7j_IgsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open positions listed on lab site. Number unspecified; specific focuses include: 1) Developing generative AI approaches to create novel drug-like chemical structures, 2) Exploring/prototyping interpretable ML frameworks",
+      "lab_or_projects": "Kaushal MIND Lab — Integrating large chemical datasets with AI models to accelerate hypothesis generation, virtual screening, and decision-making in drug discovery. Lab utilizes a Snowflake Dedicated Cluster with 16x NVIDIA RTX PRO 5000 Blackwell GPUs",
+      "funding": null,
+      "sample_publications": [
+        "FragBERTa: Exploring Fragment-based Molecular Representation Learning with SAFE (a fragment-based molecular representation method) (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses heavily on chemical LLMs/generative AI for therapeutic property optimization.",
+      "sources": [
+        "https://www.mtu.edu/applied-computing/about/faculty/ac-faculty/kaushal/",
+        "https://www.kaushallab.mtu.edu/"
+      ]
+    },
+    {
+      "name": "Weihua Zhou",
+      "department": "Applied Computing; Joint appointments: Biomedical Engineering, Computer Science, Electrical and Computer Engineering, Mathematical Sciences",
+      "research_focus": "Medical Imaging and Informatics, LLM-based agentic systems, AI in Nuclear Cardiology, Deep Learning",
+      "email": "whzhou@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.mtu.edu/~whzhou/",
+      "google_scholar": "https://scholar.google.com/citations?user=m2lVp1AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — Noted as 'No openings for PhD students' on personal site, though undergraduate/graduate RAs are recruited",
+      "lab_or_projects": "Weihua Zhou's Lab — Medical Imaging and Informatics, Cardiovascular research, LLM-based agentic systems",
+      "funding": "NIH 1R15HL172198 ($427,307); NIH 1R15HL173852 ($429,153)",
+      "sample_publications": [
+        "Artificial intelligence in nuclear cardiology: Technical perspectives, strategic directions, and recommendations from an IAEA expert (2026, Journal of Nuclear Cardiology)",
+        "LLM-based agentic system for greenwashing detection (2026, MTU Digital Commons)",
+        "A Deep Learning-Based Approach to Automatic Proximal Femur Segmentation in Quantitative CT Images (2022, Medical and Biological Engineering and Computing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Tenured Associate Professor. Expanded research into LLM-based agentic systems recently.",
+      "sources": [
+        "https://pages.mtu.edu/~whzhou/",
+        "https://www.mtu.edu/applied-computing/about/faculty/ac-faculty/zhou-w/"
+      ]
+    },
+    {
+      "name": "Laura E. Brown",
+      "department": "Computer Science",
+      "research_focus": "Generative AI in Programming Education, LLM Code Explanation, Artificial Intelligence",
+      "email": "lebrown@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.mtu.edu/~lebrown/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=fi756TwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WebTA — AI-based code critiquer and antipattern detection",
+      "funding": "NSF IUSE #2142309: Supporting Learning and Enhancement of Programming Competencies",
+      "sample_publications": [
+        "Jiving With LLMs: 1st-Year Engineering and CS Students' Use of GenAI for Code Explanation (2026, Journal of Teaching and Learning with Technology)",
+        "Engaging Students with AI for Code Comprehension, Critique, and Explanation (2025, Preprint)",
+        "Generative AI in Programming Education (2024, Dagstuhl Seminar Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Associate Dean of Data Science Initiatives.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/brown/",
+        "https://pages.mtu.edu/~lebrown/index.html"
+      ]
+    },
+    {
+      "name": "Bo Chen",
+      "department": "Computer Science",
+      "research_focus": "Cybersecurity, LLM-empowered Cyber-Physical Systems, AI Security",
+      "email": "bchen@mtu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.mtu.edu/cs/department/people/faculty/chen/",
+      "website": "https://pages.mtu.edu/~bchen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Security and Privacy (SnP) Lab",
+      "funding": "NSF SaTC: CORE: Small ($265K), MTU GLRC Seed Grant for LLM application research",
+      "sample_publications": [
+        "LLM-empowered Cyber-Physical Systems by Integrating Local and Remote Inference (2025, IEEE S&P Poster)",
+        "Leveraging Large Language Models for Mitigating OS-level Ransomware (2025, GLRC/GSG Colloquium)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email absent from authoritative directory pages scanned. Primary focus is cybersecurity, heavily branching into LLM security and mitigation.",
+      "sources": [
+        "https://snp.cs.mtu.edu/",
+        "https://pages.mtu.edu/~bchen/"
+      ]
+    },
+    {
+      "name": "Timothy C. Havens",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Pattern Recognition, Transformers, NLP",
+      "email": "thavens@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.timhavens.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=JHGQqLcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Are you interested in working with me? Click here for more information.' noted on lab page",
+      "lab_or_projects": "PRIME Lab",
+      "funding": "DARPA, NSF, ONR, Army Research Office",
+      "sample_publications": [
+        "Extra Global Attention Designation Using Keyword Detection in Sparse Transformer Architectures (2024, arXiv)",
+        "Using Curriculum Masking Based on Child Language Development to Train a Large Language Model with Limited Training Data (2024, BabyLM Challenge / CoNLL)",
+        "GPTs Don't Keep Secrets: Searching for Backdoor Watermark Triggers in Autoregressive Language Models (2023, ACL TrustNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Executive Director of the Institute of Computing and Cybersystems (ICC).",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/havens/",
+        "http://www.timhavens.com/"
+      ]
+    },
+    {
+      "name": "Leo C. Ureel II",
+      "department": "Computer Science",
+      "research_focus": "Intelligent Learning Environments, Conversational AI, Socratic Dialogue Systems, LLMs in Programming Education",
+      "email": "ureel@mtu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.mtu.edu/cs/department/people/faculty/ureel/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WebTA — AI-based code critiquer",
+      "funding": "NSF IUSE #2142309: WebTA, NSF EAGER #2122034",
+      "sample_publications": [
+        "Jiving With LLMs: 1st-Year Engineering and CS Students' Use of GenAI for Code Explanation (2026, Journal of Teaching and Learning with Technology)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Supervises PhD students working on Large Language Models to enhance programming education.",
+      "sources": [
+        "https://cserg.cs.mtu.edu/projects.html",
+        "https://nemo.asee.org/public/conferences/374/papers/52283/view"
+      ]
+    },
+    {
+      "name": "Dukka B KC",
+      "department": "Computer Science",
+      "research_focus": "Bioinformatics, Protein Language Models, Data Science",
+      "email": "dbkc@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "National Science Foundation — NSF #2210356, #260359B",
+      "sample_publications": [
+        "PLM-DBPs: enhancing plant DNA-binding protein (DBPs) prediction by integrating sequence-based and structure-aware protein language models (2025, Briefings in Bioinformatics)",
+        "Integrating Embeddings from Multiple Protein Language Models to Improve Protein O-GlcNAc (O-linked β-N-acetylglucosamine, a protein modification) Site Prediction (2023, IJMS)",
+        "pLMSNOSite: an ensemble-based approach for predicting protein S-nitrosylation (a protein modification where a nitric oxide group attaches to a cysteine residue) sites by integrating supervised word embedding and embedding from pre-trained protein language model (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Adjunct Professor. Associated heavily with MTU Center for AI.",
+      "sources": [
+        "https://www.mtu.edu/icc/centers/ai/faculty/",
+        "https://digitalcommons.mtu.edu/context/michigantech-p2/article/1255/viewcontent/ijms_24_16000.pdf"
+      ]
+    },
+    {
+      "name": "Vinh Nguyen",
+      "department": "Mechanical and Aerospace Engineering; Joint appointment: MTU Center for AI (Director)",
+      "research_focus": "Vision-Language Models, Industrial Automation, Multimodal Learning, Label Sanitization",
+      "email": "vinhn@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/mtu.edu/vinh-nguyen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Michigan Tech Center for AI",
+      "funding": null,
+      "sample_publications": [
+        "Vision-Language Sanitization and Refinement (VLSR) (Vision-Language Sanitization and Refinement)... leveraging the CLIP (Contrastive Language-Image Pretraining, a multimodal model) vision-language model (2026, Preprint / Article)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Primary dept is Mechanical/Aerospace, but is the Director of the Michigan Tech Center for AI, satisfying eligibility requirements.",
+      "sources": [
+        "https://www.mtu.edu/mechanical-aerospace/people/faculty/nguyen/",
+        "https://www.mtu.edu/icc/centers/ai/"
+      ]
+    },
+    {
+      "name": "Jungyun Bae",
+      "department": "Mechanical and Aerospace Engineering; Joint appointment: Applied Computing",
+      "research_focus": "Multi-robot Task Allocation, Path Planning, LLM-Based Heuristics via Prompt Engineering",
+      "email": "bae@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/mtu.edu/irosol/home",
+      "google_scholar": "https://scholar.google.com/citations?user=s7-TjaIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Robotics and Systems Lab",
+      "funding": "Michigan Department of Agriculture and Rural Development (MDARD) — $423,300",
+      "sample_publications": [
+        "Heuristic Approaches for Coordinating Collaborative Heterogeneous Robotic Systems in Harvesting Automation with Size Constraints (2025, MDPI Sensors)",
+        "LLM-Based Multi-Robot Task Allocation and Path Planning for Heterogeneous Robots in Search and Rescue Operations (2025, INFORMS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment flag: primary in ME, collaborates closely in Applied Computing on embodied AI/LLM robotics tasks.",
+      "sources": [
+        "https://sites.google.com/mtu.edu/irosol/home",
+        "https://www.mdpi.com/1424-8220/25/20/6443"
+      ]
+    },
+    {
+      "name": "Sujan Kumar Roy",
+      "department": "Computer Science",
+      "research_focus": "Applications of AI, ML, DL, and Data Science in Cybersecurity, Medical Image Analysis, Healthcare Systems, and Speech Enhancement",
+      "email": "sroy5@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=SLYKd2UAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Supervised a capstone project on collision detection for unmanned aerial vehicles",
+      "funding": null,
+      "sample_publications": [
+        "A Deep Learning-Based Kalman Filter for Speech Enhancement (2020, Interspeech)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Teaching Professor with active listed research in DL and AI applied domains.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/faculty/roy/",
+        "https://scholar.google.com/citations?user=SLYKd2UAAAAJ"
+      ]
+    },
+    {
+      "name": "Charles Wallace",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Computing, LLM Execution, Human-Computer Interaction",
+      "email": "wallace@mtu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Computing / NSF EAGER #2122034: Illuminated Devices (Core definition: A project to make software processes transparent; Analogy: Like putting a glass engine block in a car so mechanics can see the pistons moving; Relevance to LLM/NLP: helps in monitoring real-time signals and verifying properties of LLM executions and natural language computing systems.)",
+      "funding": "NSF EAGER #2122034: Illuminated Devices",
+      "sample_publications": [
+        "DTChecker: A Real-Time Signal Monitoring and Property Specification Tool for Digital Twins (2025, MODELS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Integrates language models with formal software engineering methods.",
+      "sources": [
+        "https://www.mtu.edu/cs/department/people/",
+        "https://cserg.cs.mtu.edu/projects.html"
+      ]
+    }
+  ]
+}

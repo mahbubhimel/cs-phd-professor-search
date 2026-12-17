@@ -1,0 +1,345 @@
+{
+  "university": "Swinburne University of Technology",
+  "short_name": "Swinburne",
+  "country": "Australia",
+  "domain": "swinburne.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Sheng Wen (Vincent)",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Trustworthy AI, multimodal applications, AI-assisted Auslan (sign language) interpretation, adversarial machine learning",
+      "email": "swen@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/3615-sheng-wen",
+      "google_scholar": "https://scholar.google.com/citations?user=QRvMXocAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/41/3095",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI Lab — Director",
+      "funding": "ARC Discovery Projects, ARC Linkage Projects, ARC Research Hub, CSIRO–Defence collaborative projects",
+      "sample_publications": [
+        "Supporting Cyber-Attacks and System Anomaly Detection Research with an Industry 4.0 Dataset (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.swinburne.edu.au/3615-sheng-wen",
+        "https://scholar.google.com/citations?user=QRvMXocAAAAJ"
+      ]
+    },
+    {
+      "name": "Viet Vo",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Privacy in Large Language Models (LLMs), Natural Language Processing, secure and trustworthy deep learning, data security",
+      "email": "vvo@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/11311-viet-vo",
+      "google_scholar": "https://scholar.google.com/citations?user=j6No-EcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Swinburne Cyber Lab — Deputy Director",
+      "funding": null,
+      "sample_publications": [
+        "LM-SHIELD: Workshop on Privacy in Large Language Models and Natural Language Processing (2025/2026, ACM AsiaCCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organizing committee chair for LM-SHIELD 2025/2026 (Privacy in LLMs and NLP).",
+      "sources": [
+        "https://experts.swinburne.edu.au/11311-viet-vo",
+        "https://scholar.google.com/citations?user=j6No-EcAAAAJ"
+      ]
+    },
+    {
+      "name": "Yong-Bin Kang",
+      "department": "School of Social Sciences, Media, Film and Education; Joint appointment with ARC Centre of Excellence for ADM+S",
+      "research_focus": "Natural language processing (NLP), machine learning, responsible AI, automated decision making",
+      "email": "ykang@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/4174-yongbin-kang",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Available to supervise Doctorate (PhD)",
+      "lab_or_projects": "Societal-AI platform integrating social data with ethical principles and AI techniques",
+      "funding": "ARC Centre of Excellence for Automated Decision Making and Society (ADM+S)",
+      "sample_publications": [
+        "FactoryLLM: A Safe and Open-Source AI Playground for Evaluating LLMs in Smart Factories (2026, Preprint)",
+        "Uncovering the unique characteristics of peer support user groups in online mental health forums using stylometry analysis (2023, Scientific Reports)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: Primary department is Social Sciences, but holds a PhD in IT/AI and acts as Tech Lead at the ARC ADM+S Centre focusing directly on NLP algorithms.",
+      "sources": [
+        "https://experts.swinburne.edu.au/4174-yongbin-kang",
+        "https://www.admscentre.org.au/yong-bin-kang/"
+      ]
+    },
+    {
+      "name": "Prem Prakash Jayaraman",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Internet of Things, Large Language Models in Smart Factories, Edge AI, Cloud Computing",
+      "email": "pjayaraman@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/2833-prem-prakash-jayaraman",
+      "google_scholar": "https://scholar.google.com/citations?user=bvgJEG0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Factory of the Future and Digital Innovation Lab — Director",
+      "funding": "ARC Industrial Transformation Research Program (CIRES)",
+      "sample_publications": [
+        "FactoryLLM: A Safe and Open-Source AI Playground for Evaluating LLMs in Smart Factories (2026, Preprint)",
+        "Internet of Things Dataset for Human Operator Activity Recognition in Industrial Environment (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile/domain standard.",
+      "sources": [
+        "https://experts.swinburne.edu.au/2833-prem-prakash-jayaraman",
+        "https://scholar.google.com/citations?user=bvgJEG0AAAAJ"
+      ]
+    },
+    {
+      "name": "Abdur Rahim Mohammad Forkan",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Applied AI, Machine Learning, Digital Health, LLM Evaluation in Smart Factories",
+      "email": "fforkan@swinburne.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gJ1gWM4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Innovation Lab — Senior Research Fellow",
+      "funding": null,
+      "sample_publications": [
+        "FactoryLLM: A Safe and Open-Source AI Playground for Evaluating LLMs in Smart Factories (2026, Preprint)",
+        "Internet of Things Dataset for Human Operator Activity Recognition in Industrial Environment (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.researchgate.net/profile/Abdur-Forkan",
+        "https://scholar.google.com/citations?user=gJ1gWM4AAAAJ"
+      ]
+    },
+    {
+      "name": "Amir Aryani",
+      "department": "School of Business, Law and Entrepreneurship; Joint appointment with ARC CIRES",
+      "research_focus": "NLP pipeline for COVID-19 research, LLMs for SDG mapping, Social Data Analytics",
+      "email": "aaryani@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/4394-amir-aryani",
+      "google_scholar": "https://scholar.google.com.py/citations?user=5XHEOhwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising multiple HDR projects involving automated horizon scanning and data pipelines",
+      "lab_or_projects": "Social Data Analytics (SoDA) Lab — Head",
+      "funding": "ARC Training Centre for Information Resilience (CIRES)",
+      "sample_publications": [
+        "Evaluating the Performance of Large Language Models for SDG Mapping (2024)",
+        "Research publications aimed at understanding the various aspects of Coronaviruses... using natural language processing (2025, Scientific Data)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in Business/Law but leads major data science lab (SoDA) and publishes core applied NLP work.",
+      "sources": [
+        "https://experts.swinburne.edu.au/4394-amir-aryani",
+        "https://cires.org.au/person/a-prof-amir-aryani/"
+      ]
+    },
+    {
+      "name": "Bao Quoc Vo",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Agentic AI systems, Large Language Models (LLMs), multi-agent systems, automated negotiation",
+      "email": "bvo@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/895-bao-quoc-vo",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Software Systems (ISS) Lab — Director",
+      "funding": "ARC Discovery and Linkage Grants (past); Industry projects with Saab Australia, Defence Science and Technology Group",
+      "sample_publications": [
+        "Mitigating hallucinations in large language models for medical question answering: a systematic review (2026, JMIR Preprints)",
+        "Trustworthy AI Posture (TAIP): A Framework for Continuous AI Assurance of Agentic Systems at Horizontal and Vertical scale (2026, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.swinburne.edu.au/895-bao-quoc-vo",
+        "https://www.researchgate.net/profile/Bao-Vo-5"
+      ]
+    },
+    {
+      "name": "Siva Chandrasekaran",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Artificial Intelligence, Large Language Models (LLMs) topic extraction, educational AI, Project-Oriented Design-Based Learning (PODBL)",
+      "email": "schandrasekaran@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/1450-sivachandran-chandrasekaran",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervisor for Honours program in LLM topic extraction (2024/2025)",
+      "lab_or_projects": "IoT Training Academy — Director",
+      "funding": "Augmented Intelligence-based Application Testing for Smart Predictive Analysis (Internal, 2024-2025); CSIRO - ON Innovations",
+      "sample_publications": [
+        "A Novel Local Adaptive Percentage Split Distribution Method for Image Binarization and Classification (2025)",
+        "Classification of nCov using Deep Learning CNN models on Lung X-ray Images (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Holds title of Associate Dean; heavily involved in engineering education research alongside active LLM/AI student projects.",
+      "sources": [
+        "https://experts.swinburne.edu.au/1450-sivachandran-chandrasekaran",
+        "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-honours/honours-project-supervisor-list/"
+      ]
+    },
+    {
+      "name": "Tuan Dung Lai",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Agentic AI systems, Large Language Models (LLMs), AI automation, empirical software engineering",
+      "email": "tuandunglai@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/3941-tuan-dung-lai",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/256/8074",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Comparative analysis of real bugs in open-source Machine Learning projects (2025)",
+        "Towards the generation of machine learning defect reports (2021, ASE)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.swinburne.edu.au/3941-tuan-dung-lai",
+        "https://www.laiprogramming.com/"
+      ]
+    },
+    {
+      "name": "Tan Ngoc Dinh",
+      "department": "School of Science, Computing and Engineering Technologies",
+      "research_focus": "Security and privacy in AI systems, Retrieval-Augmented Generation (RAG) security, LSTM for energy forecasting",
+      "email": "ndinh@swinburne.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervisor for Honours/PhD projects in AI security and RAG vulnerability",
+      "lab_or_projects": "Security of retrieval-augmented generation against poisoning attacks (Honours Project)",
+      "funding": null,
+      "sample_publications": [
+        "Robust-mv-M-LSTM-CI: Robust Energy Consumption Forecasting in Commercial Buildings during the COVID-19 Pandemic (2024, Sustainability)",
+        "Robust Deep Learning System for High-Throughput Industrial Socket Packaging Defect Detection"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Heavily recruits for RAG and LLM security projects; primary publication footprint in energy-based ML models.",
+      "sources": [
+        "https://www.mdpi.com/2071-1050/16/15/6699",
+        "https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-honours/honours-project-supervisor-list/"
+      ]
+    },
+    {
+      "name": "Hui Yin",
+      "department": "Augmented Intelligence Group",
+      "research_focus": "NLP, Large Language Models, SDG Mapping, Generative AI for medical knowledge mining",
+      "email": "huiyin@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.swinburne.edu.au/research/centres-groups-clinics/augmented-intelligence-group/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ICD Mapping of Cardiovascular Research using Generative AI (Project Lead)",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating the Performance of Large Language Models for SDG Mapping (2024)",
+        "Large Language Models (LLMs) and Knowledge Graphs (KGs) Joint Approach (2024, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://arxiv.org/html/2408.02201v1",
+        "https://www.swinburne.edu.au/research/centres-groups-clinics/augmented-intelligence-group/"
+      ]
+    },
+    {
+      "name": "Armita Zarnegar",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Natural Language Processing, Machine Learning, Health Informatics, LLM-based AI assistants",
+      "email": "azarnegar@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/3081-armita-zarnegar",
+      "google_scholar": "https://scholar.google.com/citations?user=JZn_byUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervisor for Honours program in AI applications (2026) and available to supervise PhDs",
+      "lab_or_projects": "AI assistant for supporting students with ADHD (Honours Project 2026)",
+      "funding": null,
+      "sample_publications": [
+        "Addressing Bias and Ensuring Fairness in AI Systems for Healthcare (2025)",
+        "A Systematic Literature Review of Cybersecurity Approaches to Healthcare Worldwide (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://experts.swinburne.edu.au/3081-armita-zarnegar",
+        "https://orcid.org/0000-0001-7100-8630"
+      ]
+    },
+    {
+      "name": "Afzal Azeem Chowdhary",
+      "department": "School of Science, Computing and Emerging Technologies",
+      "research_focus": "Natural language processing, Predictive Analytics, Text classifiers",
+      "email": "achowdhary@swin.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://experts.swinburne.edu.au/3557-afzal-azeem-chowdhary",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Finding attribute diversified community over large attributed networks (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Currently listed as not available to supervise PhDs.",
+      "sources": [
+        "https://experts.swinburne.edu.au/3557-afzal-azeem-chowdhary",
+        "https://www.researchgate.net/publication/353316685_Finding_attribute_diversified_community_over_large_attributed_networks"
+      ]
+    }
+  ]
+}

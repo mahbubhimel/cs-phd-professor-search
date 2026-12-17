@@ -1,0 +1,607 @@
+{
+  "university": "University at Buffalo, SUNY",
+  "short_name": "UB",
+  "country": "United States",
+  "domain": "buffalo.edu",
+  "us_news_cs_rank": 64,
+  "collected": "2026-06-27",
+  "professor_count": 22,
+  "professors": [
+    {
+      "name": "Atri Rudra",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Large Language Models, architectural efficiency, arithmetic circuit complexity, recurrent LLMs, KV-cache reduction",
+      "email": "atri@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/faculty/atri/",
+      "google_scholar": "https://scholar.google.com/citations?user=_e5H8IoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF grant IIS-1956149 (Dates unavailable)",
+      "sample_publications": [
+        "Simple linear attention language models balance the recall-throughput tradeoff (2024, ICML)",
+        "Zoology: Measuring and improving recall in efficient language models (2024, ICLR)",
+        "Explicit codes achieving list decoding capacity: Error-correction with optimal redundancy (2008, IEEE Transactions on Information Theory)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited NLP/LLM theory research (e.g., exactly 288 citations for list decoding work). Official university email atri@buffalo.edu verified.",
+      "sources": [
+        "https://scholar.google.com/citations?user=_e5H8IoAAAAJ",
+        "https://hazyresearch.stanford.edu/blog/2024-06-22-ac",
+        "https://engineering.buffalo.edu/home/school/about/people.html",
+        "https://cse.buffalo.edu/faculty/atri/"
+      ]
+    },
+    {
+      "name": "Mingchen Gao",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Medical Imaging Informatics, Multimodal Large Language Models (LLMs) in clinical decision making, LLaVA-Rad, Test-time scaling",
+      "email": "mgao8@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/~mgao8/",
+      "google_scholar": "https://scholar.google.com/citations?user=1KUHms8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for motivated Ph.D. students interested in medical imaging informatics, computer vision, and machine learning.",
+      "lab_or_projects": "AI Drug Discovery to Characterise and Treat Every Disease",
+      "funding": "NSF IIS-2239537 CAREER (2023-2028)",
+      "sample_publications": [
+        "CWCD: Category-Wise Contrastive Decoding for Structured Medical Report Generation (2026, PMLR)",
+        "From Efficiency to Adaptivity: A Deeper Look at Adaptive Reasoning in Large Language Models (2025, arXiv)",
+        "Large language models (LLMs) for clinical decision making through test-time scaling (2026, PMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cse.buffalo.edu/~mgao8/",
+        "https://www.buffalo.edu/ai-data-science/people/ub-affiliated-faculty.host.html/content/shared/www/ai-data-science/faculty/gao-mingchen.html"
+      ]
+    },
+    {
+      "name": "Wenyao Xu",
+      "department": "Department of Computer Science and Engineering; Department of Biomedical Engineering",
+      "research_focus": "Digital Health, Large Audio-Language Models (LALM), Radar-LLM for human motion understanding, Wearables",
+      "email": "wenyaoxu@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/~wenyaoxu/",
+      "google_scholar": "https://scholar.google.com/citations?user=dvvN6qsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for postdoctoral researchers, doctoral candidates and undergraduate students",
+      "lab_or_projects": "Center on Translational AI and Digital Health - embedded sensing and AIoT",
+      "funding": null,
+      "sample_publications": [
+        "RadarLLM: Empowering Large Language Models to Understand Human Motion from Millimeter-wave Point Cloud Sequence (2025, Venue unavailable)",
+        "Interactive Design with Autistic Children using LLM and IoT for Personalized Training (2024, Venue unavailable)",
+        "Leveraging LLMs in User Interface Design: VUI techniques (2024, ACM SenSys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cse.buffalo.edu/~wenyaoxu/",
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/xu-wenyao.detail.html"
+      ]
+    },
+    {
+      "name": "Haipeng Cai",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Software Engineering AI, Pre-trained Large Language Models for configuration bug repair, LLM-CompDroid, program analysis",
+      "email": "haipengc@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chapering.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ru4B_wkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLM-CompDroid: Repairing Configuration Compatibility Bugs in Android Apps with Pre-trained Large Language Models (2025, ACM TOSEM)",
+        "APPATCH: Automated Adaptive Prompting Large Language Models for Real-World Software Vulnerability Patching (2025, USENIX Security)",
+        "VerLog: Enhancing Release Note Generation for Android Apps using Large Language Model (2025, ISSTA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://chapering.github.io/",
+        "https://engineering.buffalo.edu/home/research/faculty/profiles.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/cai-haipeng.html"
+      ]
+    },
+    {
+      "name": "Rohini Srihari",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Conversational AI, NLP, Social Bots, Disinformation, deep learning in NLP",
+      "email": "rohini@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acsu.buffalo.edu/~rohini/",
+      "google_scholar": "https://scholar.google.com/citations?user=Uttu9kkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Conversational AI for Social Good - chatbots and disinformation mitigation",
+      "funding": "NSF - Purposeful Conversational Agents based on Hierarchical Knowledge Graphs (Dates unavailable)",
+      "sample_publications": [
+        "Deep Learning and NLP for Fake News Detection (2021, PMC)",
+        "Information Extraction Supported Question-Answering (2006, Springer)",
+        "Automatic indexing and content-based retrieval of captioned images (Year unavailable, Venue unavailable)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.acsu.buffalo.edu/~rohini/",
+        "https://www.buffalo.edu/news/experts/rohini-srihari-faculty-expert-artificial-intelligence-virtual-assistants-natural-language-processing.html"
+      ]
+    },
+    {
+      "name": "Sreyasee Das Bhattacharjee",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Multimodal data analytics, Affective computing, Multimodal conversational emotion analysis, Generative models",
+      "email": "sreyasee@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/~sreyasee/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We are actively recruiting self-motivated and hard-working doctoral candidates... in the areas of Generative AI",
+      "lab_or_projects": "Biosignal-based Affective State Analysis in the Wild",
+      "funding": "NSF AIEmoCare #unavailable ($50,000, Dates unavailable)",
+      "sample_publications": [
+        "Multimodal Conversatioal Emotion Analysis with Robustness to Incomplete Modality Details (2025, IEEE ICME)",
+        "Usability of an affect-aware multimodal personalized interactive model among family caregivers (2024, Innovation in Aging)",
+        "Multi-label emotion analysis in conversation via multimodal knowledge distillation (2023, ACM MM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cse.buffalo.edu/~sreyasee/",
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/teaching/das-sreyasee-bhattacharjee.detail.html"
+      ]
+    },
+    {
+      "name": "Varun Chandola",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Anomaly detection, AnoLLM framework, Tabular Data LLMs, Deep Graph Learning",
+      "email": "chandola@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=07Z4HAQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AnoLLM - Leveraging large language models for unsupervised tabular anomaly detection",
+      "funding": null,
+      "sample_publications": [
+        "LLM-DAS: Repositioning LLM from Data Processor to Algorithmist for Tabular Anomaly Detection (2025, Venue unavailable)",
+        "Large Language Models for Anomalous Event Detection from Temporal Point Processes (2025, Venue unavailable)",
+        "Classifying Anomalous Members in a Collection of Multivariate Time Series Data Using Large Deviations Principle: An Application to COVID-19 Data (2020, Venue unavailable)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/chandola-varun.html",
+        "https://arxiv.org/html/2510.03904v1"
+      ]
+    },
+    {
+      "name": "Zhuoyue Zhao",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Semantic operators, LLM-backed semantic data processing (SABER), Database Systems",
+      "email": "zzhao35@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/~zzhao35/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SABER - Semantic Algebra Based on Extended Relational algebra for LLMs",
+      "funding": "NSF CAREER Award IIS/III (2024-2029)",
+      "sample_publications": [
+        "SABER: Semantic Algebra Based on Extended Relational algebra (2025, arXiv)",
+        "LPLM: A Neural Language Model for Cardinality Estimation of LIKE-Queries (2024, SIGMOD)",
+        "AB-tree: index for concurrent random sampling and updates (2022, VLDB)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cse.buffalo.edu/~zzhao35/",
+        "https://arxiv.org/pdf/2509.00277"
+      ]
+    },
+    {
+      "name": "Nalini Ratha",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Biometrics, Computer Vision, SynthGuard (LLM for Deepfake Detection), Multimodal Privacy",
+      "email": "nratha@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=mIPd9DkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Unified Biometrics and Sensors (CUBS)",
+      "funding": null,
+      "sample_publications": [
+        "SynthGuard: An Open Platform for Detecting AI-Generated Multimedia with Multimodal LLMs (2026, CVPR)",
+        "An Adversarial Toxicity Prompt Generator Exploiting Multilingual Code-Switching in LLMs (2025, Venue unavailable)",
+        "Forget Less by Learning from Parents Through Hierarchical Relationships (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ratha-nalini.detail.html",
+        "https://www.buffalo.edu/cubs/members.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/ratha-nalini.html"
+      ]
+    },
+    {
+      "name": "Chen Wang",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Spatial AI, Robotics, VLM/LLM neuro-symbolic learning, Foundation Models for Robotics",
+      "email": "cwx@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sairlab.org/chenw/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Spatial AI & Robotics Lab (SAIR) - Integrating neural and symbolic memory representations",
+      "funding": null,
+      "sample_publications": [
+        "Unifying robot autonomy via neuro-symbolic learning (2025, IJRR)",
+        "Imperative Learning: A Self-supervised Neuro-Symbolic Learning Framework for Robot Autonomy (2024, IJRR)",
+        "Resilient Odometry via Hierarchical Adaptation (2025, IJRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recruiting status not explicitly stated, but lists exactly 14 active PhD students.",
+      "sources": [
+        "https://sairlab.org/chenw/",
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/wang-chen.detail.research.html"
+      ]
+    },
+    {
+      "name": "Junsong Yuan",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Computer vision, multimodal dialogue emotion analysis, video analytics, pattern recognition",
+      "email": "jsyuan@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=fJ7seq0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visual Computing Lab",
+      "funding": null,
+      "sample_publications": [
+        "Multimodal Conversational Emotion Analysis with Robustness to Incomplete Modality Details (2025, ICME)",
+        "Multi-label emotion analysis in conversation via multimodal knowledge distillation (2023, ACM MM)",
+        "Lens Privacy Sealing: A New Benchmark and Method for Physical Privacy-Preserving Action Recognition (2026, IEEE TIP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.buffalo.edu/ai-data-science/people/ub-affiliated-faculty.host.html/content/shared/www/ai-data-science/faculty/yuan-junsong.detail.teaching.html",
+        "https://engineering.buffalo.edu/home/research/faculty/profiles.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/yuan-junsong.html"
+      ]
+    },
+    {
+      "name": "David Doermann",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Media forensics, computer vision, LLM training for agriculture/climate, Deepfake detection via LLM prompts",
+      "email": "doermann@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=RoGOW9AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence Innovation Laboratory (A2IL)",
+      "funding": "Empire AI Supercomputer Grant #unavailable (Dates unavailable)",
+      "sample_publications": [
+        "YOLOv12: Attention-Centric Real-Time Object Detectors (2025, arXiv)",
+        "Future of software development with generative AI (2024, Automated Software Engineering)",
+        "Data unavailable for Publication 3 (N/A, N/A)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/doermann-david.html",
+        "https://www.ubmd.com/about-ubmd/news.host.html/content/shared/university/news/news-center-releases/2025/12/empire-ai-university-at-buffalo-bold-research.detail.html"
+      ]
+    },
+    {
+      "name": "Venu Govindaraju",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Biometrics, document image analysis, generative AI for handwriting/medical analysis",
+      "email": "govind@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.buffalo.edu/content/authoritative/profiles/govindaraju-venu.html",
+      "google_scholar": "https://scholar.google.com/citations?user=ruIgbscAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Unified Biometrics and Sensors (CUBS)",
+      "funding": "National AI Institute for Exceptional Education #unavailable ($20M, Dates unavailable)",
+      "sample_publications": [
+        "Handbook of Statistics Vol 48: Deep Learning (2025, Elsevier)",
+        "Scribbles That Speak: AI and Handwriting Analysis to Address Pathological Challenges (2025, PMLR)",
+        "A hierarchical Bayesian approach to online writer identification (2013, IET Biometrics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.buffalo.edu/content/authoritative/profiles/govindaraju-venu.html",
+        "https://www.buffalo.edu/cubs/members.html"
+      ]
+    },
+    {
+      "name": "Alina Vereshchaka",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Reinforcement Learning, Multi-agent systems, LLMs for hate speech detection, Multimodal LLM federation",
+      "email": "avereshc@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.buffalo.edu/~avereshc/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Cybersecurity Working Group",
+      "funding": null,
+      "sample_publications": [
+        "An Investigation of Large Language Models for Real-World Hate Speech Detection (2024, ICMLA)",
+        "Identifying fake news with LLMs (2025, PLOS ONE)",
+        "Variational Adversarial Kernel Learned Imitation Learning (2020, AAAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Assistant Professor of Teaching.",
+      "sources": [
+        "https://cse.buffalo.edu/~avereshc/",
+        "https://arxiv.org/pdf/2601.14228"
+      ]
+    },
+    {
+      "name": "Vishnu Lokhande",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Computer vision, deep learning, foundation models, algorithmic fairness in generative AI",
+      "email": "vishnulo@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vlokhande-ub.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking collaborations and highly motivated Ph.D. candidates",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Aligned Diffusion: Building Controllable, Robust, and Scalable Generative AI (2024, Venue unavailable)",
+        "Forget Less by Learning from Parents Through Hierarchical Relationships (2026, AAAI)",
+        "Learning Action Hierarchies via Hybrid Geometric Diffusion (2026, Venue unavailable)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://vlokhande-ub.github.io/",
+        "https://engineering.buffalo.edu/computer-science-engineering/people/faculty-directory/full-time.host.html/content/shared/engineering/computer-science-engineering/profiles/faculty/ladder/lokhande-vishnu.detail.html"
+      ]
+    },
+    {
+      "name": "Karthik Dantu",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Mobile sensor networks, LLM-assisted Inspection, Robotics",
+      "email": "kdantu@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dkkarthik.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DRONES Lab, Center for Embodied Autonomy and Robotics",
+      "funding": "NSF CAREER Award #unavailable (2019-2024)",
+      "sample_publications": [
+        "Designing socially assistive robots for clinical practice: insights from an asynchronous remote community of speech-language pathologists (2025, Frontiers)",
+        "LLM-assisted Inspection - VISION (2025, Venue unavailable)",
+        "TIPS: Thermal Image based Plastics Sorting (2026, MobiSys)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dkkarthik.github.io/",
+        "https://engineering.buffalo.edu/computer-science-engineering/research/research-areas/systems/distributed-systems-and-networks.html"
+      ]
+    },
+    {
+      "name": "Kenneth Joseph",
+      "department": "Department of AI and Society; Department of Computer Science and Engineering",
+      "research_focus": "NLP, stereotypes, social media text, computational social science",
+      "email": "kjoseph@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=TNS6P14AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computing for Social Good (C4SG)",
+      "funding": null,
+      "sample_publications": [
+        "Modeling Annotation Context to Improve Stance Classification (2017, EMNLP)",
+        "Girls rule, boys drool: Inferring semantic and affective relationships between identities from text (2017, CSCW)",
+        "Exploring patterns of identity usage in tweets: a new problem, solution and case study on Ferguson (2016, WWW)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in AI & Society and CSE.",
+      "sources": [
+        "https://engineering.buffalo.edu/home/research/faculty/profiles.host.html/content/shared/engineering/ai-society/profiles/faculty/joseph-kenneth.html",
+        "https://www.buffalo.edu/ai-data-science/people/ub-affiliated-faculty.host.html/content/shared/www/ai-data-science/faculty/joseph-kenny.html"
+      ]
+    },
+    {
+      "name": "Cassandra Jacobs",
+      "department": "Department of Linguistics",
+      "research_focus": "NLP, computational psycholinguistics, LLM evaluation, vector representations",
+      "email": "cxjacobs@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acsu.buffalo.edu/~cxjacobs/",
+      "google_scholar": "https://scholar.google.com/citations?user=pb-9dIkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics and Cognition (CaLiCo) Lab",
+      "funding": "NSF grant 1849236 (Dates unavailable)",
+      "sample_publications": [
+        "Understanding constraint satisfaction and prediction in large language models with information flow (2024, Venue unavailable)",
+        "Data unavailable for Publication 2 (N/A, N/A)",
+        "Data unavailable for Publication 3 (N/A, N/A)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible via computational linguistics with NLP focus.",
+      "sources": [
+        "https://www.acsu.buffalo.edu/~cxjacobs/",
+        "https://arts-sciences.buffalo.edu/linguistics/faculty/directory.html"
+      ]
+    },
+    {
+      "name": "Rui P. Chaves",
+      "department": "Department of Linguistics",
+      "research_focus": "NLP, RNN Language Models, Computational Linguistics, syntax-semantics interface",
+      "email": "rchaves@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acsu.buffalo.edu/~rchaves/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Look at that! BERT can be easily distracted from paying attention to morphosyntax (2021, SCiL)",
+        "What Don't RNN Language Models Learn About Filler-Gap Dependencies? (2020, SCiL)",
+        "Data unavailable for Publication 3 (N/A, N/A)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible via computational linguistics/NLP work.",
+      "sources": [
+        "https://www.acsu.buffalo.edu/~rchaves/",
+        "https://arts-sciences.buffalo.edu/linguistics/faculty/rui-chaves.html"
+      ]
+    },
+    {
+      "name": "Jean-Pierre Koenig",
+      "department": "Department of Linguistics",
+      "research_focus": "NLP, semantics, psycholinguistics, sentence processing",
+      "email": "jpkoenig@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arts-sciences.buffalo.edu/linguistics/faculty/jean-pierre-koenig.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Modeling the Role of Polysemy in Verb Categorization (2023, ELM)",
+        "Data unavailable for Publication 2 (N/A, N/A)",
+        "Data unavailable for Publication 3 (N/A, N/A)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Eligible via computational linguistics.",
+      "sources": [
+        "https://arts-sciences.buffalo.edu/linguistics/faculty/jean-pierre-koenig.html",
+        "https://arts-sciences.buffalo.edu/linguistics/research/psycholinguistics-computational-linguistics.html"
+      ]
+    },
+    {
+      "name": "Yingjie Hu",
+      "department": "Department of Geography; Department of Computer Science and Engineering",
+      "research_focus": "GeoAI, ChatGPT/LLMs for disaster response, spatial data science",
+      "email": "yhu42@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.acsu.buffalo.edu/~yhu42/",
+      "google_scholar": "https://scholar.google.com/citations?user=whpnkiQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GeoAI Lab",
+      "funding": null,
+      "sample_publications": [
+        "On the opportunities and challenges of foundation models for GeoAI (2024, ACM TSAS)",
+        "A dataset from ten disasters for studying location descriptions and training AI models (2026, Nature Scientific Data)",
+        "Data unavailable for Publication 3 (N/A, N/A)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CSE and Geography.",
+      "sources": [
+        "https://www.acsu.buffalo.edu/~yhu42/",
+        "https://www.buffalo.edu/cas/geography/faculty/faculty_directory/yingjie-hu.html"
+      ]
+    },
+    {
+      "name": "Kelin Luo",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "LLM-Enhanced Proof Assistant for Algorithms, Reinforcement Learning",
+      "email": "kelinluo@buffalo.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM-Enhanced Proof Assistant for Advanced Graduate Algorithm Course",
+      "funding": "AI in the Classroom Seed Grant #unavailable (Dates unavailable)",
+      "sample_publications": [
+        "LLM-Based Intent Processing and Network Optimization Using Attention-Based Hierarchical Reinforcement Learning (2025, Venue unavailable)",
+        "The Subinterval Cover Problem (2025, IJTCS-FAW)",
+        "Algorithms for the Collaborative Delivery Problem with Monitored Constraints (2025, WALCOM)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Professor of Teaching.",
+      "sources": [
+        "https://www.buffalo.edu/ubnow/briefs/2024/11/ai-in-classroom-seed-funding.html",
+        "https://www.youtube.com/watch?v=gFlwGsCABpE"
+      ]
+    }
+  ]
+}

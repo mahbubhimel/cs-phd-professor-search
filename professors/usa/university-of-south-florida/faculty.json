@@ -1,0 +1,365 @@
+{
+  "university": "University of South Florida",
+  "short_name": "USF",
+  "country": "United States",
+  "domain": "usf.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Anshuman Chhabra",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI/ML (Artificial Intelligence/Machine Learning) Safety, Multimodal Generative AI, Large Language Models (LLMs), Agentic AI, Data-Centric Learning",
+      "email": "anshumanc@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.anshumanc.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=1U7Zy7sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking to recruit exceptional PhD students, visiting scholars, and remote interns",
+      "lab_or_projects": "PALM Lab (Pioneering Advancements in Learning Methods) — holistically improving current and next-generation AI/LLM models for utility, fairness, robustness, and security",
+      "funding": null,
+      "sample_publications": [
+        "Less Diverse, Less Safe: The Indirect But Pervasive Risk of Test-Time Scaling in Large Language Models (2026, ICML - International Conference on Machine Learning)",
+        "Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges (2026, IEEE Access)",
+        "LayerIF: Estimating Layer Quality for Large Language Models using Influence Functions (2025, NeurIPS - Conference on Neural Information Processing Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/anshuman-chhabra.aspx",
+        "https://www.anshumanc.com/"
+      ]
+    },
+    {
+      "name": "Gene Louis Kim",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language processing (NLP), computer reasoning, computational linguistics, language meaning modeling (Unscoped Logical Form), LLM (Large Language Model) bias",
+      "email": "genekim@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.usf.edu/~genekim/",
+      "google_scholar": "https://scholar.google.com/citations?user=9jFmOukAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Active lab with multiple PhD researchers; actively seeking collaborators",
+      "lab_or_projects": "Language GRASP Lab — integrating neural and symbolic methods for modeling language meaning",
+      "funding": null,
+      "sample_publications": [
+        "Exploring Changes in Nation Perception with Nationality-Assigned Personas in LLMs (2025, EMNLP - Empirical Methods in Natural Language Processing)",
+        "Unscoped Logical Form (ULF) of Episodic Logic (2023, IWCS - International Conference on Computational Semantics)",
+        "Towards Natural Language Understanding with Rich Logical Schemas (2019, IWCS - International Conference on Computational Semantics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/gene-louis-kim.aspx",
+        "https://cse.usf.edu/~genekim/"
+      ]
+    },
+    {
+      "name": "Ankur Mali",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Trustworthy AI (Artificial Intelligence), Neuro-symbolic AI, Natural Language Processing (NLP), LLM (Large Language Model) Agents, deep learning theory",
+      "email": "ankurarjunmali@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ankurmali.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ogxlzgcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for a new Ph.D. student to begin in Fall 2026",
+      "lab_or_projects": "TKAI Lab — Trustworthy knowledge-driven AI lab building interpretable, generalizable systems",
+      "funding": null,
+      "sample_publications": [
+        "Investigating Pedagogical Teacher and Student LLM Agents: Genetic Adaptation Meets Retrieval Augmented Generation Across Learning Style (2025, EMNLP - Empirical Methods in Natural Language Processing)",
+        "Like a Baby: Visually Situated Neural Language Acquisition (2019, ACL - Association for Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/mali-ankur.aspx",
+        "https://ankurmali.github.io/"
+      ]
+    },
+    {
+      "name": "Raiyan Abdul Baten",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computational social science, human-computer interaction, machine learning, natural language processing (NLP), LLMs (Large Language Models) for creativity evaluation",
+      "email": "rbaten@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.raiyan-ab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly lists multiple Ph.D. positions open in NLP/LLMs and Computational Social Science",
+      "lab_or_projects": "CSSAI Lab — Computational Social Science and AI Lab building human-centered technology to enhance soft skills",
+      "funding": null,
+      "sample_publications": [
+        "MuseScorer: Idea Originality Scoring at Scale (2025, EMNLP - Empirical Methods in Natural Language Processing)",
+        "Exploring the Role of Randomization on Belief Rigidity in Online Social Networks (2025, IEEE Transactions on Affective Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/raiyan_abdul_baten.aspx",
+        "https://www.raiyan-ab.com/"
+      ]
+    },
+    {
+      "name": "John Licato",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Artificial Intelligence (AI), natural language processing (NLP), computational cognitive modeling, automated theorem provers, argumentation, legal reasoning",
+      "email": "licato@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.usf.edu/~licato/",
+      "google_scholar": "https://scholar.google.com/citations?user=pewRWtIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective student instructions provided on personal page",
+      "lab_or_projects": "AMHR Lab — Advancing Machine and Human Reasoning Lab",
+      "funding": "AFOSR (Air Force Office of Scientific Research) — Young Investigator's Program (YIP) award (2015, 2017) for computational modeling of reasoning",
+      "sample_publications": [
+        "Can Transformer Language Models Predict Psychometric Properties? (2021, *SEM - Joint Conference on Lexical and Computational Semantics)",
+        "Analogico-Deductive Generation of Gödel's First Incompleteness Theorem from the Liar Paradox (2013, IJCAI - International Joint Conference on Artificial Intelligence)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/licato-john.aspx",
+        "https://cse.usf.edu/~licato/"
+      ]
+    },
+    {
+      "name": "Lingyao Li",
+      "department": "School of Information",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs) (reasoning, trustworthiness, ethical use), urban informatics, health informatics, LLM-as-a-Reviewer",
+      "email": "lingyaol@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lingyaoli.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=AhS0SckAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Health and Urban Informatics leveraging AI techniques with crowdsourced data and LLM-driven chatbots",
+      "funding": null,
+      "sample_publications": [
+        "LLM-as-a-Reviewer: Benchmarking Their Ability, Divergence, and Prompt Injection Resistance as Paper Reviewers (2026, Preprint)",
+        "LLM-as-a-Judge in Healthcare: A Scoping Analysis of Applications, Methods, and Human Alignment (2026, Preprint)",
+        "Patients Speak, AI Listens: LLM-Based Analysis of Online Reviews Uncovers Key Drivers for Urgent Care Satisfaction (2026, IEEE JBHI - Journal of Biomedical and Health Informatics)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/arts-sciences/departments/information/people/index.aspx",
+        "https://www.lingyaoli.com/"
+      ]
+    },
+    {
+      "name": "Seungbae Kim",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Generative AI (LLMs, diffusion models), Multimodal learning, Graph Neural Networks, Social network analysis, applied data science",
+      "email": "seungbae@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/sbkimcv/",
+      "google_scholar": "https://scholar.google.com/citations?user=gFZlotAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CSAIL — Connected Social Artificial Intelligence Lab",
+      "funding": null,
+      "sample_publications": [
+        "How Are Social Influencers Connected in Instagram? (2017, SocInfo - Social Informatics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/kim-seungbae.aspx",
+        "https://sites.google.com/site/sbkimcv/"
+      ]
+    },
+    {
+      "name": "Shaun Canavan",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Affective Computing, Human-Computer Interaction, sentiment analysis, Multimodal human behavior analysis, Computer Vision",
+      "email": "scanavan@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scanavan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=EOVak7EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Vision and Pattern Recognition Group",
+      "funding": null,
+      "sample_publications": [
+        "FlowCon: Out-of-Distribution Detection using Flow-based Constrative Learning (2024, ECCV - European Conference on Computer Vision)",
+        "Time to retire F1 score for action unit detection (2024, Pattern Recognition Letters)",
+        "Multimodal Physiological-Based Emotion Recognition (2021, ICPR - International Conference on Pattern Recognition)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/",
+        "https://scanavan.github.io/"
+      ]
+    },
+    {
+      "name": "Ly Dinh",
+      "department": "School of Information",
+      "research_focus": "Natural language processing (NLP) applications in peer review, text analysis, benchmarking Large Language Models (LLMs) in crisis contexts",
+      "email": "lydinh@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lydinh92.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=R2x4C-0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Website instructs prospective students to email CV for joining the lab",
+      "lab_or_projects": "Visual Peer Review team NLP & Visualization Research; Climate Change and Conflict Index Study for USCENTCOM",
+      "funding": "USF-HARC — Multi-User Research Capital Investment Award (2025-Present)",
+      "sample_publications": [
+        "Hyperauthored papers disproportionately amplify important egocentric network metrics (2024, QSS - Quantitative Science Studies)",
+        "COVID-19 Pandemic and Information Diffusion Analysis on Twitter (2020, JASIST - Journal of the Association for Information Science and Technology)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.usf.edu/arts-sciences/departments/information/people/ly-dinh.aspx",
+        "https://lydinh92.github.io/"
+      ]
+    },
+    {
+      "name": "Zhao Han",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Human-Robot Interaction (HRI), Augmented Reality (AR), embodied AI, LLMs (Large Language Models) for mental health storytelling robots",
+      "email": "zhaohan@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhaohanphd.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=QHVdvtUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Dedicated Ph.D. Positions page on personal website",
+      "lab_or_projects": "RARE Lab — Reality, Autonomy, and Robot Experience Lab",
+      "funding": "NSF (National Science Foundation) — $411,578 award for projector-based AR/HRI",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain (Robotics/HRI), but explicitly integrates LLMs for natural language interactions.",
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/zhao_han.aspx",
+        "https://zhaohanphd.com/"
+      ]
+    },
+    {
+      "name": "Yasin Yilmaz",
+      "department": "Electrical Engineering",
+      "research_focus": "Machine learning, computer vision, vision-language models (VLMs) for biomedical understanding, cybersecurity, anomaly detection",
+      "email": "yasiny@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.eng.usf.edu/~yasiny/",
+      "google_scholar": "https://scholar.google.com/citations?user=KEbLEmcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SIS Lab — Secure and Intelligent Systems Lab",
+      "funding": "NSF (National Science Foundation) — NRT Program Co-PI",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in Machine Learning and VLM, cross-listed with USF AI group.",
+      "sources": [
+        "http://www.eng.usf.edu/~yasiny/",
+        "https://usfnrt.usf.edu/leadershipteam.html"
+      ]
+    },
+    {
+      "name": "Tempestt Neal",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Applied natural language processing (NLP), authorship attribution, stylometry, opinion mining, biometrics",
+      "email": "tjneal@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber Identity and Behavior Research Lab; Coordinates the USF NLP Group",
+      "funding": "NSF (National Science Foundation) — CAREER Award (2023)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Coordinates the University of South Florida NLP Group.",
+      "sources": [
+        "https://www.usf.edu/ai-cybersecurity-computing/centers/ai-x/about/faculty.aspx",
+        "https://nlp-grp.github.io/"
+      ]
+    },
+    {
+      "name": "Lawrence Hall",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Intelligent systems, integrating multimodal foundation models into medical image analysis, large language model stability",
+      "email": "lohall@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Distinguished University Professor. Retained for active research applying multimodal models.",
+      "sources": [
+        "https://cloud.usf.edu/ucm/experts/topic/artificial-intelligence",
+        "https://expertnet.org/index.cfm?fuseaction=experts.details&id=131337"
+      ]
+    },
+    {
+      "name": "Alon Friedman",
+      "department": "School of Information",
+      "research_focus": "Visualization theory, Natural Language Processing (NLP) to gauge engagement, Peircean theory of AI and Large Language Models (LLMs) text generation",
+      "email": "alonfriedman@usf.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://visualpeerreview.org/teams.html",
+      "google_scholar": "https://scholar.google.com/citations?user=IZOQI-MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visual Peer Review team",
+      "funding": null,
+      "sample_publications": [
+        "The Peircean theory of AI: Advancing text generation through Peirce's triadic model, speculative grammar, and methodeutics (2025, DASC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Information Science faculty applying NLP/LLM to visualization pedagogy.",
+      "sources": [
+        "https://www.usf.edu/arts-sciences/departments/information/people/index.aspx",
+        "https://visualpeerreview.org/teams.html"
+      ]
+    }
+  ]
+}

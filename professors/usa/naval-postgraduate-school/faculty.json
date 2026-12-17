@@ -1,0 +1,277 @@
+{
+  "university": "Naval Postgraduate School",
+  "short_name": "NPS",
+  "country": "United States",
+  "domain": "nps.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Patrick McClure",
+      "department": "Computer Science",
+      "research_focus": "Deep Learning, Bayesian Neural Networks, Adversarial Machine Learning, LLM Prompt Injection",
+      "email": "patrick.mcclure@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8TKyUl4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NPS AI Tech Center / AI Task Force collaboration",
+      "funding": "Naval Postgraduate School's Research Initiation Program",
+      "sample_publications": [
+        "Automatically Attacking Software Reverse Engineering AI Agents (2026, ECCWS)",
+        "Investigating Detection and Obfuscation of Prompt Injection Attacks Against Software Reverse Engineering AI Agents (2026)",
+        "Turn Down the Noise: Perceptually Constrained Attacks for Multi-Label Audio Classification (2024, ICMLA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Professor with 2 recent publications (2024-2026) focusing on adversarial attacks on LLM agentic systems.",
+      "sources": [
+        "https://nps.edu/faculty-profiles/-/cv/patrick.mcclure",
+        "https://papers.academic-conferences.org/index.php/eccws/article/view/4597",
+        "https://arxiv.org/pdf/2605.30677"
+      ]
+    },
+    {
+      "name": "Mathias Kölsch",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Large Language Models, Generative AI, Multimodal Systems",
+      "email": "kolsch@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.lt/citations?user=_JxS2MYAAAAJ&hl=vi",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Naval Innovation Exchange (POC) — connecting AI communities across domains",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Synthetic Sentence Coherence Using a Large Language Model (2026, FLAIRS)",
+        "NATURAL LANGUAGE PROCESSING OF ONLINE PROPAGANDA AS A MEANS OF PASSIVELY MONITORING AN ADVERSARIAL IDEOLOGY (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Principal Investigator for several AI-driven projects and actively teaching mechanics of LLMs; recently supervised graduate NLP theses.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://journals.flvc.org/FLAIRS/article/view/141844",
+        "https://calhoun.nps.edu/server/api/core/bitstreams/44c94d7a-a9a0-4688-bee4-42e8eea29227/content"
+      ]
+    },
+    {
+      "name": "Adam Pease",
+      "department": "Computer Science",
+      "research_focus": "Ontology, Logic, Automated Theorem Proving, LLM Translations, Knowledge Bases",
+      "email": "adam.pease@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.adampease.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=_HErTC0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SUMO (Suggested Upper Merged Ontology, a comprehensive formal ontology for automated reasoning and natural language processing)",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Synthetic Sentence Coherence Using a Large Language Model (2026, FLAIRS)",
+        "Metaphor Detection and Translation for Representing Natural Language in Formal Logic (2025, CSCI)",
+        "Sentence Simplification for Logical Translation (2025, CSCI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Active researcher focusing on the intersection of formal logic, ontologies, and translating natural language via LLMs.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://journals.flvc.org/FLAIRS/article/view/141844",
+        "https://www.adampease.com/MetaphorCSCI2025.pdf"
+      ]
+    },
+    {
+      "name": "Marko Orescanin",
+      "department": "Computer Science",
+      "research_focus": "Deep Learning, Audio Processing, Multimodal LLMs, Vision-Language Models",
+      "email": "marko.orescanin@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/183/3699",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimodal LLM application and federated learning on edge devices",
+      "funding": null,
+      "sample_publications": [
+        "Through the Looking Glass: LLM-Based Analysis of AR/VR Android Applications Privacy Policies (2024, ICMLA)",
+        "Turn Down the Noise: Perceptually Constrained Attacks for Multi-Label Audio Classification (2024, ICMLA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Significant recent work in vision/audio multimodal learning using CLIP Models (Contrastive Language-Image Pretraining models that align visual and textual representations) and LLMs.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://www.proceedings.com/content/078/078866webtoc.pdf"
+      ]
+    },
+    {
+      "name": "Arijit Das",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Question Answering, Low-Resource Languages",
+      "email": "adas@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nps.edu/faculty-profiles/-/cv/adas",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Low-resource multilingual NLP frameworks leveraging Transformers/LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Question Generation in Bangla Using Large Language Models (2026)",
+        "Reasoning Over Context in Bangla: A Generative QA Approach to Factoid Understanding Using LLM (2026)",
+        "Deep learning based bengali question answering system using semantic textual similarity (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Faculty Associate Research; published 2 papers in 2026 targeting generative AI and LLMs for NLP.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://nps.edu/faculty-profiles/-/cv/adas"
+      ]
+    },
+    {
+      "name": "Christian Darken",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, Reinforcement Learning, Cognitive Modeling, Natural Language Processing",
+      "email": "cjdarken@nps.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://nps.edu/faculty-profiles/-/cv/cjdarken",
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/scientific-contributions/Christian-J-Darken-70544353",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scalable AI Analytic Simulation; Atlatl Combat Simulation Environment",
+      "funding": "U.S. Army Combat Capabilities Development Command Analysis Center — Scalable AI Analytic Simulation",
+      "sample_publications": [
+        "Evaluating Synthetic Sentence Coherence Using a Large Language Model (2026, FLAIRS)",
+        "Hierarchical Reinforcement Learning in Atlatl Combat Simulation (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works heavily in RL and combat simulation, recently co-authored work applying LLMs to formal logic translation.",
+      "sources": [
+        "https://arxiv.org/pdf/2402.06694",
+        "https://journals.flvc.org/FLAIRS/article/view/141844",
+        "https://nps.edu/faculty-profiles/-/cv/cjdarken"
+      ]
+    },
+    {
+      "name": "Ralucca Gera",
+      "department": "Applied Mathematics",
+      "research_focus": "Network Science, NLP, Graph-Based LLM Integration, Educational AI",
+      "email": "rgera@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nps.edu/web/faculty-rgera",
+      "google_scholar": "https://scholar.google.com/citations?user=cSTAozIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CHUNK Learning (a modular, graph-based adaptive learning framework); Campus of the Future",
+      "funding": "Microsoft CRADA for Campus of the Future",
+      "sample_publications": [
+        "Graph-Based Approaches to Utilizing LLMs for Generation of Individualized Student Learning Segments (2026)",
+        "TorchCP: A Library for Conformal Prediction in Deep Learning (including LLMs) (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied Mathematics department qualifies due to direct focus on NLP/LLM integration and educational AI; leads several AI learning projects.",
+      "sources": [
+        "https://nps.edu/web/faculty-rgera"
+      ]
+    },
+    {
+      "name": "Gurminder Singh",
+      "department": "Computer Science",
+      "research_focus": "Distributed Computing, Cyber Security, Artificial Intelligence, NLP in Intelligence",
+      "email": "gsingh@nps.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://nps.edu/faculty-profiles/-/cv/gsingh",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for the Study of Mobile Devices and Communications",
+      "funding": null,
+      "sample_publications": [
+        "Fine-Tuning a Multilingual Language Model to Prune Automated Event Data (2023, MS Thesis Advisor)",
+        "Applying Natural Language Processing (NLP) to Assess Health of Marine Corps Culture (2022, MS Thesis Advisor)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is distributed computing/mobile devices, but currently supervises graduate NLP and language model theses.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://apps.dtic.mil/sti/trecms/pdf/AD1213533.pdf",
+        "https://apps.dtic.mil/sti/trecms/pdf/AD1201743.pdf"
+      ]
+    },
+    {
+      "name": "Ying Zhao",
+      "department": "Information Sciences",
+      "research_focus": "Machine Learning, Lexical Link Analysis, Natural Language Processing, Cognitive Modeling",
+      "email": "yzhao@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.nps.edu/yzhao/resume.htm",
+      "google_scholar": "https://scholar.google.com/citations?user=_gluXdYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Leverage Artificial Intelligence to Learn, Optimize, and Win (LAILOW)",
+      "funding": "OUSD(R&E), NSA, NIWC Pacific (Threat and Capability Coevolutionary Wargame), Naval Research Program",
+      "sample_publications": [
+        "Theory and use case of game-theoretic lexical link analysis (2019, ASONAM)",
+        "Causal Learning Using Pair-wise Associations to Discover Supply Chain Vulnerability (2019, KDIR)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline/applied domain. Focuses on text/data mining and deep models (LLA) applied to defense applications, utilizing advanced NLP named entity extraction.",
+      "sources": [
+        "https://nps.edu/faculty-profiles/-/cv/yzhao",
+        "https://faculty.nps.edu/yzhao/posters/NPS-IS-22-009_signed.pdf"
+      ]
+    },
+    {
+      "name": "Neil Rowe",
+      "department": "Computer Science",
+      "research_focus": "Applied Artificial Intelligence, Natural Language Processing for Deception Detection",
+      "email": "ncrowe@nps.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.nps.edu/ncrowe/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Artificial Intelligence through Prolog (1988)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Research interests include NLP, but highly recent AI/LLM work is scarce in the retrieved context. Email de-obfuscated from profile.",
+      "sources": [
+        "https://nps.edu/web/cs/faculty",
+        "https://faculty.nps.edu/ncrowe/index.html"
+      ]
+    }
+  ]
+}

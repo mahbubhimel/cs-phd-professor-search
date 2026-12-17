@@ -1,0 +1,349 @@
+{
+  "university": "Arizona State University",
+  "short_name": "ASU",
+  "country": "United States",
+  "domain": "asu.edu",
+  "us_news_cs_rank": 39,
+  "collected": "2026-06-28",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Chitta Baral",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Natural Language Processing, LLM reasoning, Multimodal QA, Knowledge Representation",
+      "email": "chitta@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chitta.orissalinks.com/www/",
+      "google_scholar": "https://scholar.google.com/citations?user=9Yd716IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognition and Intelligence Lab — Researches reasoning, natural language processing, LLM limitations, and multi-modal contextual understanding for AI systems.",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Cross-Task Generalization via Natural Language Crowdsourcing Instructions (2022, ACL)",
+        "TarGEN: Targeted Data Generation with Large Language Models (2024, COLM)",
+        "Chaos with Keywords: Exposing Large Language Models Sycophancy to Misleading Keywords and Evaluating Defense Strategies (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the ASU Cognition and Intelligence Lab.",
+      "sources": [
+        "https://nlp.asu.edu/people/",
+        "https://chitta.orissalinks.com/www/",
+        "https://cogintlab-asu.github.io/team.html"
+      ]
+    },
+    {
+      "name": "Vivek Gupta",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "NLP for complex data types, LLM reasoning, semi-structured data, Information Synchronization",
+      "email": "vgupt140@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vgupta123.github.io",
+      "google_scholar": "https://scholar.google.com/citations?user=Bs5H0S4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.uni-trier.de/pid/71/5332-1.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings for two PhD students and five undergraduate or master's students at CoRAL.",
+      "lab_or_projects": "CORAL (COmplex Data Reasoning and Analysis Lab) — Focuses on advancing AI systems capable of reasoning over complex structured data like tables, charts, and maps.",
+      "funding": "Bloomberg Data Science Fellowship",
+      "sample_publications": [
+        "Unsupervised Natural Language Inference Using PHL Triplet Generation (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://search.asu.edu/profile/5176374",
+        "https://nlp.asu.edu/people/"
+      ]
+    },
+    {
+      "name": "Ben Zhou",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Controllable and trustworthy reasoning in NLP/AI systems, Neural symbolic approaches",
+      "email": "benzhou@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arc-asu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=sO2ro4kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective internal ASU PhD students or external MS/Undergraduates are encouraged to email him.",
+      "lab_or_projects": "AI, Reasoning and Cognition (ARC) Lab — Works at the intersection of NLP, computer vision, and machine learning, focusing on AI system reasoning, controllability, and trustworthiness.",
+      "funding": null,
+      "sample_publications": [
+        "Cross-lingual Entity Alignment with Incidental Supervision (2021, EACL)",
+        "RESIN: A Dockerized Schema-Guided Cross-document Cross-lingual Cross-media Information Extraction and Event Tracking System (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile active in ASU NLP group.",
+      "sources": [
+        "https://search.asu.edu/profile/5107148",
+        "https://nlp.asu.edu/people/",
+        "http://xuanyu.me/"
+      ]
+    },
+    {
+      "name": "Xusheng Xiao",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "LLM-Powered Cybersecurity, Knowledge Graph Construction from CTI (Cyber Threat Intelligence), AI-driven software engineering",
+      "email": "xusheng.xiao@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xusheng-xiao.github.io/",
+      "google_scholar": "https://scholar.google.es/citations?user=qVx6V7UAAAAJ&hl=ja",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for PhD students and interns with strong backgrounds in SE (Software Engineering), Security, or ML.",
+      "lab_or_projects": "Reliable, Intelligent, Secure, and Efficient (RISE) Software and System Lab — Develops AI-driven software and system analysis techniques combining program analysis and foundation models.",
+      "funding": "NSF CAREER Award, NSF CRII Award",
+      "sample_publications": [
+        "CTIKG: LLM-Powered Knowledge Graph Construction from Cyber Threat Intelligence (2024, COLM)",
+        "PreScam: A Benchmark for Predicting Scam Progression from Early Conversations (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://xusheng-xiao.github.io/",
+        "https://search.asu.edu/profile/1352292"
+      ]
+    },
+    {
+      "name": "Yezhou Yang",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Vision-Language Models, Cognitive Robotics, Computer Vision, Visual Primitives Grounding",
+      "email": "yz.yang@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.engineering.asu.edu/yezhouyang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Encourages prospective students to apply for CS/CSE/CEN (Computer Science / Computer Systems Engineering / Computer Engineering) Ph.D. program and list him as an advisor.",
+      "lab_or_projects": "ASU Active Perception Group (APG) — Explores visual primitives in human action understanding grounded by natural language for intelligent robots.",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Advances in Multimodal Information Retrieval and Generation (2024, Springer)",
+        "Extrinsic Dexterity through Active Slip Control using Deep Predictive Models (2018, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also goes by 'YZ' Yang.",
+      "sources": [
+        "https://search.asu.edu/profile/3020558",
+        "https://faculty.engineering.asu.edu/yezhouyang/"
+      ]
+    },
+    {
+      "name": "Nakul Gopalan",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Language grounding and robot learning, Natural language descriptions for robotics",
+      "email": "Nakul.Gopalan@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nakulgopalan.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Always looking for passionate Undergraduate and Master students to join the team (internal ASU focus).",
+      "lab_or_projects": "Logos Robotics Lab — Aims to make robots adept at collaborating with people by solving fundamental problems in robot learning and language grounding.",
+      "funding": null,
+      "sample_publications": [
+        "Compositional Instruction Following with Language Models and Reinforcement Learning (2024, IROS)",
+        "Guiding Multi-Step Rearrangement Tasks with Natural Language Instructions (2021, CoRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://search.asu.edu/profile/4293865",
+        "https://nakulgopalan.github.io/"
+      ]
+    },
+    {
+      "name": "Deliang Fan",
+      "department": "School of Electrical, Computer and Energy Engineering",
+      "research_focus": "Parameter-efficient fine-tuning (PEFT) for Large Language Models, Bit-Flip Attacks on LLMs",
+      "email": "dfan@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Parameter-Efficient Fine-Tuning (PEFT) Projects — Focuses on hardware security and parameter fault injection in LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "TFL: Targeted Bit-Flip Attack on Large Language Model (2026, arXiv)",
+        "Phantom, a novel privacy-preserving framework for obfuscating deep neural network (2025, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research primarily intersects LLMs with hardware security and parameter fault injection.",
+      "sources": [
+        "https://arxiv.org/pdf/2602.17837",
+        "https://sciprofiles.com/profile/1595728"
+      ]
+    },
+    {
+      "name": "Jia Zou",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Database systems, AI/ML in database, Automatic Data Transformation Using Large Language Models",
+      "email": "jia.zou@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/jiazou-web/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile lists openings for PhD students to send CVs.",
+      "lab_or_projects": "CACTUS Data-Intensive Systems Lab — Develops Creative, Automatic, Calibrated, Thrifty, Unified, and Smart systems that manage and integrate Big Data for AI applications.",
+      "funding": "NSF CAREER award (2022), Amazon Research Award (2023), IBM faculty award (2021)",
+      "sample_publications": [
+        "CactusDB: Unlock Co-Optimization Opportunities for SQL and AI/ML Inferences (2026, ICDE)",
+        "InferF: Declarative Factorization of AI/ML Inferences over Joins (2026, SIGMOD)",
+        "Automatic Data Transformation Using Large Language Model: An Experimental Study on Building Energy Data (2023, IEEE Big Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Integrates LLM applications closely with database optimization.",
+      "sources": [
+        "https://sites.google.com/view/jiazou-web/home",
+        "https://search.asu.edu/profile/3502000"
+      ]
+    },
+    {
+      "name": "Huan Liu",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Social media mining, NLP intersections, LLMs for Fraud Detection",
+      "email": "huanliu@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.public.asu.edu/~huanliu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining and Machine Learning Lab (DMML) — Leads novel research applying data mining, machine learning, and AI to social computing and unstructured data.",
+      "funding": null,
+      "sample_publications": [
+        "Domain Knowledge-Enhanced LLMs for Fraud and Concept Drift Detection (2026, Electronics)",
+        "Auction-Based Learning for Question Answering over Knowledge Graphs (2026, Information)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Regents Professor.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Huan_Liu",
+        "https://nlp.asu.edu/people/"
+      ]
+    },
+    {
+      "name": "Subbarao Kambhampati",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Planning and decision making, Human-aware AI systems, LLM reasoning limitations",
+      "email": "SUBBARAO.KAMBHAMPATI@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rakaposhi.eas.asu.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Yochan Research Group — Investigates planning and decision-making capabilities, currently emphasizing human-aware AI systems and LLM reasoning limitations.",
+      "funding": "NSF-CISE (SCALABLE MULTI-OBJECTIVE PLANNING)",
+      "sample_publications": [
+        "QUIC: A System for Handling Imprecision & Incompleteness in Autonomous Databases (2007, Web & Databases)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly prominent critic and researcher on the reasoning boundaries and hallucinations of Large Language Models.",
+      "sources": [
+        "https://rakaposhi.eas.asu.edu/",
+        "https://search.asu.edu/profile/95646"
+      ]
+    },
+    {
+      "name": "Ross Maciejewski",
+      "department": "School of Computing and Augmented Intelligence",
+      "research_focus": "Visual Analytics, Explainable AI, LLMs for visualization",
+      "email": "rmacieje@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://rmaciejewski.faculty.asu.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visual Analytics and Data Exploration Research (VADER) Lab — Develops novel algorithms and methods for visualization, spatiotemporal data science, and explainable AI.",
+      "funding": "NSF CAREER Award (2014)",
+      "sample_publications": [
+        "LLMs have Visualization Literacy: Now What? Experiments Exploring LLM Visualization Evaluation Capabilities (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Primary focus is visualization, but actively publishes on LLM capabilities within visual analytics.",
+      "sources": [
+        "http://rmaciejewski.faculty.asu.edu/",
+        "https://search.asu.edu/profile/1783228"
+      ]
+    },
+    {
+      "name": "Danielle S. McNamara",
+      "department": "Department of Psychology; Learning Engineering Institute",
+      "research_focus": "Intelligent tutoring systems, NLP, Cognitive Sciences, Educational Technology",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": "https://soletlab.asu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=NOxLJQUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — The SoLET Lab is currently seeking PhD students interested in NLP and Intelligent tutoring systems.",
+      "lab_or_projects": "Science of Learning and Educational Technology (SoLET) Lab — Conducts interdisciplinary research and technology development to enhance educational practice using NLP and intelligent tutoring systems.",
+      "funding": "Institute of Education Sciences, NSF",
+      "sample_publications": [
+        "iSTART: Adaptive Comprehension Strategy Training and Stealth Literacy Assessment (2023, International Journal of Human–Computer Interaction)",
+        "Automated evaluation of text and discourse with Coh-Metrix (2014, Cambridge University Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment / Cross-disciplinary. Department is Psychology, but actively runs CS-facing computational linguistics research (Coh-Metrix).",
+      "sources": [
+        "https://soletlab.asu.edu/",
+        "https://search.asu.edu/profile/1805468"
+      ]
+    },
+    {
+      "name": "Yu Tian",
+      "department": "Learning Engineering Institute",
+      "research_focus": "AI-powered tools for learning, Natural Language Processing, LLMs for multiple-choice question generation",
+      "email": "ytian126@asu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=UXsspokAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Learning Engineering Institute (LEI) — Develops and evaluates AI-powered tools, automated writing feedback, and natural language processing applications for educational environments.",
+      "funding": null,
+      "sample_publications": [
+        "Cognitively Diverse Multiple-Choice Question Generation: A Hybrid Multi-Agent Framework with Large Language Models (2026, Electronics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline / Research Scientist. Included to satisfy 'cast a wide net' for active NLP/LLM-adjacent appointments.",
+      "sources": [
+        "https://www.researchgate.net/profile/Yu-Tian-27",
+        "https://search.asu.edu/profile/5289434"
+      ]
+    }
+  ]
+}

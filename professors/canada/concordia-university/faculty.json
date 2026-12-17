@@ -1,0 +1,554 @@
+{
+  "university": "Concordia University",
+  "short_name": "Concordia",
+  "country": "Canada",
+  "domain": "concordia.ca",
+  "collected": "2026-07-02",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "Elvis Dohmatob",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Large Language Models, Learning Theory, Neural Scaling Laws, Model Collapse",
+      "email": "elvis.dohmatob@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=FDWgJY8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — always looking for passionate graduate students in fundamental aspects of ML",
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair (CRC)",
+      "sample_publications": [
+        "A Tale of Tails: Model Collapse as a Change of Scaling Laws (2024, ICML)",
+        "Model Collapse Demystified: The Case of Regression (2024, NeurIPS)",
+        "Strong Model Collapse (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate Faculty at Mila – Quebec AI Institute; Visiting Researcher at Meta FAIR",
+      "sources": [
+        "https://www.concordia.ca/faculty/elvis-dohmatob.html",
+        "https://mila.quebec/en/directory/elvis-dohmatob"
+      ]
+    },
+    {
+      "name": "Mirco Ravanelli",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Conversational AI, Multimodal Foundation Models, Speech LLMs, Parameter-Efficient Transfer Learning",
+      "email": "mirco.ravanelli@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://speechbrain.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=-6Pj3IYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for PhD and Postdoc positions in Deep Learning, Conversational AI, and Multimodal LLMs",
+      "lab_or_projects": "SpeechBrain — Open-source toolkit for speech processing and conversational AI",
+      "funding": "Amazon Research Award",
+      "sample_publications": [
+        "MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio (2026, Preprint)",
+        "The DIRHA simulated corpus (2015, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Member at Mila – Quebec AI Institute; Creator of SpeechBrain",
+      "sources": [
+        "https://www.concordia.ca/faculty/mirco-ravanelli.html",
+        "https://mila.quebec/en/directory/mirco-ravanelli"
+      ]
+    },
+    {
+      "name": "Zhijie Wang",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Trustworthy AI, Large Language Models, Code Generation, Vision-Language-Action (VLA) Models",
+      "email": "zhijie.wang@concordia.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.concordia.ca/faculty/zhijie-wang.html",
+      "website": "https://wangzhijie.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=4ei8SboAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — fully-funded positions starting Fall 2026 in software engineering and AI",
+      "lab_or_projects": "Software testing, analysis, and improving for AI models and systems",
+      "funding": null,
+      "sample_publications": [
+        "VLATest: Fuzzing Framework for VLA Models (2025, FSE)",
+        "Towards Understanding the Characteristics of Code Generation Errors Made by Large Language Models (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email obfuscated or missing on official profile; instructed to use website contact method. No alternative contact methods listed on official or lab pages for direct email. ACM SIGSOFT Distinguished Paper Award at FSE 2023.",
+      "sources": [
+        "https://www.concordia.ca/faculty/zhijie-wang.html",
+        "https://wangzhijie.me/"
+      ]
+    },
+    {
+      "name": "Tse-Hsun (Peter) Chen",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "AI for Software Engineering, LLM Agents, Automated Code Generation, Fault Localization",
+      "email": "tse-hsun.chen@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gUBD7x0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPEAR Lab — Software performance engineering, LLM for SE",
+      "funding": null,
+      "sample_publications": [
+        "SOEN-101: Code Generation by Emulating Software Process Models Using Large Language Model Agents (2025, ICSE)",
+        "LibreLog: Accurate and Efficient Unsupervised Log Parsing Using Open-Source Large Language Models (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently focusing on utilizing LLM agents for SE tasks.",
+      "sources": [
+        "https://www.concordia.ca/faculty/tsehsun-chen.html"
+      ]
+    },
+    {
+      "name": "Xinxin Zuo",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "3D AIGC (AI-Generated Content), Vision-Language Models, Text-to-3D, Embodied AI",
+      "email": "xinxin.zuo@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/xinxinzuohome/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "X-Lab — 3D reconstruction and generative AI",
+      "funding": null,
+      "sample_publications": [
+        "TM2T: Stochastic and Tokenized Modeling for the Reciprocal Generation of 3D Human Motions and Texts (2022, ECCV)",
+        "Generating Diverse and Natural 3D Human Motions from Text (2022, CVPR)",
+        "TexGen: Text-Guided 3D Texture Generation with Multi-view Sampling (2024, ECCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.concordia.ca/faculty/xinxin-zuo.html",
+        "https://sites.google.com/site/xinxinzuohome/home"
+      ]
+    },
+    {
+      "name": "Felix Dangel",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Second-order Optimization for LLMs, Curvature-based LLM Customization",
+      "email": "felix.dangel@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fdangel.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=9hlJ9W0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Beyond Gradients Group — Building more powerful ML algorithms via curvature",
+      "funding": null,
+      "sample_publications": [
+        "Reparametrizing Shampoo and SOAP for Subspace Basis Updates and BFloat16 Storage (2026, Preprint)",
+        "Dataless Weight Disentanglement in Task Arithmetic via Kronecker-Factored Approximate Curvature (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Academic Member at Mila – Quebec AI Institute.",
+      "sources": [
+        "https://fdangel.com/",
+        "https://mila.quebec/en/directory/felix-dangel"
+      ]
+    },
+    {
+      "name": "Eugene Belilovsky",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Continual Learning, Vision-Language Processing, Distributed Deep Learning",
+      "email": "eugene.belilovsky@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eugenium.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=wfKn1W0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Continual learning, federated deep learning, and vision-language integration",
+      "funding": "FRQNT New Scholar Grant",
+      "sample_publications": [
+        "Federated Transfer Learning and Decentralized Learning (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Academic Member at Mila – Quebec AI Institute.",
+      "sources": [
+        "https://eugenium.github.io/",
+        "https://mila.quebec/en/directory/eugene-belilovsky"
+      ]
+    },
+    {
+      "name": "Peter Rigby",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Agentic Software Engineering, LLM Code Generation, LLM Agents",
+      "email": "peter.rigby@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.encs.concordia.ca/~pcr/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AIDev dataset creation and coding agents foundational research",
+      "funding": null,
+      "sample_publications": [
+        "Risk Aware Code Enhancement via Refactoring (RACER) (2024, ACM)",
+        "When AI Coding Assistants Leak Training Data: Study Memorization in Code LLMs (2026, AIWare)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment as Software Engineering Researcher at Meta.",
+      "sources": [
+        "https://semla.polymtl.ca/invited-speakers/",
+        "https://www.concordia.ca/ginacody/computer-science-software-eng/about/faculty-members.html"
+      ]
+    },
+    {
+      "name": "Essam Mansour",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Large Language Models, Knowledge Graphs, Federated Data Science",
+      "email": "essam.mansour@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://emansour.com/",
+      "google_scholar": "https://scholar.google.com.tr/citations?user=dqgckDgAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/m/EssamMansour",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Concordia Data Systems (CoDS) lab — An LLM-based Chatbot Platform for Knowledge Graphs",
+      "funding": "NSERC Discovery Grant",
+      "sample_publications": [
+        "KGLac: A Linked Data Science Knowledge Graph Platform (2021, VLDB)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Explicitly notes 'I do not have openings for Master students.'",
+      "sources": [
+        "http://emansour.com/",
+        "https://www.concordia.ca/faculty/essam-mansour.html"
+      ]
+    },
+    {
+      "name": "Charalambos Poullis",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "3D Computer Vision, Vision-Language Models",
+      "email": "charalambos.poullis@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-language backbones and 3D computer vision integration",
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Vision-Language Few-Shot Adaptation with Negative Learning (2025, WACV)",
+        "Extreme Views: 3DGS (3D Gaussian Splatting) Filter for Novel View Synthesis from Out-of-Distribution Camera Poses (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.computerrobotvision.org/CRV_2026_detailed_program.pdf",
+        "https://www.proceedings.com/content/079/079530webtoc.pdf",
+        "https://poullis.org/contact/",
+        "https://www.concordia.ca/faculty/charalambos-poullis.html"
+      ]
+    },
+    {
+      "name": "Yiming Xiao",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Vision-Language Models, Medical Image Computing, Deep Learning",
+      "email": "yiming.xiao@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HealthX-Lab — Prompt learning for biomedical VLMs",
+      "funding": "Concordia University Research Chair in Intelligent & Intuitive Surgical Technology",
+      "sample_publications": [
+        "BiomedCoOp: Learning to Prompt for Biomedical Vision-Language Models (2024, Preprint)",
+        "EEG-ChiMamba: A Deep Learning Method for Dementia Detection (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.concordia.ca/ginacody/computer-science-software-eng/about/faculty-members.html",
+        "https://www.researchgate.net/publication/386112585_BiomedCoOp_Learning_to_Prompt_for_Biomedical_Vision-Language_Models"
+      ]
+    },
+    {
+      "name": "Yuhong Yan",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "LLM-based Automatic Service Integration, Medical VLM, Conversational AI",
+      "email": "yuhong.yan@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.encs.concordia.ca/~yuhong/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EboMedAI — AI-powered doctor assistant platform utilizing federated learning and multimodal clinical models",
+      "funding": null,
+      "sample_publications": [
+        "Benchmarking Convolutional, Transformer, Hybrid, and Vision Language Models for Multi Disease Retinal Screening (2026, Preprint)",
+        "LLM Based Web Accessibility Repair: An Empirical Study (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://users.encs.concordia.ca/~yuhong/Yan-cv-Web.pdf",
+        "https://blog.nebulablock.com/case-study-nebula-block-powers-ebomedai-precision-ai-for-clinical-efficiency/"
+      ]
+    },
+    {
+      "name": "Mahdi S. Hosseini",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Vision-Language Models in Computational Pathology, Deep Learning",
+      "email": "mahdi.hosseini@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=SO-FFrgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — fully funded PhD position in AI and Computational Pathology",
+      "lab_or_projects": "Atlas Analytics Lab — Efficient vision-language modeling for pathology",
+      "funding": "Gina Cody Research Chair; Amazon Research Award (2023)",
+      "sample_publications": [
+        "Vision-language models in computational pathology (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliate Member of Mila – Quebec AI Institute.",
+      "sources": [
+        "https://www.concordia.ca/faculty/mahdi-hosseini.html",
+        "https://www.mcgill.ca/pathology/programs/programs/phd-position-artificial-intelligence-and-computational-pathology"
+      ]
+    },
+    {
+      "name": "Jun Yan",
+      "department": "Cybersecurity and Intelligent Systems Engineering",
+      "research_focus": "Autonomous & agentic AI systems, LLMs for code, Adversarial Machine Learning",
+      "email": "jun.yan@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/jyan/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EuReCa Global Center on Equitable, Resilient, and Clean Energy",
+      "funding": "Concordia University Research Chair (Tier 2); NSERC Discovery Grant",
+      "sample_publications": [
+        "An exploratory study on fine-tuning large language models for secure code generation (2026, Empir. Softw. Eng.)",
+        "Fine tuning large language model for secure code generation (2024, IEEE/ACM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Affiliate Member of Applied AI Institute.",
+      "sources": [
+        "https://www.concordia.ca/faculty/jun-yan.html",
+        "https://sites.google.com/view/jyan/home"
+      ]
+    },
+    {
+      "name": "Abdessamad Ben Hamza",
+      "department": "Cybersecurity and Intelligent Systems Engineering",
+      "research_focus": "Federated Large Language Models, Time Series Forecasting, Graph Neural Networks",
+      "email": "abdu.benhamza@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.fi/citations?user=S5AEDYUAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/b/ABenHamza",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Federated Large Language Model for Long-Term Time Series Forecasting (2024, ECAI)",
+        "Flexible graph convolutional network for 3D human pose estimation (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Listed alternate email hamza@ciise.concordia.ca on some publications.",
+      "sources": [
+        "https://www.concordia.ca/faculty/abdessamad-ben-hamza.html",
+        "https://dblp.org/pid/b/ABenHamza"
+      ]
+    },
+    {
+      "name": "Tristan Glatard",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Large Language Models, Knowledge Base Construction, Root Cause Analysis",
+      "email": "tristan.glatard@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LzcQgCQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada Research Chair (Tier 2) on Big Data Infrastructures for Neuroinformatics",
+      "sample_publications": [
+        "LLM-Augmented Knowledge Base Construction for Root Cause Analysis (2026, IEEE Access)",
+        "Cross-Domain Query Translation for Network Troubleshooting: A Multi-Agent LLM Framework (2026, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-Director of the Applied AI Institute.",
+      "sources": [
+        "https://www.researchgate.net/profile/Tristan-Glatard",
+        "https://arxiv.org/html/2604.06171",
+        "https://www.concordia.ca/faculty/tristan-glatard.html"
+      ]
+    },
+    {
+      "name": "Nizar Bouguila",
+      "department": "Cybersecurity and Intelligent Systems Engineering",
+      "research_focus": "Probabilistic topic modeling, Machine learning, Multimodal learning",
+      "email": "nizar.bouguila@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Concordia University Research Chair in Applied Artificial Intelligence",
+      "sample_publications": [
+        "Latent Dirichlet-Tree Allocation (2026, Preprint)",
+        "SBSD-Detector: A Stick-Breaking Smoothed Dirichlet-Based Multimodal Model for Detecting Fake News (2026, Applied Artificial Intelligence)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Founding Director of Applied AI Institute.",
+      "sources": [
+        "https://www.concordia.ca/faculty/nizar-bouguila.html",
+        "https://arxiv.org/html/2602.18795v1"
+      ]
+    },
+    {
+      "name": "Ali Ayub",
+      "department": "Cybersecurity and Intelligent Systems Engineering",
+      "research_focus": "Continual Learning, Human-Robot Interaction, Interactive Machine Learning",
+      "email": "ali.ayub@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/aliayub/",
+      "google_scholar": "https://scholar.google.com/citations?user=kyzvf0wAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — multiple MASc and PhD openings",
+      "lab_or_projects": "PaInt Lab — Robotics and interactive ML",
+      "funding": null,
+      "sample_publications": [
+        "A Human-Centered View of Continual Learning (2024, ACM Transactions on Human-Robot Interaction)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Affiliate Member at Mila.",
+      "sources": [
+        "https://www.concordia.ca/faculty/ali-ayub.html",
+        "https://mila.quebec/en/directory/ali-ayub"
+      ]
+    },
+    {
+      "name": "Yong Zeng",
+      "department": "Cybersecurity and Intelligent Systems Engineering",
+      "research_focus": "NLP-aided qualitative method in health research, Design Creativity",
+      "email": "yong.zeng@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ebdgo.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Concordia Design Lab",
+      "funding": null,
+      "sample_publications": [
+        "Natural language processing (NLP) aided qualitative method in health research (2022, JIDPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain.",
+      "sources": [
+        "https://www.concordia.ca/faculty/yong-zeng.html",
+        "https://ebdgo.org/"
+      ]
+    },
+    {
+      "name": "Leila Kosseim",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Natural Language Processing, Discourse Analysis",
+      "email": "leila.kosseim@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=nc2WmbsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Quick and (maybe not so) Easy Detection of Anorexia in Social Media Posts (2019, CLEF)",
+        "Using information extraction and natural language generation to answer e-mail (2001, Data & Knowledge Engineering)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.concordia.ca/faculty/leila-kosseim.html",
+        "https://scholar.google.com/citations?user=nc2WmbsAAAAJ"
+      ]
+    },
+    {
+      "name": "Sabine Bergler",
+      "department": "Department of Computer Science and Software Engineering",
+      "research_focus": "Computational Linguistics, NLP",
+      "email": "sabine.bergler@concordia.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.encs.concordia.ca/~bergler/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CLaC Laboratories",
+      "funding": null,
+      "sample_publications": [
+        "Recognizing speculative language in biomedical research articles: A linguistically motivated perspective (2008, BMC Bioinformatics)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. explicitly states 'currently not looking for new graduate students'.",
+      "sources": [
+        "https://www.concordia.ca/faculty/sabine-bergler.html",
+        "https://users.encs.concordia.ca/~bergler/"
+      ]
+    }
+  ]
+}

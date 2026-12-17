@@ -1,0 +1,443 @@
+{
+  "university": "University of California, San Diego",
+  "short_name": "UCSD",
+  "country": "United States",
+  "domain": "ucsd.edu",
+  "us_news_cs_rank": 13,
+  "collected": "2026-06-28",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Taylor Berg-Kirkpatrick",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Generative Models, Scaling Laws for Language Models, Unsupervised Learning",
+      "email": "tberg@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cseweb.ucsd.edu/~tberg/",
+      "google_scholar": "https://scholar.google.com/citations?user=mN6_BKAAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Taylor_Berg-Kirkpatrick1",
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "BergLab — unsupervised methods for deciphering hidden structure in diverse human data",
+      "funding": "NSF CAREER: Modeling Language Evolution via Deep Probabilistic Factorization",
+      "sample_publications": [
+        "Parcae: A Dynamical Systems Perspective to Stable Looped LLMs (2026, ICLR (International Conference on Learning Representations))",
+        "Readability ≠ Learnability: Rethinking the Role of Simplicity in Training Small Language Models (2025, COLM (Conference on Language Modeling))",
+        "Is Attention Required for In-Context Learning? (2024, ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email verified from multiple past class/course syllabi and profile configurations.",
+      "sources": [
+        "https://cseweb.ucsd.edu/~tberg/",
+        "https://icebergnlp.github.io/",
+        "https://openreview.net/profile?id=~Taylor_Berg-Kirkpatrick1"
+      ]
+    },
+    {
+      "name": "Hao Zhang",
+      "department": "Halıcıoğlu Data Science Institute (HDSI); Computer Science and Engineering (joint/affiliate)",
+      "research_focus": "Machine Learning Systems, Large Language Models, Generative AI, Video Diffusion Models, Scalable Inference",
+      "email": "haozhang@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haozhang.ai/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Hao_Zhang2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting new PhD students, postdocs, and MS/undergrad interns. The exact number of open PhD positions is unavailable in the data, but recruitment explicitly targets candidates for sub-projects including FastVideo, DistServe, vLLM, and Chatbot Arena, as well as decision-making under uncertainty.",
+      "lab_or_projects": "Hao AI Lab — developing open models, algorithms, and systems (FastVideo, vLLM, DistServe) to democratize large models",
+      "funding": "Sloan Research Fellow (2026); Google ML and Systems Junior Faculty Award ($100k, 2025); NVIDIA DGX B200 gift",
+      "sample_publications": [
+        "When Drafts Evolve: Speculative Decoding Meets Online Learning (2026, ICML (International Conference on Machine Learning))",
+        "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections (2026, ICML (International Conference on Machine Learning))",
+        "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving (2024, OSDI (USENIX Symposium on Operating Systems Design and Implementation))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Extremely active in LLM systems research. Email haz094@ucsd.edu is also associated with his teaching profile.",
+      "sources": [
+        "https://haozhang.ai/",
+        "https://haoailab.com/cse234-w25/staff/",
+        "https://datascience.ucsd.edu/hdsi-assistant-professor-hao-zhang-receives-google-junior-faculty-award/"
+      ]
+    },
+    {
+      "name": "Prithviraj Ammanabrolu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Reinforcement Learning, AI Agents, Interactive Narratives, Knowledge Graphs",
+      "email": "prithvi@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://prithvirajva.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=2yaiWZ8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active recruiting mentioned on lab page (past cycle specifically noted, likely ongoing)",
+      "lab_or_projects": "PEARLS Lab — Pragmatically Exploring Agents with Reinforced LanguageS for Human-AI collaboration",
+      "funding": null,
+      "sample_publications": [
+        "Tales: Text adventure learning environment suite (2025, ACL Workshop)",
+        "Critique-out-loud reward models (2024, NeurIPS Workshop)",
+        "Inference-time policy adapters (ipa): Tailoring extreme-scale lms without fine-tuning (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds a Research Scientist role at NVIDIA.",
+      "sources": [
+        "https://prithvirajva.com/",
+        "https://pearls-lab.github.io/",
+        "https://scholar.google.com/citations?user=2yaiWZ8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Lianhui Qin",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Machine Reasoning and Generation, LLMs, AI/LLMs for Science, Multi-Agent Collaboration",
+      "email": "l6qin@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lianhui.ucsd.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=smd19iIAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Lianhui_Qin1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking new PhD students, postdoctoral researchers, and visiting students",
+      "lab_or_projects": "Q-Lab — Building AI agents that can interact, reason, and generalize in complex environments",
+      "funding": "Research supported by named corporate sponsorships from Google, Amazon, Apple (2025-11), and the AI for Science program, as well as a partnership with Microsoft Research (2025-10). Precise monetary grant values for Apple, Amazon, Google, and AI for Science program are unavailable in the current research data; these represent named corporate sponsorships rather than quantified public grants.",
+      "sample_publications": [
+        "LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning (2026, ICLR (International Conference on Learning Representations))",
+        "TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models (2026, ICML (International Conference on Machine Learning))",
+        "SimWorld: An Open-ended Simulator for Agents in Physical and Social Worlds (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email address l6qin@ucsd.edu verified from department directory; lianhui@ucsd.edu also used on personal page. Notably co-advises students, such as Xiaokang (Koe) Ye, with Zhiting Hu.",
+      "sources": [
+        "https://lianhui.ucsd.edu/",
+        "https://jacobsschool.ucsd.edu/people/profile/assistant-professor",
+        "https://openreview.net/profile?id=~Lianhui_Qin1"
+      ]
+    },
+    {
+      "name": "Zhiting Hu",
+      "department": "Halıcıoğlu Data Science Institute (HDSI); Computer Science and Engineering (affiliate)",
+      "research_focus": "Machine Learning, Natural Language Processing, Text Generation, AI Agents, ML Systems",
+      "email": "zhh019@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhiting.ucsd.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=N7_xhHoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — taking on new students and postdocs from HDSI, CSE, and related departments",
+      "lab_or_projects": "Standard Model of Machine Learning — training AI agents with all types of experiences",
+      "funding": null,
+      "sample_publications": [
+        "Compression, Transduction, and Creation: A Unified Framework for Evaluating Natural Language Generation (2021, EMNLP)",
+        "Progressive Generation of Long Text (2021, NAACL)",
+        "A Data-Centric Framework for Composable NLP Workflows (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://zhiting.ucsd.edu/",
+        "https://datascience.ucsd.edu/people/zhiting-hu/",
+        "https://scholar.google.com/citations?user=N7_xhHoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pengtao Xie",
+      "department": "Electrical and Computer Engineering; Biomedical Informatics (joint/adjunct)",
+      "research_focus": "Multi-modal Large Language Models, BioNLP (Biomedical Natural Language Processing), Generative AI for Medical Images, AI Agents, Foundation Models",
+      "email": "p1xie@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pengtaoxie.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=cnncomYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly-motivated PhD students, postdocs, and master students",
+      "lab_or_projects": "AIBuildAI agent (1st on OpenAI MLE-Bench); DreamPRM multi-modal LLM reasoning",
+      "funding": "NSF Career Award (2024); NIH MIRA Award (2025); NIH R21 Award",
+      "sample_publications": [
+        "Models Under SCOPE: Scalable and Controllable Routing via Pre-hoc Reasoning (2026, ICML (International Conference on Machine Learning))",
+        "BioTool: A Comprehensive Tool-Calling Dataset for Enhancing Biomedical Capabilities of Large Language Models (2026, ACL)",
+        "Improving the Language Understanding Capabilities of Large Language Models Using Reinforcement Learning (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment across multiple departments. Highly active in applied LLMs/Agents for biomedicine and programming.",
+      "sources": [
+        "https://pengtaoxie.github.io/",
+        "https://igm.ucsd.edu/index.php/faculty/pengtao-xie",
+        "https://jacobsschool.ucsd.edu/node/3657"
+      ]
+    },
+    {
+      "name": "Jingbo Shang",
+      "department": "Computer Science and Engineering; Halıcıoğlu Data Science Institute (HDSI)",
+      "research_focus": "Data Mining, Natural Language Processing, Information Networks, Structured Knowledge from Text",
+      "email": "jshang@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shangjingbo1226.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting students who are excited about doing fun research",
+      "lab_or_projects": "Shang Data Lab (SDLab) — developing data-driven text mining approaches",
+      "funding": null,
+      "sample_publications": [
+        "On the memorization and generalization of generative recommendation (2026, KDD (Knowledge Discovery and Data Mining))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://shangjingbo1226.github.io/",
+        "https://datascience.ucsd.edu/people/jingbo-shang/",
+        "https://jacobsschool.ucsd.edu/node/3646"
+      ]
+    },
+    {
+      "name": "Daniel Y. Fu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "ML Systems, LLM Architectures, Hardware-Aware Algorithms, Diffusion Transformers, State Space Models",
+      "email": "danfu@ucsd.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://danfu.org/",
+      "website": "https://danfu.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=Nut_70MAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Daniel_Y_Fu1",
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "SandyResearch Lab — making machine learning models faster and more efficient",
+      "funding": null,
+      "sample_publications": [
+        "Parcae: A Dynamical Systems Perspective to Stable Looped LLMs (2026, ICLR (International Conference on Learning Representations))",
+        "Chipmunk: Training-Free Acceleration of Diffusion Transformers with Dynamic Column-Sparse Deltas (2026, ICML (International Conference on Machine Learning))",
+        "Monarch Mixer: A Simple Sub-Quadratic GEMM-Based Architecture (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "New assistant professor (started Jan 2026). Email address is obfuscated on OpenReview and absent on his site; left as 'Not found'.",
+      "sources": [
+        "https://danfu.org/",
+        "https://openreview.net/profile?id=~Daniel_Y_Fu1",
+        "https://scholar.google.com/citations?user=Nut_70MAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Mikhail Belkin",
+      "department": "Halıcıoğlu Data Science Institute (HDSI)",
+      "research_focus": "LLM Interpretability, Steering Language Models, Recursive Feature Machines, Mathematical Foundations of Deep Learning",
+      "email": "mbelkin@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "Research on steering LLM behavior mathematically to improve reliability and reduce toxicity",
+      "funding": null,
+      "sample_publications": [
+        "Linear Recursive Feature Machines provably recover low-rank matrices (2025, PNAS (Proceedings of the National Academy of Sciences))",
+        "A general method for detecting and steering semantic concepts in Large Language Models (2025, arXiv)",
+        "Mechanism for feature learning in neural networks and backpropagation-free machine learning models (2024, Science)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering recent work on manipulating internal concepts in LLMs.",
+      "sources": [
+        "https://datascience.ucsd.edu/a-new-method-to-steer-ai-output-uncovers-vulnerabilities-and-potential-improvements/",
+        "https://arxiv.org/html/2502.03708v1",
+        "https://www.pnas.org/doi/10.1073/pnas.2411325122"
+      ]
+    },
+    {
+      "name": "Julian McAuley",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Recommender Systems, Generative Recommendation, LLM Agents, Personalized Machine Learning",
+      "email": "jmcauley@eng.ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cseweb.ucsd.edu/~jmcauley/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Julian_McAuley1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — see website for advice to prospective students regarding applications",
+      "lab_or_projects": "Personalized Machine Learning; Recommender Systems datasets",
+      "funding": null,
+      "sample_publications": [
+        "On the memorization and generalization of generative recommendation (2026, KDD (Knowledge Discovery and Data Mining))",
+        "Dynamic in-context example selection in LLM agents via efficient knowledge transfer (2026, KDD)",
+        "BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in applying LLMs and Generative AI frameworks to recommendation and behavior prediction tasks.",
+      "sources": [
+        "https://cseweb.ucsd.edu/~jmcauley/",
+        "https://datascience.ucsd.edu/people/julian-mcauley/",
+        "https://openreview.net/profile?id=~Julian_McAuley1"
+      ]
+    },
+    {
+      "name": "Alex Warstadt",
+      "department": "Linguistics; Halıcıoğlu Data Science Institute (HDSI) (joint)",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Language Acquisition, Grammar in Language Models",
+      "email": "awarstadt@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alexwarstadt.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=QJNg79AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "Exploring what Language Models (LMs) learn about grammar and using ML to address fundamental linguistics questions",
+      "funding": null,
+      "sample_publications": [
+        "Does putting a linguist in the loop improve NLU data collection? (2021, NAACL)",
+        "What ingredients make for an effective crowdsourcing protocol for difficult NLU data collection tasks? (2022, ACL)",
+        "Can neural networks acquire a structural bias from raw linguistic data? (2020, CogSci)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Core focus on NLP/LM grammar representations.",
+      "sources": [
+        "https://datascience.ucsd.edu/people/alex-warstadt/",
+        "https://scholar.google.com/citations?user=QJNg79AAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Ben Bergen",
+      "department": "Cognitive Science",
+      "research_focus": "Neural Language Models, Language Comprehension, Evaluating LLMs on Turing Tests, Linguistics",
+      "email": "bkbergen@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pages.ucsd.edu/~bkbergen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "Language and Cognition Lab — computational models of human language comprehension and LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Pass a Standard Three-Party Turing Test (2026, PNAS (Proceedings of the National Academy of Sciences))",
+        "Goldfish: Monolingual Language Models for 350 Languages (2026, LREC (Language Resources and Evaluation Conference))",
+        "Bigram Subnetworks: Mapping to Next Tokens in Transformer Language Models (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Cognitive Science, but strong CS-facing publication record directly studying LLMs.",
+      "sources": [
+        "https://css.ucsd.edu/people/profiles/bbergen.html",
+        "https://pages.ucsd.edu/~bkbergen/",
+        "https://today.ucsd.edu/story/ai-can-seem-more-human-than-real-humans-in-a-classic-turing-test-study-finds"
+      ]
+    },
+    {
+      "name": "Ndapa Nakashole",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Low-Resource Languages, Machine Learning",
+      "email": "nnakashole@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ndapa.us/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "Developing NLP technology and machine reading capabilities for diverse languages",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Core NLP focus, but limited current 2024-2026 publication details surfaced in search.",
+      "sources": [
+        "https://ucsd.edu/research-innovation/our-experts/ai-experts/"
+      ]
+    },
+    {
+      "name": "Rose Yu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine Learning, Large-scale Spatiotemporal Data, LLM Agents for Science, Physics-Guided Deep Learning",
+      "email": "roseyu@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://roseyu.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking postdoctoral candidates and PhD researchers with backgrounds in AI/ML/NLP",
+      "lab_or_projects": "Building foundation models and agentic frameworks for scientific discovery",
+      "funding": null,
+      "sample_publications": [
+        "Zephyrus: An Agentic Framework for Weather Science (2026, ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is spatiotemporal ML, but she is actively utilizing LLM agents and Vision-Language models for weather and scientific domains.",
+      "sources": [
+        "https://roseyu.com/postdoc.html",
+        "https://arxiv.org/html/2510.04017v2",
+        "https://mics.ucsd.edu/faculty"
+      ]
+    },
+    {
+      "name": "Will Styler",
+      "department": "Linguistics",
+      "research_focus": "Computational Approaches to Speech, Large Language Models, NLP in Pedagogy, Linguistics of Memes",
+      "email": "wstyler@ucsd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wstyler.ucsd.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Science Program — exploring open tools and large language models for text processing and education",
+      "funding": null,
+      "sample_publications": [
+        "The linguistics of memes (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primarily a teaching professor, but leads the computational social science program and incorporates NLP/LLM analysis directly into his applied research.",
+      "sources": [
+        "https://wstyler.ucsd.edu/",
+        "https://ucsd.edu/research-innovation/our-experts/ai-experts/"
+      ]
+    },
+    {
+      "name": "Virginia de Sa",
+      "department": "Cognitive Science; Halıcıoğlu Data Science Institute (HDSI)",
+      "research_focus": "Machine Learning, Natural Language Processing for Medical Diagnosis, Generative AI in Education",
+      "email": "desa@ucsd.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cogsci.ucsd.edu/people/faculty/virginia-de-sa.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "Not found. Alternative pathway: Prospective students should consider applying through the Halıcıoğlu Data Science Institute (HDSI) rotation program or securing independent departmental TA/RA fellowships to initiate co-advising frameworks.",
+      "lab_or_projects": "Using linguistic markers and Transformer models (T5) to predict conversion to psychosis and aphasia categorization",
+      "funding": "CA Learning Lab AI FAST award ($145k) for 'Addressing Generative AI Literacy Gaps'",
+      "sample_publications": [
+        "Speeding up context-based sentence representation learning with non-autoregressive convolutional decoding (2018, RepL4NLP)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Her primary NLP publications are older (2018), though she runs newly funded active grants applied to Generative AI literacy.",
+      "sources": [
+        "https://cogsci.northwestern.edu/events/workshops-and-tutorials/",
+        "https://calearninglab.org/2024/11/13/ai-fast-award-announcements/",
+        "https://aclanthology.org/Q19-1039.pdf"
+      ]
+    }
+  ]
+}

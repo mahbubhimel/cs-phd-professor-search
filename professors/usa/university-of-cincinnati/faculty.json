@@ -1,0 +1,306 @@
+{
+  "university": "University of Cincinnati",
+  "short_name": "UC",
+  "country": "United States",
+  "domain": "uc.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Tianyu Jiang",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models (LLM), Computational Semantics, Emotion Understanding, Multimodality",
+      "email": "jiangt2@ucmail.uc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchdirectory.uc.edu/p/jiangt2",
+      "website": "https://jiangtianyu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=c9cpQeAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentions 'Want to join us? Don't hesitate to reach out!' on lab website",
+      "lab_or_projects": "CincyNLP Lab - Advancing the understanding of human language and cognition, and developing AI systems",
+      "funding": "MME Industry 4.0/5.0 Institute - Cost-efficient Large Language Model Deployment (2025); NSF NAIRR Pilot grant (2026)",
+      "sample_publications": [
+        "GuessingGame: Measuring the Informativeness of Open-Ended Questions in Large Language Models (2025, EMNLP)",
+        "From Generalization to Robustness: Examining Implicit Frame Semantics in LLMs (2025, EMNLP)",
+        "Inferring the Unseen: A Computational Approach to Visual Metonymy (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email is obfuscated on personal site as 'tianyu.jiahahahahang@uc.edu' and missing from official directory profile; recorded as 'Not found'.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/jiangt2",
+        "https://jiangtianyu.com/",
+        "https://scholar.google.com/citations?user=c9cpQeAAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jillian Aurisano",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Visualization, Immersive Analytics, LLM Assisted Analysis, NLP for Visualizations",
+      "email": "aurisajm@ucmail.uc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchdirectory.uc.edu/p/aurisajm",
+      "website": "https://www.sites.google.com/view/jillianaurisano/home",
+      "google_scholar": "https://scholar.google.com/citations?user=siaXmI8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DaVInCi@Langsam Lab - Data Visualization and Interaction at Cincinnati",
+      "funding": null,
+      "sample_publications": [
+        "New Topic Discovery Using LLM Analysis and Entropy Based Clustering of Short Texts (2025, ICDM)",
+        "Can AI agents understand spoken conversations about data visualizations in online meetings? (2025, Preprint)",
+        "LLM Assisted Analysis of Text-Embedding Visualizations (2024, IEEE Vis)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies LLMs and conversational AI agents to data visualization contexts.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/aurisajm",
+        "https://scholar.google.com/citations?user=siaXmI8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Raj K. Bhatnagar",
+      "department": "Department of Computer Science",
+      "research_focus": "Data mining, AI, LLM-based Topic Modeling, Text Analysis",
+      "email": "Raj.Bhatnagar@uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/05/4576",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Intelligence Lab",
+      "funding": "Ohio Board of Regents - Smart Sensor Technology (Closed)",
+      "sample_publications": [
+        "New Topic Discovery Using LLM Analysis and Entropy Based Clustering of Short Texts (2025, ICDM)",
+        "LLM-Based Topic Modeling for Dark Web QA forums: A Comparative Analysis with Traditional Methods (2026, IEEE Access)",
+        "LLM Assisted Analysis of Text-Embedding Visualizations (2024, IEEE Vis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in collaborating on LLM applications for clustering and topic discovery.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/bhatnark",
+        "https://dblp.org/pid/05/4576"
+      ]
+    },
+    {
+      "name": "Yu Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering, Software Testing, Natural Language Processing, Deep Learning",
+      "email": "zhao3y3@ucmail.uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://androidtestbugreport.github.io/yuzhao_cv/",
+      "google_scholar": "https://scholar.google.com/citations?user=jr-yACYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/57/2056-43",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring: looking for Ph.D. students in software engineering research direction",
+      "lab_or_projects": null,
+      "funding": "NSF Grant #CCF-2246186 - Bug Oracle and Environment Configuration Automation for Android Bug Report Reproduction",
+      "sample_publications": [
+        "A Study of Using Multimodal LLMs for Non-Crash Functional Bug Detection in Android Apps (2024, APSEC)",
+        "Automatically Reproducing Android Bug Reports Using Natural Language Processing and Reinforcement Learning (2023, ISSTA)",
+        "Dinodroid: Testing Android Apps Using Deep Q-Networks (2024, TOSEM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (ZHAO3Y3 AT UCMAIL.UC.EDU). Applies NLP and Multimodal LLMs to software engineering.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/zhao3y3",
+        "https://androidtestbugreport.github.io/yuzhao_cv/"
+      ]
+    },
+    {
+      "name": "Chong Yu",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity, Federated Learning, Code Comprehension with LLMs",
+      "email": "yuc5@ucmail.uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.uc.edu/~yuc5/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentions 'Hiring: I am seeking self-motivated students' on personal webpage",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Code Comprehension: Review and Large Language Models Exploration (2024, IEEE SEAI)",
+        "Secure and Efficient Federated Learning Against Model Poisoning Attacks in Horizontal and Vertical Data Partitioning (2024, IEEE TNNLS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (yuc5 at ucmail dot uc dot edu).",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/yuc5",
+        "https://homepages.uc.edu/~yuc5/"
+      ]
+    },
+    {
+      "name": "Chaowen Guan",
+      "department": "Department of Computer Science",
+      "research_focus": "Quantum Machine Learning, LLM-driven search frameworks",
+      "email": "guance@ucmail.uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chaoweng.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'There is currently one open Ph.D. position in my research group at UC!' on website",
+      "lab_or_projects": "Quantum algorithms and applications group",
+      "funding": null,
+      "sample_publications": [
+        "Quantum and Classical Graph Convolutional Neural Networks for Protein Ligand Dissociation Constant Prediction (2026, bioRxiv)",
+        "Enhancing the Trainability of Variational Quantum Circuits with Regularization Strategies (incorporates LLM-driven search framework AdaInit) (2024, QML@QCE'25)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Emerging intersection applying LLMs to Quantum Neural Network initialization.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/guance",
+        "https://chaoweng.github.io/"
+      ]
+    },
+    {
+      "name": "Jun Bai",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Drug Discovery, Medical Image Analysis, Protein Language Models, Generative AI",
+      "email": "baiju@ucmail.uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Cancer and Disease Diagnostics, AI Drug Discovery",
+      "funding": null,
+      "sample_publications": [
+        "PepEDiff: Zero-Shot Peptide Binder Design via Protein Embedding Diffusion (2026, Preprint)",
+        "E(3)-Invariant (Equivariant to translations, rotations, and reflections in 3D space) Diffusion Model for Pocket-Aware Peptide Generation (2025, Venue Unknown)",
+        "DeepPH : A Multimodal Deep Learning Model for Predicting Enzyme Optimal pH Range (2025, ACM BCB)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies protein language models and generative diffusion models to bioNLP/bio-medical domains.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/baiju",
+        "https://www.researchgate.net/profile/Jun-Bai-14"
+      ]
+    },
+    {
+      "name": "Surya Prasath",
+      "department": "Department of Pediatrics; Joint appointment in Biomedical Informatics and Computer Science",
+      "research_focus": "Biomedical Informatics, Image Processing, Text Mining, Machine Learning",
+      "email": "prasatsa@ucmail.uc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchdirectory.uc.edu/p/prasatsa",
+      "website": "https://www.prasathlab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=eglcf5EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/24/2496",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Prasath Lab - Biomedical imaging informatics and bioinformatics with AI/ML/DL techniques",
+      "funding": "NIH, NSF, CCRF, CFF - over $10M in research funding for biomedical imaging and informatics",
+      "sample_publications": [
+        "POCASUM (Policy Categorizer and Summarizer): policy categorizer and summarizer based on text mining and machine learning (2021, Soft Computing)",
+        "Unsupervised biomarker discovery leveraging foundation models: a multimodal approach to clinical data integration (2026, Neural Comput. Appl.)",
+        "End-to-End Multimodal Multiple Instance Learning for Cancer Histopathology Classification with Dual-Attention Fusion (2026, J. Medical Syst.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment. Borderline NLP (Text mining) and active in multimodal clinical data foundation models.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/prasatsa",
+        "https://scholar.google.com/citations?user=eglcf5EAAAAJ&hl=en",
+        "https://dblp.org/pid/24/2496"
+      ]
+    },
+    {
+      "name": "Ali A. Minai",
+      "department": "Department of Electrical Engineering & Computer Science",
+      "research_focus": "Neural Networks, Natural Language Processing, Computational Models of Cognition, Text Analysis",
+      "email": "ali.minai@uc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.ceas.uc.edu/~minaiaa/",
+      "google_scholar": "https://scholar.google.com/citations?user=Sm-_3WQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Complex Adaptive Systems Laboratory",
+      "funding": "NSF INSPIRE grant (2012)",
+      "sample_publications": [
+        "Semantic knowledge inference from online news media using an LDA (Latent Dirichlet Allocation)-NLP approach (2011, IJCNN)",
+        "Building Semantic Cognitive Maps with Text Embedding and Clustering (2022, IJCNN)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Supervised recent (2021, 2022) MS theses on NLP and semantic dynamics, but primary publications are older or non-NLP AI.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/minaiaa",
+        "https://eecs.ceas.uc.edu/~minaiaa/"
+      ]
+    },
+    {
+      "name": "Anca L. Ralescu",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Brain Computer Interface, Context-dependent Computing",
+      "email": "ralescal@ucmail.uc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchdirectory.uc.edu/p/ralescal",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Learning and Computational Intelligence Lab",
+      "funding": null,
+      "sample_publications": [
+        "A dynamic P300-based BCI (Brain-Computer Interface) speller using a language model (2014, International Journal of Advanced Intelligence Paradigms)",
+        "Ensemble Clustering based on Heterogeneous Dimensionality Reduction Methods and Context-dependent Similarity Measures (2014, International Journal of Advanced Science and Technology)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Language model usage dates back to 2014 BCI spelling prediction research.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/ralescal",
+        "https://www.researchgate.net/profile/Anca-Ralescu/2"
+      ]
+    },
+    {
+      "name": "Seokki Lee",
+      "department": "Department of Computer Science",
+      "research_focus": "Databases, Data Provenance, Explainability, Spoken Conversations AI",
+      "email": "lee5sk@ucmail.uc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchdirectory.uc.edu/p/lee5sk",
+      "website": "https://www.researchgate.net/lab/Seokki-Lee-Lab",
+      "google_scholar": "https://scholar.google.com/citations?user=IyEiD5QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Database Group",
+      "funding": null,
+      "sample_publications": [
+        "Can AI agents understand spoken conversations about data visualizations in online meetings? (2025, Preprint)",
+        "Efficient Query Repair for Aggregate Constraints (2026, Proceedings of the VLDB Endowment)",
+        "Provenance-based explanations for machine learning (ml) models (2023, ICDEW)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is databases, but has recent collaborative work on AI agents understanding spoken conversations.",
+      "sources": [
+        "https://researchdirectory.uc.edu/p/lee5sk",
+        "https://scholar.google.com/citations?user=IyEiD5QAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

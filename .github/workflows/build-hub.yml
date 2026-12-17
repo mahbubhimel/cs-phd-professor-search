@@ -1,0 +1,50 @@
+name: Build hub
+
+# Checks every change. On main, also rebuilds the pages from the data.
+on:
+  push:
+    branches: [main]
+    paths: ["professors/**", "pipeline/**", "scripts/**", "README.md", ".github/workflows/build-hub.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-hub-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_hub.py
+      - run: python scripts/validate.py
+
+  publish:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_hub.py
+      - name: Commit rebuilt pages
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Pages are already up to date."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Rebuild hub pages"
+            git push
+          fi

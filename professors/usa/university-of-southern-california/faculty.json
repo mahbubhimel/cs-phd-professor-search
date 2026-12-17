@@ -1,0 +1,547 @@
+{
+  "university": "University of Southern California",
+  "short_name": "USC",
+  "country": "United States",
+  "domain": "usc.edu",
+  "us_news_cs_rank": 21,
+  "collected": "2026-06-28",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "Xiang Ren",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Large Language Models, Machine Common Sense, Relational Reasoning, Knowledge Graphs",
+      "email": "xiangren@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://seanre.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligence and Knowledge Discovery (INK) Research Lab",
+      "funding": "NSF CAREER (Faculty Early Career Development Program), DARPA (MCS [Machine Common Sense], KMASS [Knowledge Management at Scale and Speed], GAILA [Grounded Artificial Intelligence Language Acquisition]), IARPA, Amazon Research Award, Google Faculty Award",
+      "sample_publications": [
+        "Improving Counterfactual Generation for Fair Hate Speech Detection (2021, ACL)",
+        "Contextualizing Hate Speech Classifiers with Post-hoc Explanation (2020, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Team Leader at USC ISI; Member of USC NLP Group.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Ren/Xiang",
+        "https://www.seanre.com/"
+      ]
+    },
+    {
+      "name": "Robin Jia",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Large Language Models, Question Answering, Model Robustness, Memorization",
+      "email": "robinjia@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://robinjia.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ajZ-_O0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI, Language, Learning, Generalization, and Robustness (Allegro) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Hubble: a Model Suite to Advance the Study of LLM Memorization (2026, ICLR)",
+        "Textual Steering Vectors Can Improve Visual Understanding in Multimodal Large Language Models (2026, ACL)",
+        "How Language Models Process Negation (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Member of USC NLP Group.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Jia/Robin",
+        "https://robinjia.github.io/"
+      ]
+    },
+    {
+      "name": "Swabha Swayamdipta",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, LLMs, Dataset Quality, Bias Discovery and Mitigation, AI Ethics",
+      "email": "swabhas@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://swabhs.com/",
+      "google_scholar": "https://scholar.google.it/citations?user=3uTVQt0AAAAJ&hl=it",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Datasets, Interpretability, Language and Learning (DILL) Lab",
+      "funding": "NSF, NIH, Apple, Allen Institute for AI, Intel Labs",
+      "sample_publications": [
+        "Understanding Dataset Difficulty with V-Usable Information",
+        "Data Maps"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Gabilan Assistant Professor; Member of USC NLP Group.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Swayamdipta/Swabha",
+        "https://swabhs.com/"
+      ]
+    },
+    {
+      "name": "Jieyu Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy Language Models, Evaluation, Alignment, Agents, AI Safety",
+      "email": "jieyuz@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jieyuz.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students should check LIME lab requirements and fill out the lab application form.",
+      "lab_or_projects": "LIME Lab",
+      "funding": "Amazon Responsible AI Funding, USC-Capital One Research Award",
+      "sample_publications": [
+        "Efficient Reinforcement Finetuning via Adaptive Curriculum Learning (2026, TMLR)",
+        "Video-Based Reward Modeling for Computer-Use Agents (2026, ECCV)",
+        "ProMediate (2026, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Member of USC NLP Group.",
+      "sources": [
+        "https://jieyuz.net/",
+        "https://viterbi.usc.edu/directory/faculty/Zhao/Jieyu"
+      ]
+    },
+    {
+      "name": "Dani Yogatama",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Large Language Models, Multimodal Foundation Models",
+      "email": "yogatama@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dyogatama.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reka AI (Cofounder and CEO)",
+      "funding": null,
+      "sample_publications": [
+        "Textual Steering Vectors Can Improve Visual Understanding in Multimodal Large Language Models (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dyogatama.github.io/",
+        "https://viterbi.usc.edu/directory/faculty/Jia/Robin"
+      ]
+    },
+    {
+      "name": "Xuezhe Ma",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Large Language Models, Deep Generative Models, Representation Learning, Sequence Modeling",
+      "email": "xuezhema@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xuezhemax.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Efficient and Robust Long-Context Modeling in LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Gecko: a neural architecture (2026, arXiv)",
+        "Don't Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning",
+        "Are VLMs Seeing or Just Saying?"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Assistant Professor at USC ISI with joint appointment in CS.",
+      "sources": [
+        "https://www.isi.edu/directory/xuezhe-ma/",
+        "https://xuezhemax.github.io/"
+      ]
+    },
+    {
+      "name": "Jesse Thomason",
+      "department": "Department of Computer Science",
+      "research_focus": "RoboNLP, Vision-Language-Action Models, Embodied AI, Grounding Language in Actions",
+      "email": "jessetho@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jessethomason.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=8BeTDr0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GLAMOR Lab (Grounding Language in Actions, Multimodal Observations, and Robots)",
+      "funding": "NSF CISE IIS, DARPA SAFRON (Safe and Assured Foundation Robots for Open Environments), IARPA BENGAL (Bias Effects and Notable Generative AI Limitations), NVIDIA AIA gift",
+      "sample_publications": [
+        "Language-guided Haptic Texture Modeling and Signal Generation (2025)",
+        "Assuring Pretrained Robot Policy Behavior (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Flag for applicant: Lab is moving to Georgia Tech School of Interactive Computing in Fall 2026.",
+      "sources": [
+        "https://jessethomason.com/",
+        "https://viterbi.usc.edu/directory/faculty/Thomason/Jesse"
+      ]
+    },
+    {
+      "name": "Jonathan May",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP, Machine Translation, Semantic Parsing, Dialogue Systems, Chatbots",
+      "email": "jonmay@isi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Useful Techniques Enhancing Language Applications Based on Natural And Meaningful Evidence",
+      "funding": null,
+      "sample_publications": [
+        "How Language Models Process Negation (2026, ICML)",
+        "Gecko: a neural architecture (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of Artificial Intelligence (AI) Division at ISI.",
+      "sources": [
+        "https://www.isi.edu/directory/jonathan-may/",
+        "https://viterbi.usc.edu/directory/faculty/May/Jonathan"
+      ]
+    },
+    {
+      "name": "Yue Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Robotics, Vision-Language Models for Physical World Understanding, Generative Data Engines",
+      "email": "yue.w@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuewang.xyz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring multiple PhDs/visiting students excited about robotics; applicants should mention name in application.",
+      "lab_or_projects": "Physical Superintelligence Lab; Psi-0 humanoid loco-manipulation model",
+      "funding": "Toyota Research Young Faculty Fellowship",
+      "sample_publications": [
+        "PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding (2025, ICLR)",
+        "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation (2026, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yuewang.xyz/",
+        "https://openreview.net/profile?id=~Yue_Wang2"
+      ]
+    },
+    {
+      "name": "Willie Neiswanger",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, LLMs, AI-for-Science, Multimodal Models, Uncertainty Quantification",
+      "email": "neiswang@usc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://viterbi.usc.edu/directory/faculty/Neiswanger/Willie",
+      "website": "https://willieneis.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Decision-theoretic approaches and generative models for physical sciences",
+      "funding": null,
+      "sample_publications": [
+        "LLM Unlearning Without an Expert Curated Dataset (2025, COLM)",
+        "Hubble: a Model Suite to Advance the Study of LLM Memorization (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://willieneis.github.io/",
+        "https://robinjia.github.io/"
+      ]
+    },
+    {
+      "name": "Shrikanth Narayanan",
+      "department": "Ming Hsieh Department of Electrical and Computer Engineering; Joint: Computer Science, Linguistics, Psychology",
+      "research_focus": "Speech Processing, NLP, Affective Computing, Conversational AI, Machine Intelligence",
+      "email": "shri@sipi.usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Signal Analysis and Interpretation Laboratory (SAIL)",
+      "funding": "Amazon Research Award",
+      "sample_publications": [
+        "Aggregation Artifacts in Subjective Tasks Collapse Large Language Models' Posteriors (2025, NAACL)",
+        "Machine-Learning-Based Prediction of Client Distress From Session Recordings (2024, Clin Psychol Sci)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dornsife.usc.edu/profile/shrikanth-narayanan/",
+        "https://www.isi.edu/directory/shrikanth-narayanan/"
+      ]
+    },
+    {
+      "name": "Morteza Dehghani",
+      "department": "Department of Psychology; Joint: Computer Science",
+      "research_focus": "NLP for Computational Social Science, Moral Psychology, Hate Speech Detection",
+      "email": "mdehghan@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=my6AUyAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Morality and Language Lab",
+      "funding": "NSF CAREER, NIH, Department of Agriculture",
+      "sample_publications": [
+        "Improving Counterfactual Generation for Fair Hate Speech Detection (2021, ACL)",
+        "Contextualizing Hate Speech Classifiers with Post-hoc Explanation (2020, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dornsife.usc.edu/profile/morteza-dehghani/",
+        "https://aclanthology.org/people/morteza-dehghani/"
+      ]
+    },
+    {
+      "name": "Emilio Ferrara",
+      "department": "Department of Computer Science; Joint: Communication",
+      "research_focus": "Computational Social Science, Generative AI Bias, Social Bots, Misinformation",
+      "email": "emiliofe@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.emilio.ferrara.name",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Intelligence and Data Science (MINDS) center",
+      "funding": "DARPA, IARPA, NSF, NIH, AFOSR (Air Force Office of Scientific Research), ONR (Office of Naval Research)",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Ferrara/Emilio",
+        "https://en.wikipedia.org/wiki/Emilio_Ferrara"
+      ]
+    },
+    {
+      "name": "Jay Pujara",
+      "department": "Department of Computer Science",
+      "research_focus": "Knowledge Graphs, Machine Learning, AI",
+      "email": "jpujara@isi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.jaypujara.org",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center on Knowledge Graphs",
+      "funding": "DARPA (CODORD [Human-AI Communication for Deontic Reasoning Devops], KMASS [Knowledge Management at Scale and Speed], SCORE [Systematizing Confidence in Open Research and Evidence]), NSF OKN (Open Knowledge Network), JP Morgan Faculty Research Award, Google Focused Research Award",
+      "sample_publications": [
+        "Knowledge Graph Identification"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Center on Knowledge Graphs at ISI.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Pujara/Jay",
+        "https://www.jaypujara.org/pdf/pujara_cv.pdf"
+      ]
+    },
+    {
+      "name": "Mayank Kejriwal",
+      "department": "Department of Industrial and Systems Engineering",
+      "research_focus": "Knowledge Graphs, Generative AI, NLP for Social Good, Neuro-symbolic AI",
+      "email": "kejriwal@isi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence and Complex Systems (AICS) group",
+      "funding": "DARPA (MOWGLI [Modeling Ontologies with Graphs for Language/Interoperability]), NSF, NIH, Yahoo! Faculty Research Engagement",
+      "sample_publications": [
+        "Knowledge Graphs: Fundamentals, Techniques and Applications (2021, Book)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Principal Scientist at ISI.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Kejriwal/Mayank",
+        "https://www.isi.edu/directory/mayank-kejriwal/"
+      ]
+    },
+    {
+      "name": "Craig Knoblock",
+      "department": "Department of Computer Science; Joint: Spatial Sciences",
+      "research_focus": "Knowledge Graphs, Semantic Web, Information Extraction",
+      "email": "knoblock@isi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://usc-isi-i2.github.io/knoblock/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Domain-Specific Insight Graphs, American Art Collaborative",
+      "funding": null,
+      "sample_publications": [
+        "Building and Using a Knowledge Graph to Combat Human Trafficking"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Keston Executive Director of ISI.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Knoblock/Craig",
+        "https://www.isi.edu/directory/craig-knoblock/"
+      ]
+    },
+    {
+      "name": "Muhao Chen",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Understanding, Knowledge Acquisition, Information Extraction",
+      "email": "muhaoche@usc.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language Understanding and Knowledge Acquisition (LUKA) Group",
+      "funding": "Amazon Research Award, Cisco Faculty Research Award, NSF CRII (Computer and Information Science and Engineering Research Initiation Initiative)",
+      "sample_publications": [
+        "Knowledge Association with Hyperbolic Representation Learning of Knowledge Graphs (2020, EMNLP)",
+        "Multilingual Knowledge Graph Completion via Ensemble Knowledge Transfer (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor at USC till 2026, primarily Associate Professor at UC Davis.",
+      "sources": [
+        "https://viterbi.usc.edu/directory/faculty/Chen/Muhao",
+        "https://www.isi.edu/directory/muhao-chen/"
+      ]
+    },
+    {
+      "name": "Marjorie Freedman",
+      "department": "USC Information Sciences Institute",
+      "research_focus": "Information Extraction, Dialogue Systems, Question Answering, LLM Redaction",
+      "email": "mrf@isi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.isi.edu/directory/marjorie-freedman/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=m6rHMc0AAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/93/4232",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Group",
+      "funding": "DARPA AIDA (Active Interpretation of Disparate Alternatives), DARPA ASED (Automated Speech Recognition / OCR - Active Social Engineering Defense), IARPA SCIL (Socio-cultural Content in Language)",
+      "sample_publications": [
+        "Agenda Pushing in Email to Thwart Phishing",
+        "Phishing Email Detection Using Inputs From Artificial Intelligence (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Principal Scientist / Research Team Leader at ISI.",
+      "sources": [
+        "https://www.isi.edu/directory/marjorie-freedman/",
+        "https://aclanthology.org/people/marjorie-freedman/unverified/"
+      ]
+    },
+    {
+      "name": "Pedro Szekely",
+      "department": "Department of Computer Science",
+      "research_focus": "Semantic Web, Knowledge Graphs",
+      "email": "pszekely@isi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DIG Project",
+      "funding": null,
+      "sample_publications": [
+        "Building and Using a Knowledge Graph to Combat Human Trafficking"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Extensive background in semantic web and knowledge graphs; less direct recent LLM activity visible in sources. | email added manually; verify",
+      "sources": [
+        "https://viterbischool.usc.edu/news/2015/11/pedro-szekely-and-team-win-best-paper/",
+        "https://www.isi.edu/news/78581/cloudwalkers-cast-highlight-pedro-szekely/"
+      ]
+    },
+    {
+      "name": "Souti Chattopadhyay",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Computer Interaction, Software Engineering, AI Interfaces",
+      "email": "schattop@usc.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://viterbi.usc.edu/directory/faculty/Chattopadhyay/Souti",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Assuring Pretrained Robot Policy Behavior",
+      "funding": "DARPA SAFRON (Safe and Assured Foundation Robots for Open Environments)",
+      "sample_publications": [
+        "A Tale from the Trenches: Cognitive Bias in Software Development (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Co-PI on robot policy behavior AI grant, primary focus is HCI/SE.",
+      "sources": [
+        "https://viterbischool.usc.edu/news/2022/10/seven-new-faculty-join-uscs-department-of-computer-science/"
+      ]
+    },
+    {
+      "name": "Ralph Weischedel",
+      "department": "USC Information Sciences Institute",
+      "research_focus": "Natural Language Processing, Information Extraction",
+      "email": "weisched@isi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://aclanthology.org/2021.emnlp-main.493.pdf",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Group",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Senior Supervisory Computer Scientist.",
+      "sources": [
+        "https://www.isi.edu/research-groups-nlg/people/",
+        "https://lintool.github.io/bigcows/index-nlp.html"
+      ]
+    }
+  ]
+}

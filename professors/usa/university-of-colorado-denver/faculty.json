@@ -1,0 +1,276 @@
+{
+  "university": "University of Colorado, Denver",
+  "short_name": "CU Denver",
+  "country": "United States",
+  "domain": "ucdenver.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Farnoush Banaei-Kashani",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Large Language Models (LLMs), Agentic AI (Artificial Intelligence systems capable of autonomous goal-directed behavior and decision-making), GenAI (Generative Artificial Intelligence - AI capable of generating new text, images, or other media), NLP, Drug Lead Optimization, Chatbots",
+      "email": "farnoush.banaei-kashani@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.ucdenver.edu/~farnoush/",
+      "google_scholar": "https://scholar.google.com/citations?user=49T9qwYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — SNCA GAANN fellowships available for domestic PhD students",
+      "lab_or_projects": "Big Data Lab (BDLab) — Director; developing AI and data scientific solutions including LLM integration; SNCA GAANN Fellowship Program; Director of AI & Data Science MS Track",
+      "funding": "Department of Education SNCA GAANN fellowship program",
+      "sample_publications": [
+        "FRAGMENTA: An Agentic AI System for Expert-Guided Drug Lead Optimization (2025, arXiv)",
+        "Building a secure, credible and trustworthy artificially intelligent chatbot that will not misinform, hallucinate or stigmatize substance use disorder: the Be Well Buddy chatbot (2024, Preprint)",
+        "Reasoning based on Large Language Models (LLMs) (2024, ResearchGate)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile; actively teaches GenAI and NLP with GenAI courses. Appointed as an inaugural AI Faculty Fellow in the Office of the Provost in 2026 to implement AI guidelines. Research grounded in real-world application through the FRAGMENTA system for physical drug lead optimization.",
+      "sources": [
+        "https://cse.ucdenver.edu/~farnoush/",
+        "https://scholar.google.com/citations?user=49T9qwYAAAAJ&hl=en",
+        "https://arxiv.org/html/2511.20510v2"
+      ]
+    },
+    {
+      "name": "Haadi Jafarian",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "LLM Security, RAG Poisoning (Retrieval-Augmented Generation Poisoning - malicious manipulation of the external knowledge bases used by LLMs to alter their outputs), Prompt Injection, LLM-based Scambaiting, Security and Privacy of LLMs",
+      "email": "haadi.jafarian@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=HMNCK6QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — SNCA GAANN fellowships available for domestic PhD students with financial need for up to 5 years",
+      "lab_or_projects": "Active Cyber and Infrastructure Defense (ACID) lab — Director",
+      "funding": "NSF, Department of Defense, Department of Education — Cybersecurity and moving target defense; SNCA GAANN Fellowship Program",
+      "sample_publications": [
+        "Mining Attribute-Based Access Control Policies with Large Language Models (2026, SACMAT)",
+        "Practical Poisoning Attacks against Retrieval-Augmented Generation (2026, SACMAT)",
+        "Evaluation of an LLM-based Scambaiting System (2025, eCrime / arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM security and applying LLMs to proactive cyber defense. Grounded in real-world applications through practical poisoning attacks evaluated on cybersecurity infrastructure and scammer interdiction.",
+      "sources": [
+        "https://scholar.google.com/citations?user=HMNCK6QAAAAJ&hl=en",
+        "https://engineering.ucdenver.edu/computer-science-and-engineering/faculty-and-staff",
+        "https://www.sacmat.org/2026/program.php"
+      ]
+    },
+    {
+      "name": "Zhengxiong Li",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "LLM Scaling Laws for Robotics (grounded in robotic dexterous manipulation tasks and contact mode growth for physical robots), Embodied Intelligence, LLM-Guided Protocol Fuzzing (automated software testing technique that inputs invalid or random data into network protocols to find vulnerabilities), Mobile Systems Security",
+      "email": "zhengxiong.li@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.ucdenver.edu/~lizheng/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — META lab is looking for motivated students (Undergraduate/Ph.D.)",
+      "lab_or_projects": "META (Mobile, Emerging Technologies & Applications) Lab — Director",
+      "funding": "National Science Foundation (NSF) — partial support for Cyber Nachos AI Robotics platform",
+      "sample_publications": [
+        "Multi-Scaling Laws for Embodied Intelligence: Exponential Contact Complexity vs. Hierarchical Skill Compounding (2026, TechRxiv)",
+        "LAMLAD: LLM-based Adversarial Attack Against Machine Learning for Android Malware Detection (2025, CNS)",
+        "ChatAFL: LLM-Guided Protocol Fuzzing (2024, NDSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile.",
+      "sources": [
+        "https://cse.ucdenver.edu/~lizheng/",
+        "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176857966.68601161",
+        "https://engineering.ucdenver.edu/computer-science-and-engineering/faculty-and-staff"
+      ]
+    },
+    {
+      "name": "Tim C. Lei",
+      "department": "Department of Electrical Engineering",
+      "research_focus": "Multimodal Large Language Models (LLMs) for Neuroscience, AI Agents, Brain-Computer Interfaces",
+      "email": "tim.lei@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SpikeAgent — multimodal LLM-based AI agent that automates and standardizes neural signal processing",
+      "funding": null,
+      "sample_publications": [
+        "SpikeAgent: Multimodal Large Language Model (LLM)-based AI agent for spike sorting pipeline (2025, ResearchGate)",
+        "Online Self-Distillation and Self-Modeling for 3D Brain Tumor Segmentation (2025, IEEE JBHI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Official email identified via CV link on engineering roster.",
+      "sources": [
+        "https://engineering.ucdenver.edu/electrical-engineering/faculty-staff",
+        "https://www.researchgate.net/figure/Illustration-comparing-and-contrasting-the-two-most-widely-used-geometric-features-in_fig5_369576949",
+        "https://engineering.ucdenver.edu/docs/librariesprovider29/college-of-engineering-and-applied-science/cvs/lei_cv_august-201844fceae4302864d9a5bfff0a001ce385.pdf?sfvrsn=ffd38eb8_3"
+      ]
+    },
+    {
+      "name": "Ashis Kumer Biswas",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Large Language Model Augmentation, Hierarchical Microcredential Classification, Natural Language Processing",
+      "email": "ashis.biswas@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.ucdenver.edu/~biswasa/",
+      "google_scholar": "https://scholar.google.com/citations?user=uLdkCgUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes supervision of a bunch of MS and PhD students in the ML lab.",
+      "lab_or_projects": "Machine Learning Laboratory (ML Lab) — Director; SNCA GAANN Fellowship Program",
+      "funding": "Department of Education SNCA GAANN fellowship program",
+      "sample_publications": [
+        "A Bias-Aware Deep Learning Framework for Hierarchical Microcredential Classification (2025, EDM)",
+        "Empowering Predictions of the Social Determinants of Mental Health through Large Language Model Augmentation in Students' Lived Experiential Essays (2024, arXiv/Google Scholar)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strongly applied LLM usage in education/mental health contexts. Grounded in real-world application by predicting social determinants of mental health through students' lived experiential essays.",
+      "sources": [
+        "https://cse.ucdenver.edu/~biswasa/",
+        "https://scholar.google.com/citations?user=uLdkCgUAAAAJ&hl=en",
+        "https://educationaldatamining.org/EDM2025/proceedings/2025.EDM.industry-papers.91/index.html"
+      ]
+    },
+    {
+      "name": "Victor Kebande",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Agentic AI (Artificial Intelligence systems capable of autonomous goal-directed behavior and decision-making) Reasoning, Post-Pre-Training for LLMs, Sign Language Recognition",
+      "email": "victor.kebande@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://victorkebande.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The end of Pre-Training for LLMs: The Future of Agentic and AI Reasoning Beyond Peak Data (2025, Authorea)",
+        "A hybrid CNN-transformer framework optimized by Grey Wolf Algorithm for accurate sign language recognition (2025, Scientific Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Clinical Teaching Track / Assistant Teaching Professor. Holds joint/affiliated positioning with Blekinge Institute of Technology. Agentic AI research is grounded in real-world Sign Language Recognition accuracy improvements and cyber-physical system protection.",
+      "sources": [
+        "https://engineering.ucdenver.edu/computer-science-and-engineering/faculty-and-staff",
+        "https://victorkebande.com/publications/"
+      ]
+    },
+    {
+      "name": "Hengqi Tian",
+      "department": "Information Systems",
+      "research_focus": "Natural Language Processing (NLP), Human-AI Collaboration, Generative AI Delegation Mechanisms, LLM Evaluation",
+      "email": "hengqi.tian@ucdenver.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://business.ucdenver.edu/about/our-people/hengqi-tian",
+      "website": "https://business.ucdenver.edu/about/our-people/hengqi-tian",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Sentiment-Framed Training and Its Effects on Generative AI Delegation Mechanisms and Task Performances (2025, Decision Sciences Institute)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department is Information Systems (located in the Business School), which passes the Department Eligibility Filter explicitly for IS.",
+      "sources": [
+        "https://business.ucdenver.edu/about/our-people/hengqi-tian",
+        "https://pacis2026.aisconferences.org/submissions/track-descriptions/",
+        "https://decisionsciences.org/wp-content/uploads/2025-Conference-Program.pdf"
+      ]
+    },
+    {
+      "name": "Gita Alaghband",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Financial NLP, Emotion Corpora, Deep Learning, Facial Recognition, CDEC (Cross-Document Emotion Consistency - a framework measuring emotional uniformity across multiple related texts)",
+      "email": "gita.alaghband@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.ucdenver.edu/~gita/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/a/GitaAlaghband",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Parallel Distributed Systems (PDS) lab",
+      "funding": "DOD-MDA Project: Explainable AI, Deep Reinforcement Learning Enabled Warfighter Assistant",
+      "sample_publications": [
+        "Cross-Document Emotion Consistency (CDEC): A Feature Family Framework for Financial Disclosure Risk Screening (2026, JRFM)",
+        "Enhancing Financial Market Analysis and Prediction with Emotion Corpora and News Co-Occurrence Network (2023, JRFM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile; Borderline — applied domain. Has recently shifted to applied financial NLP using emotion corpora, grounded in real-world financial disclosure risk screening.",
+      "sources": [
+        "https://cse.ucdenver.edu/~gita/",
+        "https://www.researchgate.net/profile/Gita-Alaghband",
+        "https://ijettjournal.org/archive/ijett-v72i2p105"
+      ]
+    },
+    {
+      "name": "Ersin Dincelli",
+      "department": "Information Systems",
+      "research_focus": "Generative AI and LLMs in Cybersecurity, AI-based Security Controls, HCI (Human-Computer Interaction - the study of how people interact with computer technology)",
+      "email": "ersin.dincelli@ucdenver.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Transamerica Cyber Security Lab — Faculty Advisor",
+      "funding": "National Science Foundation (NSF) and National Security Agency (NSA)",
+      "sample_publications": [
+        "Immersive virtual reality in the age of the Metaverse: A hybrid-narrative review Based on the Technology Affordance Perspective (2022, Journal of Strategic Information Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Track chair for conferences involving LLM/GenAI security applications; primary research is on cybersecurity and HCI, borderline relevance. Grounded in real-world applications through immersive VR design and interactive storytelling for security training.",
+      "sources": [
+        "https://hicss.hawaii.edu/tracks-and-minitracks/internet-at-work-and-play/",
+        "https://www.computer.org/csdl/magazine/it/2022/05/09967407/1IIYyl82PwA"
+      ]
+    },
+    {
+      "name": "Diane Ricciardella",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Artificial Intelligence, Linguistic Geometry",
+      "email": "diane.ricciardella@ucdenver.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.ucdenver.edu/computer-science-and-engineering/faculty-and-staff",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Senior Instructor listing NLP as a stated research area. Verified manually as no recent publication footprint could be located.",
+      "sources": [
+        "https://catalog.ucdenver.edu/cu-denver/undergraduate/schools-colleges-departments/college-engineering-design-computing/computer-science-engineering/",
+        "https://engineering.ucdenver.edu/computer-science-and-engineering/faculty-and-staff"
+      ]
+    }
+  ]
+}

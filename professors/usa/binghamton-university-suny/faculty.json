@@ -1,0 +1,338 @@
+{
+  "university": "Binghamton University, SUNY",
+  "short_name": "Binghamton",
+  "country": "United States",
+  "domain": "binghamton.edu",
+  "us_news_cs_rank": 94,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Zhaohan Xi",
+      "department": "School of Computing",
+      "research_focus": "Large language models (LLMs), AI security, Clinical AI, LLM-as-Agent",
+      "email": "zxi1@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/zhaohan-xi",
+      "google_scholar": "https://openreview.net/profile?id=~Zhaohan_Xi1",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Benchmarking LLM-Assisted Blue Teaming via Standardized Threat Hunting (2026, International Conference on Machine Learning (ICML))",
+        "Small Agent Group is the Future of Digital Health (2026, International Conference on Machine Learning (ICML))",
+        "The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization (2026, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar substituted with OpenReview due to search limitations. Currently lab director of NLP research collaborations per colleague Patrick Chen's lab page.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=zxi1",
+        "https://openreview.net/profile?id=~Zhaohan_Xi1"
+      ]
+    },
+    {
+      "name": "Kaicheng Yang",
+      "department": "School of Computing",
+      "research_focus": "Generative AI systems, Large language models (LLMs), Social media analytics, Algorithmic auditing",
+      "email": "yangkc@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.kaichengyang.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective students listed on lab page, actively recruiting via Bluesky posts",
+      "lab_or_projects": "Yang Lab — studies how generative AI is transforming online information ecosystems.",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models Require Curated Context for Reliable Political Fact-Checking -- Even with Reasoning and Web Search (2026, Association for Computational Linguistics (ACL))",
+        "Accuracy and Political Bias of News Source Credibility Ratings by Large Language Models (2025)",
+        "Opportunities and Risks of Generative AI through the Health Information Journey (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar substituted with official CV and lab publication records.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=yangkc",
+        "https://www.kaichengyang.me/"
+      ]
+    },
+    {
+      "name": "Patrick H. Chen",
+      "department": "School of Computing",
+      "research_focus": "Natural language processing, Machine learning, NLP model compression",
+      "email": "patrickchen@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://patrick-h-chen.github.io/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — form for prospective students actively hosted on FUEL lab website",
+      "lab_or_projects": "FUEL Lab — focuses on the fundamental, uncertainty, and efficiency aspects of learning, including NLP model compression.",
+      "funding": null,
+      "sample_publications": [
+        "DRONE: Data-aware Low-rank Compression for Large NLP Models (2021, Conference on Neural Information Processing Systems (NeurIPS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=patrickchen",
+        "https://patrick-h-chen.github.io/index.html",
+        "https://www.binghamton.edu/computer-science/research/nlp.html"
+      ]
+    },
+    {
+      "name": "Zhen Xie",
+      "department": "School of Computing",
+      "research_focus": "High-Performance Computing (HPC), ML systems, LLM algorithms on AI accelerators",
+      "email": "zxie3@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://zhen-xie.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=mNFk7TgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Parallel Computing and Intelligent System Laboratory (PCIS Lab) — builds modern ML/DL algorithms and systems on heterogeneous High-Performance Computing (HPC) architectures.",
+      "funding": null,
+      "sample_publications": [
+        "Attend to Fragments: How Key Information Affects Large Language Models for Factual Inconsistency Detection (2026, Special Interest Group on Information Retrieval (SIGIR))",
+        "GenSLMs: LLM-based Covid variant prediction models (2022, Supercomputing Conference (SC))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (zxie3(at)binghamton(dot)edu).",
+      "sources": [
+        "http://zhen-xie.com/",
+        "https://www.binghamton.edu/computer-science/people/"
+      ]
+    },
+    {
+      "name": "Zhongfei (Mark) Zhang",
+      "department": "School of Computing",
+      "research_focus": "LLM compression, multimodal data learning, computer vision",
+      "email": "zzhang@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Multimedia Research Lab — works on LLM compression, multimodal data learning, out of domain learning.",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Stated active LLM compression and multimodal data projects directly listed on the university's official NLP research group page.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/research/nlp.html",
+        "https://www.binghamton.edu/computer-science/research/graphics.html"
+      ]
+    },
+    {
+      "name": "Shiqi Zhang",
+      "department": "School of Computing",
+      "research_focus": "Vision-Language Models (VLM) for robotics, open-world planning, prompt engineering",
+      "email": "zhangs@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.utexas.edu/~szhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Autonomous Intelligent Robotics (AIR) research group — develops intelligent mobile robots using computational modalities of planning, reasoning, and learning.",
+      "funding": null,
+      "sample_publications": [
+        "DKPROMPT: Domain Knowledge Prompting Vision-Language Models for Open-World Planning"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar blocked; AMiner profile used to verify recent VLM-focused publications.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=zhangs",
+        "https://aminer.org/profile/shiqi-zhang/53f459e1dabfaedd74e3b6bf"
+      ]
+    },
+    {
+      "name": "Guanhua Yan",
+      "department": "School of Computing",
+      "research_focus": "Cybersecurity, LLM security, AI-assisted threat hunting",
+      "email": "ghyan@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.binghamton.edu/~ghyan/",
+      "google_scholar": "https://scholar.google.com/citations?user=6rPWxsgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF — CAREER award (2020) on security and resilience.",
+      "sample_publications": [
+        "Benchmarking LLM-Assisted Blue Teaming via Standardized Threat Hunting (2026, International Conference on Machine Learning (ICML))",
+        "Uncovering Vulnerabilities of LLM-Assisted Cyber Threat Intelligence (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-authoring recent LLM security publications with Zhaohan Xi and Ping Yang.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=ghyan",
+        "https://openreview.net/profile?id=~Guanhua_Yan1"
+      ]
+    },
+    {
+      "name": "Ping Yang",
+      "department": "School of Computing",
+      "research_focus": "Information and systems security, LLM-Assisted Threat Hunting",
+      "email": "pyang@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=zQbGzEQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Information Assurance and Cybersecurity — directing the national center of academic excellence in cyber research.",
+      "funding": "NSF — $999,999 grant for developing workflows boosting scientific research credibility",
+      "sample_publications": [
+        "Benchmarking LLM-Assisted Blue Teaming via Standardized Threat Hunting (2026, International Conference on Machine Learning (ICML))",
+        "Uncovering Vulnerabilities of LLM-Assisted Cyber Threat Intelligence (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-authoring recent LLM security publications with Zhaohan Xi and Guanhua Yan.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=pyang",
+        "https://openreview.net/profile?id=~Guanhua_Yan1"
+      ]
+    },
+    {
+      "name": "Nancy L. Guo",
+      "department": "School of Computing",
+      "research_focus": "Medical NLP, AI for precision medicine, LLMs for clinical case reports, biomedical informatics",
+      "email": "nguo1@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sostos Inc. / Binghamton AI Research Institute for Precision Medicine — founding an institute tapping into computational methods for personalized medicine.",
+      "funding": "NIH and NSF — PI of two NIH R01s and two NSF grants ($45.5M total) for precision medicine and clinical AI.",
+      "sample_publications": [
+        "TheraMind, a multi-agent AI system that leverages large language models (LLMs) to automate the identification and analysis of clinical case reports"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Strongly applied clinical LLM research; using GPT-4 and LLaMA-3 ensembles for drug repurposing literature mining.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=nguo1",
+        "https://www.researchgate.net/scientific-contributions/Nancy-L-Guo-2330897520"
+      ]
+    },
+    {
+      "name": "Weiying Dai",
+      "department": "School of Computing",
+      "research_focus": "Medical imaging, LLM and deep learning on Functional Magnetic Resonance Imaging (fMRI) image registration and reconstruction",
+      "email": "wdai@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Advanced Magnetic Resonance Imaging Sciences (CAMRIS) — Co-director, focusing on aging-related brain patterns and biomedical image processing.",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Listed specifically for 'LLM and deep learning on fMRI' on the department's research page, making it a highly applied use-case of LLMs.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=wdai",
+        "https://www.binghamton.edu/computer-science/research/graphics.html"
+      ]
+    },
+    {
+      "name": "Anurag S Andhare",
+      "department": "School of Computing",
+      "research_focus": "Large language models (training and inference), Deep learning systems, Machine learning systems",
+      "email": "aandhar2@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Lecturer track, but actively lists reducing resource consumption in LLM training/inference and security concerns as their core current research agenda.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=aandhar2",
+        "https://www.binghamton.edu/computer-science/people/"
+      ]
+    },
+    {
+      "name": "Jeremy Blackburn",
+      "department": "School of Computing",
+      "research_focus": "Social media analytics, weaponized information, hate speech, fringe web communities",
+      "email": "jblackbu@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mrjimmyblack.com/jeremy.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iDRAMA Lab — International Data-driven Research for Advanced Modeling and Analysis Lab, focusing on computational social science.",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Included due to heavy overlap of 'weaponized information', 'toxic behavior', and 'hate speech' analytics with NLP/computational social science methodologies.",
+      "sources": [
+        "https://www.binghamton.edu/computer-science/people/profile.html?id=jblackbu",
+        "https://mrjimmyblack.com/jeremy.html"
+      ]
+    },
+    {
+      "name": "Lijun Yin",
+      "department": "School of Computing",
+      "research_focus": "Affective computing, facial behavior analysis, 3D/4D facial modeling, deepfake detection",
+      "email": "lyin@binghamton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=PYV9NvYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Graphics and Imaging Computing Laboratory — 3D/4D facial modeling and detecting deepfakes.",
+      "funding": null,
+      "sample_publications": [
+        "You Only Need One Stage: Novel-View Synthesis from a Single Blind Face Image (2026, AAAI Conference on Artificial Intelligence)",
+        "FakeCatcher: Detection of synthetic portrait videos using biological signals (2020, IEEE Transactions on Pattern Analysis and Machine Intelligence)",
+        "Eac-net: Deep nets with enhancing and cropping for facial action unit detection (2018, IEEE Transactions on Pattern Analysis and Machine Intelligence)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Email verified via cs.binghamton.edu routing and departmental pages. Research intersects heavily with Generative AI (deepfakes) and multimodal affective computing. Distinguished Professor and Fellow of IEEE.",
+      "sources": [
+        "https://www.binghamton.edu/news/story/5312/watson-college-professor-named-ieee-fellow",
+        "https://www.binghamton.edu/computer-science/research/graphics.html"
+      ]
+    }
+  ]
+}

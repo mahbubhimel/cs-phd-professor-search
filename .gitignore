@@ -1,0 +1,27 @@
+# Credentials: never commit these
+all_api.txt
+*api_key*
+*api-key*
+*apikey*
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Pipeline output
+output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors and system files
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.xlsx

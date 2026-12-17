@@ -1,0 +1,614 @@
+{
+  "university": "University of Alberta",
+  "short_name": "UAlberta",
+  "country": "Canada",
+  "domain": "ualberta.ca",
+  "collected": "2026-07-03",
+  "professor_count": 23,
+  "professors": [
+    {
+      "name": "Lili Mou",
+      "department": "Department of Computing Science",
+      "research_focus": "Deep learning for NLP, text generation, neuro-symbolic reasoning, dialogue systems",
+      "email": "lmou@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/lmou",
+      "website": "https://lili-mou.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am admitting all-level students, postdocs, as well as visiting scholars. MSc applicants must complete a specific project.",
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Ensemble-Based Unsupervised Discontinuous Constituency Parsing by Tree Averaging (2024, ACL)",
+        "Flora: Low-Rank Adapters Are Secretly Gradient Compressors (2024, ICML)",
+        "An Equal-Size Hard EM Algorithm for Diverse Dialogue Generation (2023, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow, Canada CIFAR AI Chair. Uses [personal email removed] for graduate applicant inquiries.",
+      "sources": [
+        "https://lili-mou.github.io/",
+        "https://cifar.ca/bios/lili-mou/",
+        "https://apps.ualberta.ca/directory/person/lmou"
+      ]
+    },
+    {
+      "name": "Jocelyn Qiaochu Chen",
+      "department": "Department of Computing Science",
+      "research_focus": "AI-assisted programming, neurosymbolic program synthesis, programming abstractions for LLMs",
+      "email": "jocelyn.chen@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thelyad.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting MS/PhD students to join the PEAR group. Only takes MSc students interested in pursuing a PhD.",
+      "lab_or_projects": "PEAR Lab (Programming Language and Reasoning Lab) — AI-assisted programming and synthesis",
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "FlexSQL: Flexible Exploration and Execution Make Better Text-to-SQL Agents (2024, arXiv)",
+        "Detecting and Suppressing Reward Hacking with Gradient Fingerprints (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor starting July 2026. Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://thelyad.github.io/",
+        "https://apps.ualberta.ca/directory/person/qiaochu8"
+      ]
+    },
+    {
+      "name": "Zhou Yang",
+      "department": "Department of Computing Science",
+      "research_focus": "Trustworthy codeLLMs, AI security and privacy, Large Language Models for code",
+      "email": "zy25@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepage.zhouyang.me",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Ecosystem of large language models for code (2025, ACM Transactions on Software Engineering and Methodology)",
+        "Stealthy backdoor attack for code models (2024, IEEE Transactions on Software Engineering)",
+        "Unveiling memorization in code models (2024, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow, Canada CIFAR AI Chair (2026).",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/zy25",
+        "https://cifar.ca/bios/zhou-yang/"
+      ]
+    },
+    {
+      "name": "Alona Fyshe",
+      "department": "Department of Computing Science; Department of Psychology (Joint)",
+      "research_focus": "Computational linguistics, neuroscience, analyzing brain images to study meaning representation vs. LLMs/transformers",
+      "email": "alona@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Representations Lab — intersection of NLP, Machine Learning, and Neuroscience",
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Finding shared decodable concepts and their negations in the brain (2025, ICLR)",
+        "RIFF: Learning to rephrase inputs for few-shot fine-tuning of language models (2024, ACL)",
+        "Characterizing human and zero-shot GPT-3.5 object-similarity judgments (2024, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Computing Science and Psychology. Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/alona",
+        "https://www.thetransmitter.org/contributor/alona-fyshe/"
+      ]
+    },
+    {
+      "name": "Ife Adebara",
+      "department": "Department of Modern Languages and Cultural Studies; Department of Media and Technology Studies; Department of Computing Science (Adjunct)",
+      "research_focus": "Afrocentric NLP, Multilingual LLMs, low-resource language technologies, inclusive AI",
+      "email": "iadebara@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ifeadebara.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AfroLID, Serengeti, Cheetah — multilingual LLMs supporting 500+ languages",
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Where Are We? Evaluating LLM Performance on African Languages (2025, ACL)",
+        "AI and Language Data Flaring in Africa: Addressing the Low-Resource Challenge (2025, CIGI)",
+        "Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1,600+ Languages (2024, Meta AI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment notes: Adjunct appointment in Computing Science. Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://ifeadebara.com/",
+        "https://www.ualberta.ca/en/modern-languages-and-cultural-studies/about-us/mlcs-news/news/2026/january/welcome-to-new-mlcs-faculty-member-ife-adebara.html"
+      ]
+    },
+    {
+      "name": "Di Niu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "LLMs, pretraining, fine-tuning, alignment, prompting and reasoning, generative AI, diffusion models",
+      "email": "dniu@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.ualberta.ca/~dniu/",
+      "google_scholar": "https://scholar.google.com/citations?user=3kC5OogAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I currenlty have openings for PhD, MSc and Postdoc positions in the following areas: LLMs, pretraining, fine-tuning, alignment, prompting and reasoning.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Recent papers accepted to MICRO 2025, KDD 2025, MLSys 2025, AAAI 2025, COLING 2025 (venues verified, titles omitted in source)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://sites.ualberta.ca/~dniu/",
+        "https://scholar.google.com/citations?user=3kC5OogAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Greg Kondrak",
+      "department": "Department of Computing Science",
+      "research_focus": "NLP, computational linguistics, character-level processing, word similarity, decipherment, cognates",
+      "email": "gkondrak@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://webdocs.cs.ualberta.ca/~kondrak/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students: Please read this before you contact me.",
+      "lab_or_projects": "Algorithms for Language Reconstruction (on-line demo)",
+      "funding": "NSERC; Amii Fellow",
+      "sample_publications": [
+        "Lexical Substitution as Causal Language Modeling (2024)",
+        "Semantically-Prompted Language Models Improve Visual Descriptions (2024)",
+        "Translation-based Lexicalization Generation and Lexical Gap Detection: Application to Kinship Terms (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/gkondrak",
+        "http://webdocs.cs.ualberta.ca/~kondrak/",
+        "https://www.amii.ca/people/grzegorz-greg-kondrak"
+      ]
+    },
+    {
+      "name": "Xi Ye",
+      "department": "Department of Computing Science",
+      "research_focus": "Explainability of large language models, reasoning capabilities, program synthesis, text-to-SQL agents",
+      "email": "xye8@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/xye8",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "FlexSQL: Flexible Exploration and Execution Make Better Text-to-SQL Agents (2024, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Confirmed through profile and co-authorship context.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/xye8",
+        "https://thelyad.github.io/"
+      ]
+    },
+    {
+      "name": "Davood Rafiei",
+      "department": "Department of Computing Science",
+      "research_focus": "Natural language interfaces to databases, LLMs for data integration, NL2SQL, question answering",
+      "email": "drafiei@cs.ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://drafiei.github.io/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=lNxSDIwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective Students (Please check out the link before sending me an email!)",
+      "lab_or_projects": "Data & Language Intelligence (DaLI) Lab — Natural language data management",
+      "funding": "NSERC",
+      "sample_publications": [
+        "DIN-SQL: Decomposed In-Context Learning of Text-to-SQL with Self-Correction (2023, arXiv)",
+        "BareTQL: An Interactive System for Searching and Extraction of Open Data Tables (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/drafiei",
+        "https://drafiei.github.io/"
+      ]
+    },
+    {
+      "name": "Osmar Zaiane",
+      "department": "Department of Computing Science",
+      "research_focus": "Data mining, NLP, social network analysis, LLM- and VLM-Integrated Reinforcement Learning",
+      "email": "zaiane@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://webdocs.cs.ualberta.ca/~zaiane/",
+      "google_scholar": "https://scholar.google.com/citations?user=zd0qalEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "The Evolving Landscape of LLM- and VLM-Integrated Reinforcement Learning (2025, CoRR)",
+        "Toward a Theory of Hierarchical Memory for Language Agents (2026, ICLR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.amii.ca/people/osmar-zaiane",
+        "https://openreview.net/profile?id=%7EOsmar_Zaiane2",
+        "http://webdocs.cs.ualberta.ca/~zaiane/"
+      ]
+    },
+    {
+      "name": "Nidhi Hegde",
+      "department": "Department of Computing Science",
+      "research_focus": "Privacy and ethics in AI, LLM optimization, debiasing language models",
+      "email": "nidhi.hegde@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.ualberta.ca/~nidhih/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open Positions listed on personal site.",
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "FineDeb: A Debiasing Framework for Language Models (2023, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile. Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://sites.ualberta.ca/~nidhih/",
+        "https://arxiv.org/abs/2302.02453"
+      ]
+    },
+    {
+      "name": "J. Ross Mitchell",
+      "department": "Department of Medicine; Department of Computing Science (Adjunct)",
+      "research_focus": "Medical NLP, clinical AI, LLMs for extracting information from medical text, LLM triage",
+      "email": "jmitche2@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.ualberta.ca/~jmitche2/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PHAIR (Precision Health AI Research) lab — Advancing healthcare through NLP applications",
+      "funding": "Canada CIFAR AI Chair; Amii Fellow; Alberta Health Services Chair in AI in Health",
+      "sample_publications": [
+        "Comparative analysis of natural language processing methodologies for classifying computed tomography enterography reports in Crohn's disease patients (2025, NPJ Digit Med)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment (Medicine & Computing Science). Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://sites.ualberta.ca/~jmitche2/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12122867/"
+      ]
+    },
+    {
+      "name": "Mohamed Abdalla",
+      "department": "Department of Medicine; Department of Computing Science (Adjunct)",
+      "research_focus": "Clinical AI, AI Ethics, NLP, scientometrics in NLP, privacy-preserving word embeddings",
+      "email": "mabdall2@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.toronto.edu/~msa/",
+      "google_scholar": "https://scholar.google.com/citations?user=U8D2dlMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "The tides of trust: A diachronic analysis of trust and the social contract in Canadian health journals (using LLMs for text analysis)",
+      "funding": "Canada CIFAR AI Chair; Amii Fellow; AMS Healthcare",
+      "sample_publications": [
+        "We are Who We Cite: Bridges of Influence Between Natural Language Processing and Other Academic Fields (2023, EMNLP)",
+        "The Elephant in the Room: Analyzing the Presence of Big Tech in Natural Language Processing Research (2023, ACL)",
+        "Using word embeddings to improve the privacy of clinical notes (2020, JAMIA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment (Medicine & Computing Science). Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.cs.toronto.edu/~msa/",
+        "https://www.amii.ca/people/mohamed-abdalla"
+      ]
+    },
+    {
+      "name": "Eleni Stroulia",
+      "department": "Department of Computing Science",
+      "research_focus": "NLP for mental health assessment, depression detection from social media via LLMs/Transformers, smart buildings",
+      "email": "stroulia@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ai4society.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.uni-trier.de/pers/hd/s/Stroulia:Eleni",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI4Society Signature Area; Early Detection of Depression and Other Mental Disorders Using Machine Learning",
+      "funding": "NSERC; CFI",
+      "sample_publications": [
+        "Large language model enabled synthetic dataset generation for human-AI teaming in mental health assessment (2025)",
+        "Applications of large language models in psychiatry: a systematic review (2024, Frontiers in Psychiatry)",
+        "Natural language processing for mental health assessment: a survey and comparative evaluation (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vice Dean of Faculty of Science.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/stroulia",
+        "https://forum.ai4society.ca/index.php/Manager:Eleni.Stroulia",
+        "https://www.researchgate.net/publication/404994660_Natural_language_processing_for_mental_health_assessment_a_survey_and_comparative_evaluation"
+      ]
+    },
+    {
+      "name": "Matthew Guzdial",
+      "department": "Department of Computing Science",
+      "research_focus": "Procedural Content Generation (PCGML), NLP for gameplay, text adventure games, LLMs for game generation",
+      "email": "guzdial@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/guzdial",
+      "website": "https://eilab.gatech.edu/projects.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Early Career Researcher Award; Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Train an open-ended role-playing agent using exemplar stories (2023, AIIDE)",
+        "Conceptual game expansion (2021, IEEE Transactions on Games)",
+        "Reducing Non-Normative Text Generation from Language Models (2020, INLG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.amii.ca/updates-insights/ai-research-video-games",
+        "https://eilab.gatech.edu/projects.html"
+      ]
+    },
+    {
+      "name": "Carrie Demmans Epp",
+      "department": "Department of Computing Science",
+      "research_focus": "Adaptive educational technologies, language learning technologies, NLP in multidisciplinary applications, LLM-based feedback",
+      "email": "demmanse@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/demmanse",
+      "website": "https://spaces.facsci.ualberta.ca/edtekla/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising multiple graduate students working on LLM-generated feedback and NLP for language learning.",
+      "lab_or_projects": "EdTeKLA (Educational Technology, Knowledge, Language, and Learning Analytics) Research Group",
+      "funding": "Killam Accelerator Research Award; Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Exploring mobile tool integration: Design activities carefully or students may not learn (2019, Contemporary Educational Psychology)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "https://spaces.facsci.ualberta.ca/edtekla/people/",
+        "https://apps.ualberta.ca/directory/person/demmanse"
+      ]
+    },
+    {
+      "name": "Bailey Kacsmar",
+      "department": "Department of Computing Science",
+      "research_focus": "Privacy in machine learning, privacy implications of LLMs, LLMs usage in surveys, differential privacy",
+      "email": "kacsmar@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amii Fellow",
+      "sample_publications": [
+        "Large language models are increasingly used by participants on crowdsourcing platforms when responding to surveys (2026, SOUPS)",
+        "Privacy, Policy, and Compliance in Yet Another 'Age': The Necessity of Interdisciplinary Collaboration for Artificial Intelligence Applications (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow.",
+      "sources": [
+        "https://arxiv.org/pdf/2607.00403",
+        "http://sites.computer.org/debull/A25dec/p6.pdf"
+      ]
+    },
+    {
+      "name": "Abram Hindle",
+      "department": "Department of Computing Science",
+      "research_focus": "Empirical software engineering, mining software repositories, NLP applied to source code, language models for code completion",
+      "email": "abram.hindle@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://softwareprocess.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ASGAARD Lab (Analytics of Software, GAmes And Repository Data)",
+      "funding": null,
+      "sample_publications": [
+        "What Causes Wrong Sentiment Classifications of Game Reviews (2021, IEEE)",
+        "On the Naturalness of Software (2012, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Foundational work in NLP for Software Engineering.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/hindle1/cv",
+        "https://ml4code.github.io/publications/hindle2012naturalness/"
+      ]
+    },
+    {
+      "name": "Levi Lelis",
+      "department": "Department of Computing Science",
+      "research_focus": "Programmatic RL, using LLMs to bootstrap search algorithms, LLM-based interpretability scores for programmatic policies",
+      "email": "santanad@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/santanad",
+      "website": "http://webdocs.cs.ualberta.ca/~santanad/",
+      "google_scholar": "https://scholar.google.com/citations?user=eoXoLFgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for motivated graduate students interested in programmatic representations for solving sequential decision-making problems. Email with background.",
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair; Amii Fellow",
+      "sample_publications": [
+        "Assessing the Interpretability of Programmatic Policies using Large Language Models (2024, RLC)",
+        "Reclaiming the source of programmatic policies: Programmatic versus latent spaces (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Amii Fellow, Canada CIFAR AI Chair.",
+      "sources": [
+        "http://webdocs.cs.ualberta.ca/~santanad/",
+        "https://openreview.net/forum?id=kzX2rmsX0d&noteId=eIqeXxkvLc"
+      ]
+    },
+    {
+      "name": "Xingyu Li",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Computer vision, text-to-3D, generating 3D human motions from text, trustworthy AI",
+      "email": "xingyu@ualberta.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ece.ualberta.ca/~xingyu/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amii Fellow",
+      "sample_publications": [
+        "Generating Diverse and Natural 3D Human Motions from Text (2022, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is computer vision/medical imaging, but retains active VLM/text-to-3D publications.",
+      "sources": [
+        "https://www.ece.ualberta.ca/~xingyu/index.html",
+        "https://apps.ualberta.ca/directory/person/xingyu"
+      ]
+    },
+    {
+      "name": "Yafei Wang",
+      "department": "Department of Mathematical and Statistical Sciences",
+      "research_focus": "Application of Large Language Models in Medical Image Analysis, robust statistical modeling",
+      "email": "yafei2@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/people/academic-staff.html",
+      "website": "https://sites.google.com/view/yafei-wang/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Exploring the Application of Large Language Models in Medical Image Analysis: Integrating Statistics to Ensure Fairness and Privacy Protection",
+      "funding": "NSERC-RGPIN; NSERC-DGECR; UK Networking Grants",
+      "sample_publications": [
+        "Sample Average Approximation for Stochastic Optimization with Dependent Data: Performance Guarantees and Tractability (2022, AAAI)",
+        "Flexible quantile contour estimation for multivariate functional data: Beyond convexity (2022, Comput. Stat. Data Anal.)",
+        "A kernel-based measure for conditional mean dependence (2021, Comput. Stat. Data Anal.)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Eligible department due to ML/AI/Stats focus.",
+      "sources": [
+        "https://sites.google.com/view/yafei-wang/home",
+        "https://acmedsci.ac.uk/networking-grants"
+      ]
+    },
+    {
+      "name": "Mi-Young Kim",
+      "department": "Augustana - Sciences (Computing Science and Mathematics)",
+      "research_focus": "NLP, explainable AI, information extraction from legal, medical, and educational data",
+      "email": "miyoung2@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/miyoung2",
+      "website": "http://www.ualberta.ca/~miyoung2",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Co-organizer of the International Competition on Legal Information Extraction/Entailment (COLIEE)",
+      "funding": null,
+      "sample_publications": [
+        "Legal Information Retrieval and Entailment Using Transformer-based Approaches (2024, Rev. Socionetwork Strateg.)",
+        "Preface of Special Issue on 10th Competition on Legal Information of Extraction and Entailment (COLIEE 2023)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Augustana Campus.",
+      "sources": [
+        "https://apps.ualberta.ca/directory/person/miyoung2",
+        "https://openreview.net/profile?id=~Randy_Goebel2"
+      ]
+    },
+    {
+      "name": "Antti Arppe",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, NLP for Indigenous languages, morphological modeling",
+      "email": "arppe@ualberta.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://apps.ualberta.ca/directory/person/arppe",
+      "website": "https://altlab.ualberta.ca/current-team/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ALTLab (Alberta Language Technology Lab) — 21st Century Tools for Indigenous Languages",
+      "funding": "SSHRC",
+      "sample_publications": [
+        "Proceedings of the 2021 Workshop on Computational Methods for Endangered Languages (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Eligible department due to computational linguistics focus.",
+      "sources": [
+        "https://altlab.ualberta.ca/current-team/",
+        "https://sites.ualberta.ca/~arppe/Arppe_CurriculumVitae_July2024_concise.pdf"
+      ]
+    }
+  ]
+}

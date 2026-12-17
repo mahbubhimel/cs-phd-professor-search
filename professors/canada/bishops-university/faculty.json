@@ -1,0 +1,142 @@
+{
+  "university": "Bishop's University",
+  "short_name": "Bishop's",
+  "country": "Canada",
+  "domain": "ubishops.ca",
+  "collected": "2026-07-02",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Yasir Malik",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity, Large Language Models (LLM), Natural Language Processing (NLP), Vulnerability Detection, Hybrid Spear-Phishing Detection",
+      "email": "yasir.malik@ubishops.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ami-lab.ca/en/team/",
+      "google_scholar": "https://scholar.google.com/citations?user=kP9VdCwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — welcomes motivated candidates to join his lab",
+      "lab_or_projects": "System Security Lab (Director) - AI and LLMs applied to software vulnerability and cyberattack mitigation",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council) Alliance / CFI (Canada Foundation for Innovation) / Discovery Grants (planning/applied for new lab)",
+      "sample_publications": [
+        "Hybrid Spear-Phishing Email Detection with LLM and Machine Learning (2025, 9th Cyber Security in Networking Conference)",
+        "Sentiment Analysis of Short Texts Using SVMs (Support Vector Machines) and VSMs (Vector Space Models)-Based Multiclass Semantic Classification (2024, Artificial Intelligence Applications in Industry 4.0)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Leading Bishop's University's first hands-on cybersecurity training lab. Applies open-source LLMs (e.g., Llama 3.1) to phishing and vulnerability detection. Actively supervises graduate students investigating causal deep learning and LLM vulnerability detection.",
+      "sources": [
+        "https://www.ubishops.ca/people/yasir-malik/",
+        "https://scholar.google.com/citations?user=kP9VdCwAAAAJ&hl=en",
+        "https://ami-lab.ca/en/team/"
+      ]
+    },
+    {
+      "name": "Rachid Hedjam",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical LLMs, Unsupervised Learning, Computer Vision, Biomedical NLP",
+      "email": "rhedjam@ubishops.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/hedjrachid",
+      "google_scholar": "https://scholar.google.com/citations?user=4_fIyX8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervises graduate students and welcomes motivated MSc and PhD candidates",
+      "lab_or_projects": "AMI Lab (AI track lead) - Medical Report Summarization with LLMs",
+      "funding": "FRQNT (Fonds de recherche du Québec – Nature et technologies)",
+      "sample_publications": [
+        "Embedding-Enhanced Patient Clustering for Customized Medical Report Summarization using LLMs (2025, International Conference on Artificial Intelligence, Computer, Data)",
+        "Exploring Non-Negativity for Improved Manifold Embedding: Application to t-SNE (t-distributed Stochastic Neighbor Embedding) (2025, Knowledge-Based Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in machine learning. Recently published on using GPT-4 and LLMs for customized medical report summarization. Maintains strong affiliation with Université de Sherbrooke via the AMI Lab.",
+      "sources": [
+        "https://www.ubishops.ca/people/rachid-hedjam/",
+        "https://scholar.google.com/citations?user=4_fIyX8AAAAJ&hl=en",
+        "https://www.butlerlab.ca/s-projects-basic"
+      ]
+    },
+    {
+      "name": "Russell Butler",
+      "department": "Department of Computer Science",
+      "research_focus": "Neurovascular Coupling, Brain Imaging, LLM Integration in Video Games (via student supervision)",
+      "email": "russell.butler@ubishops.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ubishops.ca/people/russell-butler/",
+      "website": "https://www.butlerlab.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=NQvfy10AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently recruiting from different countries",
+      "lab_or_projects": "Butler Lab - Development of long-term memory architectures for LLMs to control NPC behavior",
+      "funding": "NSERC (Discovery) and CFI (Canada Foundation for Innovation)",
+      "sample_publications": [
+        "Control vs. salience: a new axis of circadian brain-body organization (2026, npj Biological Timing and Sleep)",
+        "Long term monitoring shows phase lagged behaviorally driven locomotor autonomic coupling (2025, Scientific Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary research is in neuroimaging, but actively supervises graduate research leveraging large language models (LLMs) in video games.",
+      "sources": [
+        "https://www.butlerlab.ca/",
+        "https://www.ubishops.ca/wp-content/uploads/26-Computer-Science-2025-26-REV-August-19.pdf"
+      ]
+    },
+    {
+      "name": "Mohammed Ayoub Alaoui Mhamdi",
+      "department": "Department of Computer Science",
+      "research_focus": "Misinformation Detection on Social Media, Graph Neural Networks (GNN) + Text",
+      "email": "mohammed.ayoub.alaoui.mhamdi@ubishops.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=H31qQ9sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GNN-based models for fake news and misinformation detection",
+      "funding": null,
+      "sample_publications": [
+        "GNN-Ensemble Framework for Misinformation Detection on Social Media (2025, 4th International Conference on Embedded Systems and Artificial Intelligence)",
+        "Adaptive Bit Selection via Deep Reinforcement Learning for Large-Scale Image Hashing (2026, Electronics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Explores misinformation detection on social networks using GNN-ensemble frameworks combining text processing with graph modalities.",
+      "sources": [
+        "https://www.ubishops.ca/people/mohammed-ayoub-alaoui-mhamdi/",
+        "https://orcid.org/0009-0004-5740-2905"
+      ]
+    },
+    {
+      "name": "Madjid Allili",
+      "department": "Departments of Computer Science and Mathematics",
+      "research_focus": "Computational Topology, Machine Learning, Graph Neural Networks for Social Media NLP",
+      "email": "madjid.allili@ubishops.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.ubishops.ca/home/allili/",
+      "google_scholar": "https://scholar.google.com/citations?user=_ZwcGrwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "GNN-Ensemble Framework for Misinformation Detection on Social Media (2025, 4th International Conference on Embedded Systems and Artificial Intelligence)",
+        "Adaptive Bit Selection via Deep Reinforcement Learning for Large-Scale Image Hashing (2026, Electronics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment in Mathematics and Computer Science. Co-authored recent applied NLP/social-media analysis work involving GNNs.",
+      "sources": [
+        "https://www.ubishops.ca/people/madjid-allili/",
+        "https://cs.ubishops.ca/home/allili/"
+      ]
+    }
+  ]
+}

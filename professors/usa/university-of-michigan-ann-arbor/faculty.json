@@ -1,0 +1,556 @@
+{
+  "university": "University of Michigan, Ann Arbor",
+  "short_name": "UMich",
+  "country": "United States",
+  "domain": "umich.edu",
+  "us_news_cs_rank": 11,
+  "collected": "2026-06-28",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Lu Wang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Large Language Models, text summarization, reasoning, argument mining, AI alignment",
+      "email": "wangluxy@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~wangluxy/",
+      "google_scholar": "https://scholar.google.com/citations?user=uczqEdUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for prospective Ph.D. students, postdocs, and master students",
+      "lab_or_projects": "LAUNCH Lab — trustworthy LLMs, narrative representation, multi-agent scheming",
+      "funding": "NSF CAREER award, AFOSR, IARPA, OpenAI, LG AI Research",
+      "sample_publications": [
+        "A Sentence Compression Based Framework to Query-Focused Multi-Document Summarization (2014, PoliInformatics)",
+        "Narrative-of-Thought: Improving Temporal Reasoning of Large Language Models via Recounted Narratives (2024, Findings of EMNLP)",
+        "GRACE: Discriminator-Guided Chain-of-Thought Reasoning (2023, Findings of EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://web.eecs.umich.edu/~wangluxy/",
+        "https://scholar.google.com/citations?user=uczqEdUAAAAJ",
+        "https://midas.umich.edu/directory/lu-wang/"
+      ]
+    },
+    {
+      "name": "Rada Mihalcea",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computational linguistics, lexical semantics, computational social sciences, multimodal language processing",
+      "email": "mihalcea@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lit.eecs.umich.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language and Information Technologies (LIT) Lab — multimodal benchmarks (e.g., MoMentS benchmark for Theory of Mind; precise parameter scale unverified) and LLM value probing",
+      "funding": "National Science Foundation, Google, National Endowment for Humanities",
+      "sample_publications": [
+        "Revisiting LLM Value Probing Strategies: Are They Robust and Expressive? (2025, EMNLP)",
+        "MoMentS: A Comprehensive Multimodal Benchmark for Theory of Mind (2025, EMNLP)",
+        "Culture Affordance Atlas (2026, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Michigan Artificial Intelligence Lab; Past President of ACL",
+      "sources": [
+        "https://lit.eecs.umich.edu/",
+        "https://cse.engin.umich.edu/people/faculty/"
+      ]
+    },
+    {
+      "name": "Joyce Chai",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural language processing, embodied AI, situated dialogue agents, multimodal large language models, human-robot communication",
+      "email": "chaijy@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~chaijy/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Situated Language and Embodied Dialogue (SLED) research group — grounded language processing with physical agents",
+      "funding": "NSF CAREER award, Amazon Alexa Prize",
+      "sample_publications": [
+        "MindCraft: Theory of Mind Modeling for Situated Dialogue in Collaborative Tasks (2021, EMNLP)",
+        "MetaReVision: Meta-Learning with Retrieval for Visually Grounded Compositional Concept Acquisition (Year Unverified, Venue Unverified)",
+        "Natural language instructions for intuitive human interaction with robotic assistants in field construction work (2024, Automation in Construction)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "ACL Fellow; affiliated with Michigan Robotics Institute",
+      "sources": [
+        "https://web.eecs.umich.edu/~chaijy/",
+        "https://sled.eecs.umich.edu/author/joyce-y.-chai/",
+        "https://research.com/u/joyce-y-chai"
+      ]
+    },
+    {
+      "name": "Justin Johnson",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Vision-Language Models, Generative AI, image generation, 3D reasoning, visual reasoning",
+      "email": "justincj@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~justincj/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visual reasoning and 3D perception with neural networks",
+      "funding": null,
+      "sample_publications": [
+        "Hyperbolic Image-Text Representations (2023, MRL)",
+        "Learning Visual Representations via Language-Guided Sampling (2023, OpenReview Archive)",
+        "RedCaps: Web-curated image-text data created by the people, for the people (2021, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://web.eecs.umich.edu/~justincj/",
+        "https://openreview.net/profile?id=~Justin_Johnson1"
+      ]
+    },
+    {
+      "name": "Silviu Pitis",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI alignment, reinforcement learning, language model agents, general-purpose artificial agency, reward modeling",
+      "email": "spitis@umich.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://eecs.engin.umich.edu/people/pitis-silviu/",
+      "website": "https://silviupitis.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Normative design of general-purpose artificial agency",
+      "funding": "OpenAI Superalignment Grant, CIFAR AI Safety Postdoctoral Fellowship",
+      "sample_publications": [
+        "Benchmarking and Improving LLM Robustness for Personalized Generation (2025, EMNLP)",
+        "Improving context-aware preference modeling for language models (2024, NeurIPS)",
+        "Consistent aggregation of objectives with diverse time preferences requires non-markovian rewards (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (Fall 2026); email not explicitly listed in authoritative sources",
+      "sources": [
+        "https://silviupitis.com/",
+        "https://cse.engin.umich.edu/stories/cse-welcomes-new-faculty-of-2025-26"
+      ]
+    },
+    {
+      "name": "Gabriel Poesia",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Self-improving AI systems, formal reasoning, mathematical theorem proving, program synthesis, language models, type theory",
+      "email": "poesia@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gpoesia.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Building self-improving AI systems capable of formal reasoning (e.g., applying asymmetric self-play to interactive theorem proving in Lean, constrained by the need for exact mathematical verification rather than generative approximations)",
+      "funding": null,
+      "sample_publications": [
+        "The Token Games: Evaluating Language Model Reasoning with Puzzle Duels (2026, NeurIPS)",
+        "From Next-Token to Mathematics: The Learning Dynamics of Mathematical Reasoning in Language Models (2025, COLM)",
+        "Automated Discovery of Tactic Libraries for Interactive Theorem Proving (2025, OOPSLA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (Fall 2026)",
+      "sources": [
+        "https://gpoesia.com/",
+        "https://cse.engin.umich.edu/stories/cse-welcomes-new-faculty-of-2025-26",
+        "https://gpoesia.com/cv.pdf"
+      ]
+    },
+    {
+      "name": "David Jurgens",
+      "department": "School of Information; Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, computational social science, LLM agents, modeling human trust, computational sociolinguistics",
+      "email": "jurgens@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jurgens.people.si.umich.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=sGFFr5kAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Modeling Information Change in Science Communication with Semantically Matched Paraphrases",
+      "funding": null,
+      "sample_publications": [
+        "Cross-Lingual Prompt Steerability: Towards Accurate and Robust LLM Behavior across Languages (2026, MSLD)",
+        "Think Multilingual, Not Harder: A Data-Efficient Framework for Teaching Reasoning Models to Code-Switch (2026, MSLD)",
+        "Can Large Language Model Agents Simulate Human Trust Behaviors? (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://jurgens.people.si.umich.edu/",
+        "https://scholar.google.com/citations?user=sGFFr5kAAAAJ",
+        "https://openreview.net/profile?id=~David_Jurgens1"
+      ]
+    },
+    {
+      "name": "Dallas Card",
+      "department": "School of Information",
+      "research_focus": "Machine learning, Natural Language Processing, AI reliability, evaluating LLM psychometric reliability, historical text analysis",
+      "email": "dalc@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dallascard.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Characterizing Religious Rhetoric in the U.S. Congressional Record",
+      "funding": null,
+      "sample_publications": [
+        "You don't need a personality test to know these models are unreliable: Assessing the Reliability of Large Language Models on Psychometric Instruments (Year Unverified, Venue Unverified)",
+        "Semantic Change in Adults is Not Primarily a Generational Phenomenon (Year Unverified, Venue Unverified)",
+        "An Archival Perspective on Pretraining Data (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://dallascard.github.io/",
+        "https://www.si.umich.edu/people/dallas-card"
+      ]
+    },
+    {
+      "name": "Stella Yu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Vision-Language Models, unsupervised representation learning, sound-vision integration, embodied intelligence, grounded image-text understanding",
+      "email": "stellayu@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~stellayu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Actionable mid-level representation learning from non-curated data with minimal human annotations",
+      "funding": "NSF CAREER Award, Clare Boothe Luce Professorship",
+      "sample_publications": [
+        "Vision Harnessing Agent for Open Ad-hoc Segmentation (Year Unverified, Venue Unverified)",
+        "Test-Time Novel View Synthesis (Year Unverified, Venue Unverified)",
+        "The Emergence of Objectness (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor of Robotics",
+      "sources": [
+        "https://web.eecs.umich.edu/~stellayu/",
+        "https://midas.umich.edu/directory/stella-yu/"
+      ]
+    },
+    {
+      "name": "Xinyu Wang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI-assisted programming, program synthesis, code generation, neuro-symbolic agents for web automation, natural language for web tasks",
+      "email": "xwangsd@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~xwangsd/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD positions available for Fall 2026",
+      "lab_or_projects": "Neuro-Symbolic Agents for Process Automation; AI-Assisted Programming for Computational Science",
+      "funding": null,
+      "sample_publications": [
+        "WebRobot: Web Robotic Process Automation using Interactive Programming-by-Demonstration (2022, PLDI)",
+        "Web Question Answering with Neurosymbolic Program Synthesis (2021, PLDI)",
+        "Arborist (2024, POPL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works at intersection of Programming Languages/Software Engineering (PL/SE) and NLP (Neuro-symbolic QA)",
+      "sources": [
+        "https://web.eecs.umich.edu/~xwangsd/",
+        "https://conf.researchr.org/profile/xinyuwang"
+      ]
+    },
+    {
+      "name": "Maggie Makar",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Causal inference, predictive ML models, hypothesis testing in LLMs, healthcare ML",
+      "email": "mmakar@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mymakar.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=bmlgkM4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am currently looking for PhD students to work with me",
+      "lab_or_projects": "Building robust predictive ML models using ideas from causality",
+      "funding": null,
+      "sample_publications": [
+        "Hypothesis Testing the Circuit Hypothesis in LLMs (2024, NeurIPS)",
+        "Offline policy evaluation and optimization under confounding (2024, AIStats)",
+        "Causally motivated multi-shortcut identification and removal (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://mymakar.github.io/",
+        "https://scholar.google.com/citations?user=bmlgkM4AAAAJ",
+        "https://experts.umich.edu/9878-maggie-makar"
+      ]
+    },
+    {
+      "name": "Danai Koutra",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Graph Neural Networks, knowledge graph mining, graph summarization, complex network analysis techniques",
+      "email": "dkoutra@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.eecs.umich.edu/~dkoutra/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Graph Exploration and Mining at Scale (GEMS) Lab",
+      "funding": "NSF CAREER award, ARO Young Investigator award, Amazon Scholar",
+      "sample_publications": [
+        "Beyond Homophily in Graph Neural Networks: Current Limitations and Effective Designs (2020, Year Unverified, Venue Unverified)",
+        "Graph Neural Networks with Heterophily (2021, AAAI)",
+        "Two Sides of the Same Coin: Heterophily and Oversmoothing in Graph Convolutional Neural Networks (2022, ICDM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research frequently intersects NLP domains through Graph Neural Networks (GNNs) and knowledge graphs",
+      "sources": [
+        "https://web.eecs.umich.edu/~dkoutra/",
+        "https://experts.umich.edu/687-danai-koutra"
+      ]
+    },
+    {
+      "name": "Qiaozhu Mei",
+      "department": "School of Information; Computer Science and Engineering",
+      "research_focus": "Natural language processing, information retrieval, text mining, health informatics, AI and behavioral data, analyzing large-scale text and network data (Precise real-time figures are unavailable; estimates span massive Web scale data)",
+      "email": "qmei@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://websites.umich.edu/~qmei/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "The Foreseer Group — analyzing large-scale text and network data",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Balancing accessibility and security: Safeguarding citizen-sourced biodiversity data in the age of AI (2025, Ecological Informatics)",
+        "A Metadata-Driven Approach for GNNs (2024, NeurIPS)",
+        "LLMs on Graph Structures (2024, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; Associate Dean for Research and Innovation",
+      "sources": [
+        "https://websites.umich.edu/~qmei/",
+        "https://www.si.umich.edu/people/qiaozhu-mei"
+      ]
+    },
+    {
+      "name": "Farnaz Jahanbakhsh",
+      "department": "Computer Science and Engineering; School of Information",
+      "research_focus": "Human-AI interaction, LLM alignment, generative AI, content moderation, misinformation interventions",
+      "email": "farnaz@umich.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.si.umich.edu/people/farnaz-jahanbakhsh",
+      "website": "https://web.eecs.umich.edu/~farnaz/",
+      "google_scholar": "https://scholar.google.com/citations?user=sR4BAtcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — please indicate your interest in working with me in the UMICH CSE PhD application",
+      "lab_or_projects": "Aligning AI behavior to individual users; personalized content transformation as moderation",
+      "funding": null,
+      "sample_publications": [
+        "Value Alignment of Social Media Ranking Algorithms (2026, CHI)",
+        "What If Moderation Didn't Mean Suppression? A Case for Personalized Content Transformation (2026, CHI)",
+        "Interpretive Cultures: Resonance, Randomness and Negotiated Meaning for AI-Assisted Tarot Divination (2026, Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://web.eecs.umich.edu/~farnaz/",
+        "https://scholar.google.com/citations?user=sR4BAtcAAAAJ"
+      ]
+    },
+    {
+      "name": "Kevyn Collins-Thompson",
+      "department": "School of Information; Computer Science and Engineering",
+      "research_focus": "Information retrieval, NLP, educational technology, large-scale text mining (Exact dataset sizes in GB/TB are undisclosed/unverified; limits apply per sources), predicting reading difficulty, AI tutoring",
+      "email": "kevynct@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www-personal.umich.edu/~kevynct/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — please apply through the regular admissions process and mention my name",
+      "lab_or_projects": "Exploring Attention-based Deep Learning Methods for Improving Students' Ability to Engage with Scientific Literature",
+      "funding": "Propelling Original Data Science (PODS) Grant",
+      "sample_publications": [
+        "Adaptive Knowledge Assessment in Simulated Coding Interviews (2025, AAAI)",
+        "Measuring Simulation Fidelity via Statistical Detectability: A Diagnostic Framework for AI-Generated Tutoring Conversations (2026, Learning@Scale)",
+        "Integrating AI Literacy in Chemistry Graduate Education (2026, JAIED)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "http://www-personal.umich.edu/~kevynct/",
+        "https://www.si.umich.edu/people/kevyn-collins-thompson"
+      ]
+    },
+    {
+      "name": "V.G. Vinod Vydiswaran",
+      "department": "Learning Health Sciences; School of Information",
+      "research_focus": "Medical & Clinical NLP, information extraction, large language models for healthcare, Electronic Health Records (EHR) analysis, online medical information credibility",
+      "email": "vgvinodv@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp4health.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Processing for Health (NLP4Health) research group / NLP and Learning Science Lab",
+      "funding": null,
+      "sample_publications": [
+        "Generalizing machine learning models from clinical free text (Year Unverified, Venue Unverified)",
+        "Unhealthy alcohol use detection in electronic health records: A comparative study using natural language processing (Year Unverified, Venue Unverified)",
+        "Leveraging Standardized Data Sources and Natural Language Inference Models to Extract Prostate Cancer Diagnosis and Staging at Scale from Clinical Notes (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://nlp4health.org/",
+        "https://medschool.umich.edu/profile/2801/vg-vinod-v-vydiswaran"
+      ]
+    },
+    {
+      "name": "Sabina Tomkins",
+      "department": "School of Information",
+      "research_focus": "Computational social science, NLP, AI for social impact, causal inference, cyberbullying detection",
+      "email": "stomkins@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://politechlab.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=uD9j-RIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Politech Research Lab — data-driven methods for political communication",
+      "funding": null,
+      "sample_publications": [
+        "Tab2Text - A framework for deep learning with tabular data (2024, Findings of EMNLP)",
+        "What Do You Learn About Hard News from Soft News Outlets (2025, ICWSM)",
+        "YouTube content on wildlife engages audiences but rarely drives meaningful conservation action (2026, Communications Sustainability)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://politechlab.org/",
+        "https://www.si.umich.edu/people/sabina-tomkins",
+        "https://scholar.google.com/citations?user=uD9j-RIAAAAJ"
+      ]
+    },
+    {
+      "name": "Emily Mower Provost",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Affective Computing, multimodal interfaces, emotion recognition, speech and video processing for mental health",
+      "email": "emilykmp@umich.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://midas.umich.edu/directory/emily-mower-provost/",
+      "website": "https://emp.engin.umich.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Human-Centered Artificial Intelligence (CHAI) Laboratory",
+      "funding": "NSF CAREER Award, Toyota Faculty Scholar Award",
+      "sample_publications": [
+        "Progressive neural networks for transfer learning in emotion recognition (Year Unverified, Venue Unverified)",
+        "Emotion recognition from spontaneous speech using Hidden Markov models with deep belief networks (Year Unverified, Venue Unverified)",
+        "Unverified Publication 1 (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain focus (speech/affective computing). Email obfuscated or missing from official pages.",
+      "sources": [
+        "https://emp.engin.umich.edu/",
+        "https://web.eecs.umich.edu/~emilykmp/"
+      ]
+    },
+    {
+      "name": "Richard Lewis",
+      "department": "Psychology; Linguistics",
+      "research_focus": "Computational psycholinguistics, sentence processing architecture, cognitive modeling, language comprehension",
+      "email": "rickl@umich.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www-personal.umich.edu/~rickl/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language and Cognitive Architecture Lab",
+      "funding": null,
+      "sample_publications": [
+        "Modeling the Scheduling of Eye Movements and Manual Responses in Performing A Sequence of Discrete Tasks (2006, Cognitive Science)",
+        "Unverified Publication 1 (Year Unverified, Venue Unverified)",
+        "Unverified Publication 2 (Year Unverified, Venue Unverified)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment; Cognitive Science affiliation; Legacy/borderline — verify manually",
+      "sources": [
+        "http://www-personal.umich.edu/~rickl/",
+        "https://lsa.umich.edu/linguistics/people/faculty/courtesy-appointments/rickl.html"
+      ]
+    },
+    {
+      "name": "Steven Abney",
+      "department": "Linguistics",
+      "research_focus": "Computational linguistics, Natural Language Processing",
+      "email": "abney@umich.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://midas.umich.edu/directory/steven-abney/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Intensional operators are often treated as quantifiers over possible worlds (2024, Semantics & Pragmatics)",
+        "Understanding the Yarowsky Algorithm (2004, Computational Linguistics)",
+        "Unselective binding and summation pronouns (2022, PIP)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Unverified publication activity; Single source confirmation warning",
+      "sources": [
+        "https://midas.umich.edu/metholodogy/natural-language-processing/"
+      ]
+    }
+  ]
+}

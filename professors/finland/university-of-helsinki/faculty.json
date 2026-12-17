@@ -1,0 +1,377 @@
+{
+  "university": "University of Helsinki",
+  "short_name": "UH",
+  "country": "Finland",
+  "domain": "helsinki.fi",
+  "collected": "2026-07-03",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Jörg Tiedemann",
+      "department": "Department of Digital Humanities",
+      "research_focus": "Multilingual NLP, Machine Translation, Cross-lingual LLMs, Representation Learning, OPUS (Open Parallel Corpus) Parallel Corpora",
+      "email": "jorg.tiedemann@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.helsinki.fi/en/researchgroups/natural-language-understanding",
+      "google_scholar": "https://scholar.google.com/citations?user=j6V-rOUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting through FCAI doctoral calls and ELRA postings for Fall 2026. Apply via University of Helsinki Open Vacancies or the FCAI open positions page.",
+      "lab_or_projects": "Natural Language Understanding Group (PI) / Open European Family of Large Language Models",
+      "funding": "ERC (European Research Council) — Representation learning and natural language understanding",
+      "sample_publications": [
+        "Mu-SHROOM: detecting hallucinations and other overgeneration mistakes in the output of instruction-tuned large language models (2024, Mu-SHROOM Shared Task)",
+        "Parallel data, tools and interfaces in OPUS (2012, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Digital Humanities (Language Technology), which satisfies computational linguistics eligibility.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/j%C3%B6rg-tiedemann/",
+        "https://scholar.google.com/citations?user=j6V-rOUAAAAJ",
+        "https://www.helsinki.fi/en/researchgroups/natural-language-understanding/people"
+      ]
+    },
+    {
+      "name": "Roman Yangarber",
+      "department": "Department of Digital Humanities; Department of Computer Science (Docent)",
+      "research_focus": "NLP, Language Learning (CALL), Sequence-to-Sequence Models, Deep Learning, News Media Analysis",
+      "email": "roman.yangarber@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.helsinki.fi/en/researchgroups/language-learning-lab",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PI of Language Learning Lab; recruiting PhD candidates for Fall 2026. Apply via University of Helsinki Open Vacancies or Doctoral Programme in Computer Science (DoCS) portals.",
+      "lab_or_projects": "Language Learning Lab (PI) / Know-AI (Explainable and trustworthy AI for global threat detection)",
+      "funding": null,
+      "sample_publications": [
+        "A Bayesian Approach to Inferring Prerequisite Structures and Topic Difficulty in Language Learning (2025, BEA Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment note: Holds Title of Docent in Computer Science alongside primary appointment in Digital Humanities.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/roman-yangarber/",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/roman-yangarber-9079724",
+        "https://www.helsinki.fi/en/researchgroups/language-learning-lab/people"
+      ]
+    },
+    {
+      "name": "Hannu Toivonen",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational Creativity, Natural Language Generation (NLG), Data Mining, Constrained Creativity in LLMs",
+      "email": "hannu.toivonen@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.helsinki.fi/en/about-us/people/people-finder/hannu-toivonen-9029420",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Discovery Research Group (PI)",
+      "funding": null,
+      "sample_publications": [
+        "Cards Against LLMs: Benchmarking Humor Alignment in Large Language Models (2026, arXiv/CS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/hannu-tt-toivonen/",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/hannu-toivonen-9029420",
+        "https://arxiv.org/abs/2604.08757"
+      ]
+    },
+    {
+      "name": "Indrė Žliobaitė",
+      "department": "Department of Computer Science; Helsinki Institute for Information Technology; Department of Geosciences and Geography",
+      "research_focus": "Fair Text Embeddings, Mitigating Biases in NLP Models, LLM Bias, Trustworthy Machine Learning, Concept Drift, Macroevolution",
+      "email": "indre.zliobaite@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.zliobaite.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=yyXBot4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/82/7279",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science and Evolution Group (PI)",
+      "funding": null,
+      "sample_publications": [
+        "Laws of macroevolutionary expansion (2024, PNAS)",
+        "Mitigating biases in machine learning models... novel method for learning fair text embeddings (2024, arXiv)",
+        "FairBERTa, the first large language model trained on demographically perturbed corpora (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM fairness research despite limited profile discovery in university portal.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/indr%C4%97-%C5%BEliobait%C4%97/",
+        "https://www.helsinki.fi/en/researchgroups/data-science-and-evolution/contact",
+        "https://scholar.google.com/citations?user=yyXBot4AAAAJ"
+      ]
+    },
+    {
+      "name": "Antti Honkela",
+      "department": "Department of Computer Science",
+      "research_focus": "Privacy-Preserving NLP, Differentially Private Language Models, DP Text Generation, Probabilistic ML",
+      "email": "antti.honkela@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.helsinki.fi/u/ahonkela/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy Machine Learning Research Group (PI)",
+      "funding": null,
+      "sample_publications": [
+        "Private datasets with LLMs (2022, EMNLP)",
+        "Computing tight differential privacy guarantees using FFT (2020, AISTATS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies DP to LLMs and NLP pipelines. Coordinating Professor of Research Programme in Privacy-preserving and Secure AI at FCAI.",
+      "sources": [
+        "https://aclanthology.org/2022.emnlp-main.323.pdf",
+        "https://www.helsinki.fi/en/researchgroups/probabilistic-machine-learning/faculty",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/antti-honkela-9118944"
+      ]
+    },
+    {
+      "name": "Mathias Creutz",
+      "department": "Department of Digital Humanities",
+      "research_focus": "Unsupervised Morpheme Segmentation, Statistical Machine Translation, LLMs, Grammatical Error Correction",
+      "email": "mathias.creutz@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://users.ics.aalto.fi/mcreutz/",
+      "google_scholar": "https://scholar.google.com/citations?user=ncM49eV-X6kC",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language Technology Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Proceedings of the 1st Workshop on Modular and Open Multilingual NLP (MOOMIN 2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Role: Senior University Lecturer in Language Technology (computational unit).",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/mathias-creutz/",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/mathias-creutz-9368458"
+      ]
+    },
+    {
+      "name": "Krister Lindén",
+      "department": "Department of Digital Humanities",
+      "research_focus": "Multimodal Language Models for Minority Languages, Speech Technology, Language Resource Infrastructure",
+      "email": "krister.linden@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VLdk5AIAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Krister-Lind%C3%A9n/13206584",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "FIN-CLARIN (Finnish component of the Common Language Resources and Technology Infrastructure), FIN-CLARIAH (Finnish component of the Common Language Resources and Technology Infrastructure and the Digital Research Infrastructure for the Arts and Humanities), ALT-EDIC (Alliance for Language Technologies European Digital Infrastructure Consortium, European data infrastructure for LLMs)",
+      "funding": "Research Council of Finland (Centre of Excellence in Ancient Near Eastern Empires)",
+      "sample_publications": [
+        "FinnWordNet – Finnish WordNet by Translation"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research Director of Language Technology.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/krister-linden/",
+        "https://www.sitra.fi/en/people/krister-linden/"
+      ]
+    },
+    {
+      "name": "Tommi Jauhiainen",
+      "department": "Department of Digital Humanities",
+      "research_focus": "NLP for Ancient and Low-Resource Languages, Language Identification, Text Analysis",
+      "email": "tommi.jauhiainen@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchportal.helsinki.fi/en/persons/tommi-jauhiainen/",
+      "google_scholar": "https://scholar.google.com/citations?user=7fv1CgIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Unseen Languages in Language Identification (PI)",
+      "funding": "Research Council of Finland (Academy Research Fellow 2025–2029) / Kone Foundation (2024–2029)",
+      "sample_publications": [
+        "Data Availability and Evaluation Reproducibility for Automatic Date Detection in Texts, a Survey (2024, DHNB2024 Conference Proceedings)",
+        "Automatic detection of place and time for Greek texts in Egypt (2026, Proceedings of the Thirteenth International Congress of Egyptologists)",
+        "Language Model Adaptation for Language and Dialect Identification of Text (2019, Natural Language Engineering)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Academy Research Fellow with active PI funding.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/tommi-jauhiainen/",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/tommi-jauhiainen-9059982"
+      ]
+    },
+    {
+      "name": "Dorota Głowacka",
+      "department": "Department of Computer Science",
+      "research_focus": "Interactive Information Retrieval, Recommender Systems, User Modelling",
+      "email": "glowacka@cs.helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://glowacka.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Postdoc/PhD positions indicated via FCAI channels; active lab. Apply via FCAI open positions page or University of Helsinki careers portal.",
+      "lab_or_projects": "Exploratory Search and Personalisation (ESP) Group (PI)",
+      "funding": null,
+      "sample_publications": [
+        "The Dark Matter of Serendipity in Recommender Systems (2024, CHIIR (Conference on Human Information Interaction and Retrieval))",
+        "Is Exploratory Search Different? (2016, JASIST)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies ML/NLP techniques to IR and recommendation, listed as an FCAI supervisor for interactive AI topics.",
+      "sources": [
+        "https://glowacka.org/",
+        "https://fcai.fi/we-are-hiring-fall-2020"
+      ]
+    },
+    {
+      "name": "Teemu Roos",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Education, Societal Impacts of Language Models, ML Applications",
+      "email": "teemu.roos@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.helsinki.fi/en/about-us/people/people-finder/teemu-roos-9031464",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Complex Systems Computation (CoSCo) Research Group / Generation AI",
+      "funding": "Strategic Research Council (Generation AI project)",
+      "sample_publications": [
+        "Evaluating methods for computer-assisted stemmatology using artificial benchmark data sets"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Highly involved in AI education and the application/analysis of LLMs in humanities and pedagogy.",
+      "sources": [
+        "https://www.helsinki.fi/en/about-us/people/people-finder/teemu-roos-9031464",
+        "https://acatiimi.fi/2026/06/09/thinking-is-meant-to-be-slow-and-painful/",
+        "https://www.helsinki.fi/en/news/artificial-intelligence/europes-best-ai-literacy-initiative-education-comes-finland"
+      ]
+    },
+    {
+      "name": "Michael Mathioudakis",
+      "department": "Department of Computer Science",
+      "research_focus": "Algorithmic Data Science, Social Media Discourse, Text Analytics, Network Analysis",
+      "email": "michael.mathioudakis@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://michalis.co",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Michael_Mathioudakis1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Algorithmic Data Science Group",
+      "funding": null,
+      "sample_publications": [
+        "Political Discourse on Social Media: Echo Chambers, Gatekeepers, and the Price of Bipartisanship (2018, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research leans heavily toward algorithmic data science and social media text mining.",
+      "sources": [
+        "https://researchportal.helsinki.fi/en/persons/michael-mathioudakis/",
+        "https://openreview.net/profile?id=~Michael_Mathioudakis1"
+      ]
+    },
+    {
+      "name": "Kimmo Koskenniemi",
+      "department": "Department of Modern Languages; Department of Digital Humanities",
+      "research_focus": "Computational Linguistics, Morphology, Rule-Based Language Technology, Two-level Morphology",
+      "email": "kimmo.koskenniemi@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/koskenni",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automatic discovery of morphophonological two-level rules",
+      "funding": null,
+      "sample_publications": [
+        "Rule-Based Language Technology (2023)",
+        "Finding morphophonemic representation for Early Standard Finnish (2020)",
+        "Two-Level Morphology with Composition (1992, COLING)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Emeritus. Flagged as Legacy/borderline — verify manually. Remains active in the Language Technology unit.",
+      "sources": [
+        "https://www.researchgate.net/profile/Kimmo-Koskenniemi",
+        "https://www.helsinki.fi/en/about-us/people/people-finder/kimmo-koskenniemi-9013680"
+      ]
+    },
+    {
+      "name": "Eero Hyvönen",
+      "department": "Department of Computer Science; Aalto University",
+      "research_focus": "Semantic Web, Digital Humanities, Knowledge Graphs, Semantic Computing",
+      "email": "eero.hyvonen@helsinki.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://seco.cs.aalto.fi/u/eahyvone/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Semantic Computing Research Group (SeCo) / HELDIG (Helsinki Centre for Digital Humanities)",
+      "funding": null,
+      "sample_publications": [
+        "Semantic Web and Software Agents – A Forgotten Wave of Artificial Intelligence? (2026, IJCKG 2025)",
+        "Analyzing Aggregated Knowledge Graphs on a Global Level for Better Data Literacy: Case LetterSampo Finland (2025, KGSWC 2025)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Emeritus. Joint appointment with Aalto University. Flagged as Legacy/borderline — verify manually.",
+      "sources": [
+        "https://seco.cs.aalto.fi/u/eahyvone/",
+        "https://fi.wikipedia.org/wiki/Eero_Hyv%C3%B6nen_(tietojenk%C3%A4sittelytieteilij%C3%A4"
+      ]
+    },
+    {
+      "name": "Krista Lagus",
+      "department": "Faculty of Social Sciences; Center for Social Data Science",
+      "research_focus": "Digital Social Science, Unsupervised Morphological Analysis, Text Mining",
+      "email": "krista.lagus@helsinki.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.helsinki.fi/en/about-us/people/people-finder/krista-lagus-9362919",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Social Data Science / Citizen Mindscapes",
+      "funding": null,
+      "sample_publications": [
+        "Looking at our data-perspectives from mindfulness apps and quantified self as a daily practice (2014, BIBM)",
+        "Five-Dimensional Sentiment Analysis of Corpora, Documents and Words (2014, Advances in Intelligent Systems and Computing)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Joint appointment. Background in CS (co-creator of Morfessor), now operating in computational social science. Flagged as Legacy/borderline — verify manually.",
+      "sources": [
+        "https://peerj.com/KristaLagus/",
+        "https://www.helsinki.fi/en/news/press-and-media-services/find-expert/artificial-intelligence-data-science-and-algorithms"
+      ]
+    }
+  ]
+}

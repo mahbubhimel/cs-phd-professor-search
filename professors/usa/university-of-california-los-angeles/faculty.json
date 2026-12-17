@@ -1,0 +1,539 @@
+{
+  "university": "University of California, Los Angeles",
+  "short_name": "UCLA",
+  "country": "United States",
+  "domain": "ucla.edu",
+  "us_news_cs_rank": 16,
+  "collected": "2026-06-28",
+  "professor_count": 20,
+  "professors": [
+    {
+      "name": "Kai-Wei Chang",
+      "department": "Computer Science",
+      "research_focus": "Multimodal Foundation Models, Reasoning in LLMs, Trustworthy AI, Visual/Mathematical Reasoning",
+      "email": "kwchang@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kwchang.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=fqDBtzYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD applications are due in December 2026 for Fall 2027 entry",
+      "lab_or_projects": "UCLA DataX AI Technology Center, expMath, AI4Math Moonshot projects",
+      "funding": "Amazon Scholar, Sloan Fellow",
+      "sample_publications": [
+        "Ctrl-R (2026, ICML)",
+        "Mathverse: Does your multi-modal llm truly see the diagrams in visual math problems? (2024, ECCV)",
+        "VisualBERT: A Simple and Performant Baseline for Vision and Language (2019, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of UCLA NLP group.",
+      "sources": [
+        "http://web.cs.ucla.edu/~kwchang/",
+        "https://samueli.ucla.edu/people/kai-wei-chang/"
+      ]
+    },
+    {
+      "name": "Nanyun (Violet) Peng",
+      "department": "Computer Science",
+      "research_focus": "Creative language generation, multimodal foundation models, low-resource information extraction, LLM evaluation",
+      "email": "violetpeng@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://violetpeng.github.io/",
+      "google_scholar": "https://openreview.net/profile?id=~Nanyun_Peng1",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PLUSLAB (Peng's Language Understanding and Synthesis Lab)",
+      "funding": "NSF CAREER Award (2024), Google Research Scholar Award (2023)",
+      "sample_publications": [
+        "CaKE: Circuit-aware Editing Enables Generalizable Knowledge Learners (2025, EMNLP)",
+        "DiCoRe: Enhancing Zero-shot Event Detection via Divergent-Convergent LLM Reasoning (2025, EMNLP)",
+        "Do Models Really Learn to Follow Instructions? An Empirical Study of Instruction Tuning (2023, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave at Google as a Senior Staff Research Scientist.",
+      "sources": [
+        "https://violetpeng.github.io/",
+        "https://samueli.ucla.edu/people/nanyun-peng/"
+      ]
+    },
+    {
+      "name": "Saadia Gabriel",
+      "department": "Computer Science",
+      "research_focus": "Misinformation, LLM safety, social commonsense, mental health NLP, intent and factuality",
+      "email": "skgabrie@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://saadiagabriel.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=VrFFU84AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Form available on website for undergrad/masters students to collaborate; apply by December 2026 deadline for Fall 2027 entry",
+      "lab_or_projects": "Misinformation, AI and Responsible Society (MARS) Lab",
+      "funding": "MIT Generative AI Impact Award (2023), Cohere Grant",
+      "sample_publications": [
+        "Can AI Relate: Testing Large Language Model Response for Mental Health Support (2024, EMNLP Findings)",
+        "How to Train Your Fact Verifier: Knowledge Transfer with Multimodal Open Models (2025, Venue Unverified)",
+        "MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-director of UCLA NLP group.",
+      "sources": [
+        "https://saadiagabriel.com/",
+        "https://samueli.ucla.edu/people/67993/"
+      ]
+    },
+    {
+      "name": "Elisa Kreiss",
+      "department": "Communication; joint appointment with Computer Science",
+      "research_focus": "NLP, Vision-Language alignment, non-visual accessibility, LLM gender bias, Image description generation",
+      "email": "ekreiss@ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://coalas-lab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=m-WKGikAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Coalas (Computation and Language for Society) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Measuring Bias or Measuring the Task: Understanding the Brittle Nature of LLM Gender Biases (2025, EMNLP)",
+        "MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations (2025, EMNLP)",
+        "Reference-Based Metrics Are Biased Against Blind and Low-Vision Users' Image Description Preferences (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; Co-director of the UCLA NLP Group.",
+      "sources": [
+        "https://coalas-lab.com/",
+        "https://comm.ucla.edu/person/elisa-kreiss/"
+      ]
+    },
+    {
+      "name": "Quanquan Gu",
+      "department": "Computer Science",
+      "research_focus": "LLM Alignment, Self-Play Fine-Tuning (SPIN), RLHF (Reinforcement Learning from Human Feedback), Diffusion Models, Nonconvex optimization",
+      "email": "qgu@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~qgu/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCLA Artificial General Intelligence Lab",
+      "funding": "Alfred P. Sloan Research Fellowship (2022), NSF CAREER Award",
+      "sample_publications": [
+        "Self-Play Preference Optimization for Language Model Alignment (2024, arXiv)",
+        "Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models (2024, ICML)",
+        "Self-Play Fine-Tuning of Diffusion Models for Text-to-Image Generation (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.cs.ucla.edu/~qgu/index.html",
+        "https://samueli.ucla.edu/people/quanquan-gu/"
+      ]
+    },
+    {
+      "name": "Guy Van den Broeck",
+      "department": "Computer Science",
+      "research_focus": "Neurosymbolic AI, Integrating symbolic reasoning into LLMs, Probabilistic Circuits, Tractable Deep Generative Models",
+      "email": "guyvdb@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~guyvdb/",
+      "google_scholar": "https://scholar.google.com/citations?user=d0KQ9z0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/96/7521",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "StarAI (Statistical and Relational Artificial Intelligence) lab",
+      "funding": "NSF CAREER Award, Alfred P. Sloan Fellow",
+      "sample_publications": [
+        "Mitigating Bias in Locally Constrained Decoding via Tractable Proposals (2026, ICML)",
+        "Probabilistic Programs of Thought (2026, Arxiv)",
+        "Symbolic Reasoning in the Age of Large Language Models (2026, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.cs.ucla.edu/~guyvdb/",
+        "https://samueli.ucla.edu/people/guy-van-den-broeck/"
+      ]
+    },
+    {
+      "name": "Aditya Grover",
+      "department": "Computer Science",
+      "research_focus": "Deep Generative Models, Multimodal Reasoning LLMs (LaViDa-R1), Diffusion language models (dLLMs), World Modeling for Agents",
+      "email": "adityag@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://grover-group.github.io/dgm-win22/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MINT Group",
+      "funding": null,
+      "sample_publications": [
+        "LaViDa-R1: A multimodal, general-purpose reasoning dLLM (2026, Venue Unverified)",
+        "MobileWorldBench: Towards Semantic World Modeling For Mobile Agents (2025, arXiv)",
+        "On-Policy Self-Distillation (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://samueli.ucla.edu/new-faculty-2020-21/",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/26807/26579"
+      ]
+    },
+    {
+      "name": "Yizhou Sun",
+      "department": "Computer Science",
+      "research_focus": "Knowledge Graph Reasoning + LLMs (OREO-LM), Structure Guided Prompting, Graph Neural Networks",
+      "email": "yzsun@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~yzsun/",
+      "google_scholar": "https://openreview.net/profile?id=~Yizhou_Sun1",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated Ph.D. students; apply by December 2026 deadline for Fall 2027 entry",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award, Amazon Research Award",
+      "sample_publications": [
+        "Structure Guided Prompt: Instructing Large Language Model in Multi-Step Reasoning by Exploring Graph Structure of the Text (2024, EMNLP)",
+        "Empowering Language Models with Knowledge Graph Reasoning for Open-Domain Question Answering (2022, EMNLP)",
+        "Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.cs.ucla.edu/~yzsun/",
+        "https://samueli.ucla.edu/people/yizhou-sun/"
+      ]
+    },
+    {
+      "name": "Cho-Jui Hsieh",
+      "department": "Computer Science",
+      "research_focus": "Optimizers for LLM training, adversarial robustness, model compression, scalable machine learning algorithms",
+      "email": "chohsieh@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~chohsieh/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCLA Computational Machine Learning Lab",
+      "funding": "NSF CAREER Award, Google Research Scholar Award",
+      "sample_publications": [
+        "Adversarial Robustness for Machine Learning (2022, Academic Press / Venue Unverified)",
+        "Optimizers for Large Language Model Training (2026, Conference Tutorial / Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.cs.ucla.edu/~chohsieh/",
+        "https://samueli.ucla.edu/people/cho-jui-hsieh/"
+      ]
+    },
+    {
+      "name": "Yuchen Cui",
+      "department": "Computer Science",
+      "research_focus": "Interactive Robot Learning, Vision-Language models for robotics, gesture-informed NLP, non-expert human teaching",
+      "email": "yuchencui@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuchencui.cc/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for self-motivated graduate and undergraduate students; apply by December 2026 deadline for Fall 2027 entry",
+      "lab_or_projects": "UCLA Robot Intelligence Lab",
+      "funding": null,
+      "sample_publications": [
+        "Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections (2024, ICRA)",
+        "Gesture-Informed Robot Assistance via Foundation Model (2023, CoRL)",
+        "HYDRA: Hybrid Robot Actions for Imitation Learning (2023, CoRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yuchencui.cc/",
+        "https://samueli.ucla.edu/people/yuchen-cui/"
+      ]
+    },
+    {
+      "name": "Wei Wang",
+      "department": "Computer Science; joint appointment with Computational Medicine",
+      "research_focus": "LLMs for science, Medical NLP, Big data analytics, Bioinformatics",
+      "email": "weiwang@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~weiwang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCLA Scalable Analytics Institute (ScAi)",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE (2026, ICLR)",
+        "Low-resource field extractions from multi-modal documents with LLMs (2024, Microsoft AI R&D / Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://web.cs.ucla.edu/~weiwang/",
+        "https://compmed.ucla.edu/profile/wang-wei"
+      ]
+    },
+    {
+      "name": "Xiaowu Dai",
+      "department": "Statistics and Data Science; joint appointment with Biostatistics",
+      "research_focus": "LLM Mechanism design, Peer Elicitation Games (PEG) for LLM alignment, economics and machine learning",
+      "email": "daix@ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.xiaowudai.org/",
+      "google_scholar": "https://openreview.net/profile?id=~Xiaowu_Dai1",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — UCLA graduate students and visitors interested in ML, mechanism design, or biostatistics; apply by December 2026 deadline for Fall 2027 entry",
+      "lab_or_projects": "UCLA SCALE (Statistics, Computing, Algorithms, Learning, and Economics) Lab",
+      "funding": "NIH grant for diabetes research using AI (2025), Hellman Fellows Award",
+      "sample_publications": [
+        "Peer Elicitation Games: Aligning LLMs via Truthful Peer Evaluation (2025, Venue Unverified)",
+        "Competitive Multi-Agent Delegation for LLM Reasoning (2026, Submitted to ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Stats/Data Science and Biostatistics. Focus is ML/AI-facing with ICLR submissions.",
+      "sources": [
+        "https://www.xiaowudai.org/",
+        "https://ph.ucla.edu/about/faculty-staff-directory/xiaowu-dai"
+      ]
+    },
+    {
+      "name": "J.D. Zamfirescu-Pereira",
+      "department": "Computer Science",
+      "research_focus": "HCI (Human-Computer Interaction)+AI, LLM prompts, AI assistants for CS education, LLM-supported programming",
+      "email": "zamfi@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zamfi.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=CUlYaZ8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students this cycle, apply to UCLA CS by the December 2026 deadline for Fall 2027 entry",
+      "lab_or_projects": "Berkeley 61A TA-bot deployment",
+      "funding": "Google PhD Fellowship (2024)",
+      "sample_publications": [
+        "Beyond Code Generation: LLM-supported Exploration of the Program Design Space (2025, CHI)",
+        "Why Johnny Can't Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts (2023, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://zamfi.net/",
+        "https://samueli.ucla.edu/people/j-d-zamfirescu-pereira/"
+      ]
+    },
+    {
+      "name": "Eunice Jun",
+      "department": "Computer Science",
+      "research_focus": "HCI, LLM-supported programming, Code Generation, visual dataflow programming with LLMs",
+      "email": "emjun@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ucla-cdl.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=zye0juoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computation & Discovery Lab",
+      "funding": "NSF Graduate Research Fellowship",
+      "sample_publications": [
+        "Beyond Code Generation: LLM-supported Exploration of the Program Design Space (2025, CHI)",
+        "Flowco: Mixed-Initiative Authoring of Reliable End-to-End Data Analyses via Dataflow Graphs and LLMs (2025, UIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://samueli.ucla.edu/people/eunice-jun/",
+        "https://ucla-cdl.org/"
+      ]
+    },
+    {
+      "name": "Idan Blank",
+      "department": "Psychology; joint appointment with Linguistics",
+      "research_focus": "NLP comprehension in LLMs vs humans, syntactic/semantic evaluation of LLMs, neurolinguistics",
+      "email": "iblank@psych.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.blanklanglab.com/team",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BlankLangLab",
+      "funding": null,
+      "sample_publications": [
+        "Understanding 'Understanding' In Large Language Models (2026, UCLA Linguistics Colloquium)",
+        "The neural architecture of language: Integrative modeling converges on predictive processing (2021, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Psychology and Linguistics. Retained due to Computational Linguistics/NLP focus bridging human brains and large language models.",
+      "sources": [
+        "https://linguistics.ucla.edu/person/idan-blank/",
+        "https://www.psych.ucla.edu/faculty-page/iblank/"
+      ]
+    },
+    {
+      "name": "Tim Hunter",
+      "department": "Linguistics",
+      "research_focus": "Computational linguistics, generative syntax vs LLM learning capacities, parsing",
+      "email": "timhunter@ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://timhunter.humspace.ucla.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=7R0p9mYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Do Not Compare Impossible Languages with Constituency-based Ones (2025, Venue Unverified)",
+        "Extracting structure from an LLM - how to improve on surprisal-based models of Human Language Processing (2025, Venue Unverified)",
+        "Noise-tolerant learning as selection among deterministic grammatical hypotheses (2023, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://timhunter.humspace.ucla.edu/",
+        "https://linguistics.ucla.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Eran Halperin",
+      "department": "Computer Science; joint appointments in Computational Medicine, Anesthesiology, Human Genetics",
+      "research_focus": "BioNLP (Biomedical Natural Language Processing), Adapting GPT architecture for disease prediction using EHR (Electronic Health Records) data, medical machine learning",
+      "email": "ehalperin@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://compmed.ucla.edu/profile/halperin-eran",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Halperin's Lab",
+      "funding": null,
+      "sample_publications": [
+        "Challenges and Advances in Disease Prediction Across Medical Data Modalities (2025, NYU Colloquium)",
+        "A deep learning model for automated identification of age-related macular degeneration atrophy (2026, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments across CS and medical departments.",
+      "sources": [
+        "https://compmed.ucla.edu/profile/halperin-eran",
+        "https://medschool.ucla.edu/people/eran-halperin-phd"
+      ]
+    },
+    {
+      "name": "Miryung Kim",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering for AI, LLM-based test generation, automated testing and debugging",
+      "email": "miryung@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.cs.ucla.edu/~miryung/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Engineering and Analysis Laboratory",
+      "funding": "Amazon Scholar, ONR grant",
+      "sample_publications": [
+        "Palm: Path-aware LLM-based Test Generation with Comprehension (2026, ICSE)",
+        "Happiness U-Curve: Navigating the AI Validation Bottleneck with Conformance Testing and Proof-Engineering (2026, PLDI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://web.cs.ucla.edu/~miryung/",
+        "https://samueli.ucla.edu/people/miryung-kim/"
+      ]
+    },
+    {
+      "name": "Mani Srivastava",
+      "department": "Electrical and Computer Engineering; joint appointment with Computer Science",
+      "research_focus": "Embedded AI, Multimodal Deep Learning, Human-cyber-physical systems",
+      "email": "mbs@ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.nesl.ucla.edu",
+      "google_scholar": "https://scholar.google.pt/citations?user=X2Qs7XYAAAAJ&hl=pt-PT",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "ADMN: Adaptive Depth Multimodal Network (2025, Venue Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment in ECE and CS.",
+      "sources": [
+        "https://www.ee.ucla.edu/mani-srivastava/",
+        "https://samueli.ucla.edu/people/mani-srivastava/"
+      ]
+    },
+    {
+      "name": "Demetri Terzopoulos",
+      "department": "Computer Science",
+      "research_focus": "Medical Image Analysis, Vision Meets Cognition, Natural Language Person Retrieval",
+      "email": "dt@cs.ucla.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://web.cs.ucla.edu/~dt/",
+      "google_scholar": "https://scholar.google.com/citations?user=pKuBFaQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/85/4738",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCLA Computer Graphics & Vision Group",
+      "funding": null,
+      "sample_publications": [
+        "Attention-based natural language person retrieval (2017, CVPRW)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Research spans deeply into graphics and vision, but has some legacy applied NLP retrieval works.",
+      "sources": [
+        "http://web.cs.ucla.edu/~dt/",
+        "https://samueli.ucla.edu/people/demetri-terzopoulos/"
+      ]
+    }
+  ]
+}

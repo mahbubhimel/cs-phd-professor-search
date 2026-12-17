@@ -1,0 +1,372 @@
+{
+  "university": "University of Texas, Austin",
+  "short_name": "UT Austin",
+  "country": "United States",
+  "domain": "utexas.edu",
+  "us_news_cs_rank": 7,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Elias Stengel-Eskin",
+      "department": "Department of Computer Science",
+      "research_focus": "Multi-agent communication and collaboration, language grounding, reasoning with LLMs, AI agents",
+      "email": "esteng@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://esteng.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website instructs students looking to get in touch to see his page for details",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "DataEnvGym: Data Generation Agents in Teacher Environments with Student Feedback (2025, ICLR)",
+        "LACIE: Listener-Aware Finetuning for Confidence Calibration in Large Language Models (2024, NeurIPS)",
+        "ReGAL: Refactoring Programs to Discover Generalizable Abstractions (2024, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UT Austin in Fall 2025.",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/elias-stengel-eskin",
+        "https://esteng.github.io/"
+      ]
+    },
+    {
+      "name": "Jessy Li",
+      "department": "Department of Linguistics; Joint appointment: Department of Computer Science",
+      "research_focus": "Discourse processing, Natural Language Generation, Pragmatics and Alignment, Language and Code",
+      "email": "jessy@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jessyli.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NSF-Simons AI Institute for Cosmic Origins (CosmicAI) — AI Lead for Explorable Universe Research Group",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "QUDSim (2025, COLM)",
+        "QSalience (2024, EMNLP)",
+        "EvalAgent (2025, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/jessy-li",
+        "https://jessyli.com/"
+      ]
+    },
+    {
+      "name": "Swarat Chaudhuri",
+      "department": "Department of Computer Science",
+      "research_focus": "Neurosymbolic program synthesis, AI-aided formal reasoning using LLMs, formal theorem-proving, LLMs for mathematical exploration",
+      "email": "swarat@cs.utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.utexas.edu/~swarat/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vellum — an open-source framework using LLMs as planners for formal reasoning",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Abstraction and Evolution with Large Language Models (2024, Workshop)",
+        "COPRA: A Language-Agent Approach to Formal Theorem-Proving (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds a dual role as Research Scientist at Google DeepMind. | email added manually; verify",
+      "sources": [
+        "https://mathai2025.github.io/speakers/",
+        "https://www.cs.utexas.edu/~swarat/pubs/ns-handbook-2025.pdf"
+      ]
+    },
+    {
+      "name": "Mingyuan Zhou",
+      "department": "Department of Statistics and Data Sciences; Joint appointment: Department of Computer Science",
+      "research_focus": "Diffusion language models, generative AI, LLM reinforcement fine-tuning, sequence generation, deep generative models",
+      "email": "mingyuan.zhou@mccombs.utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mingyuanzhou.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF (Collaborative Research: III: Medium: Conditional Transport: Theory, Methods, Computation, and Applications; Accelerating Diffusion Probabilistic Models), NIH (Probabilistic Multiscale Modeling of the Tumor Microenvironment), TACC (Texas Advanced Computing Center - Computing Support), Apple (Gift Fund), Microsoft (Financial/Computing Support), and Google (Financial/Computing Support)",
+      "sample_publications": [
+        "DLM-One: Diffusion Language Models for One-Step Sequence Generation (2026, ICLR Submission)",
+        "Self-augmented preference optimization: Off-policy paradigms for language model alignment (2024, ArXiv)",
+        "Diffusion-RPO: Aligning diffusion models through relative preference optimization (2024, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently working full time at Microsoft AI while maintaining his faculty position at UT Austin.",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/mingyuan-zhou",
+        "https://mingyuanzhou.github.io/"
+      ]
+    },
+    {
+      "name": "Joydeep Ghosh",
+      "department": "Department of Electrical & Computer Engineering",
+      "research_focus": "Multi-Agent Collaboration, LLMs for recommendation systems, Goal-Conditioned Supervised Learning for LLM fine-tuning, clinical NLP",
+      "email": "jghosh@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "OMAC: A Broad Optimization Framework for LLM-Based Multi-Agent Collaboration (2026, ICLR Submission)",
+        "Goal-Conditioned Supervised Learning for LLM Fine-Tuning (2026, ArXiv)",
+        "A Multi-Stage Large Language Model Framework for Extracting Suicide-Related Social Determinants of Health (2025, Nature Communications Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "None | email added manually; verify",
+      "sources": [
+        "https://openreview.net/forum?id=AVCAUmb1aK",
+        "https://pubmed.ncbi.nlm.nih.gov/41023090/"
+      ]
+    },
+    {
+      "name": "Yizhong Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Large language models, instruction tuning, synthetic data generation, open language models, RLVR (Reinforcement Learning with Verifiable Rewards)",
+      "email": "yizhongw@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yizhong-wang.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Tülu 3: Pushing Frontiers in Open Language Model Post-Training (2025, COLM)",
+        "Fine-Grained Hallucination Detection and Editing for Language Models (2024, COLM)",
+        "OLMo: Accelerating the Science of Language Models (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor joining UT Austin in 2026. | email added manually; verify",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/yizhong-wang",
+        "https://yizhong-wang.com/"
+      ]
+    },
+    {
+      "name": "Leqi Liu",
+      "department": "Department of Information, Risk, and Operations Management",
+      "research_focus": "Large language models, safety and alignment, Personalized RLHF (Reinforcement Learning from Human Feedback), causal inference, human-centered machine intelligence",
+      "email": "leqiliu@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.humain-lab.ai/people",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Her department is recruiting for a fully-funded Ph.D. position on Use-Inspired AI in Fall 2026.",
+      "lab_or_projects": "HUman-centered MAchine INtelligence (HUMAIN) Lab — building controllable machine intelligence",
+      "funding": null,
+      "sample_publications": [
+        "Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models (2025, GenAI4Health)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core member of the UT Machine Learning Laboratory.",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/leqi-liu",
+        "https://www.humain-lab.ai/people"
+      ]
+    },
+    {
+      "name": "Jiaxin Pei",
+      "department": "School of Information",
+      "research_focus": "Economics of AI Agents, Collaborative Agents, AI-native Organizations, Evaluation and Governance of Frontier AI Systems, Large Language Models",
+      "email": "jiaxinpei@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiaxin-pei.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes 'If you are interested in working with me, please check out this page' on his lab page.",
+      "lab_or_projects": "POTATO — open-source data labeling system",
+      "funding": null,
+      "sample_publications": [
+        "AI Agents and the Future of Deliberation: Designing Human-AI Collaboration for Democratic Dialogue (2026, CHI EA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor joining UT Austin in Fall 2026. | email added manually; verify",
+      "sources": [
+        "https://jiaxin-pei.github.io/",
+        "https://oro.open.ac.uk/109779/1/109779.pdf"
+      ]
+    },
+    {
+      "name": "Zhangyang \"Atlas\" Wang",
+      "department": "Department of Electrical and Computer Engineering; Joint appointment: Department of Computer Science",
+      "research_focus": "Efficient LLM inference, memory and KV cache (Key-Value cache) optimization for LLMs (H2O, Q-Hitter), generative AI algorithms",
+      "email": "atlaswang@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vita-group.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "VITA Group — pursuing cutting-edge research spanning the theoretical foundations to practical applications of machine learning, focusing on efficient, scalable, and robust ML algorithms",
+      "funding": "NSF (CAREER Award, TILOS AI Institute, and 10+ total grants), DARPA (Defense Advanced Research Projects Agency - 5 grants), ARL (Army Research Laboratory - 3 grants), ARO (Army Research Office - 2 grants), IARPA (Intelligence Advanced Research Projects Activity - contract 140D0423C0076), DOE (Department of Energy), ONR (Office of Naval Research - grant N00014-23-1-2526)",
+      "sample_publications": [
+        "Efficient Generative Inference by Heavy Hitters and Beyond (2024, ICTERI Abstract)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently on leave (since May 2024) serving as Research Director for XTX Markets but still maintains endowed faculty status at UT Austin. | email added manually; verify",
+      "sources": [
+        "https://ece.utexas.edu/people/faculty/atlas-wang",
+        "https://icteri.org/icteri-2024/speaker/atlas-wang/"
+      ]
+    },
+    {
+      "name": "Chenfeng Xu",
+      "department": "Department of Computer Science",
+      "research_focus": "Efficient machine learning, generative AI systems, robotics, vision-language architectures",
+      "email": "xuchenfeng@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.chenfengx.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=RpqvaTUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Visual transformers: Where do transformers really belong in vision models? (2021, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming tenure-track Assistant Professor. | email added manually; verify",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/chenfeng-xu",
+        "https://www.chenfengx.com/"
+      ]
+    },
+    {
+      "name": "Noah Golowich",
+      "department": "Department of Computer Science",
+      "research_focus": "Theoretical foundations of AI, parallel reasoning in language model inference, reinforcement learning theory",
+      "email": "nzg@cs.utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://noahgol.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Understanding Parallel Reasoning in Language Model Inference (2026, Seminar)",
+        "The Role of Inherent Bellman Error in Offline Reinforcement Learning with Linear Function Approximation (2024, RLC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined CS department in 2026. | email added manually; verify",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/noah-golowich",
+        "https://noahgol.github.io/"
+      ]
+    },
+    {
+      "name": "Abhijit Mishra",
+      "department": "School of Information",
+      "research_focus": "Multimodal AI, cognitive NLP, EEG-language modeling, reliable and human-centered AI, Agentic RAG (Retrieval-Augmented Generation)",
+      "email": "abhijitmishra@utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://abhijitmishra.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=bcbJ0jQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SYNAPSE: Neuro-symbolic visual thought-to-text decoding (2026, ArXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Assistant Professor of Practice.",
+      "sources": [
+        "https://abhijitmishra.github.io/",
+        "https://ischool.utexas.edu/sites/default/files/syllabi/I310D_HCDS_Fall_2024_Syllabus_0.pdf"
+      ]
+    },
+    {
+      "name": "Raymond J. Mooney",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine learning, natural language processing, plan-based narrative understanding (answering 'why' questions), plan understanding using LLMs",
+      "email": "mooney@cs.utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.utexas.edu/~mooney/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UT Artificial Intelligence Laboratory (Director)",
+      "funding": null,
+      "sample_publications": [
+        "CAT-BENCH: Benchmarking Language Model Understanding of Causal and Temporal Dependencies in Plans (2024, EMNLP)",
+        "Compositional Instruction Following with Language Models and Reinforcement Learning (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Veteran NLP researcher. Retained due to recent active benchmarking/LLM evaluation work.",
+      "sources": [
+        "https://experts.utexas.edu/raymond_mooney",
+        "https://www.cs.utexas.edu/~ai-lab/lab-view.php?LabID=3"
+      ]
+    },
+    {
+      "name": "Fatma Tarlaci",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural language understanding, Large Language Models, Vision-Language Models, AI Safety, Embodied intelligence",
+      "email": "ftarlaci@cs.utexas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fatmatarlaci.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Adjunct Assistant Professor. Concurrently serves as CTO in industry. | email added manually; verify",
+      "sources": [
+        "https://www.cs.utexas.edu/people/faculty-researchers/fatma-tarlaci",
+        "https://fatmatarlaci.wordpress.com/bio/"
+      ]
+    }
+  ]
+}

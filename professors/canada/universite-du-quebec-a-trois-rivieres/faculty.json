@@ -1,0 +1,273 @@
+{
+  "university": "Université du Québec à Trois-Rivières",
+  "short_name": "UQTR",
+  "country": "Canada",
+  "domain": "uqtr.ca",
+  "collected": "2026-07-02",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Jean-Sébastien Dessureault",
+      "department": "Département de mathématiques et d'informatique / Département de génie électrique et génie informatique",
+      "research_focus": "Agentic AI, Large Language Models (LLMs), Quantum AI, NLP interfaces for ML frameworks",
+      "email": "jean-sebastien.dessureault@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=95519",
+      "google_scholar": "https://scholar.google.com/citations?user=hzQlsdEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting master's and PhD students for 'L'intelligence artificielle / les grands modèles de langage' and 'les agents d'IA' (requires GPA > 3.2/4.3)",
+      "lab_or_projects": "Laboratoire INSTINT and LSSI — Designing intelligent agents capable of interacting and making decisions in geopolitical simulations",
+      "funding": null,
+      "sample_publications": [
+        "The ethics of creating artificial superintelligence: a global risk perspective (2025, AI and Ethics)",
+        "Ethical impacts of a NLP-based ML framework: the case of AI2 (2025, AI and Ethics)",
+        "AI2: a novel explainable machine learning framework using an NLP interface (2023, ICMLT)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly relevant. Explicitly recruiting for LLM/Agentic AI in the current cycle.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=95519",
+        "https://scholar.google.com/citations?user=hzQlsdEAAAAJ",
+        "https://iciss.org/is.html"
+      ]
+    },
+    {
+      "name": "Fadel Touré",
+      "department": "Département de mathématiques et d'informatique",
+      "research_focus": "Code Generation, Large Language Models (LLMs), Software Defect Prediction, Deep Learning",
+      "email": "Fadel.Toure@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=380384",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/46/7541.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "From Scenario to Code: Structured Prompting for LLM-Based Unit Test Generation (2026, Conference)",
+        "Software Defects Prediction: Source Code Is All You Need (2025, Conference Paper)",
+        "Fragments Adjacency Prediction: A Contour Based Approach Using Transformer Models with Rotary Positional Encoding (2025, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Published at least 3 applied LLM/Deep Learning papers since 2025 focusing on code generation and defect prediction. Serves as Section Head of Computer Science.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=380384",
+        "https://www.researchgate.net/profile/Fadel-Toure"
+      ]
+    },
+    {
+      "name": "Ismaïl Biskri",
+      "department": "Département de mathématiques et d'informatique",
+      "research_focus": "Natural Language Processing (NLP), Text-Mining, Semantics, Information Extraction",
+      "email": "Ismail.Biskri@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=5315",
+      "google_scholar": "https://scholar.google.com/citations?user=KM-__ftviCIC",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratoire d'Intelligence Artificielle Appliquée (LI2A) — Director",
+      "funding": null,
+      "sample_publications": [
+        "Using Association Rules Mining for Retrieving Genre-Specific Music Files (Unverified Year, Scholar)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Director of LI2A. Currently organizing the Semantic, Logics, Information Extraction and AI (SLIE) track at the Florida AI Research Society (FLAIRS) 2026 conference.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=5315",
+        "https://scholar.google.com/citations?user=KM-__ftviCIC"
+      ]
+    },
+    {
+      "name": "Mohamed Dahmane",
+      "department": "Département de mathématiques et d'informatique",
+      "research_focus": "Computer Vision, Deepfake detection, Multimodal change detection, Applied NLP sentiment analysis",
+      "email": "Mohamed.Dahmane2@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://loop.frontiersin.org/people/2210967/bio",
+      "google_scholar": "https://scholar.google.com/citations?user=5uB4wXYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Multimodal change detection in remote sensing images using an unsupervised pixel pairwise-based Markov random field model (2019, IEEE Transactions on Image Processing)",
+        "Emotion recognition using dynamic grid-based HoG features (2011, IEEE FG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UQTR in 2025 as a regular professor after 10 years of experience as an image and video analysis specialist at the Computer Research Institute of Montreal (CRIM). Highly active with 41+ publications, over 2,500 citations, and Tier A venues like IEEE Transactions on Image Processing.",
+      "sources": [
+        "https://scholar.google.com/citations?user=5uB4wXYAAAAJ",
+        "https://loop.frontiersin.org/people/2210967/bio",
+        "https://oraprdnt.uqtr.uquebec.ca/portail/gscw031?owa_no_site=1645&owa_no_fiche=74"
+      ]
+    },
+    {
+      "name": "Miloud Bagaa",
+      "department": "Département de génie électrique et génie informatique",
+      "research_focus": "6G Networks, Cloud Edge Computing Continuum, Large Language Models (LLMs) orchestration, Multi-Agent Deep Reinforcement Learning",
+      "email": "Miloud.Bagaa@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=843238",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/00/2807",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OC-CCEI — Leveraging AI, LLMs, and Multi-Agent Systems for 6G network orchestration and observability",
+      "funding": "Chaire de recherche UQTR Émergence en orchestration cognitive pour un continuum intelligent de l'infonuagique (OC-CCEI)",
+      "sample_publications": [
+        "Privacy-Preserving Offloading for Large Language Models in 6G Vehicular Networks (2025, arXiv)",
+        "A Multi-Objective Framework for Power-Aware Scheduling in Kubernetes (2025, IEEE Transactions on Network and Service Management)",
+        "Multi-Agent Deep Reinforcement Learning to Enable Dynamic TDD in a Multi-Cell Environment (2023, IEEE Transactions on Mobile Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies LLMs and deep learning extensively for 6G telecommunications infrastructure orchestration. Holds the UQTR Research Chair in Cognitive Orchestration for an Intelligent Cloud Computing Continuum (OC-CCEI).",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=843238",
+        "https://dblp.org/pid/00/2807",
+        "https://vingt55.ca/quatre-nouvelles-chaires-de-recherche-emergence-presentees-a-luqtr/"
+      ]
+    },
+    {
+      "name": "Usef Faghihi",
+      "department": "Département de mathématiques et d'informatique",
+      "research_focus": "Cognitive architectures, Causal reasoning, Deep Learning, Transformer models (Big Bird), Artificial Intelligence",
+      "email": "Usef.Faghihi@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=748487",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Integrating fuzzy logic rules with deep learning algorithms like the Big Bird transformer",
+      "funding": null,
+      "sample_publications": [
+        "Software Defects Prediction: Source Code Is All You Need (2025, Conference Paper)",
+        "Probabilistic Variational Causal Effect as A new Theory for Causal Reasoning (2022, arXiv)",
+        "From Association to Reasoning, an Alternative to Pearl's Causal Reasoning (2020, AAAI-FLAIRS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with Fadel Touré on applied LLMs. Also an associate researcher at the Research Center of the Montreal University Institute of Mental Health (CR-IUSMM) applying causal inference and deep learning to digital health.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=748487",
+        "https://criusmm.ciusss-estmtl.gouv.qc.ca/fr/chercheur/usef-faghihi"
+      ]
+    },
+    {
+      "name": "Éric André Poirier",
+      "department": "Département de langues modernes et traduction / Laboratoire d'Intelligence Artificielle Appliquée (LI2A)",
+      "research_focus": "Natural Language Processing (NLP), Machine Translation, LLMs for translation evaluation, Computational Phraseology",
+      "email": "Eric.Poirier@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=594855",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PML algorithm — Precision in Lexical Words leveraging advances in large language models (LLMs) developed in Python",
+      "funding": null,
+      "sample_publications": [
+        "Decoding Complexity: A Mathematical Framework for Enhanced Translation Comprehension (2024, 37th International FLAIRS Conference)",
+        "L'outil Ultrad de La Presse Canadienne : la traduction automatique dans un contexte journalistique (2023, TTR)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment. Primary department is Translation, but is a regular member of the Applied AI lab (LI2A) where he develops computational/LLM-based translation algorithms.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=594855",
+        "https://orcid.org/0000-0002-6914-338X"
+      ]
+    },
+    {
+      "name": "Daniel Massicotte",
+      "department": "Département de génie électrique et génie informatique",
+      "research_focus": "Machine Learning, Deep Learning, NLP interfaces for AI frameworks, Signal processing",
+      "email": "daniel.massicotte@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=2965",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratory of Signal and Systems Integration (LSSI)",
+      "funding": "Head of Research Chair on Signal and intelligent high-performance systems",
+      "sample_publications": [
+        "AI2: a novel explainable machine learning framework using an NLP interface (2023, ICMLT)",
+        "DPDR: A Novel Machine Learning Method for the Decision Process for Dimensionality Reduction (2023, SN Computer Science)",
+        "Machine Learning-Aided RF Circuit and Antenna Design: A Review on Emerging Trends and Techniques (2026, IEEE Journal of Selected Topics in Electromagnetics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Included due to co-authorship with Jean-Sébastien Dessureault on NLP-based AI frameworks.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=2965",
+        "https://sciprofiles.com/profile/765254"
+      ]
+    },
+    {
+      "name": "Hamidou Tembine",
+      "department": "Département de génie électrique et génie informatique",
+      "research_focus": "Game theory, Multi-agent machine intelligence, Deep Learning, Textless Audio & Visual Machine Intelligence",
+      "email": "Hamidou.Tembine@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=880081",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Learning and Game Theory Laboratory (L&G Lab)",
+      "funding": null,
+      "sample_publications": [
+        "Distributed Strategic Learning for Wireless Engineers (2012, CRC Press)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Legacy/borderline — applied domain. Core focus is game theory, but active in multi-agent machine intelligence and deep learning.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=880081",
+        "https://www.researchgate.net/profile/Hamidou-Tembine"
+      ]
+    },
+    {
+      "name": "Clayton Peterson",
+      "department": "Département de Philosophie et arts / Laboratoire d'Intelligence Artificielle Appliquée (LI2A)",
+      "research_focus": "AI Ethics, Epistemology, Formal Philosophy",
+      "email": "Clayton.Peterson@uqtr.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=603302",
+      "google_scholar": "https://scholar.google.com/citations?user=ekaeuJcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratoire d'Intelligence Artificielle Appliquée (LI2A)",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment. Department is generally ineligible, but he holds a regular position in UQTR's named AI institute (LI2A). Retained as borderline for AI Safety/Ethics alignment.",
+      "sources": [
+        "https://oraprdnt.uqtr.uquebec.ca/portail/genw050r.page_perso?owa_no_personne=603302",
+        "https://scholar.google.com/citations?user=ekaeuJcAAAAJ"
+      ]
+    }
+  ]
+}

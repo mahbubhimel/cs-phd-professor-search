@@ -1,0 +1,339 @@
+{
+  "university": "University of Guelph",
+  "short_name": "Guelph",
+  "country": "Canada",
+  "domain": "uoguelph.ca",
+  "collected": "2026-07-02",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Graham Taylor",
+      "department": "School of Engineering",
+      "research_focus": "Generative modeling, multimodal representation learning across vision, DNA, and language, and the design of LLM-based agents as collaborators in research workflows. Utilizes state-space models (algorithms that compress and predict sequences over time, much like a reader anticipating the next word in a sentence based on context) applied to DNA sequence classification.",
+      "email": "gwtaylor@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.gwtaylor.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting; lab regularly intakes PhD students and recently onboarded new doctoral candidates for the Fall 2025/2026 cycle.",
+      "lab_or_projects": "BIOSCAN-1M/5M Insect Dataset (building the world's largest dataset combining DNA barcodes with images to monitor biodiversity); BugShot; ABC Global Center.",
+      "funding": "NSF/NSERC-funded Artificial Intelligence and Biodiversity Change (ABC) Global Center; CFI-IF WAM network (grant submitted); $50,000 USD unrestricted research gift from NVIDIA.",
+      "sample_publications": [
+        "TamperBench: Systematically Stress-Testing LLM Safety Under Fine-Tuning and Tampering (2026, Venue unverified)",
+        "Self-distilling intermediate layer representations to improve self-supervised visual learning (Year unverified, Venue unverified)",
+        "Contrastive learning across images, DNA barcodes, and taxonomic labels for zero-shot insect classification (Year unverified, Venue unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair, Vector Institute Faculty Member, and Academic Co-Director of CARE-AI.",
+      "sources": [
+        "https://www.gwtaylor.ca/",
+        "https://cifar.ca/cifarnews/2024/11/29/graham-taylor-vector-institute-using-ai-to-track-insect-biodiversity-loss-in-real-time/"
+      ]
+    },
+    {
+      "name": "Ali Dehghantanha",
+      "department": "School of Computer Science",
+      "research_focus": "Cybersecurity applications of LLMs, prompt injection defense, LLM jailbreak attacks, and federated LLM networks.",
+      "email": "adehghan@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://decentralizedsciencelab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — His lab displays a continuous pipeline of graduate researchers focused on AI security.",
+      "lab_or_projects": "Cyber Science Lab; decentralized LLM security frameworks.",
+      "funding": "Tier 2 Canada Research Chair (CRC) in Cybersecurity and Threat Intelligence.",
+      "sample_publications": [
+        "Persuasive Jailbreak Prompt Generation (2025, Venue unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://decentralizedsciencelab.com/"
+      ]
+    },
+    {
+      "name": "Minglun Gong",
+      "department": "School of Computer Science",
+      "research_focus": "Vision-Language Models (VLMs), multi-modal LLM adapters, and zero-shot learning guided by language models.",
+      "email": "minglun@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Active, though administrative duties as School Director may limit his direct supervisory bandwidth.",
+      "lab_or_projects": "Intersection of computer vision and NLP.",
+      "funding": "NSERC funded.",
+      "sample_publications": [
+        "Mma: Multi-modal adapter for vision-language models (2024, CVPR)",
+        "ExpressCount to enhance zero-shot object counting via deep language-guided learning (2024, Venue unverified)",
+        "Systematic Literature Review of Vision-Based Approaches to Outdoor Livestock Monitoring with Lessons from Wildlife Studies (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serves as the Director of the School of Computer Science.",
+      "sources": [
+        "https://www.uoguelph.ca/computing/people/minglun-gong"
+      ]
+    },
+    {
+      "name": "Wenjing Zhang",
+      "department": "School of Computer Science",
+      "research_focus": "Security, privacy, and fairness in Generative AI; prompt injection attacks on LLMs; privacy-preserving prompt engineering; detecting AI-generated code.",
+      "email": "wzhang25@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.aisecurity.uoguelph.ca/wenjing-zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively seeking highly motivated PhD and MSc students for Winter 2026 and Fall 2026.",
+      "lab_or_projects": "AI Security Lab; Detecting Vulnerabilities in AI Chatbots (probing AI chatbots through red-team style testing targeting OWASP LLM Top 10 vulnerabilities); Secure and Safe Generative AI.",
+      "funding": "Five-year NSERC Discovery Grant (2025-2030) for 'Enhancing Security, Privacy, and Fairness in Generative Artificial Intelligence (AI)'; NSERC Discovery Launch Supplement; Mitacs BSI Grant in partnership with 3Tenets Consulting.",
+      "sample_publications": [
+        "Neural Information Processing Systems (NeurIPS) publications on security and AI (Year unverified, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Professor who joined in August 2024.",
+      "sources": [
+        "https://www.uoguelph.ca/profile/wenjing-zhang",
+        "https://www.aisecurity.uoguelph.ca/wenjing-zhang/"
+      ]
+    },
+    {
+      "name": "Mihai Nica",
+      "department": "Department of Mathematics and Statistics",
+      "research_focus": "Deep learning theory, the infinite depth-and-width limits of neural networks, LLM unlearning, and the scaling properties of compound AI systems.",
+      "email": "nicam@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nicam.uoguelph.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — His graduate students frequently receive the prestigious Vector Scholarships in Artificial Intelligence.",
+      "lab_or_projects": null,
+      "funding": "NSERC funded.",
+      "sample_publications": [
+        "Are more llm calls all you need? towards the scaling properties of compound ai systems (2024, NeurIPS)",
+        "Dynamic Sparse Training with Structured Sparsity (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint CS-side appointment via CARE-AI / Vector Institute affiliation satisfies CS department eligibility.",
+      "sources": [
+        "https://nicam.uoguelph.ca/"
+      ]
+    },
+    {
+      "name": "Neil Bruce",
+      "department": "School of Computer Science",
+      "research_focus": "Vision-Language architectures, machine learning, and computational neuroscience.",
+      "email": "brucen@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://socs.uoguelph.ca/~brucen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly recruiting: 'I'm currently seeking graduate students and undergraduate project students'.",
+      "lab_or_projects": "SLVVA (Scalable Land Viability via Vision-Language Architecture), utilizing vision-language systems to classify land viability from remote sensing and satellite imagery for digital soil mapping.",
+      "funding": "NSERC Discovery Grants.",
+      "sample_publications": [
+        "SLVVA: Scalable Land Viability via Vision-Language Architecture (2024, Venue unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate.",
+      "sources": [
+        "https://socs.uoguelph.ca/~brucen/"
+      ]
+    },
+    {
+      "name": "Fattane Zarrinkalam",
+      "department": "School of Engineering",
+      "research_focus": "NLP, LLM-guided retrieval, multi-hop question answering, social media mining, and information retrieval.",
+      "email": "fzarrink@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.zarrinkalam.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — She explicitly states, 'I am hiring a PhD student to work on Social Information Retrieval'.",
+      "lab_or_projects": "Leveraging Large Language Models to Enhance Monitoring and Reporting in Meat Processing Facilities (using LLM-RAG systems to track critical control points and uphold food safety standards).",
+      "funding": "Lead Applicant on a 2025/2026 Ontario Agri-Food Innovation Alliance Tier 1 grant.",
+      "sample_publications": [
+        "From Hints to Answers: Uncertainty-Aware LLM-Guided Retrieval for Multi-Hop Question Answering (2026, Venue unverified)",
+        "Cause-Conditioned Multi-Task Learning for Answerable Question Suggestion in MRC (2026, Venue unverified)"
+      ],
+      "venue_tier": "A/B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.zarrinkalam.com/",
+        "https://www.uoguelph.ca/alliance/projects/leveraging-llm-monitoring-reporting-meat-processing"
+      ]
+    },
+    {
+      "name": "Luiza Antonie",
+      "department": "School of Computer Science",
+      "research_focus": "LLM integration into Security Operations Centers (SOC), text classification, and concept bottlenecks in pre-trained language models (concept bottlenecks refer to architectures that force models to predict high-level human-understandable concepts before making a final decision, operating like a doctor identifying specific symptoms before rendering a final diagnosis).",
+      "email": "lantonie@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=6drjCgkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "E-MANTRA, deploying LLMs to detect manipulation tactics such as corporate phishing and social engineering in Security Operations Centers.",
+      "funding": "NSERC Discovery Grant (2014); SSHRC Insight Grant (2017).",
+      "sample_publications": [
+        "E-MANTRA, a Large Language Model (LLM)-based framework... identifying manipulation tactics (2026, NDSS)",
+        "Interpreting pre-trained language models (2024, PAKDD)"
+      ],
+      "venue_tier": "A/B",
+      "activity": "active",
+      "notes": "NDSS stands for Network and Distributed System Security Symposium. PAKDD stands for Pacific-Asia Conference on Knowledge Discovery and Data Mining.",
+      "sources": [
+        "https://www.uoguelph.ca/profile/luiza-antonie",
+        "https://scholar.google.com/citations?user=6drjCgkAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Stacey Scott",
+      "department": "School of Computer Science",
+      "research_focus": "Human-Computer Interaction (HCI) interacting with LLMs, Vision-Language Models for precision agriculture, and collaborative AI tools.",
+      "email": "stacey.scott@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://csl.uwaterloo.ca/csl_members",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Despite her Dean appointment, her lab states: 'If you are a highly motivated student with expertise or interest in the areas of HCI... please contact the CSL Director'.",
+      "lab_or_projects": "Collaborative Systems Laboratory (CSL); SLVVA project utilizing vision-language systems for digital soil mapping.",
+      "funding": null,
+      "sample_publications": [
+        "SLVVA: Scalable Land Viability via Vision-Language Architecture (2024, Venue unverified)",
+        "Systematic Literature Review of Vision-Based Approaches to Outdoor Livestock Monitoring with Lessons from Wildlife Studies (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently serves as the Dean of the newly formed College of Computational, Mathematical, and Physical Sciences (CCMPS).",
+      "sources": [
+        "https://www.researchgate.net/profile/Stacey-Scott",
+        "https://csl.uwaterloo.ca/csl_members"
+      ]
+    },
+    {
+      "name": "Joshua August (Gus) Skorburg",
+      "department": "Department of Philosophy",
+      "research_focus": "AI Ethics, the bioethical implications of Multi-Modal AI, and the deployment of LLMs for clinical note generation.",
+      "email": "skorburg@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uoguelph.ca/profile/joshua-august-gus-skorburg",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am accepting new graduate students who are interested to work in any of the aforementioned areas'.",
+      "lab_or_projects": "Investigating Large Language Models for reducing documentation burdens in healthcare.",
+      "funding": "Holds active CARE-AI grants investigating whether Large Language Models can reduce documentation burdens in healthcare.",
+      "sample_publications": [
+        "Write on Paper, Wrong in Practice: Why LLMs Still Struggle with Writing Clinical Notes (2024/2025, American Psychologist)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Academic Co-Director of CARE-AI; leadership role grants joint standing satisfying CS/AI eligibility requirements.",
+      "sources": [
+        "https://www.uoguelph.ca/profile/joshua-august-gus-skorburg"
+      ]
+    },
+    {
+      "name": "Rozita Dara",
+      "department": "School of Computer Science",
+      "research_focus": "Applied NLP, text classification, data privacy using Large Language Models, and precision agriculture.",
+      "email": "drozita@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://drozita.socs.uoguelph.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=s4UEQXkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am now accepting MSc and PhD students'.",
+      "lab_or_projects": "Data Management and Privacy Governance Lab; AI 4 Food (focusing on AI implementation in agriculture, food systems, and data sovereignty).",
+      "funding": "Research Impact Leadership Chair, co-director of AI4Food; Ontario Agri-Food Innovation Alliance.",
+      "sample_publications": [
+        "Adaptable and Reliable Text Classification using Large Language Models (2024, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://drozita.socs.uoguelph.ca/",
+        "https://www.uoguelph.ca/profile/rozita-dara"
+      ]
+    },
+    {
+      "name": "Ritu Chaturvedi",
+      "department": "School of Computer Science",
+      "research_focus": "Applied LLMs for software engineering and financial text, e-commerce NLP, and text mining.",
+      "email": "chaturvr@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://socs.uoguelph.ca/~chaturvr/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Source Code Embeddings From LLMS for Educational Downstream Tasks (2026, Venue unverified)",
+        "Using Large Language Model to Generate ESG Report (Year unverified, Venue unverified)",
+        "Quarantine Quibbles: A Sentiment Analysis of COVID-19 Tweets (2020, IEEE IEMCON)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://socs.uoguelph.ca/~chaturvr/",
+        "https://www.uoguelph.ca/computing/people/ritu-chaturvedi"
+      ]
+    },
+    {
+      "name": "Fei Song",
+      "department": "School of Computer Science",
+      "research_focus": "Statistical Natural Language Processing, sentiment analysis, and traditional topic modeling utilizing Latent Dirichlet Allocation (LDA) - a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.",
+      "email": "fsong@uoguelph.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cis.uoguelph.ca/~fsong/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A General Language Model for Information Retrieval (Year unverified, Venue unverified)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Flagged as 'Legacy/borderline — verify manually.' Foundational information retrieval work is historically significant, but recent evidence of active LLM/VLM research in the current application cycle is lacking.",
+      "sources": [
+        "https://www.cis.uoguelph.ca/~fsong/"
+      ]
+    }
+  ]
+}

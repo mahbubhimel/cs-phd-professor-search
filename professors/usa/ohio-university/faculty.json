@@ -1,0 +1,224 @@
+{
+  "university": "Ohio University",
+  "short_name": "OHIO",
+  "country": "United States",
+  "domain": "ohio.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Ziyang Song",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Trustworthy LLMs in Healthcare, Generative AI for Biology, Time-series representation learning, Foundation Models for Longitudinal Health Data",
+      "email": "ziyangs@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ziyangs.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=7YcpCEwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring Ph.D. students and research interns interested in AI (LLMs, RL (Reinforcement Learning), Agents) and biomedical applications for Fall 2026 (cycle closed; presumed active for target Fall 2027 cycle)",
+      "lab_or_projects": "AI for Health - Developing trustworthy and translational biomedical LLMs",
+      "funding": "NVIDIA Academic Grant Program Award (Fall 2025)",
+      "sample_publications": [
+        "TimelyGPT: Extrapolatable Transformer Pre-training for Long-term Time-Series Forecasting in Healthcare (2025, Health Information Science and Systems / ACM BCB)",
+        "TrajGPT: Irregular Time-Series Representation Learning of Health Trajectory (2025, IEEE Journal of Biomedical and Health Informatics)",
+        "BiTimelyGPT: Bidirectional Generative Pre-training for Improving Healthcare Time-series Representation Learning (2024, MLHC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined OHIO in August 2025. Highly active in LLMs applied to healthcare.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/ziyangs",
+        "https://ziyangs.github.io/"
+      ]
+    },
+    {
+      "name": "Jundong Liu",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Generative AI, Human Language and Speech, Computer Vision, Medical Image Analysis, Neuromorphic Computing",
+      "email": "liuj1@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://media.cs.ohio.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Learning & Intelligent Systems Lab (LiSL) - Focuses on trustworthy generative AI and medical image analysis",
+      "funding": "NSF and NIH (SmartHealth Lab developing deep learning solutions)",
+      "sample_publications": [
+        "Three-stage hybrid spiking neural networks fine-tuning for speech enhancement (2025, Frontiers in Neuroscience)",
+        "Enforcing Graph Structures to Enhance Key Information Extraction in Document Analysis (2025, VISAPP)",
+        "Towards All-Time, All-Weather FOD (Foreign Object Debris) Detection Through Generative AI (2025, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint affiliation with Biomedical Engineering program.",
+      "sources": [
+        "http://media.cs.ohio.edu/people.html",
+        "https://www.ohio.edu/engineering/about/people/liuj1"
+      ]
+    },
+    {
+      "name": "Zhewei Wang",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Natural Language Processing, Deep Learning, Medical Image Analysis, Graph Networks for Document Analysis",
+      "email": "wangz1@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/ZheweiMedia",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Designing gadgets for foundation models / Inverse design for science",
+      "funding": null,
+      "sample_publications": [
+        "Enforcing Graph Structures to Enhance Key Information Extraction in Document Analysis (2025, VISAPP)",
+        "Three-stage hybrid spiking neural networks fine-tuning for speech enhancement (2025, Frontiers in Neuroscience)",
+        "Semi-Supervised Learning and Focal Masking for Vessel Segmentation in X-ray Coronary Angiography (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Visiting Assistant Professor in AI. PhD from Ohio University in 2020.",
+      "sources": [
+        "https://www.ohio.edu/engineering/wangz1",
+        "https://people.ohioinnovationexchange.org/27588-zhewei-wang"
+      ]
+    },
+    {
+      "name": "Trevor Bihl",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "LLM Analogical Reasoning, Autonomous Systems, Artificial Intelligence, Machine Learning",
+      "email": "bihlt@ohio.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ohio.edu/engineering/about/people/bihlt",
+      "website": "https://www.trevorbihl.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=zPYDKFoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/120/6483",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating reasoning and efficiency in Large Language Models",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating the Trade-off Between Analogical Reasoning Ability and Efficiency in Large Language Models (2025, IEEE Transactions on Cognitive and Developmental Systems)",
+        "Zero-shot Comparison of Large Language Models (LLMs) Reasoning Abilities on Long-text Analogies (2025, HICSS)",
+        "The Visual Analogs of Linguistic Concepts and Their Implications on Generative AI (2025, HICSS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Stocker Visiting Professor of AI. Email not explicitly listed on the provided university profile text, though username is bihlt.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/bihlt",
+        "https://scholar.google.com/citations?user=zPYDKFoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Chad Mourning",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Machine Learning for Meteorology, Aviation Safety, NLP for NOTAMs (Notice to Air Missions) Extraction, Generative AI for Aviation Software",
+      "email": "mourning@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visualization and Simulation Lab / Low Altitude Weather Network",
+      "funding": "NASA, Ohio Space Grant Consortium, Ohio Cyber Range Institute, FAA",
+      "sample_publications": [
+        "Extracting Information from NOTAMs (Notice to Air Missions) Using Named-Entity Recognition (2024, AIAA)",
+        "NATURAL LANGUAGE APPROACH TO REGRESSION TEST GENERATION IN AVIATION VERIFICATION SOFTWARE (2024, The Ohio Journal of Science)",
+        "A Turing Test for Beatmap Generation (2024, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Uses NLP and GenAI techniques largely for aviation safety and meteorological modeling.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/mourning",
+        "https://www.ohio.edu/experts/expert/chad-mourning"
+      ]
+    },
+    {
+      "name": "Ahmed Tanvir Mahdad",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Security and Privacy, Speech Privacy, Smart Device Security, AR/VR Authentication",
+      "email": "mahdad@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tanvirmahdad.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=kzSQsk4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for self-motivated Ph.D. students to join STUrDy Lab starting Fall 2026 (cycle closed; presumed active for target Fall 2027 cycle)",
+      "lab_or_projects": "Secure, Trustworthy, User-Centric Systems and Digital Identity Lab (STUrDy Lab)",
+      "funding": null,
+      "sample_publications": [
+        "Harnessing Vital Sign Vibration Harmonics for Effortless and Inbuilt XR (Extended Reality) User Authentication (2025, ACM CCS)",
+        "Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication (2025, ACM WWW)",
+        "Defending against Thru-barrier Stealthy Voice Attacks via Cross-Domain Sensing on Phoneme Sounds (2022, IEEE)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research intersects with speech/voice analysis and XR (Extended Reality). Joined Fall 2025.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/mahdad",
+        "https://tanvirmahdad.github.io/"
+      ]
+    },
+    {
+      "name": "Chang Liu",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Software Engineering, Generative AI for Game-Based Agents, 3D Immersive Learning Apps",
+      "email": "liuc@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative AI powering game-based agents (presented at WISE 2025 workshop)",
+      "funding": null,
+      "sample_publications": [
+        "Exploring Neuromorphic Computing for... (2026)",
+        "A Visual Analytic Tool (VIADS) to Assist the Hypothesis Generation Process in Clinical Research: Mixed Methods Usability Study (2023, JMIR Human Factors)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focus is primarily software engineering and immersive environments.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/liuc",
+        "https://www.ohio.edu/engineering/eecs/about/contact/people"
+      ]
+    },
+    {
+      "name": "Jim Goble",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Human Face Recognition, Bioinformatics, LLM Reasoning Analysis",
+      "email": "goble@ohio.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Evaluating the Trade-off Between Analogical Reasoning Ability and Efficiency in Large Language Models (2025, IEEE Transactions on Cognitive and Developmental Systems)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Assistant Professor of Instruction. Co-authors LLM papers with Trevor Bihl.",
+      "sources": [
+        "https://www.ohio.edu/engineering/about/people/goble",
+        "https://www.ohio.edu/engineering/eecs/about/contact/people"
+      ]
+    }
+  ]
+}

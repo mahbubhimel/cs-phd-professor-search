@@ -1,0 +1,244 @@
+{
+  "university": "Kansas State University",
+  "short_name": "K-State",
+  "country": "United States",
+  "domain": "k-state.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-28",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Doina Caragea",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, text analytics, crisis informatics (the study of information and technology use during disasters), Large Language Models for domain adaptation and scientific database curation",
+      "email": "dcaragea@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dcaragea.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=GuO4UhsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Open Scientific Databases — utilizing LLMs and zero-shot learning (machine learning where a model solves a task without receiving any prior training examples of that specific task) to automatically scrape and classify literature",
+      "funding": "National Science Foundation ($12M+ total funding as PI/co-PI), including current active grants: \"Develop State-of-the-art Artificial Intelligence Techniques for Academic and Industrial Applications\" (Peak Technologies, $82,706, 2023-2024) and \"RESEARCH-PGR: PlantTransform\" (NSF, $1.92M, 2023-2027)",
+      "sample_publications": [
+        "Leveraging Large Language Models for Automated Scalable Development of Open Scientific Databases (2026, arXiv)",
+        "Evaluating Large Language Models for Stance Detection on Financial Targets from SEC Filing Reports and Earnings Call Transcripts (2025, Preprint)",
+        "Twitter Mining for Disaster Response: A Domain Adaptation Approach (2017, ACM/IEEE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/caragea/",
+        "https://dcaragea.github.io/"
+      ]
+    },
+    {
+      "name": "Xiaolong Guo",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware security, formal verification, domain-specific applications of Large Language Models (LLMs) for hardware debug and software co-security",
+      "email": "guoxiaolong@ksu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.xiaolongguo.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=rhXJH8QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/13/10726-1.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hardware Phi-1.5B and LLM4SecHW — domain-specific LLMs tailored for semiconductor applications",
+      "funding": "NSF CAREER Award (2024) — Mitigating Security Risks with Large Language Models and Causality Inference; Kansas NSF EPSCoR (2023) — LLM4KSS: Large-language Models for Kansas Science",
+      "sample_publications": [
+        "Leveraging Large Language Models for Secure Hardware Verification and Analysis (2025, AsianHOST)",
+        "Integrating LLMs into the hardware debug domain (2024, TechRxiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.k-state.edu/about/people/faculty/guo/",
+        "https://www.xiaolongguo.org/"
+      ]
+    },
+    {
+      "name": "Eugene Vasserman",
+      "department": "Department of Computer Science",
+      "research_focus": "Cybersecurity, privacy, trustworthy machine learning, cyber-physical systems, and LLM-driven fuzzing frameworks for vulnerability detection",
+      "email": "eyv@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GtkhwmIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Cybersecurity and Trustworthy Systems",
+      "funding": "NSF CAREER Award (2013) for secure next-generation medical systems",
+      "sample_publications": [
+        "An LLM-Driven Fuzzing Framework for Detecting Logic Instruction Bugs in PLCs (2026, NDSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/vasserman/",
+        "https://scholar.google.com/citations?user=GtkhwmIAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pascal Hitzler",
+      "department": "Department of Computer Science",
+      "research_focus": "Neurosymbolic AI (AI that integrates neural networks' learning capabilities with symbolic logic's reasoning), Semantic Web (an extension of the World Wide Web allowing data to be shared and reused across applications via standardized formats and ontologies), Knowledge Graphs, integrating Large Language Models with structured background knowledge for explainability",
+      "email": "hitzler@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.ksu.edu/~hitzler/",
+      "google_scholar": "https://scholar.google.com/citations?user=EkwfQcMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Semantics Lab (DaSe Lab) / Center for Artificial Intelligence and Data Science (CAIDS)",
+      "funding": null,
+      "sample_publications": [
+        "Handbook on Neurosymbolic AI and Knowledge Graphs (2025, IOS Press)",
+        "Compendium of Neurosymbolic Artificial Intelligence (2023, IOS Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/hitzler/",
+        "https://ischool.illinois.edu/news-events/events/2025/10/01/ai-disruption-speaker-series-pascal-hitzler"
+      ]
+    },
+    {
+      "name": "Hongyu Wu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Smart grid operation, machine learning, cyber-physical security, and the application of Large Language Models (LLMs) for numeric anomaly detection in power systems",
+      "email": "hongyuwu@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.hongyuwu.net/project",
+      "google_scholar": "https://scholar.google.com/citations?user=-Co2A9IAAAAJ&hl=zh-CN",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting 3 Ph.D. RA/TA for 2026 Spring/Fall. Requires TOEFL or IELTS, no GRE. Email CV, Transcript, and Research Interests",
+      "lab_or_projects": "Wu Research Group — harnessing deep neural networks and machine learning mechanisms to bolster power system operations",
+      "funding": "U.S. Department of Defense's Office of Naval Research (> $300,000) for an all-electric ships cyber-physical test bed",
+      "sample_publications": [
+        "Evaluation of Large Language Models for Numeric Anomaly Detection in Power Systems (2025, arXiv)",
+        "An Exploratory Study of Body Measurements Prediction using Machine Learning and 3D Body Scans (2023, ITAA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.k-state.edu/about/people/faculty/wu/",
+        "https://www.hongyuwu.net/project"
+      ]
+    },
+    {
+      "name": "George Amariucai",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-based community surveys, LLMs for operational decision-making, zero-shot privacy utility tradeoffs using GPT-4",
+      "email": "amariucai@ksu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://traianamariucai.wixsite.com/amariucai/research",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PITS Lab — applied privacy, infrastructure resilience, and synthetic persona generation via LLMs",
+      "funding": null,
+      "sample_publications": [
+        "LLM-Based Community Surveys for Operational Decision Making in Interconnected Utility Infrastructures (2025, ASONAM)",
+        "Initial Exploration of Zero-Shot Privacy Utility Tradeoffs in Tabular Data Using GPT-4 (2024, IJCNN)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://traianamariucai.wixsite.com/amariucai/research",
+        "https://arxiv.org/html/2507.13577v1"
+      ]
+    },
+    {
+      "name": "Abhilekha Dalal",
+      "department": "Department of Computer Science",
+      "research_focus": "Explainable AI, neurosymbolic learning, concept induction (the process of automatically extracting abstract rules or categories from specific data examples) methods over background knowledge to explain hidden neuron activations",
+      "email": "adalal@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://abhilekha-dalal.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=41YgTS4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ConceptLens — real-time interpretation platform bridging deep learning and semantic web",
+      "funding": null,
+      "sample_publications": [
+        "Unmasking Biases and Reliability Concerns in Convolutional Neural Networks Analysis of Cancer Pathology Images (2026, Preprint)",
+        "Understanding CNN Hidden Neuron Activations using Concept Induction over Background Knowledge (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recently promoted to Research Assistant Professor in 2024",
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/dalal/",
+        "https://abhilekha-dalal.github.io/"
+      ]
+    },
+    {
+      "name": "Hande Küçük McGinty",
+      "department": "Department of Computer Science",
+      "research_focus": "Food and agriculture informatics, bio-ontologies, AI and machine learning for structuring scholarly knowledge and augmenting LLM capabilities",
+      "email": "hande@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.handemcginty.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=6N7LKgMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "KONCORDANT Lab — building concordant systems and ontologies for AI",
+      "funding": "National Science Foundation — Proto-OKN Education Gateway",
+      "sample_publications": [
+        "Charting the Future of Scholarly Knowledge with AI: A Community Perspective (2025)",
+        "An Ontology for Representing Curriculum and Learning Material (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy focus on knowledge graphs and ontologies interacting with LLMs.",
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/mcginty/",
+        "https://www.handemcginty.com/"
+      ]
+    },
+    {
+      "name": "William H. Hsu",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, information extraction, machine translation, neural question generation",
+      "email": "bhsu@k-state.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=JQoJRcIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lab for Knowledge Discovery in Databases (KDD Lab)",
+      "funding": null,
+      "sample_publications": [
+        "Constraints for Neural Question Generation in Privacy Policy Domain (2021, IJKE)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Heavy core NLP and deep learning background but limited visible recent LLM-specific first-author work beyond 2021.",
+      "sources": [
+        "https://www.cs.ksu.edu/about/people/faculty/hsu/",
+        "https://scholar.google.com/citations?user=JQoJRcIAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

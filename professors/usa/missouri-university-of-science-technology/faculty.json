@@ -1,0 +1,247 @@
+{
+  "university": "Missouri University of Science & Technology",
+  "short_name": "Missouri S&T",
+  "country": "United States",
+  "domain": "mst.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Shubham Chatterjee",
+      "department": "Department of Computer Science",
+      "research_focus": "Neural Information Retrieval, Conversational AI, Retrieval-Augmented Generation (RAG), Knowledge Graphs, Large Language Models",
+      "email": "shubham.chatterjee@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.mst.edu/schatterjee/",
+      "google_scholar": "https://scholar.google.com/citations?user=DdgpMIQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Shubham-Chatterjee/47321232",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab explicitly calls for prospective students to join and push the boundaries of Large Language Models and RAG.",
+      "lab_or_projects": "Intelligent Retrieval and Information Systems (IRIS) Group — Research sits at the convergence of IR, NLP, and LLMs, focusing on Retrieval-Augmented Generation (RAG).",
+      "funding": null,
+      "sample_publications": [
+        "QDER: Query-Specific Document and Entity Representations (2024, ECIR)",
+        "An Entity-Oriented Approach for Answering Topical Information Needs (Semantic Scholar)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in core NLP/LLM areas with a dedicated RAG lab.",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://sites.mst.edu/schatterjee/",
+        "https://sites.mst.edu/iris/"
+      ]
+    },
+    {
+      "name": "Suman Maity",
+      "department": "Department of Computer Science",
+      "research_focus": "Social Computing, Social NLP, Responsible Machine Learning, LLM-based factuality and counter narratives",
+      "email": "smaity@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.mst.edu/smaity/",
+      "google_scholar": "https://www.researchgate.net/profile/Suman-Maity",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-generated fact-based counter narratives for hate speech using LLM-based assessments and NLP evaluations.",
+      "funding": null,
+      "sample_publications": [
+        "Beyond Hate: Fact-Based Counter Narratives for Public Health and Digital Well-Being (2026, KC Bioinformatics / Seminar)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research frequently published in top venues like WWW, EMNLP, ACL, ICWSM.",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://sites.mst.edu/smaity/",
+        "https://www.kcbioinformatics.org/conference/speakers/suman-maity-phd/"
+      ]
+    },
+    {
+      "name": "Xiaowei Yu",
+      "department": "Department of Computer Science",
+      "research_focus": "Brain-inspired AI, Medical AI, Machine Learning, Large Language Models",
+      "email": "xych8@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shawey94.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Kc1FjToAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting 1-2 PhD students with full scholarships (TA/RA) for Medical AI and LLM research.",
+      "lab_or_projects": "Medical AI and computational neuroscience integrated with LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "DCMM-Transformer: Degree-Corrected Mixed-Membership Attention for Medical Imaging (2026, AAAI)",
+        "Knowledge distillation and dataset distillation of large language models: Emerging trends, challenges, and future directions (2025, Artificial Intelligence Review)",
+        "Domain-Adaptive Diagnosis of Lewy Body Disease with... (2025, Academic Paper)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent hire (Fall 2025). Publishes at Tier A venues like NeurIPS, ICML, ICLR, MICCAI.",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://news.mst.edu/2025/08/st-welcomes-new-faculty-3/",
+        "https://shawey94.github.io/"
+      ]
+    },
+    {
+      "name": "Mia Mohammad Imran",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering AI, GenAI for code quality, Emotion/toxicity in open-source NLP",
+      "email": "imranm@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://imranraad07.github.io/",
+      "google_scholar": "https://www.researchgate.net/profile/Mia_Mohammad_Imran",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/296/0907.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LENS Lab (Lens for Empirical Navigation in Software) — empirical analysis, NLP, and LLMs in software engineering.",
+      "funding": null,
+      "sample_publications": [
+        "DePro: Understanding the Role of LLMs in Debugging (2026, FSE)",
+        "Toxicity Ahead: Forecasting Conversational Derailment on GitHub (2026, ICSE)",
+        "LLM-Enabled Open-Source Systems in the Wild: An Empirical Study (2026, IEEE/ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong application of NLP and LLMs to Software Engineering (Domain 7).",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://imranraad07.github.io/",
+        "https://isc.mst.edu/people/ri/miamohammadimran/"
+      ]
+    },
+    {
+      "name": "Junjie Xiong",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Model Security, Web Security, Adversarial Attacks against LLMs",
+      "email": "junjiexiong@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://junjie-xiong.site/",
+      "google_scholar": "https://scholar.google.com/citations?user=SLRubuEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab news indicates taking on new students (e.g., Junyu and Yuanbo joined in Fall 2025).",
+      "lab_or_projects": "Advancing Security for Cloud Networks in the Age of Artificial Intelligence.",
+      "funding": "Missouri S&T OVCRI Seed Funding as PI for research on AI-driven CAPTCHA security",
+      "sample_publications": [
+        "User reported risks across LLM Chatbots (2026, ACM CHI)",
+        "Adversarial attacks against large language models (2025, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on LLM Safety, Trustworthiness, and AI Security (Domain 13).",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://junjie-xiong.site/",
+        "https://isc.mst.edu/people/ri/junjiexiiong/"
+      ]
+    },
+    {
+      "name": "Seung-Jong Jay Park",
+      "department": "Department of Computer Science",
+      "research_focus": "Reinforcement Learning from Human Feedback (RLHF), LLM post-training, DeepSeek-R1, Big Data",
+      "email": "seung-jong.park@mst.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.mst.edu/people/faculty-directory/",
+      "website": null,
+      "google_scholar": "https://www.researchgate.net/profile/Seung-Jong-Park",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Reinforcement Learning from Human Feedback (RLHF) applied to LLM post-training (2026, ResearchGate output)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Endowed Professor and Department Chair. Actively mentioning RLHF and LLM alignments in recent summaries.",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://www.researchgate.net/profile/Seung-Jong-Park"
+      ]
+    },
+    {
+      "name": "Sanjay Kumar Madria",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal Vision-Language Reasoning, Sensor Networks, Cyber-Physical Systems (CPS) Security",
+      "email": "madrias@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cii.mst.edu/people/members/sanjaymadria/",
+      "google_scholar": "https://www.researchgate.net/profile/Sanjay-Madria",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Web and Wireless Computing Lab; CyberSecurity and Trustworthiness Research Thrust",
+      "funding": "NIST, NSF, ARL, ARO, AFRL, DOE, Boeing, ORNL, Honeywell",
+      "sample_publications": [
+        "Explaining the Unseen: Multimodal Vision-Language Reasoning for Situational Awareness in Underground Mining Disasters (2026, Conference Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary work is sensor networks/cybersecurity, but actively publishing in applied Multimodal/VLM intersections for situational awareness.",
+      "sources": [
+        "https://isc.mst.edu/people/ri/smadria/",
+        "https://cii.mst.edu/people/members/sanjaymadria/",
+        "https://www.researchgate.net/profile/Sanjay-Madria"
+      ]
+    },
+    {
+      "name": "Ce Zhou",
+      "department": "Department of Computer Science",
+      "research_focus": "Foundation Models, Autonomous Vehicles (AV) Security, Cyber-Physical Systems (CPS) Security",
+      "email": "cezhou@mst.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://isc.mst.edu/people/ri/cezhou/",
+      "google_scholar": "https://scholar.google.com/citations?user=HWx73DcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/184/9445",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking motivated Ph.D. students, with full financial support available through TA/RA positions.",
+      "lab_or_projects": "Autonomous Driving Security and AI Security",
+      "funding": null,
+      "sample_publications": [
+        "A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Work largely focuses on AV and CPS security, but tracks foundation models/BERT/ChatGPT as part of AI security agenda.",
+      "sources": [
+        "https://cs.mst.edu/people/faculty-directory/",
+        "https://isc.mst.edu/people/ri/cezhou/",
+        "https://openreview.net/profile?id=~Ce_Zhou4"
+      ]
+    },
+    {
+      "name": "Siddhardh Nadendla",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Human-AI Teaming, Cognitive Workload Assessment",
+      "email": "nadendla@mst.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.mst.edu/people/faculty-directory/",
+      "website": "https://sid-nadendla.github.io/people.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-AI Teaming and Cognitive Assessment",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Listed NLP as a direct research interest on profile, though specific recent LLM/NLP publications were not verifiable in the search sample.",
+      "sources": [
+        "https://sid-nadendla.github.io/people.html",
+        "https://isc.mst.edu/people/ri/"
+      ]
+    }
+  ]
+}

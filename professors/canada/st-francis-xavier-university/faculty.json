@@ -1,0 +1,197 @@
+{
+  "university": "St. Francis Xavier University",
+  "short_name": "StFX",
+  "country": "Canada",
+  "domain": "stfx.ca",
+  "collected": "2026-07-03",
+  "professor_count": 7,
+  "professors": [
+    {
+      "name": "Milton King",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Language Modeling, Word Sense Disambiguation, Authorship Verification, Bias in Text, Temporal-aware language models",
+      "email": "mking@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.stfx.ca/mking/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — Note: StFX does not offer a PhD program in Computer Science (only MSc/MACS).",
+      "lab_or_projects": "XNLP Lab — Focuses on NLP topics such as language modeling, authorship verification, and biases in text. Group engages in NLP reading clubs and model personalization.",
+      "funding": "NSERC",
+      "sample_publications": [
+        "Sense of the day: Short timeframe temporal-aware word sense disambiguation (2024, LREC-COLING)",
+        "StFX-NLP at SemEval-2024 Task 9: BRAINTEASER: Three Unsupervised Riddle-Solvers (2024, SemEval)",
+        "Evaluating approaches to personalizing language models (2020, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP researcher. Serves as Chair of Computer Science. Note: StFX does not grant PhDs in CS; co-supervision or MSc pathways are required.",
+      "sources": [
+        "https://www.stfx.ca/faculty-staff/milton-king",
+        "https://people.stfx.ca/mking/"
+      ]
+    },
+    {
+      "name": "Laurence T. Yang",
+      "department": "Department of Computer Science",
+      "research_focus": "Multi-Modal Large Language Models (TS-MLLM: Multi-Modal Large Language Model designed for Industrial Time-Series Big Data Analysis), Vision-Language-Action Models, Cyber-Physical-Social Systems",
+      "email": "lyang@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=a39Yz5cAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/y/LaurenceTianruoYang",
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — Note: StFX does not offer a PhD program in Computer Science.",
+      "lab_or_projects": "CPSSLab — Cyber-Physical-Social Systems research; Focuses on cross-modal priors and Bayesian decomposition of vision language action models.",
+      "funding": "W.F. James Research Chair, Compute Canada (NRAC)",
+      "sample_publications": [
+        "TS-MLLM: A Multi-Modal Large Language Model-based Framework for Industrial Time-Series Big Data Analysis (2026, IEEE Transactions on Big Data)",
+        "LaMP: Language-Motion Pretraining for Motion Generation, Retrieval, and Captioning (2025, ICLR)",
+        "LangForce: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Fellow and Member of The Canadian Academy of Engineering. Extremely high publication volume in top-tier ML/AI venues. Joint appointments/affiliations with external institutions.",
+      "sources": [
+        "https://dblp.org/pid/y/LaurenceTianruoYang",
+        "https://openreview.net/profile?id=~Laurence_Tianruo_Yang1"
+      ]
+    },
+    {
+      "name": "James Hughes",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning Algorithms, Artificial Neural Networks, NLP applications in arguments and reasoning, Neuroinformatics",
+      "email": "jhughes@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://conlabx.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — Note: StFX does not offer a PhD program in Computer Science.",
+      "lab_or_projects": "Convergence Lab — Interdisciplinary research group focusing on AI algorithms, data science, and unconventional computing.",
+      "funding": "NSERC Discovery Grant, Mitacs Accelerate",
+      "sample_publications": [
+        "StFX-NLP at SemEval-2024 Task 9: BRAINTEASER: Three Unsupervised Riddle-Solvers (2024, SemEval)",
+        "StFX-NLP at SemEval-2023 Task 4: Unsupervised and supervised approaches to detecting human values in arguments (2023, SemEval)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Serves on CS-CAN/Info-Can Board of Directors and is an Alley Heaps Associate Chair. Collaborates heavily with Milton King on NLP and SemEval tasks.",
+      "sources": [
+        "https://www.stfx.ca/faculty-staff/james-hughes",
+        "https://conlabx.com/lab-members/"
+      ]
+    },
+    {
+      "name": "Jacob Levman",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical Imaging, Biomedical Computation, Text Mining for Food-Drug Interactions, Healthcare AI",
+      "email": "jlevman@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.stfx.ca/faculty-staff/jacob-levman",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Time Will Tell Technologies, Inc. — Founder developing biomedical AI projects. Utilizes ACENET and Compute Canada for analyzing autism MRI data.",
+      "funding": "NSERC Discovery Grant, CIHR Dissemination Grant, CFI Infrastructure Grant",
+      "sample_publications": [
+        "Evaluating data heterogeneity's impact on convolutional neural network performance in medical imaging (2026, IJCARS - International Journal of Computer Assisted Radiology and Surgery)",
+        "A novel graph mining approach to predict and evaluate food-drug interactions using text mining and deep learning (2022, Scientific Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is on medical imaging and MRI (including autism neurodevelopment), but occasionally uses NLP/text-mining techniques for biological interactions.",
+      "sources": [
+        "https://www.stfx.ca/faculty-staff/jacob-levman",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776972/"
+      ]
+    },
+    {
+      "name": "Tasneem Darwish",
+      "department": "Department of Computer Science",
+      "research_focus": "Audio Forgery Localization, Deepfake Detection using Wav2Vec 2.0 (a self-supervised framework for speech representation learning) representations, SDN (Software-Defined Networking, an architecture that separates the network control plane from the data forwarding plane), IoT (Internet of Things, a network of physical devices embedded with sensors connecting and exchanging data)",
+      "email": "tdarwish@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.stfx.ca/faculty-staff/tasneem-darwish",
+      "google_scholar": "https://scholar.google.com/citations?user=pXwErxIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Independent Research Pipeline — Investigates intelligent cybersecurity, SDN control planes, and audio forgery localization using neural representations.",
+      "funding": "Mitacs",
+      "sample_publications": [
+        "Frame-Level Audio Forgery Localization Using Handcrafted and Neural Features (2026, Signals)",
+        "Location management in internet protocol-based future leo satellite networks: A review (2022, IEEE Open Journal of the Communications Society)",
+        "Traffic aware routing in vehicular ad hoc networks: characteristics and challenges (2018, IEEE Intelligent Transportation Systems Magazine)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core research is network systems, but recent work utilizes generative audio detection and neural speech representations.",
+      "sources": [
+        "https://www.stfx.ca/faculty-staff/tasneem-darwish",
+        "https://scholar.google.com/citations?user=pXwErxIAAAAJ"
+      ]
+    },
+    {
+      "name": "Man Lin",
+      "department": "Department of Computer Science",
+      "research_focus": "Digital Video Inpainting, Video Splicing Localization, Deepfake Detection, Cyber-Physical Systems",
+      "email": "mlin@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://people.stfx.ca/mlin",
+      "google_scholar": "https://scholar.google.com/citations?user=Vf3xX2YAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Independent Research Pipeline — Conducts research in cyber-physical systems, video inpainting localization, and AI-generated video forensics.",
+      "funding": "NSERC, CFI, St.F.X. University Council for Research",
+      "sample_publications": [
+        "AI-Generated Video Detection via Spatio-Temporal Anomaly Learning (2024, PRCV / LNCS)",
+        "Trusted Video Inpainting Localization via Deep Attentive Noise Learning (2024, Preprint)",
+        "A spatio-temporal co-attention fusion network (SCFNet) is proposed for video splicing localization (202X, IEEE)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Serves as Department Chair. Research focuses largely on energy/RT scheduling, but features recent publications on AI-generated video forensics.",
+      "sources": [
+        "https://www.stfx.ca/department/computer-science",
+        "https://scholar.google.com/citations?user=Vf3xX2YAAAAJ"
+      ]
+    },
+    {
+      "name": "Wendy MacCaull",
+      "department": "Department of Computer Science",
+      "research_focus": "Domain Ontologies, Information Uncertainty Modelling, NLP for text-mining, Logic-Based Ontology Merging",
+      "email": "wmaccaul@stfx.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.stfx.ca/faculty-staff/wendy-maccaull",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/33/702",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Independent Research Pipeline — Focuses on information uncertainty modeling in domain ontologies and logic-based merging processes.",
+      "funding": null,
+      "sample_publications": [
+        "A Comprehensive Review of Information Uncertainty Modelling in Domain Ontologies (2024, ACM Computing Surveys)",
+        "A Review on Ontology Modularization Techniques - A Multi-Dimensional Perspective (2022, IEEE Transactions on Knowledge and Data Engineering)",
+        "Multiparty Session Types for Safe, Reliable Processes (2020)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline. Focuses heavily on the Semantic Web and logic-based ontologies; NLP use is incidental. A founding member of the StFX Women's and Gender Studies program.",
+      "sources": [
+        "https://www.stfx.ca/faculty-staff/wendy-maccaull",
+        "https://dblp.org/pid/33/702"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "university": "Old Dominion University",
+  "short_name": "ODU",
+  "country": "United States",
+  "domain": "odu.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Jian Wu",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Scholarly Big Data, Digital Libraries, Information Retrieval, LLM-based Citation Parsing.",
+      "email": "j1wu@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.pages.cs.odu.edu/jian-wu/",
+      "google_scholar": "https://scholar.google.com/citations?user=-eRsYx8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LAMP-SYS Lab (Lab for Applied Machine Learning and Natural Language Processing Systems) — developing frameworks like ETDSuite and LMParsCit leveraging LLMs. He is a Co-PI on a major IMLS-supported project mining electronic theses and dissertations, and leads the development of the OADSClassifier via DARPA funding.",
+      "funding": "NSF, IMLS (Mining Electronic Theses and Dissertations), DARPA, Los Alamos National Laboratory, IARPA (REASON Program)",
+      "sample_publications": [
+        "SciEv: Finding Scientific Evidence Papers for Scientific News (2022, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the LAMP-SYS Lab and elected board member of NDLTD. Note: There is a concurrent profile for a Jian Wu at City University of Hong Kong, but this candidate maintains an active profile, lab, and faculty directory entry at ODU.",
+      "sources": [
+        "https://faculty.pages.cs.odu.edu/jian-wu/",
+        "https://www.odu.edu/directory/jian-wu"
+      ]
+    },
+    {
+      "name": "Mahmoud Nazzal",
+      "department": "Department of Computer Science / School of Cybersecurity (Joint)",
+      "research_focus": "AI Security, Adversarial Machine Learning, Robustness of Large Language Models (LLMs), Vision-Language Models (VLMs), Deepfake Detection.",
+      "email": "mnazzal@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mahmoudkanazzal.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ygjUJnYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Exploring Large Language Model Reasoning for Software Vulnerability Detection — investigating how LLM reasoning provides signals for automated software security.",
+      "funding": null,
+      "sample_publications": [
+        "ViGText: Deepfake Image Detection with Vision-Language Model Explanations and Graph Neural Networks (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined ODU in 2025 after completing his Ph.D. at NJIT. Teaches a graduate special topics course on Large Language Model (LLM) Architectures and Applications (CS 795/895).",
+      "sources": [
+        "https://www.odu.edu/directory/mahmoud-nazzal",
+        "https://mahmoudkanazzal.github.io/"
+      ]
+    },
+    {
+      "name": "Javad Rafiei Asl",
+      "department": "School of Cybersecurity",
+      "research_focus": "Trustworthy Artificial Intelligence, Natural Language Processing (NLP), Large Language Models (LLMs), Adversarial Vulnerabilities.",
+      "email": "jrafieia@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=rXfZo-8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Threat Hunting System Enhancement by Generative AI and LLMs; Defense mechanisms against multi-turn persuasion-based jailbreak attacks.",
+      "funding": "CCI (Cybersecurity Initiative) — Knowledge-Enhanced Threat Detection With Large Language Models",
+      "sample_publications": [
+        "RobustSentEmbed: Robust Sentence Embeddings Using Adversarial Self-Supervised Contrastive Learning (Unknown, Underline)",
+        "NEXUS: Network Exploration for eXploiting Unsafe Sequences in Multi-Turn LLM Jailbreaks (2025, EMNLP)",
+        "HarmNet: A Framework for Adaptive Multi-Turn Jailbreak Attacks on Large Language Models (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Assistant Professor. Heavily active in LLM security and jailbreak attack defenses, having published at least two high-impact papers since 2024 specifically on LLM jailbreaks (including 'NEXUS' and 'HarmNet') and serving as Principal Investigator on the CCI-funded 'Knowledge-Enhanced Threat Detection With Large Language Models' grant.",
+      "sources": [
+        "https://www.odu.edu/directory/javad-rafiei-asl",
+        "https://cyberinitiative.org/research/funded-projects/2024-funded-projects/2024-ai-cybersecurity/large-language-models-security1.html"
+      ]
+    },
+    {
+      "name": "Vikas Ganjigunte Ashok",
+      "department": "Department of Computer Science",
+      "research_focus": "Accessible Computing, Human-Computer Interaction, Artificial Intelligence, Natural Language Processing for Vision Impairments.",
+      "email": "vganjigu@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.odu.edu/~vashok/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Centered Computing Lab — Designing and developing AI-driven assistive technologies, including LLM-powered screen readers like Savant, and multimodal systems.",
+      "funding": null,
+      "sample_publications": [
+        "Enabling Customization of Discussion Forums for Blind Users (2023, Proc. ACM Hum.-Comput. Interact.)",
+        "Cognitive Prosthetic: An AI-Enabled Multimodal System for Episodic Recall in Knowledge Work (2023, ACM)",
+        "Enabling Uniform Computer Interaction Experience for Blind Users through Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile and verified via publication headers (vganjigu@odu.edu). Actively teaches NLP (CSE 795/895).",
+      "sources": [
+        "https://www.cs.odu.edu/~vashok/",
+        "https://www.odu.edu/article/computer-science-faculty-lead-misinformation-panel"
+      ]
+    },
+    {
+      "name": "Mohammad GhasemiGol",
+      "department": "Department of Computer Science / School of Cybersecurity (Joint)",
+      "research_focus": "AI Security, GenAI Security, AI Red-Teaming, Agentic AI Security, Cyber-attacks.",
+      "email": "mghasemi@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/lab/Mohammad-Ghasemigol-Lab",
+      "google_scholar": "https://scholar.google.com/citations?user=ks_jgUkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Enhancing the security of AI and GenAI systems, deepfake detection, and investigating multi-layer deep learning models for Advanced Persistent Threat (APT) attack classification.",
+      "funding": "NSA, CCI — approx $850,000 for AI-powered cyber defense and GenAI security.",
+      "sample_publications": [
+        "Improved DAG SVM: A New Method for Multi-Class SVM Classification (Unknown, Unknown)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain. Focuses heavily on the cybersecurity side of Generative AI, having secured nearly $850,000 in competitive research and educational funding from agencies such as the NSA and CCI since joining ODU in August 2023, directly supporting active projects on AI-powered cyber defense, supply chain security, and deepfake detection. Note: SVM in publication refers to Support Vector Machine, a supervised machine learning model used for classification and regression analysis.",
+      "sources": [
+        "https://www.odu.edu/directory/mohammad-ghasemigol",
+        "https://scholar.google.com/citations?user=ks_jgUkAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Faryaneh Poursardar",
+      "department": "Virginia Modeling, Analysis, and Simulation Center (VMASC) / Department of Computer Science",
+      "research_focus": "Social Computing, Natural Language Processing, Countering Deceptive Information on Online Social Platforms.",
+      "email": "fpoursar@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faryaneh.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=QjHw7ugAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Identifying and countering deceptive information on online social platforms.",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Research Assistant Professor at VMASC. NLP is listed as a core research interest, but her recent primary focus appears to be generalized social computing and misinformation tracking. Flagged as Borderline — verify manually.",
+      "sources": [
+        "https://faryaneh.github.io/",
+        "https://cyberinitiative.org/research/researcher-directory/poursardar-faryaneh.html"
+      ]
+    },
+    {
+      "name": "Sampath Jayarathna",
+      "department": "Department of Computer Science",
+      "research_focus": "Neuro-Information Retrieval, Eye-Tracking, Data Science, Human-Computer Interaction.",
+      "email": "sampath@cs.odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.odu.edu/~sampath/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Neuro Information Retrieval and Data Science (NIRDS) Lab.",
+      "funding": "NSF CAREER Award 2021",
+      "sample_publications": [
+        "Multidisciplinary Reading Patterns of Digital Documents (2022, ACM ETRA)",
+        "QuickCue: A Generative AI-Powered Interface for Rapid Review Exploration (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies ML to information retrieval and cognitive processing, occasionally overlapping with NLP data contexts, though he recently co-authored a 2025 paper utilizing GPT-4 LLM logic (QuickCue).",
+      "sources": [
+        "https://www.cs.odu.edu/~sampath/",
+        "https://www.odu.edu/directory/sampath-jayarathna"
+      ]
+    },
+    {
+      "name": "Daniel Takabi",
+      "department": "School of Cybersecurity / Department of Computer Science (Joint)",
+      "research_focus": "Trustworthy AI, Large Language Model Security, Model Context Protocol Security, Privacy Enhancing Technologies.",
+      "email": "takabi@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=8OTNELUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — The Ph.D. program in Cybersecurity offers full funding including a 100% tuition waiver and stipend for eligible GRA students.",
+      "lab_or_projects": "Advancing AI in cybersecurity for critical infrastructure in partnership with U.S. Cyber Command.",
+      "funding": "U.S. Cyber Command Educational Partnership, CCI",
+      "sample_publications": [
+        "NEXUS: Network Exploration for eXploiting Unsafe Sequences in Multi-Turn LLM Jailbreaks (2025, EMNLP)",
+        "BioShield: A Context-Aware Firewall for Securing Bio-LLMs (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the School of Cybersecurity. Highly active in LLM security workshops and adversarial NLP research. Organized the ACL SIGSEC LLMSEC 2025 workshop.",
+      "sources": [
+        "https://www.odu.edu/interdisciplinary-schools/faculty-expertise",
+        "https://scholar.google.com/citations?user=8OTNELUAAAAJ"
+      ]
+    },
+    {
+      "name": "Yaohang Li",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational Biology, Medical NLP, Large Language Models for Clinical Note Generation, Bioinformatics Foundation Models.",
+      "email": "yaohang@cs.odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Investigating Chain-of-Thought (CoT) prompt engineering and clinical ontology knowledge graphs to improve LLM generation of clinical notes.",
+      "funding": null,
+      "sample_publications": [
+        "Can Language Models Reason about ICD Codes to Guide the Generation of Clinical Notes? (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain. Historically focused on computational biology, but actively integrating LLMs and Chain-of-Thought prompt engineering into medical NLP tasks as of 2025.",
+      "sources": [
+        "https://www.odu.edu/computer-science/directory",
+        "https://arxiv.org/html/2512.05256v1"
+      ]
+    },
+    {
+      "name": "Rui Ning",
+      "department": "Department of Computer Science / School of Cybersecurity (Joint)",
+      "research_focus": "Agentic AI Security, LLM-Powered Intrusion Detection, Industrial Control Systems (ICS) Security, Deep Reinforcement Learning.",
+      "email": "rning@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=D01-Wn4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Agentic AI Security & AI Infrastructure Hardening; LLM-Powered Intrusion Detection and Investigation in Modern Industrial Control Systems.",
+      "funding": null,
+      "sample_publications": [
+        "LLM as a Policy Teacher (2026, PerCom)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in utilizing LLM reasoning and LLM-enhanced contextual embeddings for industrial cybersecurity.",
+      "sources": [
+        "https://cyberinitiative.org/research/funded-projects/2026/critical-infrastructure.html",
+        "https://scholar.google.com/citations?user=D01-Wn4AAAAJ"
+      ]
+    },
+    {
+      "name": "Hind Aldabagh",
+      "department": "School of Cybersecurity",
+      "research_focus": "Network Security ML, GenAI, Large Language Models for Financial Sentiment Analysis and Time-Series Forecasting.",
+      "email": "haldabag@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "An Agentic LLM-Based System for Short-Term Crude Oil Price Forecasting (2026)",
+        "QF-LLM: Financial Sentiment Analysis with Quantized Large Language Model (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is cybersecurity and general machine learning, but has recently pivoted to testing agentic LLM systems for financial forecasting.",
+      "sources": [
+        "https://www.odu.edu/interdisciplinary-schools/faculty-expertise"
+      ]
+    },
+    {
+      "name": "Bikash Chandra Singh",
+      "department": "School of Cybersecurity / School of Data Science (Joint)",
+      "research_focus": "Privacy ML, LLM-Augmented Deep Reinforcement Learning, Blockchain Systems.",
+      "email": "bsingh@odu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLM-Augmented Deep Reinforcement Learning for Dynamic O-RAN Network Slicing (2025, IEEE ICC)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Serves on the program committee for the LEMA (LLMs in E-Commerce) workshop.",
+      "sources": [
+        "https://www.odu.edu/interdisciplinary-schools/faculty-expertise"
+      ]
+    }
+  ]
+}

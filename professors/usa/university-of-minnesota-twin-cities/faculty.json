@@ -1,0 +1,254 @@
+{
+  "university": "University of Minnesota, Twin Cities",
+  "short_name": "UMN",
+  "country": "United States",
+  "domain": "umn.edu",
+  "us_news_cs_rank": 35,
+  "collected": "2026-06-28",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Alexander Spangher",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Natural Language Processing, Reinforcement Learning, Generative AI, LLM-based Autonomous Agents",
+      "email": "aspanghe@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cse.umn.edu/cs/alexander-spangher",
+      "google_scholar": "https://scholar.google.com/citations?user=pZEaPR8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/227/2512",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active for Fall 2027 entry as he joins Fall 2026; profile notes \"please reach out!\"",
+      "lab_or_projects": "Minnesota NLP group — Co-director of human-centered NLP lab modeling creative processes",
+      "funding": "Bloomberg PhD Fellowship (past)",
+      "sample_publications": [
+        "Towards Planning in Creative Contexts (2024, EMNLP - Empirical Methods in Natural Language Processing)",
+        "NewsInterview: a Dataset and a Playground to Evaluate LLMs' Grounding Gap via Informational Interviews (2025, ACL)",
+        "Spatial Layouts in News Homepages Capture Human Preferences (2025, EMNLP - Empirical Methods in Natural Language Processing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joining UMN in Fall 2026 (active for the upcoming admissions cycle). Co-directs the Minnesota NLP group.",
+      "sources": [
+        "https://cse.umn.edu/cs/alexander-spangher",
+        "https://minnesotanlp.github.io/"
+      ]
+    },
+    {
+      "name": "Dongyeop Kang",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Natural Language Processing, Large Language Models, Cognitive Scaffolding, LLM Agents, AI Alignment",
+      "email": "dongyeop@umn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cse.umn.edu/cs/dongyeop-kang",
+      "website": "https://dykang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=fMKZOjwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Minnesota NLP group — Director; building human-centric NLP systems and collaborative human-AI workflows",
+      "funding": "3M Non-tenured Faculty Award, McKnight Land-Grant Professorship, Grammarly Research Gift",
+      "sample_publications": [
+        "Joint Reward and Policy Learning with Demonstrations and Human Feedback Improves Alignment (2024, ICLR - International Conference on Learning Representations)",
+        "The Amazing Agent Race: Strong Tool Users, Weak Navigators (2024, Preprint)",
+        "Structure Liberates: How Constrained Sensemaking Produces More Novel Research Output (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the main NLP group at UMN.",
+      "sources": [
+        "https://cse.umn.edu/cs/dongyeop-kang",
+        "https://minnesotanlp.github.io/"
+      ]
+    },
+    {
+      "name": "Zirui (Ray) Liu",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Large Language Models, ML Systems, LLM Safety and Evaluation, Long-context LLMs",
+      "email": "bzrliu@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zirui-ray-liu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/196/8629-10.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Long-Term Memory Systems — research on long-context ability, reasoning, and ML retrieval",
+      "funding": null,
+      "sample_publications": [
+        "From Commands to Prompts: LLM-based Semantic File System for AIOS (2025, ICLR - International Conference on Learning Representations)",
+        "Detecting Interactions from Neural Networks via Topological Analysis (2021, NeurIPS - Conference on Neural Information Processing Systems)",
+        "Deterministic Inference across Tensor Parallel Sizes That Eliminates Training-Inference Mismatch (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UMN Fall 2024. Explicitly lists system support for LLMs as teaching and research focus.",
+      "sources": [
+        "https://cse.umn.edu/cs/zirui-ray-liu",
+        "https://zirui-ray-liu.github.io/assets/pdf/cv_zrl.pdf"
+      ]
+    },
+    {
+      "name": "Mingyi Hong",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Large Language Models, Alignment, Diffusion Models, Optimization for Foundation Models",
+      "email": "mhong@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.ece.umn.edu/~mhong/mingyi.html",
+      "google_scholar": "https://scholar.google.com/citations?user=qRnP-p0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/57/8053",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RAs (Research Assistants) and postdoctoral fellowships available",
+      "lab_or_projects": "Optimization for AI Lab (OptimAI-Lab) — research on contemporary issues in foundation models, LLMs, and alignment",
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "Joint Reward and Policy Learning with Demonstrations and Human Feedback Improves Alignment (2024, ICLR - International Conference on Learning Representations)",
+        "Structural estimation of Markov decision processes in high-dimensional state space with finite-time guarantees (2025, Operations Research)",
+        "Memory-Efficient LLM Pretraining via Minimalist Optimizer Design (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Fellow (2025). Works jointly with NLP faculty (e.g., Dongyeop Kang) on LLM alignment.",
+      "sources": [
+        "https://people.ece.umn.edu/~mhong/mingyi.html",
+        "https://cse.umn.edu/ece/mingyi-hong"
+      ]
+    },
+    {
+      "name": "Catherine Qi Zhao",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Vision-Language Models, Multimodal Learning, Image Captioning, Visual Question Answering (VQA)",
+      "email": "qzhao@umn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cse.umn.edu/cs/catherine-qi-zhao",
+      "website": "https://cse.umn.edu/cs/catherine-qi-zhao",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/05/490",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Exploring Rationale behind Visual Understanding — Combining attention and reasoning in multimodal AI",
+      "funding": "NSF — RI (National Science Foundation — Robust Intelligence): Small: Visual How: Task Understanding and Description in the Real World",
+      "sample_publications": [
+        "Self-distillation for few-shot image captioning (2021, WACV - Winter Conference on Applications of Computer Vision)",
+        "Leveraging Human Attention in Novel Object Captioning (2021, IJCAI - International Joint Conference on Artificial Intelligence)",
+        "Every Problem, Every Step, All In Focus: Learning to Solve Real-World Problems with Integrated Attention (2024, TPAMI - IEEE Transactions on Pattern Analysis and Machine Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Promoted to full professor in 2025. Extensive work in vision-language intersections.",
+      "sources": [
+        "https://cse.umn.edu/cs/catherine-qi-zhao",
+        "https://cse.umn.edu/datascience/catherine-qi-zhao"
+      ]
+    },
+    {
+      "name": "Harmanpreet Kaur",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Human-Centered AI, LLM Safety and Interpretability, Conversational AI, Trustworthy LLMs",
+      "email": "harmank@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://harmanpk.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=2VIgrGIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting undergraduate, master's and Ph.D. students explicitly stated on profile",
+      "lab_or_projects": "GroupLens Research Lab — developing human-in-the-loop architectures and trustworthy LLMs for scholarly literature search",
+      "funding": "Google Academic Research Award (2024)",
+      "sample_publications": [
+        "Cognitive Scaffolding in the Age of AI: Design Principles for Appropriate Reliance (2026, CHI - Conference on Human Factors in Computing Systems)",
+        "Socratic LLM system for improving multi-perspectivist data annotation (2025, CSCW - Conference on Computer-Supported Cooperative Work and Social Computing)",
+        "Modeling XAI use based on people's personality, prior experience, and demographics (2025, FAccT - ACM Conference on Fairness, Accountability, and Transparency)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong CHI/CSCW publication record focusing on applied HCI (Human-Computer Interaction) considerations of LLMs and generative AI.",
+      "sources": [
+        "https://harmanpk.github.io/",
+        "https://cse.umn.edu/cs/harmanpreet-kaur"
+      ]
+    },
+    {
+      "name": "Stevie Chancellor",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Affective Computing, Mental Health NLP, LLM Safety, Human-Centered Machine Learning",
+      "email": "steviec@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://steviechancellor.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Q_rTsewAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/164/3866",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating LLM-powered chatbots — investigating vulnerabilities and guardrails for mental health interactions",
+      "funding": "NSF CAREER Award (2026), Cisco Research, Amazon Research Award, Novus Faculty Impact Fellowship",
+      "sample_publications": [
+        "If This Person is Suicidal, What Do I Do?: Designing to Help Online Volunteers Respond to Suicidality (2024, CHI - Conference on Human Factors in Computing Systems)",
+        "Quantifying and Predicting Mental Illness Severity in Online Communities (2016, CSCW - Conference on Computer-Supported Cooperative Work and Social Computing)",
+        "CEAM: The Effectiveness of Cyclic and Ephemeral Attention Models of User Behavior on Social Platforms (2021, CSCW - Conference on Computer-Supported Cooperative Work and Social Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "McKnight Land Grant Assistant Professor. Deeply involved in evaluating LLM chatbot safety regarding mental health.",
+      "sources": [
+        "http://steviechancellor.com/",
+        "https://cse.umn.edu/cs/stevie-chancellor"
+      ]
+    },
+    {
+      "name": "Feng Xie",
+      "department": "Department of Surgery; joint appointment in Graduate Faculty of Data Science",
+      "research_focus": "Medical & Clinical NLP, BioNLP, Trustworthy ML for Healthcare, Clinical Language Models",
+      "email": "xie00469@umn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fengx13.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=_lCrZBkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Division of Computational Health Sciences — clinical NLP modeling on large-scale multimodal EHRs (Electronic Health Records)",
+      "funding": "Stanford MCHRI (Maternal and Child Health Research Institute) Postdoctoral Fellowship (past)",
+      "sample_publications": [
+        "Leveraging unstructured neonatal clinical notes with novel language models to support early risk prediction (2026, Lancet Digital Health)",
+        "A universal AutoScore framework to develop interpretable scoring systems for predicting common types of clinical outcomes (2023, STAR Protocols)",
+        "Development and Assessment of an Interpretable Machine Learning Triage Tool for Estimating Mortality after Emergency Admissions (2021, JAMA Network Open)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. CS-adjacent through Data Science graduate faculty. Recent 2026 cover article in Lancet Digital Health explicitly deals with language models in clinical notes.",
+      "sources": [
+        "https://fengx13.github.io/",
+        "https://med.umn.edu/surgery/news/division-computational-health-sciences-welcomes-dr-feng-xie"
+      ]
+    },
+    {
+      "name": "Aryan Deshwal",
+      "department": "Department of Computer Science & Engineering",
+      "research_focus": "Machine Learning Foundations, Bayesian Optimization, Offline Reinforcement Learning",
+      "email": "adeshwal@umn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cse.umn.edu/cs/aryan-deshwal",
+      "website": "https://aryandeshwal.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=wNEYBrAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/246/3012",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website actively invites prospective PhD students with application details",
+      "lab_or_projects": "AI to Accelerate Scientific Discovery and Engineering Design",
+      "funding": null,
+      "sample_publications": [
+        "Online Optimization for Offline Safe Reinforcement Learning (2025, NeurIPS - Conference on Neural Information Processing Systems)",
+        "Bayesian Optimization over High-Dimensional Combinatorial Spaces via Dictionary-based Embeddings (2023, AISTATS - International Conference on Artificial Intelligence and Statistics)",
+        "Constraint-Adaptive Policy Switching for Offline Safe Reinforcement Learning (2025, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain: Focuses highly on foundational ML, offline RL, and Bayesian Optimization rather than NLP/LLM explicitly. Retained per instructions to cast a wide net.",
+      "sources": [
+        "https://aryandeshwal.github.io/",
+        "https://cse.umn.edu/cs/aryan-deshwal"
+      ]
+    }
+  ]
+}

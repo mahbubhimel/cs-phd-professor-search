@@ -1,0 +1,139 @@
+{
+  "university": "Saint Mary's University",
+  "short_name": "SMU",
+  "country": "Canada",
+  "domain": "smu.ca",
+  "collected": "2026-07-03",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Pawan Lingras",
+      "department": "Department of Mathematics and Computing Science",
+      "research_focus": "Natural Language Processing, Clinical NLP, Small/Large Language Models in Medicine, Attribute-Value Extraction, Machine Learning",
+      "email": "pawan.lingras@smu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.smu.ca/~pawan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — M.Sc. and prospective Ph.D. students are directly placed into funded industry projects (e.g., supervised students working on Machine Learning at Citco and Acuicy in 2023).",
+      "lab_or_projects": "Citco Partnership — Document scraping application powered by generative AI to diversify revenue streams within the fund administration sector. Also developing a machine learning framework called Jointly Trained Automation of Explainable Construction Material Knowledge (JACK).",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) Discovery Grant, Mitacs (Mathematics of Information Technology and Complex Systems), NRC/IRAP (National Research Council / Industrial Research Assistance Program), Nova Scotia Productivity and Innovation fund",
+      "sample_publications": [
+        "Evaluating Structured Output Robustness of Small Language Models for Open Attribute-Value Extraction from Clinical Notes (2025, ACL Student Research Workshop)",
+        "Clinical insights: A comprehensive review of language models in medicine (2025, PLOS Digital Health)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Master of Science in Computing and Data Analytics (MSc CDA) Program. Strong recent focus on Clinical NLP, substantiated by authoring a comprehensive PLOS Digital Health review in 2025 and contributing to attribute-value extraction models for open clinical notes, with a robust academic record of over 250 lifetime publications.",
+      "sources": [
+        "https://www.smu.ca/math-cs/faculty-and-staff.html",
+        "https://cs.smu.ca/~pawan/"
+      ]
+    },
+    {
+      "name": "Somayeh Kafaie",
+      "department": "Department of Mathematics and Computing Science",
+      "research_focus": "Knowledge Graphs, Explainable AI, Bioinformatics, Health Informatics, Agentic Workflows vs LLMs",
+      "email": "somayeh.kafaie@smu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.smu.ca/~somayeh/",
+      "google_scholar": "https://scholar.google.com/citations?user=wZ9rSX8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"If you're interested in working with me on research related to network science, machine learning, or biomedical applications, feel free to reach out by email\". Her $1.48M Research Nova Scotia grant strongly signals the availability of direct, funded research assistantships for incoming graduate students.",
+      "lab_or_projects": "Strollopia / Fundy Language Analytics Inc. — Partnered to use Large Language Models to enhance their virtual tour guide app. Also leading a major $1.48 Million AI-powered platform project integrating public databases into knowledge graphs to predict and prevent harmful polypharmacy drug-drug interactions in older adults.",
+      "funding": "Research Nova Scotia - New Health Investigator Grant ($1.48 Million) for AI-powered drug interaction prediction",
+      "sample_publications": [
+        "EZ-check: Explainable zero-shot knowledge extraction and fact checking using knowledge graphs (2026, Information Sciences)",
+        "Explainable Knowledge Graph Embeddings for Link Prediction and Path Attribution in Healthcare (2026, AIME Conference)",
+        "Fact Retrieval from Knowledge Graphs through Semantic and Contextual Attention (2025, Expert Systems with Applications)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile. Recently supervised an Honours thesis (April 2026) titled 'Think Beyond LLM: Can Agentic Workflow Outperform Fine-Tuned LLM in Terms of Text2Cypher? (translating natural language text into Cypher graph database queries)'. Strong intersection of KG, NLP, and Explainability.",
+      "sources": [
+        "https://cs.smu.ca/~somayeh/",
+        "https://www.smu.ca/math-cs/faculty-and-staff.html"
+      ]
+    },
+    {
+      "name": "Yasushi Akiyama",
+      "department": "Department of Mathematics and Computing Science",
+      "research_focus": "Human-Computer Interaction (HCI), Educational Technologies, LLMs for Syllabus Analysis, Digital Creative Tools",
+      "email": "yasushi.akiyama@smu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.smu.ca/~y_akiyama/",
+      "google_scholar": "https://scholar.google.com/citations?user=8vCk3iMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Extensive industry collaborations via Mitacs translate directly into funded industry research internships and assistantships for graduate students.",
+      "lab_or_projects": "Syllabus Analysis Pipeline — leveraging Large Language Models (LLMs) to analyze post-secondary course syllabi. Collaborates with industry/community partners on R&D projects including NS Women's Centres Connect, Nova Scotia Power, SimplyCast, eOceans, and Prompt Technologies.",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada), SSHRC (Social Sciences and Humanities Research Council), Mitacs (Mathematics of Information Technology and Complex Systems), NRC/IRAP (industry R&D)",
+      "sample_publications": [
+        "Integrating an LLM (Large Language Model) Tool in Post-Secondary Course Syllabus Analysis Pipeline (2024, SMU Technical Report)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focuses primarily on HCI and UI/UX (User Interface / User Experience), but actively applies LLMs to educational technology problems. Serves as Computing Science Advisor and Associate Director - Admissions for MSc CDA.",
+      "sources": [
+        "https://cs.smu.ca/~y_akiyama/",
+        "https://www.smu.ca/math-cs/faculty-and-staff.html"
+      ]
+    },
+    {
+      "name": "Jiju Poovvancheri",
+      "department": "Department of Mathematics and Computing Science",
+      "research_focus": "3D Computer Vision, Geometric Deep Learning, Point Cloud Processing, Scene Understanding",
+      "email": "jiju.poovvancheri@smu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.smu.ca/~jiju/",
+      "google_scholar": "https://scholar.google.com/citations?user=g3BShQwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/151/9028",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Details regarding the PhD/MSc application procedure can be found here. Interested candidates may first send me an inquiry e-mail",
+      "lab_or_projects": "Graphics & Spatial Computing Lab — Point cloud processing and representation learning for large-scale LiDAR (Light Detection and Ranging) and RGB-D (Red, Green, Blue plus Depth) data.",
+      "funding": "MITACS",
+      "sample_publications": [
+        "A Persistent Homology Design Space for 3D Point Cloud Deep Learning (2026, CoRR)",
+        "Learning Significant Persistent Homology Features for 3D Shape Understanding (2026, CoRR)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Meets target area '3D / Point Cloud + Language' primarily on the 3D scene understanding and geometric deep learning side. Core to modern multimodal 3D research, evidenced by top-tier publications (e.g., IEEE Transactions on Geoscience and Remote Sensing 2025) and serving as Guest Editor for Remote Sensing special issues on 3D Semantic Modeling of Large-Scale Urban Scenes from Point Clouds. Explicit LLM use was not identified in recent publications.",
+      "sources": [
+        "https://cs.smu.ca/~jiju/",
+        "https://www.smu.ca/math-cs/faculty-and-staff.html"
+      ]
+    },
+    {
+      "name": "Jason Rhinelander",
+      "department": "Division of Engineering",
+      "research_focus": "Artificial Intelligence, Machine Learning, Optimization, Kernel Machines, LLMs for business decision support",
+      "email": "jason.rhinelander@smu.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.smu.ca/engineering/engineering-faculty-and-staff.html",
+      "website": "https://www.smu.ca/research/dr-.jason-rhinelander.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "David Sobey Retailing Centre — Frictionless automated checkout system and digital twin of a retail space using embedded AI.",
+      "funding": "Mitacs Accelerate",
+      "sample_publications": [
+        "Efficient Feature Extraction for EEG-Based Classification: A Comparative Review of Deep Learning Models (2026, AI)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Profile explicitly notes applications of 'Large Language Models (LLMs) for business decision support' as part of his AI/ML agenda. Primary appointment is Engineering, but research and teaching are highly CS-adjacent (ML, Computer Vision). Serves as the inaugural Head of Technology and Innovation at the David Sobey Centre. Recently published a comparative review of deep learning models for EEG (Electroencephalogram) based classification.",
+      "sources": [
+        "https://www.smu.ca/research/dr-.jason-rhinelander.html",
+        "https://www.smu.ca/engineering/engineering-faculty-and-staff.html"
+      ]
+    }
+  ]
+}

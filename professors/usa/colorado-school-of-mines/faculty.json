@@ -1,0 +1,281 @@
+{
+  "university": "Colorado School of Mines",
+  "short_name": "Mines",
+  "country": "United States",
+  "domain": "mines.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-27",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Tom Williams",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction, Natural Language Understanding and Generation, Robot Ethics, Artificial Intelligence",
+      "email": "twilliams@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.mines.edu/twilliams/",
+      "google_scholar": "https://scholar.google.com/citations?user=3SeoejIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active job postings identified on ApplyKite and LinkedIn/X (#PhdPosition) recruiting PhD students for 'Theatre-based design methods' and 'creative technologies' as of mid-2025/2026.",
+      "lab_or_projects": "MIRRORLab (Mines InteRactive RObotics Research Lab) - Directing a lab focusing on natural language based human-robot interaction sensitive to environmental and moral context.",
+      "funding": "NSF CAREER Award ('Cognitively-Informed Memory Models for Language-Capable Robots' $549,999); ONR (Office of Naval Research) grant; ARL (Army Research Laboratory) grant; NASA Early Career award; AFOSR (Air Force Office of Scientific Research) Early Career award",
+      "sample_publications": [
+        "Scarecrows in Oz: The Use of Large Language Models in HRI [Human-Robot Interaction] (2024, ACM Transactions on Human-Robot Interaction)",
+        "Situated Open World Reference Resolution for Human-Robot Dialogue (2016, HRI)",
+        "Going beyond literal command-based instructions: Extending robotic natural language interaction capabilities (2015, AAAI [Association for the Advancement of Artificial Intelligence])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://people.mines.edu/twilliams/",
+        "https://cs.mines.edu/faculty-and-staff/"
+      ]
+    },
+    {
+      "name": "Bo Wu",
+      "department": "Computer Science",
+      "research_focus": "Systems for Machine Learning, LLMs in Education, Graph Processing, Compilers",
+      "email": "bwu@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.mines.edu/bwu/",
+      "google_scholar": "https://scholar.google.com/citations?user=g6Wdt1YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/47/6534",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently advising PhD students researching LLM-based agent memory.",
+      "lab_or_projects": "HiTA AI (Education AI platform for educators and students) - Creating systems to scale LLM-driven assistance in engineering coursework.",
+      "funding": "NSF CAREER Award ('Compiler and Runtime Support for Multi-Tasking on Commodity GPUs' $501,546); NSF SPX [Scalable Parallelism in the Extreme] Award ($499,891 for software stack scalability); NSF grant for optimizing heterogeneous memory architectures (PI)",
+      "sample_publications": [
+        "Toward LLM-Powered Robots In Engineering Education (2024, HRI/HCI [Human-Robot Interaction/Human-Computer Interaction])",
+        "Evaluating large language models on graphs: Performance insights and comparative analysis (2023, arXiv)",
+        "NxMTransformer: Semi-Structured Sparsification for Natural Language Understanding via ADMM [Alternating Direction Method of Multipliers] (2021, NeurIPS [Neural Information Processing Systems])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://people.mines.edu/bwu/",
+        "https://cs.mines.edu/project/wu-bo/"
+      ]
+    },
+    {
+      "name": "Daniel McKenzie",
+      "department": "Applied Mathematics and Statistics",
+      "research_focus": "Derivative-Free Optimization, Fine-tuning Large Language Models, AI for Science",
+      "email": "dmckenzie@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://danielmckenzie.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MODL (Mines Optimization and Deep Learning group) - Co-lead researching high-dimensional DFO [Derivative-Free optimization] for fine-tuning large language models.",
+      "funding": "NSF Grant 2150501 (Supporting student research in scalable detoxification of transformer-based language models via DART/ToxIn)",
+      "sample_publications": [
+        "On Logical Extrapolation for Mazes with Recurrent and Implicit Networks (2026, AAAI [Association for the Advancement of Artificial Intelligence])",
+        "An adaptive zeroth-order method for minimizing differentiable functions with L-Lipschitz continuous gradients (2025, arXiv)",
+        "From the simplex to the sphere: faster constrained optimization using the Hadamard parametrization (2024, Information and Inference: A Journal of the IMA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CS-adjacent department; ML-facing publications focused on the underlying mathematical optimization of LLMs.",
+      "sources": [
+        "https://danielmckenzie.github.io/",
+        "https://ams.mines.edu/project/mckenzie-daniel/"
+      ]
+    },
+    {
+      "name": "C. Estelle Smith",
+      "department": "Computer Science",
+      "research_focus": "Human-Computer Interaction, AI Ethics, GenAI in Education, Online Spiritual Care",
+      "email": "estellesmith@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://estellesmithphd.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=1YmwfXoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting professional spiritual care providers for grant testing and mentoring SURF [Summer Undergraduate Research Fellowship] students; explicit Fall 2027 PhD recruiting unverified but lab is active.",
+      "lab_or_projects": "#HappyPlace research lab - Investigating computational spiritual support through co-design with professional spiritual care providers.",
+      "funding": "John Templeton Foundation (JTF) Grant ('Expanding Models of Delivery for Online Spiritual Care' $260,000)",
+      "sample_publications": [
+        "Assessing Student Adoption of Generative Artificial Intelligence across Engineering Education from 2023 to 2024 (2025, ITiCSE [Innovation and Technology in Computer Science Education])",
+        "Toward LLM-Powered Robots In Engineering Education (2024, HRI/HCI [Human-Robot Interaction/Human-Computer Interaction])",
+        "Meeting Patients Where They're At: Toward the Expansion of Chaplaincy Care into Online Spiritual Care Communities (2023, CSCW [Computer-Supported Cooperative Work])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://estellesmithphd.com/",
+        "https://cs.mines.edu/project/smith-estelle-c/"
+      ]
+    },
+    {
+      "name": "Gabriel Fierro",
+      "department": "Computer Science; Joint with National Renewable Energy Laboratory",
+      "research_focus": "Cyberphysical Systems, Smart Buildings, Generative AI for Prototyping in Classrooms",
+      "email": "gtfierro@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Brick Schema (open-source ontology and data model) and AutoKGQA (framework utilizing LLMs to generate structured queries for cyber-physical systems metadata retrieval).",
+      "funding": null,
+      "sample_publications": [
+        "AutoKGQA: Domain-Adapted Knowledge Graph Question Answering (DA-KGQA) framework utilizing LLMs (Llama, GPT-4o) (2025, RECCon)",
+        "Student Perspectives on Generative Artificial Intelligence in Computing Education (2024, ITiCSE [Innovation and Technology in Computer Science Education])",
+        "Toward LLM-Powered Robots In Engineering Education (2024, HRI/HCI [Human-Robot Interaction/Human-Computer Interaction])"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain; LLM use is primarily for educational technology studies and domain-specific knowledge graph querying.",
+      "sources": [
+        "https://cs.mines.edu/project/fierro-gabriel/",
+        "https://gtf.fyi/"
+      ]
+    },
+    {
+      "name": "Kathleen Kelly",
+      "department": "Computer Science",
+      "research_focus": "CS Education, Gamification, Large Language Models in Education",
+      "email": "kathleenmariekelly@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kathleenmariekelly.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Gamified quiz systems powered by LLMs - Testing a gamified quiz driven by an LLM in an undergraduate software engineering course by measuring in-class quiz scores across three distinct modules.",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Model Tools for Enhancing Student Learning Processes in Computing Education (2026, SIGCSE TS Doctoral Consortium)",
+        "Gamification Powered by a Large Language Model to Enhance Flipped Classroom Learning in Undergraduate Computer Science (2024, ECGBL [European Conference on Games Based Learning])",
+        "Large Language Model Architectures and Training Techniques: A Literature Review (2025, Unverified Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Teaching faculty; highly active in applied LLM education research.",
+      "sources": [
+        "https://cs.mines.edu/project/kelly-kathleen/",
+        "https://kathleenmariekelly.com/"
+      ]
+    },
+    {
+      "name": "Christine Liebe",
+      "department": "Computer Science; Honors College",
+      "research_focus": "CS Education, AI education tools, Computational Thinking",
+      "email": "cliebe@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.mines.edu/project/liebe-christine/",
+      "google_scholar": "https://scholar.google.com/citations?user=6kmRv7oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Teach@Mines pre-service teacher program - Researching LLM-driven feedback mechanisms for student engagement.",
+      "funding": null,
+      "sample_publications": [
+        "TacpAgent: Enhancing Student Engagement in Classroom Exercises Through LLM-Generated Feedback (2026, EAAI [Symposium on Educational Advances in Artificial Intelligence])",
+        "Gamification Powered by a Large Language Model to Enhance Flipped Classroom Learning in Undergraduate Computer Science (2024, ECGBL [European Conference on Games Based Learning])",
+        "Meaningful assessment at scale: helping instructors to assess online learning (2020, ITiCSE [Innovation and Technology in Computer Science Education])"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Professor of Practice; engaged in GenAI education tools research.",
+      "sources": [
+        "https://cs.mines.edu/project/liebe-christine/",
+        "https://www.mines.edu/honors/project/christine-liebe/"
+      ]
+    },
+    {
+      "name": "Zibo Wang",
+      "department": "Computer Science",
+      "research_focus": "Machine Learning, GenAI Agents for Educational Materials, Biometric Authentication",
+      "email": "zibowang@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.mines.edu/project/wang-zibo/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GenAI for university learning materials - Advising the CSCI 370 (Advanced Software Engineering) 'LLM-Driven Exam Autograder' capstone project in Fall 2025.",
+      "funding": null,
+      "sample_publications": [
+        "Characterization of Groundwater Contamination: A Transformer-based Deep Learning Model (2022, Advances in Water Resources)",
+        "Stealthy attacks against template update mechanisms in keystroke verification (2021, Unverified Venue)",
+        "The Night Light Development Index (NLDI): A spatially explicit measure of human development from satellite data (2012, Social Geography)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Teaching faculty; listed as university expert in the use of GenAI agents for faculty efficiency.",
+      "sources": [
+        "https://cs.mines.edu/project/wang-zibo/",
+        "https://www.minesnewsroom.com/news/media-tip-sheet-navigating-use-ai-education"
+      ]
+    },
+    {
+      "name": "Mehmet Belviranli",
+      "department": "Computer Science",
+      "research_focus": "Heterogeneous Architectures, Systems Organization for Machine Learning",
+      "email": "belviranli@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mehmet.belviranli.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — co-advising PhD students in Systems and Machine Learning.",
+      "lab_or_projects": "LLM based agent memory - Currently co-advising systems optimization for LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "Shared Memory-contention-aware Concurrent DNN [Deep Neural Network] Execution for Diversely Heterogeneous System-on-Chips (2019, Unverified Venue)",
+        "Unverified Publication 2 (Pending Verification)",
+        "Unverified Publication 3 (Pending Verification)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — primary focus is systems architecture, but currently co-advises an active PhD student working on LLM-based agent memory.",
+      "sources": [
+        "https://cs.mines.edu/project/belviranli-mehmet/",
+        "https://bwagley.com/"
+      ]
+    },
+    {
+      "name": "Neil Dantam",
+      "department": "Computer Science",
+      "research_focus": "Robot Planning and Control, Linguistic Methods for Robot Control",
+      "email": "ndantam@mines.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.mines.edu/project/dantam-neil/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CNS [Computer and Network Systems] Award",
+      "sample_publications": [
+        "The Motion Grammar: Analysis of a Linguistic Method for Robot Control (2013, IEEE Transactions on Robotics)",
+        "Unverified Publication 2 (Pending Verification)",
+        "Unverified Publication 3 (Pending Verification)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Works on formal linguistics for robot control rather than modern deep NLP/LLMs.",
+      "sources": [
+        "https://cs.mines.edu/project/dantam-neil/",
+        "https://www.researchgate.net/profile/Neil-Dantam"
+      ]
+    }
+  ]
+}

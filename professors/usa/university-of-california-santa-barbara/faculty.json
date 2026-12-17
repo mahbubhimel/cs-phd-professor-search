@@ -1,0 +1,284 @@
+{
+  "university": "University of California, Santa Barbara",
+  "short_name": "UCSB",
+  "country": "United States",
+  "domain": "ucsb.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "William Yang Wang",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Artificial Intelligence, Neuro-Symbolic AI, Responsible AI",
+      "email": "william@cs.ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.cs.ucsb.edu/~william/",
+      "google_scholar": "https://scholar.google.com/citations?user=gf8Ms_8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/08/9282",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active mentorship signals",
+      "lab_or_projects": "Director, UCSB NLP Group; Director, Center for Responsible Machine Learning",
+      "funding": "NSF CAREER Award (2021), DARPA Young Faculty Award (2018), IEEE SPS Pierre-Simon Laplace Award (2024)",
+      "sample_publications": [
+        "Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning (2026, ICLR Workshop)",
+        "Finding the Minimal Parameter Budget for Implicit Reasoning: A Data Complexity Driven Scaling Law for Language Models (2026, ICML)",
+        "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mellichamp Professor of Artificial Intelligence.",
+      "sources": [
+        "https://sites.cs.ucsb.edu/~william/",
+        "https://www.cs.ucsb.edu/people/faculty/william-wang",
+        "https://openreview.net/profile?id=~William_Yang_Wang2"
+      ]
+    },
+    {
+      "name": "Xin Eric Wang",
+      "department": "Computer Science",
+      "research_focus": "Multimodal and Embodied AI Agents, Natural Language Processing, Computer Vision, Agentic AI",
+      "email": "ericxwang@ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eric-xw.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=YjqluE0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/10/5630-61",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Head of Research at Simular AI; Director of UCSB AI Group",
+      "funding": "Cisco Research Award (2024), eBay Faculty Award (2024, 2023)",
+      "sample_publications": [
+        "Learning Situated Awareness in the Real World (2026, CVPR)",
+        "Probing the Misaligned Thinking Process of Language Models (2026, ICML)",
+        "EnactToM: An Evolving Benchmark for Functional Theory of Mind in Embodied Agents (2026, AI4GOOD Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Jointly operates as Head of Research at Simular AI.",
+      "sources": [
+        "https://eric-xw.github.io/",
+        "https://cs.ucsb.edu/people/faculty/xin-eric-wang",
+        "https://openreview.net/profile?id=~Xin_Eric_Wang2"
+      ]
+    },
+    {
+      "name": "Shiyu Chang",
+      "department": "Computer Science",
+      "research_focus": "LLM watermarking, hallucination detection, instruction-following pruning, jailbreak attacks",
+      "email": "chang87@ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://code-terminator.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=r21asW4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/24/5222",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible and trustworthy AI and NLP research",
+      "funding": "Amazon Research Award (2024)",
+      "sample_publications": [
+        "A Reinforcement Learning Framework for Robust and Secure LLM Watermarking (2026, EACL)",
+        "A Game Theoretic Approach to Class-wise Selective Rationalization (2019, NeurIPS)",
+        "Deriving Machine Attention from Human Rationales (2018, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM security and architecture optimization.",
+      "sources": [
+        "https://cs.ucsb.edu/people/faculty/shiyu-chang",
+        "https://code-terminator.github.io/"
+      ]
+    },
+    {
+      "name": "Wenbo Guo",
+      "department": "Computer Science",
+      "research_focus": "LLM agents, agentic RL, LLM reasoning for coding, agent security, red-teaming Multi-Agent Systems",
+      "email": "henrygwb@ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://henrygwb.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=KyPheRMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/144/1238-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Head of Agent Security at Virtue AI; Surfi Lab",
+      "funding": "Google ML and Systems Junior Faculty Award (2025), Amazon Research Award (2024), FAR AI Research Award (2024)",
+      "sample_publications": [
+        "Automated Environment Extraction for Malicious Package Validation: Leveraging Threat Intelligence (2025, SIGSOFT FSE Companion)",
+        "HyVulDect: A hybrid semantic vulnerability mining system based on graph neural network (2022, Comput. Secur.)",
+        "MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering research in autonomous agent security and AI red-teaming.",
+      "sources": [
+        "https://henrygwb.github.io/",
+        "https://cs.ucsb.edu/people/faculty/wenbo-guo"
+      ]
+    },
+    {
+      "name": "Yuheng Bu",
+      "department": "Computer Science",
+      "research_focus": "LLM watermarking, generative AI, trustworthy learning, statistical signal processing",
+      "email": "buyuheng@ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://buyuheng.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=1jPQEVMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/168/8338",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting PhD students for Fall 2026, seeking strong machine learning and information theory backgrounds",
+      "lab_or_projects": "Information-theoretic foundations for trustworthy learning algorithms",
+      "funding": "NSF CAREER Award (2026)",
+      "sample_publications": [
+        "A Reinforcement Learning Framework for Robust and Secure LLM Watermarking (2026, EACL)",
+        "Length Value Model: Scalable Value Pretraining for Token-Level Length Modeling (2026, CoRR)",
+        "Fundamental Trade-Offs in Multi-Bit Watermarking of Stochastic Processes (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UCSB in 2025, exceptionally high output in 2026 LLM conferences.",
+      "sources": [
+        "https://buyuheng.github.io/",
+        "https://www.cs.ucsb.edu/index.php/people/faculty/yuheng-bu"
+      ]
+    },
+    {
+      "name": "Yao Qin",
+      "department": "Electrical and Computer Engineering; Computer Science (Affiliated)",
+      "research_focus": "Hallucination detection, small medical language models, multimodal models, robustness in healthcare",
+      "email": "yaoqin@ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yaoqin1.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=GdqNkxEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/66/10420",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking motivated postdoctoral researchers and students who are enthusiastic about robustness and diabetes care",
+      "lab_or_projects": "Co-Director of REAL AI initiative; Senior Research Scientist at Google DeepMind (Gemini)",
+      "funding": "UCSB Faculty Research Grant (2023), Helmsley Charitable Trust (2023)",
+      "sample_publications": [
+        "Enhancing Hallucination Detection through Noise Injection (2026, ICLR)",
+        "Understanding and Improving Robustness of Vision Transformers through Patch-based Negative Augmentation (2022, NeurIPS)",
+        "A Systematic Survey of Prompt Engineering on Vision-Language Foundation Models (2023, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment noted. Deep ties to Google DeepMind.",
+      "sources": [
+        "https://yaoqin1.github.io/",
+        "https://www.ece.ucsb.edu/people/faculty/yao-qin",
+        "https://openreview.net/profile?id=~Yao_Qin1"
+      ]
+    },
+    {
+      "name": "Misha Sra",
+      "department": "Computer Science",
+      "research_focus": "Spatial Human-AI Interaction, extended reality (XR), AI physical embodiments, generative AI for learning",
+      "email": "sra@cs.ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.cs.ucsb.edu/~sra/",
+      "google_scholar": "https://scholar.google.com/citations?user=yDkV9BsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/392/6100",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director, Human-AI Experience (HAX) Lab",
+      "funding": "NSF CAREER Award (2023)",
+      "sample_publications": [
+        "How Users Perceive Mixed-Initiative AI: Attitudes Toward Assistance in Problem Solving (2026, CoRR)",
+        "Understanding Mode Switching in Human-AI Collaboration: Behavioral Insights and Predictive Modeling (2025, CoRR)",
+        "ReUseIt: Synthesizing Reusable AI Agent Workflows for Web Automation (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneering integration of AI agents into physical spaces and AR/VR.",
+      "sources": [
+        "https://www.cs.ucsb.edu/people/faculty/misha-sra",
+        "https://sites.cs.ucsb.edu/~sra/"
+      ]
+    },
+    {
+      "name": "Yu Feng",
+      "department": "Computer Science",
+      "research_focus": "Formal verification of AI coding agents, AI agent safety, zero-knowledge proofs",
+      "email": "yufeng@cs.ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fredfeng.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=urQ9fNgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/30/4550-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automated reasoning tools, formal methods and security for AI agents",
+      "funding": "DARPA HARDEN (2022-2025), Ethereum Academic Award (2023-2025)",
+      "sample_publications": [
+        "Program synthesis using conflict-driven learning (2018, ACM SIGPLAN Notices)",
+        "Component-based synthesis for complex APIs (2017, ACM SIGPLAN Symposium on Principles of Programming Languages)",
+        "PM-MOE: Mixture of Experts on Private Model Parameters for Personalized Federated Learning (2025, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying rigorous mathematical proofs and static analysis to non-deterministic AI agents.",
+      "sources": [
+        "https://www.cs.ucsb.edu/people/faculty/yu-feng",
+        "https://fredfeng.github.io/"
+      ]
+    },
+    {
+      "name": "Zheng Zhang",
+      "department": "Electrical and Computer Engineering; Computer Science (Joint); Mathematics (Joint)",
+      "research_focus": "Hardware-efficient pre-training and fine-tuning of AI foundation models, low-rank tensor adaptation",
+      "email": "zhengzhang@ece.ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.ece.ucsb.edu/~zhengzhang/",
+      "google_scholar": "https://scholar.google.com/citations?user=qeahx5QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible AI systems, memory-efficient LLM training algorithms",
+      "funding": "Meta Research Award (2022), NSF CAREER Award (2019)",
+      "sample_publications": [
+        "QuZO: Quantized Zeroth-Order Fine-Tuning for Large Language Models (2025, EMNLP)",
+        "BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models (2026, MLSys)",
+        "SkipKV: Selective Skipping of KV Generation and Storage for Efficient Inference with Large Reasoning Models (2026, MLSys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Crucial hardware-algorithm co-design for scaling foundation models.",
+      "sources": [
+        "https://web.ece.ucsb.edu/~zhengzhang/",
+        "https://openreview.net/profile?id=~Zheng_Zhang2"
+      ]
+    },
+    {
+      "name": "Haewon Jeong",
+      "department": "Electrical and Computer Engineering; Computer Science (Affiliated)",
+      "research_focus": "Reliable ML, ethical AI, fairness, agentic search problems, algorithmic bias mitigation",
+      "email": "haewon@ece.ucsb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haewonjeong.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=h8wIUwUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/151/6786",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Jeong Lab; Co-director REAL AI for Science",
+      "funding": "NSF Early CAREER Award",
+      "sample_publications": [
+        "NMR Elucidation as an Agentic Search Problem, Not a Modeling Problem (2026, ICML)",
+        "When Machine Learning Gets Personal: Evaluating Prediction and Explanation (2026, ICLR)",
+        "Model Collapse in the Self-Consuming Chain of Diffusion Finetuning: A Novel Perspective from Quantitative Trait Modeling (2025, ICLR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Focuses on the statistical and ethical bedrock of ML datasets and agentic search.",
+      "sources": [
+        "https://haewonjeong.com/",
+        "https://openreview.net/profile?id=~Haewon_Jeong1"
+      ]
+    }
+  ]
+}

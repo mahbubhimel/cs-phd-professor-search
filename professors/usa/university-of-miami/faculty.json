@@ -1,0 +1,326 @@
+{
+  "university": "University of Miami",
+  "short_name": "UMiami",
+  "country": "United States",
+  "domain": "miami.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-28",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Zheng Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Bioinformatics, Protein Language Models (LLMs), LLMs as Programming Language Translators",
+      "email": "zhw328@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.miami.edu/home/zwang/",
+      "google_scholar": "https://scholar.google.com/citations?user=gn8U0jEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/w/ZhengWang1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings listed on lab website",
+      "lab_or_projects": "Bioinformatics Lab; PANDA-3D (Protein function prediction based on AlphaFold models and protein LLMs)",
+      "funding": null,
+      "sample_publications": [
+        "Introducing Compiler Semantics into Large Language Models as Programming Language Translators: A Case Study of C to x86 Assembly (2024, EMNLP Findings)",
+        "PANDA-3D: protein function prediction based on AlphaFold models (2024, Briefings in Bioinformatics)",
+        "Can Large Language Models Unveil the Mysteries? An Exploration of Their Ability to Unlock Information in Complex Scenarios (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Computer Science; joint in Biology and Sylvester Comprehensive Cancer Center.",
+      "sources": [
+        "https://csc.as.miami.edu/people/index.html",
+        "https://www.cs.miami.edu/home/zwang/people.html",
+        "https://dblp.org/pid/w/ZhengWang1"
+      ]
+    },
+    {
+      "name": "Mingzhe Chen",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Federated Learning, LLMs over Wireless Networks, Semantic Communications, Multi-agent LLM systems",
+      "email": "mingzhe.chen@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://winslab.us/",
+      "google_scholar": "https://scholar.google.com/citations?user=gn8U0jEAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Mingzhe-Chen-2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Precise real-time numerical figures for open positions are unavailable; the best available alternative is his website stating 'several positions open' for Ph.D. students and his recent record of welcoming 3 PhD students (Dongyu Wei, Xiaoren Xu, and Abdullah Aldhafeeri) in August 2024.",
+      "lab_or_projects": "Wireless, Intelligent Network, and Security (WINs) Lab; NextG Wireless Digital Twins",
+      "funding": "NSF SaTC (Secure and Trustworthy Cyberspace) program ('Toward Zero Trust Wireless Integrated Sensing and Communication Systems'); NSF CAREER Award",
+      "sample_publications": [
+        "SflLLM: Efficient Split Federated Learning for Large Language Model over Wireless Networks (2024)",
+        "AgentChain: Blockchain-empowered Multi-agent Coordination for Trustworthy LLM Question-answering Systems (2024)",
+        "Communication-Aware Knowledge Distillation for Federated LLM (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core Faculty at Frost Institute for Data Science and Computing (IDSC).",
+      "sources": [
+        "https://winslab.us/",
+        "https://people.miami.edu/_assets-profiles/acad-eng/pdfs/cv_mingzhe_chen_online.pdf",
+        "https://idsc.miami.edu/mingzhe-chen-knight-chair/"
+      ]
+    },
+    {
+      "name": "Odelia Schwartz",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision Transformers (ViT), Self-attention Mechanisms, Computational Neuroscience, Deep Neural Networks",
+      "email": "oxs113@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.miami.edu/home/odelia/",
+      "google_scholar": "https://scholar.google.com/citations?user=3prQpXgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer models of neural processing in the brain; Modeling brain injury with machine learning approaches",
+      "funding": "NSF Robust Intelligence, NIH National Eye Institute, NIH CRCNS (Collaborative Research in Computational Neuroscience), Alfred P. Sloan Research Fellowship",
+      "sample_publications": [
+        "Self-attention in vision transformers is often thought to perform perceptual grouping (2025, arXiv)",
+        "Representations play a central role in the study of both biological and artificial intelligence (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of Undergraduate Studies in CS.",
+      "sources": [
+        "https://www.cs.miami.edu/home/odelia/",
+        "https://csc.as.miami.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "Wanli Xing",
+      "department": "School of Education and Human Development; Frost Institute for Data Science and Computing (IDSC)",
+      "research_focus": "Education Technology & LLMs, AI Tutoring, Learning Analytics, STEM Education AI",
+      "email": "wxx151@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uf-aice-lab.github.io/AICE/team.html",
+      "google_scholar": "https://scholar.google.com/citations?user=B6isb6cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Precise real-time numerical figures for open positions are unavailable; the best available alternative is his stated plan to 'hire additional researchers' and PhD students for his active lab.",
+      "lab_or_projects": "Advanced Computing for Education (ACE) Lab; ALTER-Math (AI-augmented Learning by Teaching to Enhance and Renovate Math Learning)",
+      "funding": "NSF AI Institute for Engaged Learning (ENGAGE AI); IES (Institute of Education Sciences) GENIUS center for Generative AI in STEM education",
+      "sample_publications": [
+        "Guest editorial: Multiple intelligent agents in education: Theories, design, and applications (2024, J-ETS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Core Faculty member in Frost Institute for Data Science and Computing (an eligible named AI/ML institute).",
+      "sources": [
+        "https://idsc.miami.edu/wanli-xing/",
+        "https://tal.edu.miami.edu/faculty-and-staff/index.html"
+      ]
+    },
+    {
+      "name": "Ludovic Mompelat",
+      "department": "Department of Modern Languages and Literatures",
+      "research_focus": "Natural Language Processing (NLP), Creole Languages, Computational Linguistics, POS Tagging",
+      "email": "lvm861@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.miami.edu/profile/c45e711863bfbe6f85b4da913e9274ec",
+      "google_scholar": "https://scholar.google.com/citations?user=N-gtJPoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Ludovic-Mompelat-2291137291",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Working Group; AI chatbot for language education",
+      "funding": null,
+      "sample_publications": [
+        "Simple Morphology, Complex Models: A Benchmark Study and Error Analysis of POS Tagging for Martinican Creole (2025)",
+        "Recommendations for Overcoming Linguistic Barriers in Healthcare: Challenges and Innovations in NLP for Haitian Creole (2025)",
+        "Compact Quantum Circuits for Martinican Creole LID: A Typologically Informed Proof-of-Concept (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline department eligibility. Primary appointment in Modern Languages, but strictly focuses on Computational Linguistics and NLP algorithms.",
+      "sources": [
+        "https://people.miami.edu/profile/c45e711863bfbe6f85b4da913e9274ec",
+        "https://mll.as.miami.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "Siamak Yousefi",
+      "department": "Department of Ophthalmology; Department of Electrical and Computer Engineering",
+      "research_focus": "LLM-based approaches for ocular imaging, Vision-Language Models, Medical NLP, Clinical decision support",
+      "email": "siamak.yousefi@miami.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://umiamihealth.org/en/bascom-palmer-eye-institute/research/research-centers-and-laboratories/data-mining-and-machine-learning/contact-us",
+      "website": "https://syousefy.wixsite.com/yousefilab",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Siamak-Yousefi-2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lists incoming medical and pre-med students joining in 2025; potentially open for ECE PhDs",
+      "lab_or_projects": "Data Mining and Machine Learning (DM2L) Laboratory",
+      "funding": "NIH/NEI and Bright Focus grant awards (>$4 million total funding)",
+      "sample_publications": [
+        "Application of deep learning and ChatGPT-like models for glaucoma detection (2023+)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in ECE satisfies eligibility. Official UMiami email obfuscated or missing from lab and profile pages.",
+      "sources": [
+        "https://syousefy.wixsite.com/yousefilab",
+        "https://med.miami.edu/faculty/siamak-yousefi-phd-farvo"
+      ]
+    },
+    {
+      "name": "Ubbo Visser",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-powered Socially Interactive Agents, Natural Language Processing for Bioassays, Knowledge Representation, Robotics",
+      "email": "u.visser@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.miami.edu/~visser/",
+      "google_scholar": "https://scholar.google.fr/citations?user=LHzcrIsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Ubbo-Visser",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RoboCanes / RoboCup@Home; Combination of autonomous intelligent agents using semantic web technology",
+      "funding": "NIH, NSF, European Commission, Australian Research Council (ARC)",
+      "sample_publications": [
+        "An LLM-powered Socially Interactive Agent with Adaptive Facial Expressions for Conversing about Health (2024)",
+        "Fast and accurate semantic annotation of bioassays exploiting a hybrid of machine learning and user confirmation (2014, PeerJ)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Director of Graduate Studies for Computer Science.",
+      "sources": [
+        "https://www.cs.miami.edu/~visser/",
+        "https://csc.as.miami.edu/people/index.html"
+      ]
+    },
+    {
+      "name": "David Chapman",
+      "department": "Department of Computer Science; Frost Institute for Data Science and Computing (IDSC)",
+      "research_focus": "Vision-Language Models, Multimodal Representation Learning, Medical Imaging Analytics",
+      "email": "drc201@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://idsc.miami.edu/david-chapman-named-knight-foundation-chair-in-data-science-and-ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=ED4QOcUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Supervises PhD student working on Vision-Language Models and Multimodal Representation Learning",
+      "funding": null,
+      "sample_publications": [
+        "Interpretable Measurement of CNN Deep Feature Density using Copula and the Generalized Characteristic Function (2024, CoRR)",
+        "A Method of Moments Embedding Constraint and its Application to Semi-Supervised Learning (2024, CVPR Workshops)",
+        "Island Wake Segmentation from Synthetic Aperture Radar Using a Chebyshev U-Net (2025, IGARSS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Knight Foundation Chair in Data Science and AI.",
+      "sources": [
+        "https://csc.as.miami.edu/people/index.html",
+        "https://openreview.net/profile?id=~Parniyan_Farvardin1"
+      ]
+    },
+    {
+      "name": "Yelena Yesha",
+      "department": "Department of Computer Science; Frost Institute for Data Science and Computing (IDSC)",
+      "research_focus": "Medical NLP, AI in cancer detection, Radiomics, Blockchain",
+      "email": "yxy806@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://idsc.miami.edu/yelena-yesha-first-knight-chair/",
+      "google_scholar": "https://research.com/u/yelena-yesha",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervises students working on NLP (e.g., Jamie Deng) within the IDSC AI and Machine Learning team",
+      "lab_or_projects": "NSF Center for Accelerated Real Time Analytics (CARTA); FDA AI Testbed",
+      "funding": "NSF/FDA Grant (2023) to establish FDA AI Testbed",
+      "sample_publications": [
+        "Natural Language Processing for Breast Imaging: A Systematic Review (2023, Diagnostics)",
+        "Active Semi-Supervised Learning via Bayesian Experimental Design for Lung Cancer Classification (2023, MDPI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Knight Foundation Endowed Chair of Data Science and AI; Director for the Machine Learning and AI program at IDSC.",
+      "sources": [
+        "https://csc.as.miami.edu/people/index.html",
+        "https://idsc.miami.edu/addressing-data-drift-to-ensure-fair-and-optimal-patient-care/"
+      ]
+    },
+    {
+      "name": "Phuong Nguyen",
+      "department": "Department of Computer Science; Frost Institute for Data Science and Computing (IDSC)",
+      "research_focus": "Medical NLP, AI-based Computer Aided Diagnosis, Federated Learning",
+      "email": "pxn208@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://idsc.miami.edu/phuong-nguyen/",
+      "google_scholar": "https://scholar.google.com/citations?user=WL6aJdQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-based Computer Aided Diagnosis; Venous Thromboembolism (VTE) Risk Assessment analytic models",
+      "funding": "Not explicitly found independent of CARTA",
+      "sample_publications": [
+        "Personalized Prediction of Regional Brain Atrophy in Parkinson's Disease through Longitudinal AI Modeling (2025, medRxiv)",
+        "Natural Language Processing for Breast Imaging: A Systematic Review (2023, Diagnostics)",
+        "Active Semi-Supervised Learning via Bayesian Experimental Design for Lung Cancer Classification Using Low Dose Computed Tomography Scans (2023, MDPI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research Associate Professor.",
+      "sources": [
+        "https://csc.as.miami.edu/people/index.html",
+        "https://idsc.miami.edu/magazine/idsc-welcomes-new-team-members-spring-2022/"
+      ]
+    },
+    {
+      "name": "Liang Liang",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical Image Segmentation, Transformer Models, Vision architectures",
+      "email": "lxl897@miami.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://liangbright.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0001-7215-8577",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Image segmentation using Transformer-based models; Biomechanics-based data synthesis",
+      "funding": null,
+      "sample_publications": [
+        "SymTC: A Symbiotic Transformer-CNN Net for Instance Segmentation of Lumbar Spine MRI (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies NLP-derived Transformer models directly into Medical Vision tasks.",
+      "sources": [
+        "https://csc.as.miami.edu/people/index.html",
+        "https://arxiv.org/pdf/2401.09627"
+      ]
+    },
+    {
+      "name": "Lokesh Ramamoorthi",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Software Engineering AI, AI in Health Professions Education, NLP applications",
+      "email": "lokeshr@umiami.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://people.miami.edu/profile/550b76d998aeec629221299ed6ba06b8",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://scholarship.miami.edu/esploro/profile/lokesh_ramamoorthi",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-based education modules for health professions",
+      "funding": null,
+      "sample_publications": [
+        "Exploring Applications of Artificial Intelligence Tools in Clinical Care and Health Professions Education: An Online Module for Students (2023, MedEdPORTAL)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Lecturer/Teaching Faculty track. Applied AI/NLP in education domain.",
+      "sources": [
+        "https://ece.coe.miami.edu/people/faculty/index.html",
+        "https://people.miami.edu/profile/550b76d998aeec629221299ed6ba06b8"
+      ]
+    }
+  ]
+}

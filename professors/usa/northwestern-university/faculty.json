@@ -1,0 +1,415 @@
+{
+  "university": "Northwestern University",
+  "short_name": "Northwestern",
+  "country": "United States",
+  "domain": "northwestern.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-29",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Manling Li",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models (VLMs), Multimodal Learning, Information Extraction, and Large Language Model (LLM)-based Agents.",
+      "email": "manling.li@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://limanling.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab building multimodal AI agents, as indicated by her recent joining and active publications.",
+      "lab_or_projects": "Multimodal Learning with Language (MLL) Lab.",
+      "funding": "Recipient of DARPA (Defense Advanced Research Projects Agency) Riser in 2022 and Microsoft Research PhD Fellowship in 2021.",
+      "sample_publications": [
+        "RAGEN: Training Agents by Reinforcing Reasoning (2025, NAACL)",
+        "Event-centric Natural Language Processing (2021, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active early-career faculty in LLMs and Multimodal AI.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/people/faculty/tenure-track.html",
+        "https://limanling.github.io/"
+      ]
+    },
+    {
+      "name": "Douglas Downey",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Information Retrieval, Knowledge Graphs, and Semantic Web.",
+      "email": "d-downey@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/downey-douglas.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Asta Project (Allen Institute for AI) - AI systems for scientific discovery.",
+      "funding": null,
+      "sample_publications": [
+        "Few-Shot Self-Rationalization with Natural Language Prompts (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also Sr. Director of Semantic Scholar Research at Allen Institute for AI (Ai2).",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/people/faculty/tenure-track.html",
+        "https://www.nlplab.psu.edu/colloquium/"
+      ]
+    },
+    {
+      "name": "Han Liu",
+      "department": "Computer Science (Primary) with joint appointments in Statistics and Industrial Engineering & Management Sciences",
+      "research_focus": "Statistical Machine Learning, Deep Learning, Foundation Models, and Generative AI.",
+      "email": "hanliu@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-han.html",
+      "google_scholar": "https://scholar.google.com/citations?user=0VVg_R4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MAGICS (Modern Artificial General Intelligible and Computer Systems) Lab; Center for Foundation Models and Generative AI (CFMG).",
+      "funding": "NSF CAREER Award, Alfred P Sloan Fellowship, and Presidential Early Career Awards for Scientists and Engineers.",
+      "sample_publications": [
+        "Brite: Bootstrapping reinforced thinking process to enhance language model reasoning (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Statistics.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/liu-han.html",
+        "https://scholar.google.com/citations?user=0VVg_R4AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Rob Voigt",
+      "department": "Linguistics (Primary) and Computer Science (by courtesy)",
+      "research_focus": "NLP, Computational Linguistics, and Social Computing, using computational methods to understand the linguistic mechanisms of social problems.",
+      "email": "rob.voigt@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.northwestern.edu/lingmechlab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively hiring postdoctoral researchers and PhD students in NLP",
+      "lab_or_projects": "Linguistic Mechanisms Lab (LingMechLab)",
+      "funding": null,
+      "sample_publications": [
+        "DeepSieve: Information Sieving via LLM-as-a-Knowledge-Router (2025)",
+        "The Pragmatic Mind of Machines: Tracing the Emergence of Pragmatic Competence in Large Language Models (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Linguistics, courtesy in Computer Science. Focuses on social impacts of language models.",
+      "sources": [
+        "https://sites.northwestern.edu/lingmechlab/",
+        "https://sicss.io/2024/chicago/people"
+      ]
+    },
+    {
+      "name": "Yuan Luo",
+      "department": "Preventive Medicine (Primary) with courtesy appointment in Computer Science",
+      "research_focus": "Medical & Clinical NLP, BioNLP, and Large Language Models for EHRs (Electronic Health Records).",
+      "email": "yuan.luo@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yuanluo",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Luo Lab - integrative genomics, computational phenotyping, and NLP; The EPIC (Ethical, Proactive, Industrial, Collaborative) framework for advancing multi-modal AI.",
+      "funding": "AMIA New Investigator Award (2020)",
+      "sample_publications": [
+        "A Multidimensional Precision Medicine Approach for Autism Subtype Identification (Nature Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Chief AI Officer at Clinical and Translational Sciences Institute (NUCATS).",
+      "sources": [
+        "https://sites.google.com/view/yuanluo",
+        "https://amia.org/membership/yuan-luo-phd"
+      ]
+    },
+    {
+      "name": "Qi Zhu",
+      "department": "Electrical and Computer Engineering (Primary) and Computer Science (by courtesy)",
+      "research_focus": "LLM-based autonomous agents, Security/robustness in LLMs, and CPS (Cyber-Physical Systems).",
+      "email": "qi.zhu@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhu-qi.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Building safe, secure, and robust foundation model-driven AI systems",
+      "funding": "National Science Foundation (NSF) CAREER award (2016)",
+      "sample_publications": [
+        "Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-based Decision-Making Systems (2025, ICLR)",
+        "On Large Language Model Continual Unlearning (2025, ICLR)",
+        "STEP-LLM: Generating CAD STEP Models from Natural Language with Large Language Models (2026, DATE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Courtesy appointment in Computer Science. Strong intersection of CPS and embodied LLM agents.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/zhu-qi.html",
+        "https://intra.ece.ucr.edu/~qzhu/CV_QiZhu_online.pdf"
+      ]
+    },
+    {
+      "name": "V.S. Subrahmanian",
+      "department": "Computer Science",
+      "research_focus": "Cybersecurity, Predictive Artificial Intelligence (AI), LLM Continual Unlearning, and MoE (Mixture of Experts) LoRA (Low-Rank Adaptation) allocation.",
+      "email": "vss@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Perturbed Public Voices (PV): A Dataset for Robust Audio Deepfake Detection",
+      "funding": null,
+      "sample_publications": [
+        "MoLA: MoE LoRA with Layer-wise Expert Allocation (2025, NAACL)",
+        "On Large Language Model Continual Unlearning (2025, ICLR)",
+        "FakeDB: Generating Fake Synthetic Databases (IEEE Transactions on Dependable and Secure Computing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequently co-authors with Qi Zhu and others on LLM safety and parameter-efficient fine-tuning.",
+      "sources": [
+        "https://gcyzsl.github.io/",
+        "https://arxiv.org/html/2412.08587v2"
+      ]
+    },
+    {
+      "name": "Bryan Pardo",
+      "department": "Computer Science",
+      "research_focus": "Multimodal Generative AI, Text-to-Audio, and Language Models for Audio/Music.",
+      "email": "pardo@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bryan-pardo.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interactive Audio Lab",
+      "funding": null,
+      "sample_publications": [
+        "Memorization in Generative Language Models and Generative Image Models (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on audio, but actively utilizes and researches foundational components of large language models like Transformers and Diffusion Models.",
+      "sources": [
+        "https://bryan-pardo.github.io/",
+        "https://www.interspeech2025.org/tutorials-slot-2?version=latest"
+      ]
+    },
+    {
+      "name": "Adrienne Kline",
+      "department": "Surgery (Primary) and Electrical and Computer Engineering (by courtesy)",
+      "research_focus": "Medical NLP, RL (Reinforcement Learning), Multimodal AI, and Clinical NLP for unstructured clinical notes.",
+      "email": "adrienne.kline@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.northwestern.edu/tensorlab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TENSOR Lab (Technology & Engineering for Novel Solutions, Optimization & Research Lab); Project Corazon; PixelGuard",
+      "funding": "$1.4 million in research grants from Amazon, Microsoft, and Nvidia",
+      "sample_publications": [
+        "Generalizability Theory: Demonstrating the Process and its Utility with EEG Measurements (2020, Journal of Medical Statistics and Informatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in an eligible department (ECE). Lead developer for AI pipelines utilizing NLP on unstructured clinical notes.",
+      "sources": [
+        "https://sites.northwestern.edu/tensorlab/",
+        "https://www.healthcare-brew.com/stories/2025/08/22/northwestern-researcher-grants-amazon-microsoft-nvidia"
+      ]
+    },
+    {
+      "name": "Jessica Hullman",
+      "department": "Computer Science",
+      "research_focus": "LLM Interpretability, Synthetic participants in social science, HCI (Human-Computer Interaction), and LLM behavioral simulations.",
+      "email": "jhullman@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/84/9543",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ComplLLM: Fine-tuning LLMs to Discover Complementary Signals for Decision-making (2026)",
+        "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence (2026, arXiv)",
+        "Learning from the Right Rollouts: Data Attribution for PPO-based LLM Post-Training (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focus is bridging HCI and Data Visualization with LLM evaluation and validation as human proxies.",
+      "sources": [
+        "https://www.researchgate.net/profile/Jessica-Hullman",
+        "https://dblp.org/pid/84/9543"
+      ]
+    },
+    {
+      "name": "Nabil Alshurafa",
+      "department": "Preventive Medicine and Computer Science",
+      "research_focus": "LLMs for HAR (Human Activity Recognition), Wearables, and Zero-Shot Activity Recognition via NLP.",
+      "email": "nabil@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Synergistic Large Language Model and Supervised Learning Approach to Zero-Shot and Continual Activity Recognition in Smart Homes (2024)",
+        "Large Language Models for Wearable Sensor-Based Human Activity Recognition (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on the intersection of sensor data and generative LLMs for activity monitoring.",
+      "sources": [
+        "https://www.researchgate.net/publication/382733635_A_Synergistic_Large_Language_Model_and_Supervised_Learning_Approach_to_Zero-Shot_and_Continual_Activity_Recognition_in_Smart_Homes",
+        "https://mhti.md2k.org/program/2026-program/"
+      ]
+    },
+    {
+      "name": "Uri Wilensky",
+      "department": "Computer Science and Learning Sciences",
+      "research_focus": "Agent-based Modeling, Education Technology, and LLM-driven genetic programming.",
+      "email": "uri@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/wilensky-uri.html",
+      "google_scholar": "https://scholar.google.com/citations?user=ZqCqzX8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/75/4723",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Connected Learning and Computer-Based Modeling",
+      "funding": "National Science Foundation (NSF) POSE Phase II: Cultivating Modeling Literacy and Practice through a NetLogo Open-Source Ecosystem ($1,499,990, 2023-2025)",
+      "sample_publications": [
+        "Mutation Without Variation: Convergence Dynamics in LLM-Driven Program Evolution (2026)",
+        "Learning Agent-based Modeling with LLM Companions (2024, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Pioneer in agent-based modeling (NetLogo) currently exploring LLMs for education and program mutation.",
+      "sources": [
+        "https://arxiv.org/html/2606.05408v1",
+        "https://dblp.org/pid/75/4723",
+        "https://scholar.google.com/citations?user=ZqCqzX8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Michael Horn",
+      "department": "Computer Science and Learning Sciences",
+      "research_focus": "Education Technology, Interactive Learning Environments, and LLM Companions.",
+      "email": "michael-horn@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tidal.northwestern.edu/people/mikehorn/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Tangible Interaction Design and Learning (TIDAL) Lab",
+      "funding": "National Science Foundation (NSF) ITEST DTI: CoDecode ($68,250, 2024-2027); RETTL: Supporting Computational Literacy by Designing a Collaborative Platform ($848,950, 2021-2024)",
+      "sample_publications": [
+        "Learning agent-based modeling with LLM companions: Experiences of novices and experts using ChatGPT & NetLogo chat (2024, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Focuses on EdTech, using LLMs as conversational agents for pedagogy.",
+      "sources": [
+        "https://tidal.northwestern.edu/people/mikehorn/",
+        "https://sesp.northwestern.edu/docs/faculty/michaelhorncv.pdf"
+      ]
+    },
+    {
+      "name": "Ken Forbus",
+      "department": "Computer Science",
+      "research_focus": "NLU (Natural Language Understanding), Cognitive Simulation, and Symbolic AI.",
+      "email": "forbus@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Qualitative Reasoning Group",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Highly cited pioneer in qualitative reasoning and cognitive systems, pre-dates modern LLM architectures.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/people/faculty/tenure-track.html"
+      ]
+    },
+    {
+      "name": "Kristian Hammond",
+      "department": "Computer Science",
+      "research_focus": "Applied NLP, Data Analytics, and Automated Journalism.",
+      "email": "kristian.hammond@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognition, Creativity and Communication (C3) Lab",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Co-founder of Narrative Science; heavy focus on applied/commercial natural language generation.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/people/faculty/tenure-track.html",
+        "https://www.mccormick.northwestern.edu/computer-science/research/groups-labs.html"
+      ]
+    },
+    {
+      "name": "Larry Birnbaum",
+      "department": "Computer Science",
+      "research_focus": "Applied NLP, Automated Journalism, and Social Media Analytics.",
+      "email": "larry.birnbaum@northwestern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Information Laboratory",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Works on applied AI and media, often utilizing foundational text processing.",
+      "sources": [
+        "https://www.mccormick.northwestern.edu/computer-science/people/faculty/tenure-track.html",
+        "https://news.northwestern.edu/for-journalists/faculty-experts/focus/natural-language-processing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "university": "Northeastern University",
+  "short_name": "Northeastern",
+  "country": "United States",
+  "domain": "northeastern.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-29",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Byron Wallace",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Natural Language Processing, Machine Learning for Health, Model Interpretability, LLM Safety and Faithfulness",
+      "email": "b.wallace@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://byronwallace.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=KTzRHmwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applied Machine Learning Group / Data Science and Analytics Lab — Developing hybrid, interactive human–machine learning systems for biomedical evidence synthesis",
+      "funding": "NSF (CAREER), Army Research Office, NIH",
+      "sample_publications": [
+        "Can SAEs (Sparse Autoencoders) reveal and mitigate racial biases of LLMs in healthcare? (2026, ICLR (International Conference on Learning Representations))",
+        "Faithfulness vs. Safety: Evaluating LLM Behavior Under Counterfactual Medical Evidence (2026, ACL (Association for Computational Linguistics))",
+        "Function Vectors in Large Language Models (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/byron-wallace/",
+        "https://byronwallace.com/"
+      ]
+    },
+    {
+      "name": "Dakuo Wang",
+      "department": "Khoury College of Computer Sciences; College of Arts, Media and Design",
+      "research_focus": "Human-Centered AI, Human-AI Collaboration, LLM-based Voice Assistants, LLM Privacy, Health Informatics",
+      "email": "d.wang@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.dakuowang.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Uno8dugAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting 10+ PhD students and 3+ research scientists/postdocs",
+      "lab_or_projects": "Northeastern University Human-Centered AI Lab (NEU HAI) — Exploring, developing, and evaluating human-centered AI systems",
+      "funding": "NSF (2302730), NIH (R01CA301579, R01HD120364), Microsoft Research, Amazon",
+      "sample_publications": [
+        "User Interaction Patterns and Breakdowns in Conversing with LLM-Powered Voice Assistants (2025, IJHCS)",
+        "Secret Use of Large Language Model (LLM) (2025, CSCW (Computer-Supported Cooperative Work))",
+        "Talk2Care: An LLM-based Voice Assistant for Communication between Healthcare Providers and Older Adults (2024, IMWUT (Interactive, Mobile, Wearable and Ubiquitous Technologies))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/dakuo-wang/",
+        "https://hailab.io/"
+      ]
+    },
+    {
+      "name": "Weiyan Shi",
+      "department": "Khoury College of Computer Sciences; Department of Electrical and Computer Engineering",
+      "research_focus": "NLP, Human-AI Interaction, Dialogue Systems, AI Safety, Persuasion/Negotiation, Privacy-Preserving NLP",
+      "email": "we.shi@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wyshi.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=xj666rUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CHATS Lab — Researching AI-driven persuasion, social influence dialogues, and safety monitoring of AI agents",
+      "funding": "Schmidt Sciences (AI2050 Early Career Fellow)",
+      "sample_publications": [
+        "Just Fine-tune Twice: Selective Differential Privacy for Large Language Models (2022, EMNLP)",
+        "How to Mitigate LLM Mode Collapse: Verbalized Sampling (2025, NeurIPS Workshop)",
+        "How to Persuade AI for Safety: Persuasive Jailbreaker (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://wyshi.github.io/",
+        "https://www.khoury.northeastern.edu/people/weiyan-shi/"
+      ]
+    },
+    {
+      "name": "David Bau",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Interpretable Machine Learning, Natural Language Processing, Computer Vision, Large Language Model Internals",
+      "email": "davidbau@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://baulab.info/",
+      "google_scholar": "https://scholar.google.com/citations?user=CYI6cKgAAAAJ&hl=vi",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Contact directly to apply as a graduate student or postdoc to the Khoury College.",
+      "lab_or_projects": "National Deep Inference Fabric (NDIF) — Nationwide research infrastructure for tracing and editing LLM internals",
+      "funding": "NSF — $9M research infrastructure project for large-scale AI model inference",
+      "sample_publications": [
+        "A Function Interpretation Benchmark for Evaluating Interpretability Methods (2023, NeurIPS)",
+        "Locating and Editing Factual Associations in GPT (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://baulab.info/cv.html",
+        "https://www.khoury.northeastern.edu/people/david-bau/"
+      ]
+    },
+    {
+      "name": "Tianshi Li",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Human-Centered Privacy, LLM Privacy Issues, HCI (Human-Computer Interaction), AI Agents, Data Minimization in LLM Prompts",
+      "email": "tia.li@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tianshili.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=FzBd1YYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PEACH (Privacy-Enabling AI and Computer-Human interaction) Lab — Researching emerging LLM privacy issues from a human-centered perspective",
+      "funding": null,
+      "sample_publications": [
+        "Operationalizing Data Minimization for Privacy-Preserving LLM Prompting (2026, ICLR)",
+        "Rescriber: Smaller-LLM-Powered User-Led Data Minimization for LLM-Based Chatbots (2025, CHI)",
+        "Secret Use of Large Language Models (2025, CSCW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://tianshili.me/",
+        "https://www.khoury.northeastern.edu/people/tianshi-li/"
+      ]
+    },
+    {
+      "name": "Hang Jiang",
+      "department": "Khoury College of Computer Sciences; D'Amore-McKim School of Business",
+      "research_focus": "AI Agents, LLMs, NLP, Human-AI Interaction, Computational Social Science",
+      "email": "hang.jiang@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hjian42.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting motivated PhD students. While historical posts targeted Fall 2026, prospective students targeting the Fall 2027 entry cycle must adhere to Khoury College's mid-December 2026 application deadlines (include <husky> in email subject).",
+      "lab_or_projects": "AI for Society — Applying NLP/LLMs to understand political communication, public discourse, and the societal impacts of AI",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging Large Language Models for Learning Complex Legal Concepts through Storytelling (2024)",
+        "CommunityLM: Probing Partisan Worldviews from Language Models (2022, COLING)",
+        "PersonaLLM: Investigating the Ability of Large Language Models to Express Personality Traits (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://hjian42.github.io/",
+        "https://www.khoury.northeastern.edu/people/hang-jiang/"
+      ]
+    },
+    {
+      "name": "Silvio Amir",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "NLP, Machine Learning, Clinical NLP, Information Retrieval, Opinion Mining, Social Media Analysis",
+      "email": "s.amir@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BookNet Impact Engine — Developing novel datasets of narratives using NLP to empower previously overlooked creators",
+      "funding": null,
+      "sample_publications": [
+        "Open (Clinical) LLMs are Sensitive to Instruction Phrasings (2024)",
+        "Zero-shot sequential prompting for retrieving and summarizing evidence with LLMs (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/silvio-amir/",
+        "https://arxiv.org/html/2309.04550v2"
+      ]
+    },
+    {
+      "name": "Terra Blevins",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Multilingual NLP, Linguistic Analysis of NLP Models, Low-resource Languages",
+      "email": "t.blevins@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://blvns.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=CLr80zMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LiLaC Lab — Examining zero-shot cross-lingual capabilities of language models",
+      "funding": null,
+      "sample_publications": [
+        "Analyzing the pretraining dynamics of multilingual models (2022, EMNLP)",
+        "Quantifying non-English language contamination in English training data (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Khoury College in Fall 2025",
+      "sources": [
+        "https://blvns.github.io/",
+        "https://www.khoury.northeastern.edu/people/terra-blevins/"
+      ]
+    },
+    {
+      "name": "Malihe Alikhani",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "AI Ethics, Dialogue Systems, Inclusive NLP, LLM Social Impact, LLM Transparency",
+      "email": "m.alikhani@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.malihealikhani.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=w24_ETkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Friction for Accountability in Conversational Transactions (FACT) — Developing more transparent and equitable conversational AI tools",
+      "funding": "DARPA (Artificial Intelligence Exploration grant), NIH, Google, Amazon",
+      "sample_publications": [
+        "Secret Use of Large Language Models (2025, CSCW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/malihe-alikhani/",
+        "https://news.northeastern.edu/research/archives/alikhani-transparency-in-large-language-models/"
+      ]
+    },
+    {
+      "name": "David A. Smith",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "NLP, Computational Linguistics, Historical OCR, Information Retrieval",
+      "email": "dasmith@ccs.neu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "http://www.ccs.neu.edu/home/dasmith/",
+      "google_scholar": "https://scholar.google.com/citations?user=T8k2etUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NULab for Texts, Maps, and Networks — Applying NLP and text mining to historical archives and newspapers",
+      "funding": "Mellon Foundation, NEH, IMLS, NSF, DARPA",
+      "sample_publications": [
+        "Through the lens of history: Methods for analyzing temporal variation in content and framing of state-run Chinese newspapers (2025, HLT-NAACL (Human Language Technology - North American Chapter of the Association for Computational Linguistics))",
+        "Mind the gap: Analyzing lacunae with transformer-based transcription (2024, International Workshop on Computational Paleography)",
+        "Retrieving and analyzing translations of American newspaper comics with visual evidence (2024, MANPU)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ccs.neu.edu/home/dasmith/",
+        "https://www.khoury.northeastern.edu/people/david-smith/"
+      ]
+    },
+    {
+      "name": "Saiph Savage",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Civic AI, Crowdsourcing, Social Computing, Applied LLMs for Worker Action, HCI",
+      "email": "s.savage@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.saiph.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Northeastern Civic A.I. Lab — Designing interactive systems and public AI technologies to empower workers",
+      "funding": "NSF (CAREER Award, $1.52M), Meta, Amazon, U.S. DOJ, United Nations",
+      "sample_publications": [
+        "Quantifying the Invisible Labor in Crowd Work (2021, CSCW)",
+        "REGROW: Reimagining Global Crowdsourcing for Better Human-AI Collaboration (2022, CHI)",
+        "GigSense: An LLM-Infused Tool for Workers' Collective Intelligence (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on HCI/Social computing leveraging NLP/LLMs as core components.",
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/saiph-savage/",
+        "https://www.saiph.org/"
+      ]
+    },
+    {
+      "name": "Mai ElSherief",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "NLP, Social Computing, Bias Detection in NLP Systems, Online Safety, Language & Mental Health",
+      "email": "m.elsherif@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.maielsherief.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Rykl2HkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Hiring talented Ph.D. students to work at Northeastern University",
+      "lab_or_projects": "CSG Lab — Detecting and mitigating biases in NLP systems to improve pro-social behavior",
+      "funding": "Google Trust and Safety Research Award",
+      "sample_publications": [
+        "Causally Modeling the Linguistic and Social Factors that Predict Email Response (2025, NAACL)",
+        "Fluent but Unfeeling: The Emotional Blind Spots of Language Models (2026, ICWSM)",
+        "You don't need a personality test to know these models are unreliable: Assessing the Reliability of Large Language Models on Psychometric Instruments (2024, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email verified via official profile domains.",
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/mai-elsherief/",
+        "https://www.maielsherief.com/"
+      ]
+    },
+    {
+      "name": "Handan Liu",
+      "department": "Department of Software Engineering and Information Systems (College of Engineering)",
+      "research_focus": "Scalable AI Systems, Efficient Large Language Models (LLMs), LLM Optimization (Quantization, PEFT (Parameter-Efficient Fine-Tuning)), LLM Alignment (SFT (Supervised Fine-Tuning), DPO (Direct Preference Optimization), RLHF (Reinforcement Learning from Human Feedback)), Distributed Machine Learning",
+      "email": "h.liu@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://coe.northeastern.edu/people/liu-handan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HPC clusters and distributed Machine Learning for efficient LLM training architectures",
+      "funding": null,
+      "sample_publications": [
+        "A Systematic and Mechanistic Study of LoRA (Low-Rank Adaptation) Placement Strategies in Large Language Model (2026, Master's Thesis supervised)",
+        "KVFormer: Token Importance Prediction via Attention Accumulation (2026, Master's Thesis supervised)",
+        "BitSkip: An Empirical Analysis of Quantization and Early Exit Composition in Transformers (2026, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Teaching Professor supervising significant graduate-level research in LLM optimization.",
+      "sources": [
+        "https://coe.northeastern.edu/people/liu-handan/",
+        "https://coe.northeastern.edu/faculty-staff-directory/page/12/"
+      ]
+    },
+    {
+      "name": "Divya Chaudhary",
+      "department": "Khoury College of Computer Sciences",
+      "research_focus": "Natural Language Processing, Generative AI, Information Retrieval, Machine Learning for Personal Health Informatics",
+      "email": "d.chaudhary@northeastern.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.khoury.northeastern.edu/people/divya-chaudhary/",
+      "google_scholar": "https://scholar.google.com/citations?user=s4AxRs8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Insight X Research Group — Applying hybrid deep learning / GenAI to medical detection",
+      "funding": null,
+      "sample_publications": [
+        "Detection of Sexism on Social Media with Multiple Simple Transformers (2023, CLEF)",
+        "I don't feel so good! Detecting Depressive Tendencies using Transformer-based Multimodal Frameworks (2022, MLNLP)",
+        "Cost optimized Hybrid Genetic-Gravitational Search Algorithm for load scheduling in Cloud Computing (2019, Applied Soft Computing)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Teaching Professor conducting applied research in GenAI/Health.",
+      "sources": [
+        "https://www.khoury.northeastern.edu/people/divya-chaudhary/",
+        "https://scholar.google.com/citations?user=s4AxRs8AAAAJ&hl=en"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "university": "Carleton University",
+  "short_name": "Carleton",
+  "country": "Canada",
+  "domain": "carleton.ca",
+  "collected": "2026-07-02",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Sriram Ganapathi Subramanian",
+      "department": "School of Computer Science",
+      "research_focus": "Multi-agent Reinforcement Learning (MARL), Large Language Models, AI Safety, Generative AI",
+      "email": "sriramsubramanian@cunet.carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sriramsubramanian.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=O2jvQAYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Accepting multiple students at master's and PhD level for Fall 2026. Requires foundational math/optimization skills.",
+      "lab_or_projects": "Evaluating Generalization Capabilities of LLM-Based Agents — Researching LLM agents in mixed-motive scenarios",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada); Canada Research Chair (Tier II) in Artificial Intelligence; Coefficient Giving Grant",
+      "sample_publications": [
+        "Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia (2026, NeurIPS (Conference on Neural Information Processing Systems))",
+        "The Evolving Landscape of LLM- and VLM-Integrated Reinforcement Learning (2025, IJCAI (International Joint Conference on Artificial Intelligence))",
+        "Multi-Agent Advisor q-Learning (2022, JAIR (Journal of Artificial Intelligence Research))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with Vector Institute. Holds a Canada Research Chair (Tier II). Teaching 'Generative AI and Large Language Models' in Winter 2026.",
+      "sources": [
+        "https://sriramsubramanian.com/",
+        "https://vectorinstitute.ai/team/sriram-ganapathi-subramanian/"
+      ]
+    },
+    {
+      "name": "Yuhong Guo",
+      "department": "School of Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Computer Vision, Representation Learning",
+      "email": "yuhong.guo@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://carleton.ca/scs/people/yuhong-guo/",
+      "google_scholar": "https://scholar.google.com/citations?user=Q7VKnRYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting self-motivated graduate students and recently posted an opening for a Postdoctoral Researcher in NLP/LLMs (June 2025).",
+      "lab_or_projects": "Artificial Intelligence and Machine Learning Lab (Director)",
+      "funding": "Canada CIFAR AI Chair at Amii (Alberta Machine Intelligence Institute); Canada Research Chair in Machine Learning; NSERC Discovery Accelerator Supplement",
+      "sample_publications": [
+        "Object Detection in 20 Years: A Survey (2019, IEEE TPAMI)",
+        "A large-scale evaluation of computational protein function prediction (2016, Nature Methods)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair at Amii. Exact citation count of 12,629. Highly active in recruiting for NLP/LLM roles.",
+      "sources": [
+        "https://carleton.ca/scs/people/yuhong-guo/",
+        "https://cifar.ca/bios/yuhong-guo/"
+      ]
+    },
+    {
+      "name": "Majid Komeili",
+      "department": "School of Computer Science; Joint: Institute for Data Science",
+      "research_focus": "Multimodal Large Language Models (LLMs), Vision-Language Models, Agentic AI, Explainable AI",
+      "email": "majid.komeili@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://people.scs.carleton.ca/~majidkomeili/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Open positions in ML (Machine Learning), NLP and CV (Computer Vision) for Ph.D. and Masters students.",
+      "lab_or_projects": "Intelligent Machines Lab (iML) (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Grounded Multi-modal Conversation for Zero-shot Visual Question Answering (2025, IEEE SMC (IEEE International Conference on Systems, Man, and Cybernetics))",
+        "Generalized Follow-Up WHODAS 2.0 Assessment Through Language Models and Adaptive Clustering Ensemble (2025, PETRA (PErvasive Technologies Related to Assistive Environments))",
+        "Safe biomedical natural language inference for clinical trials with LLM based ensemble inferencing (2024, ACL (Association for Computational Linguistics) Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty affiliate with Vector Institute and the Accessibility Institute. Has published at least 3 Tier A papers since 2024, including research in ICLR (International Conference on Learning Representations) and IEEE SMC.",
+      "sources": [
+        "http://people.scs.carleton.ca/~majidkomeili/",
+        "https://carleton.ca/scs/people/majid-komeili/"
+      ]
+    },
+    {
+      "name": "Junfeng Wen",
+      "department": "School of Computer Science",
+      "research_focus": "Generative AI, Diffusion Models, Reinforcement Learning, Federated Learning",
+      "email": "junfeng.wen@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://junfengwen.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for self-motivated students to work on reinforcement learning, transfer learning, federated learning, and diffusion models.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Temporal Difference Learning for Diffusion Models (2026, ICML (International Conference on Machine Learning))",
+        "RiskZero: Plan More to Risk Less with a Learned Model (2026, ICML (International Conference on Machine Learning))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Former Amii (Alberta Machine Intelligence Institute) researcher (PhD at UAlberta). Strong core Generative AI (Diffusion Models) focus.",
+      "sources": [
+        "https://junfengwen.github.io/",
+        "https://carleton.ca/scs/people/junfeng-wen/"
+      ]
+    },
+    {
+      "name": "Ahmed El-Roby",
+      "department": "School of Computer Science; Joint: Institute for Data Science",
+      "research_focus": "Question Answering over Knowledge Graphs, Knowledge Graph Mining, Cross-Domain Text Classification, Domain Adaptation",
+      "email": "ahmed.elroby@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.scs.carleton.ca/~ahmedelroby/",
+      "google_scholar": "https://scholar.google.com/citations?user=DA68vjUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students should read the guidelines on his website prior to emailing.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "QueryBridge: One Million Annotated Questions with SPARQL Queries-Dataset for Question Answering over Knowledge Graphs (2025, CIKM (International Conference on Information and Knowledge Management))",
+        "SmartBench: Demonstrating Automatic Generation of Comprehensive Benchmarks for Question Answering Over Knowledge Graphs (2022, PVLDB (Proceedings of the VLDB Endowment))",
+        "Co-Regularized Adversarial Learning for Multi-Domain Text Classification (2022, AISTATS (International Conference on Artificial Intelligence and Statistics))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Specializes in the intersection of NLP, Question Answering, and Knowledge Graphs.",
+      "sources": [
+        "https://people.scs.carleton.ca/~ahmedelroby/",
+        "https://carleton.ca/scs/people/ahmed-el-roby/"
+      ]
+    },
+    {
+      "name": "Nafiseh Kahani",
+      "department": "Department of Systems and Computer Engineering",
+      "research_focus": "Code Generation, Applications of LLMs in Software Engineering, Software Requirements using Language Models",
+      "email": "kahani@sce.carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://carleton.ca/kahani/",
+      "google_scholar": "https://scholar.google.com/citations?user=N8JKTH4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively looking for a talented, highly-motivated student to work in the field of software testing using machine learning techniques.",
+      "lab_or_projects": "RavenSoft Research Lab — Intelligent requirements management using NLP techniques",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council of Canada) via USRA (Undergraduate Student Research Awards) student funding",
+      "sample_publications": [
+        "Prompt Optimization for LLM Code Generation via Reinforcement Learning (2026, Preprint)",
+        "Multi-Label Ambiguity Detection in Software Requirements using Language Models (2025, FSE (Foundations of Software Engineering))",
+        "Detecting Explicit and Implicit Gender Bias in Software Engineering Education (2025, FSE (Foundations of Software Engineering))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('kahani at sce . carleton . ca'). Received IEEE TCSE Distinguished Best Paper Award (2025) for work on Language Models in Software Requirements.",
+      "sources": [
+        "https://carleton.ca/kahani/",
+        "https://carleton.ca/sce/people/kahani/"
+      ]
+    },
+    {
+      "name": "Samuel Ajila",
+      "department": "Department of Systems and Computer Engineering",
+      "research_focus": "Machine Learning in Data Mining, Deep Learning, Applied Code Generation, Software Requirements Engineering",
+      "email": "samuelajila@cunet.carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.sce.carleton.ca/faculty/ajila/ajila.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Prompt Optimization for LLM Code Generation via Reinforcement Learning (2026, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Recently co-authored 2026 LLM Code Generation paper with Nafiseh Kahani. Associate Dean, Faculty of Engineering and Design.",
+      "sources": [
+        "http://www.sce.carleton.ca/faculty/ajila/ajila.html",
+        "https://carleton.ca/sce/people/ajila/"
+      ]
+    },
+    {
+      "name": "Olga Baysal",
+      "department": "School of Computer Science",
+      "research_focus": "AI for Software Engineering (AI4SE), Applied NLP for Software Repositories, Trustworthy AI",
+      "email": "olga.baysal@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://olgabaysal.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=1yuYTRAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Analytics (SWAN) Research Group — Synthesizing knowledge from development artifacts using NLP",
+      "funding": null,
+      "sample_publications": [
+        "Investigating code review quality: Do people and participation matter? (MSR (Mining Software Repositories))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Director of CUIDS (Carleton University Institute for Data Science). Applies NLP techniques to mine software repositories.",
+      "sources": [
+        "https://olgabaysal.com/",
+        "https://carleton.ca/scs/people/olga-baysal/"
+      ]
+    },
+    {
+      "name": "F. Richard Yu",
+      "department": "School of Information Technology; Joint: Department of Systems and Computer Engineering",
+      "research_focus": "Machine Learning and Embodied AI, Autonomous Systems, Large Language Models (LLMs) Inference & Security",
+      "email": "richard.yu@carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.csit.carleton.ca/~fyu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/16/6654",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing Next Generation Intelligent Vehicular Networks and Applications (DIVA) Network",
+      "funding": null,
+      "sample_publications": [
+        "Artificial intelligence generated content (AIGC) technologies, with a predominance of large language models (LLMs)... (2024, arXiv)",
+        "Mitigating large language model hallucinations via autonomous knowledge graph-based retrofitting (2024, AAAI (Association for the Advancement of Artificial Intelligence))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Exceptional citation impact with an h-index of 131 and 60,000+ citations; integrating LLMs with autonomous driving systems and vehicular networks.",
+      "sources": [
+        "https://carleton.ca/csit/people/f-richard-yu/",
+        "https://dblp.org/pid/16/6654"
+      ]
+    },
+    {
+      "name": "Jean-Pierre Corriveau",
+      "department": "School of Computer Science",
+      "research_focus": "Contextualized Natural Language Processing, Software Engineering, Object-Oriented Testing",
+      "email": "jeanpier@scs.carleton.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://carleton.ca/scs/people/jean-pierre-corriveau/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Time Constrained Memory (1995, Book on Computational Linguistics)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Early career focused heavily on Computational Linguistics/NLP (PhD in 1991), but recent focus has completely shifted to software acceptance testing. Kept due to strict 'retain and flag' rules.",
+      "sources": [
+        "https://carleton.ca/scs/people/jean-pierre-corriveau/",
+        "https://carleton.ca/cognitivescience/people/corriveau-jean-pierre/"
+      ]
+    }
+  ]
+}

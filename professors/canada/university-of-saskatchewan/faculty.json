@@ -1,0 +1,276 @@
+{
+  "university": "University of Saskatchewan",
+  "short_name": "USask",
+  "country": "Canada",
+  "domain": "usask.ca",
+  "collected": "2026-07-03",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Seok-Bum Ko",
+      "department": "Department of Electrical and Computer Engineering, Division of Biomedical Engineering",
+      "research_focus": "Deep learning accelerator architecture, scalable memory-efficient LLM training, medical visual question answering (VQA) using LLMs",
+      "email": "seokbum.ko@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=urw1yA4AAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Seokbum_Ko1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "GALE: Gradient Activation Low-rank Extraction for Fast Memory Efficient Large Language Model Training (2026, International Conference on Learning Representations (ICLR))",
+        "SubTrack++ : Gradient Subspace Tracking for Scalable LLM Training (2025, Conference on Neural Information Processing Systems (NeurIPS))",
+        "XpertXAI: Generalizable Expert-Driven Concept Bottleneck Models for Multi-Pathology Lung Diagnosis / CXR-LLaVA Evaluation (2025, International Joint Conference on Artificial Intelligence (IJCAI))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE CASS Distinguished Lecturer (2024-2025). High recent activity focusing heavily on hardware acceleration for LLM training and multimodal clinical LLMs.",
+      "sources": [
+        "https://engineering.usask.ca/people/ece/ko,seok-bum.php",
+        "https://openreview.net/profile?id=~Seokbum_Ko1"
+      ]
+    },
+    {
+      "name": "Mrigank Rochan",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer vision, machine learning, video-language understanding, multimodal learning, and LLMs for code and software analytics",
+      "email": "mrochan@cs.usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mrochan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ALtJHVoAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Mrigank_Rochan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — stated on compag.usask.ca that he is \"currently looking for students interested in cutting-edge research in computer vision and AI\"",
+      "lab_or_projects": null,
+      "funding": "Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grant (2024); Google PaliGemma Academic Program Award (2024)",
+      "sample_publications": [
+        "Large Language Models as Robust Data Generators in Software Analytics: Are We There Yet? (2025, Conference on Empirical Methods in Natural Language Processing (EMNLP))",
+        "Learnable Motion-Focused Tokenization for Effective and Efficient Video Unsupervised Domain Adaptation (2026, International Conference on Machine Learning (ICML) TokShop)",
+        "A Metamorphic Testing Perspective on Knowledge Distillation for Language Models of Code: Does the Student Deeply Mimic the Teacher? (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently expanded heavily into VLM representation learning and LLMs as data generators. Awarded Google PaliGemma grant specifically for multimodal model research.",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/mrigank-rochan.php",
+        "https://mrochan.github.io/",
+        "https://www.newx.sg/scholar/ALtJHVoAAAAJ"
+      ]
+    },
+    {
+      "name": "Chanchal K. Roy",
+      "department": "Department of Computer Science",
+      "research_focus": "Code generation, software engineering AI, LLM-based clone detection, automated user story generation, cross-language clones",
+      "email": "croy@cs.usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://clones.usask.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=TZ3zj6AAAAAJ",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/conf/chanchalkroy",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly states: \"We are looking for Post doctoral fellows, PhD and MSc students (and a lot of them) to work on the above topics\"",
+      "lab_or_projects": "Software Research Lab (SRLab) — applying AI/LLMs to software clone detection and analytics",
+      "funding": "Natural Sciences and Engineering Research Council of Canada (NSERC) Collaborative Research and Training Experience (CREATE) (Software Analytics Research (SOAR)), NSERC Discovery Grant, Canada First Research Excellence Fund (CFREF) (Food/Water Security)",
+      "sample_publications": [
+        "Take Loads Off Your Developers: Automated User Story Generation using Large Language Model (2024, International Conference on Software Maintenance and Evolution (ICSME))",
+        "Do words have power? understanding and fostering civility in code review discussion (2024, Foundations of Software Engineering (FSE))",
+        "GPTCloneBench: A comprehensive benchmark of semantic clones and cross-language clones using GPT-3 model (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited researcher in software engineering, actively leading projects that benchmark and apply LLMs (e.g., GPT-3, CodeLLaMA) to software tasks.",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/chanchal-roy.php",
+        "https://clones.usask.ca/",
+        "https://clones.usask.ca/research/"
+      ]
+    },
+    {
+      "name": "Banani Roy",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-centric software engineering, green LLM pipelines, LLM code models, automated test case generation, domain adaptation",
+      "email": "banani.roy@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ise.usask.ca/broy/",
+      "google_scholar": "https://scholar.google.com/citations?user=3OkymdoAAAAJ",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/ast-2022/bananiroy",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervises graduate students whose theses focus on NLP and LLMs in human-centric software",
+      "lab_or_projects": "Interactive Software Engineering Lab (iSE Lab)",
+      "funding": "Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grant (2020-2026), Alberta Innovates Alliance Grant",
+      "sample_publications": [
+        "Take Loads Off Your Developers: Automated User Story Generation using Large Language Model (2024, International Conference on Software Maintenance and Evolution (ICSME))",
+        "Automated Test Case Generation Using Code Models and Domain Adaptation (2023)",
+        "Unveiling the potential of large language models in generating semantic and cross-language clones (2023, International Workshop on Software Clones (IWSC))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently investigating scalable LLM compression for Software Engineering (SE) and explainability (XAI).",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/banani-roy.php",
+        "https://ise.usask.ca/team/",
+        "https://ise.usask.ca/broy/"
+      ]
+    },
+    {
+      "name": "Zadia Codabux",
+      "department": "Department of Computer Science",
+      "research_focus": "Software engineering, generative AI coding assistants, code evaluation, LLM-based reframing of software design",
+      "email": "zcodabux@cs.usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.usask.ca/faculty/zadiacodabux/",
+      "google_scholar": "https://scholar.google.com/citations?user=u8hu_T0AAAAJ",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/TechDebt-2026/zadiacodabux",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SoftwarE Analytics ResearCH (SEARCH) group",
+      "funding": null,
+      "sample_publications": [
+        "Security Concerns in Generative AI Coding Assistants: Insights from Online Discussions on GitHub Copilot (2026, Evaluation of Qualitative Aspects of Intelligent Software Assistants (EQUISA))",
+        "Reframing Software Architecture and Design Skills in the Era of Generative Artificial Intelligence (2026, International Conference on Software Engineering (ICSE))",
+        "Large Language Model vs. Stack Overflow in Addressing Android Permission Related Challenges (2024, Mining Software Repositories (MSR))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "On sabbatical from July 2025 to June 2026, which may affect near-term recruitment.",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/Zadia-Codabux.php",
+        "https://www.cs.usask.ca/faculty/zadiacodabux/"
+      ]
+    },
+    {
+      "name": "Lucas Lehnert",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, reinforcement learning, representation learning, abstractions in sequential decision making",
+      "email": "lucas.lehnert@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lucaslehnert.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=1uucvGMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website states: \"I am seeking an MSc thesis student (Fall 2026 start term) to work on a project in reinforcement learning and generative AI.\"",
+      "lab_or_projects": "Laboratory of Intelligent Learning Agents and Algorithms (LILAA)",
+      "funding": null,
+      "sample_publications": [
+        "Representation learning and abstraction in decision making and RL (Ongoing research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Former postdoctoral researcher at Meta FAIR and Mila Quebec AI Institute. Explicitly recruiting for Generative AI applications.",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/lucas-lehnert.php",
+        "https://lucaslehnert.github.io/"
+      ]
+    },
+    {
+      "name": "Julita Vassileva",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI interaction, personalized persuasion, LLM interfaces, affective computing, AI in Education",
+      "email": "jiv@cs.usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://madmuc.usask.ca/julita-profile.html",
+      "google_scholar": "https://scholar.google.com/citations?user=unknown",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MADMUC Lab",
+      "funding": "Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grant (Towards Accountable and Transparent Personalized Persuasive Technology)",
+      "sample_publications": [
+        "Comparing emotions in ChatGPT answers and human answers to the coding questions on Stack Overflow (2024, Frontiers in AI)",
+        "Adaptive user interface framework powered by a large language model for culturally sensitive virtual healthcare applications (2023, International Conference on Biomedical and Health Informatics (BHI))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies LLMs to Human-Computer Interaction (HCI) and social computing.",
+      "sources": [
+        "https://www.cs.usask.ca/people/faculty%20profiles/julita-vassileva.php",
+        "https://madmuc.usask.ca/julita-profile.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11439875/"
+      ]
+    },
+    {
+      "name": "Zhi Li",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, language assessment, LLM-based writing assessment, corpus linguistics",
+      "email": "z.li@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://artsandscience.usask.ca/profile/ZhiLi",
+      "google_scholar": "https://scholar.google.com/citations?user=VXWoI0AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Performance of LLMs in the context of multi-dimensional analytic writing assessments (Recent preprint/paper with Owen Rambow)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Teaches computational linguistics (LING 349). Research focuses on applied LLMs for EdTech and automated text assessment.",
+      "sources": [
+        "https://artsandscience.usask.ca/profile/ZhiLi",
+        "https://www.researchgate.net/profile/Zhi-Li-173"
+      ]
+    },
+    {
+      "name": "Francis M. Bui",
+      "department": "Department of Electrical and Computer Engineering, Division of Biomedical Engineering",
+      "research_focus": "Medical NLP, automatic speech recognition (ASR) for low-resource languages, biomedical deep learning",
+      "email": "francis.bui@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.usask.ca/people/ece/bui,francis.php",
+      "google_scholar": "https://scholar.google.com/citations?user=unknown",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-8799-5965",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Deep_TPPred: Improved Prediction of Protein Toxicity Using Feature Fusion and Hybrid Neural Network Approach (2026, IEEE/ACM Transactions on Computational Biology and Bioinformatics (IEEE TCBBIO))",
+        "Automatic Speech Recognition for Documenting Endangered First Nations Languages (2023, Master's Thesis Supervision)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy focus on biological sequence models and speech processing NLP for low-resource environments.",
+      "sources": [
+        "https://engineering.usask.ca/people/ece/bui,francis.php",
+        "https://orcid.org/0000-0002-8799-5965"
+      ]
+    },
+    {
+      "name": "Jesse Stewart",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational linguistics, web-based language revitalization tools, statistical modeling, low-resource NLP",
+      "email": "stewart.jesse@usask.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.jessestewart.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"Students wanting to work on such projects should have a basic knowledge of Javascript, HTML, JSON, and CSS. Please contact Jesse Stewart\"",
+      "lab_or_projects": "USask Language Tools, Multilingual Media Lengua Dictionary",
+      "funding": null,
+      "sample_publications": [
+        "ComputEL-9: Ninth Workshop on the Use of Computational Methods in the Study of Endangered Languages (2026)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Focuses on NLP for endangered and mixed languages (computational language documentation).",
+      "sources": [
+        "https://artsandscience.usask.ca/profile/JesseStewart",
+        "https://www.jessestewart.net/"
+      ]
+    }
+  ]
+}

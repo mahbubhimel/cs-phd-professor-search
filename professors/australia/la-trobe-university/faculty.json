@@ -1,0 +1,364 @@
+{
+  "university": "La Trobe University",
+  "short_name": "La Trobe",
+  "country": "Australia",
+  "domain": "latrobe.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Yang Zhao",
+      "department": "Department of Computer Science and Information Technology",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Agents, 3D Generative AI, Medical Image Learning",
+      "email": "y.zhao2@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yangyangkiki.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am open to interdisciplinary collaboration and eligible to supervise Honors, Master's, and Doctoral students",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery (2026, ICLR)",
+        "VaseVQA: Multimodal Agent and Benchmark for Ancient Greek Pottery (2026, EACL)",
+        "PresentAgent: Multimodal Agent for Presentation Video Generation (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Early Career Researcher (ECR) with 3 top-tier Natural Language Processing (NLP) and Computer Vision (CV) publications between 2025-2026.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/y4zhao",
+        "https://yangyangkiki.github.io/"
+      ]
+    },
+    {
+      "name": "Zhe Chen",
+      "department": "Department of Computer Science and Information Technology; Cisco-La Trobe Centre for AI and IoT",
+      "research_focus": "Multimodal AI, Large Language Models, Zero-Shot Object Referring (FLORA - grounded by operational constraints of eliminating time-consuming learning processes for real-world robotic visual localization), Computer Vision (CV)",
+      "email": "zhe.chen@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Jgt6vEAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I welcome collaboration with students and researchers interested in applied AI. Actively recruiting for La Trobe Industry Research Scholarship (LTIRS) for Autonomous AI Agents for Adaptive Quantitative Trading in Dynamic Financial Markets",
+      "lab_or_projects": null,
+      "funding": "AI and Internet of Things for Automating Furrow Irrigation in Smart Farming",
+      "sample_publications": [
+        "FLORA: Formal Language Model Enables Robust Training-free Zero-shot Object Referring Analysis (2025, Preprint)",
+        "Pose-disentangled contrastive learning for self-supervised facial representation (2023, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with Cisco-La Trobe Centre. Nominated for Early Career Research Excellence Award by SCEMS in 2023.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/z4chen",
+        "https://arxiv.org/html/2501.09887v1",
+        "https://www.latrobe.edu.au/study/scholarships/other/la-trobe-industry-research-scholarship-ltirs-autonomous-ai-agents-for-adaptive-quantitative-trading-in-dynamic-financial-mark"
+      ]
+    },
+    {
+      "name": "Daswin De Silva",
+      "department": "Centre for Data Analytics and Cognition (CDAC); La Trobe AI Institute",
+      "research_focus": "Generative AI, Large Language Models, Emotion Analysis, Human-Centric AI",
+      "email": "D.DeSilva@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.latrobe.edu.au/cdac/about/staff",
+      "google_scholar": "https://scholar.google.com/citations?user=ouGHlocAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervises 10 PhD candidates who are working on theoretical, applied and industry topics of AI",
+      "lab_or_projects": "La Trobe Energy AI Platform; OptusU AI Micro-credentials program",
+      "funding": "Lead CI of AU$ 14 million funding for research and application of AI innovations",
+      "sample_publications": [
+        "Emotion AWARE: an artificial intelligence framework for adaptable, robust, explainable, and multi-granular emotion analysis (2024, Figshare/Journal)",
+        "Opportunities and Challenges of Generative Artificial Intelligence (2025, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-Director of the La Trobe AI Institute. Based in Business School but is a named AI/ML institute. Research in emotion analysis provides downstream societal impacts by enabling adaptable, empathetic human-computer interfaces for vulnerable populations.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/ddesilva",
+        "https://iten.ieee-ies.org/journal-featured-article/2025/opportunities-and-challenges-of-generative-artificial-intelligence/"
+      ]
+    },
+    {
+      "name": "Damminda Alahakoon",
+      "department": "Centre for Data Analytics and Cognition (CDAC); La Trobe Business School",
+      "research_focus": "Natural Language Processing, Generative AI for Aphasia, Text Analytics, Affective Computing",
+      "email": "D.Alahakoon@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=zkbEdkAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — leads a team of PhD candidates working on cutting-edge research in AI and machine-learning",
+      "lab_or_projects": "Quantum Enhanced Optimisation for Energy Efficient Data Centres (CTCP - Collaborative Technology Commercialisation Project phase 1 & 2)",
+      "funding": "Received over 8 million dollars in academic research grants (Australian Research Council (ARC), National Health and Medical Research Council (NHMRC), Cooperative Research Centres (CRC))",
+      "sample_publications": [
+        "Reconstructing impaired language using generative AI for people with aphasia (2025, Sci Rep)",
+        "Multisite study using a customised NLP model to predict disposition in the emergency department: protocol paper (2025, BMJ Health and Care Informatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Founding Director of the Research Centre for Data Analytics and Cognition (CDAC). Research provides profound downstream societal impacts by aiding aphasia patients with generative AI to systematically recover functional communication abilities.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/dalahakoon",
+        "https://pubmed.ncbi.nlm.nih.gov/41258473/"
+      ]
+    },
+    {
+      "name": "Yuan Sun",
+      "department": "Business Analytics and AI; Centre for Data Analytics and Cognition (CDAC); La Trobe Business School",
+      "research_focus": "Machine Learning for Optimization, Large Language Models in Manufacturing, Operations Research",
+      "email": "Yuan.Sun@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=B49vHtUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively co-supervises research-based degree and PhD students",
+      "lab_or_projects": null,
+      "funding": "Australian Research Council (ARC) Discovery Project (DP250103251), Learning to Value Constraints; Quantum Enhanced Optimisation for Energy Efficient Data Centres - Phase 2",
+      "sample_publications": [
+        "Business optimization for digital manufacturing: A fine-tuned large language model approach (2026, International Journal of Production Economics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior Lecturer in Business Analytics and AI but publishes heavily in ML optimization with LLMs. Co-organized the ACM Genetic and Evolutionary Computation Conference (GECCO) 2024 and serves on committees for AAAI, NeurIPS, ICLR, and ICML.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/y6sun",
+        "https://ideas.repec.org/a/eee/proeco/v295y2026ics0925527326000253.html",
+        "https://scholars.latrobe.edu.au/y6sun/grants"
+      ]
+    },
+    {
+      "name": "Achini Adikari",
+      "department": "Business Information Systems; Centre for Data Analytics and Cognition (CDAC)",
+      "research_focus": "Natural Language Processing, Emotion Modelling, Generative AI for Aphasia, Human-centric AI",
+      "email": "A.Adikari@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=58HqeRcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ABC Early Career Grant (2023); La Trobe Business School Internal Grant Scheme (2024)",
+      "sample_publications": [
+        "Reconstructing impaired language using generative AI for people with aphasia (2025, Sci Rep)",
+        "Optimizing speech emotion recognition with machine learning based advanced audio cue analysis (2024, Technologies)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Lecturer researching applied AI and NLP.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/aadikari",
+        "https://pubmed.ncbi.nlm.nih.gov/41258473/"
+      ]
+    },
+    {
+      "name": "Muntasir Hossain",
+      "department": "Department of Computer Science and Information Technology",
+      "research_focus": "Natural Language Processing (NLP), Generative AI, Machine Learning for Cybersecurity",
+      "email": "Md.Hossain@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=p6FrTpoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Profile explicitly lists NLP and Generative AI as current research interests since moving focus to AI in 2021.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/m7hossain"
+      ]
+    },
+    {
+      "name": "Peng Cheng",
+      "department": "Department of Computer Science and Information Technology; Cisco-LTU Research Centre for AI and IoT",
+      "research_focus": "Federated Customization of Large Models (grounded by operational constraints in distributed wireless networks like 5G/6G optimization and edge computing), Machine Learning for Wireless Systems, Signal Processing",
+      "email": "P.Cheng@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pengchengau.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=fSYUtKgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am seeking self-motivated students interested in pursuing a PhD to join my group. Scholarship opportunities are available through the Australian Government RTP.",
+      "lab_or_projects": null,
+      "funding": "Australian Research Council (ARC) Discovery Project (2021-2024); ARC DECRA Fellowship (2020-2022)",
+      "sample_publications": [
+        "Federated Customization of Large Models: Approaches, Experiments, and Insights (2026, IEEE Network)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research primarily in wireless, but recent publications actively incorporate Large Models for edge computing. Has forged significant industry partnerships with ACMA, NBN, Victoria's DTP, and SmartSat CRC.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/pcheng",
+        "https://pengchengau.github.io/"
+      ]
+    },
+    {
+      "name": "Abdun Mahmood",
+      "department": "Department of Computer Science and Information Technology",
+      "research_focus": "Cybersecurity, LLM Safety/Ethics, GenAI Applications in Healthcare",
+      "email": "A.Mahmood@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=AveClo4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly lists 'Masters Research or PhD student supervision' as available",
+      "lab_or_projects": null,
+      "funding": "Securing Critical Supply Chains of Energy Infrastructure using AI and Blockchain (2026)",
+      "sample_publications": [
+        "An Agentic Framework for Compliant, Ethical and Trustworthy GenAI Applications in Healthcare (2025, ACSW)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Leads Cybersecurity Lab and actively integrates GenAI into compliant healthcare frameworks.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/amahmood",
+        "https://www.researchgate.net/publication/393104892_An_Agentic_Framework_for_Compliant_Ethical_and_Trustworthy_GenAI_Applications_in_Healthcare",
+        "https://scholars.latrobe.edu.au/amahmood/grants"
+      ]
+    },
+    {
+      "name": "Zhen He",
+      "department": "Department of Computer Science and Information Technology; La Trobe Institute for Molecular Sciences",
+      "research_focus": "Computer Vision, Digital Pathology, Foundational Models (Segment Anything Model 2 - SAM2), NLP for Public Health",
+      "email": "Z.He@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.latrobe.edu.au/lims/research-programs/digital-biology/zhen-he-group",
+      "google_scholar": "https://scholar.google.com/citations?user=xlp2BA0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — leads a deep-learning research group currently supervising 5 students",
+      "lab_or_projects": "Digital Biology Pipeline — Automated screening and precision molecular modeling",
+      "funding": "Australian Research Council (ARC) Discovery Project: Using Artificial Intelligence to Quantify Alcohol Exposure in Videos (2023 - 2026)",
+      "sample_publications": [
+        "A segment anything model-based tool for semi-automated behavioural analysis of Drosophila and other model organisms (2026, Disease Models & Mechanisms)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research crosses into vision-language foundation models and NLP applications in public health, offering measurable societal impacts like precise bio-screening and public health quantification of alcohol exposure.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/zhe",
+        "https://www.latrobe.edu.au/lims/research-programs/digital-biology/zhen-he-group"
+      ]
+    },
+    {
+      "name": "Lianhua Chi",
+      "department": "Department of Computer Science and Information Technology",
+      "research_focus": "Natural Language Processing, Graph Stream Classification, Media text2video",
+      "email": "l.chi@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lianhua1221.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5_J2eo8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Hashing for Adaptive Real-time Graph Stream Classification with Concept Drifts (2018, IEEE Transactions on Cybernetics)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline/Legacy: Prior work involved NLP tools for Watson Education; recent focus heavily data mining.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/lchi",
+        "https://lianhua1221.github.io/"
+      ]
+    },
+    {
+      "name": "Zijing Chen",
+      "department": "Department of Computer Science and Information Technology; Cisco-La Trobe Centre for AI and IoT",
+      "research_focus": "Computer Vision, Data Science Education, LLMs for Formal Language Object Referring",
+      "email": "zijing.chen@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=-3ozI1QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scholarship of Learning and Teaching (SoLT) project on AI for education",
+      "funding": null,
+      "sample_publications": [
+        "FLORA: Formal Language Model Enables Robust Training-free Zero-shot Object Referring Analysis (2025, Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Teaching-focused academic but co-authored recent LLM/VLM paper.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/z3chen",
+        "https://arxiv.org/html/2501.09887v1"
+      ]
+    },
+    {
+      "name": "Wei Xiang",
+      "department": "Department of Computer Science and Information Technology; Cisco-La Trobe Centre for AI and IoT",
+      "research_focus": "Internet of Things (IoT), Large Language Model-augmented telehealth, Digital Twin",
+      "email": "W.Xiang@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VxQUr90AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of Australian Centre for AI in Medical Innovation (ACAMI)",
+      "funding": "Australian Research Council (ARC) Research Hub for Protected Cropping; Fast Reconstruction and Realtime Rendering of Immersive Light Field Video; Australian Centre for AI in Medical Innovation",
+      "sample_publications": [
+        "A blueprint for large language model-augmented telehealth for HIV mitigation in Indonesia: A scoping review of a novel therapeutic modality (2025, Health Informatics Journal)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Highly established researcher with over 450 peer-reviewed publications and a Stanford Top 2% Scientist designation (2020-2023). Research on LLM-augmented telehealth yields crucial downstream societal impacts by mitigating disease spread (e.g., HIV) in resource-constrained regions. Fellow of IET and Engineers Australia.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/wxiang",
+        "https://pubmed.ncbi.nlm.nih.gov/39825860/"
+      ]
+    },
+    {
+      "name": "Eric Pardede",
+      "department": "Department of Computer Science and Information Technology",
+      "research_focus": "Data Analytics, NLP Preprocessing (Part-of-Speech - POS tagging), Health Informatics, Database Management",
+      "email": "E.Pardede@latrobe.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://homepage.cs.latrobe.edu.au/ekpardede/",
+      "google_scholar": "https://scholar.google.com/citations?user=h-OUQ5QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising 5 PhD students and has completed 17",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Mentioned NLP POS tagging in recent profile blurbs but lacks major continuous NLP publications. Currently serves as Associate Dean of Learning and Teaching. Holds Senior Fellow of the Higher Education Academy (SFHEA), Senior Member of IEEE (SMIEEE), and Senior Member of ACM (SMACM) designations.",
+      "sources": [
+        "https://scholars.latrobe.edu.au/ekpardede",
+        "https://scholar.google.com/citations?user=h-OUQ5QAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "university": "University of Washington",
+  "short_name": "UW",
+  "country": "United States",
+  "domain": "uw.edu",
+  "us_news_cs_rank": 7,
+  "collected": "2026-06-28",
+  "professor_count": 27,
+  "professors": [
+    {
+      "name": "Noah A. Smith",
+      "department": "Computer Science & Engineering; Linguistics",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Open Language Model (OLMo)",
+      "email": "nasmith@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nasmith.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=TjdFs3EAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OLMo open language modeling effort",
+      "funding": "NSF- and NVIDIA-supported project Open Multimodal AI Infrastructure",
+      "sample_publications": [
+        "Language Models: A Guide for the Perplexed (2023, Tutorial)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Serves as UW Vice Provost for Artificial Intelligence.",
+      "sources": [
+        "https://www.cs.washington.edu/people/faculty/noah-smith/",
+        "https://nasmith.github.io/"
+      ]
+    },
+    {
+      "name": "Hannaneh Hajishirzi",
+      "department": "Computer Science & Engineering; Electrical & Computer Engineering; Linguistics",
+      "research_focus": "NLP, Generative AI, LLMs (OLMo, Tulu), multimodal AI",
+      "email": "hannaneh@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=LOV6_WIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "H2 Lab, OLMo, Tulu",
+      "funding": "$152M NSF- and NVIDIA-supported grant (co-PI), NSF CAREER Award",
+      "sample_publications": [
+        "OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (2024)",
+        "RewardBench: Evaluating Reward Models for Language Modeling (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments across multiple eligible departments; Senior Director of NLP at AI2.",
+      "sources": [
+        "https://www.cs.washington.edu/people/faculty/hannaneh-hajishirzi/",
+        "https://underline.io/speakers/98586-hannaneh-hajishirzi"
+      ]
+    },
+    {
+      "name": "Luke Zettlemoyer",
+      "department": "Computer Science & Engineering",
+      "research_focus": "NLP semantics, LLMs, self-supervision, pre-training",
+      "email": "lsz@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~lsz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I admit students every year, please apply here",
+      "lab_or_projects": "Fundamental AI Research (FAIR) Seattle",
+      "funding": null,
+      "sample_publications": [
+        "Compute Optimal Tokenization (2026, Meta FAIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Director at Meta (FAIR).",
+      "sources": [
+        "https://homes.cs.washington.edu/~lsz/",
+        "https://www.cs.washington.edu/people/faculty/luke-zettlemoyer/"
+      ]
+    },
+    {
+      "name": "Yulia Tsvetkov",
+      "department": "Computer Science & Engineering",
+      "research_focus": "NLP, AI ethics, LLMs, multilingual learning, AI for health",
+      "email": "yuliats@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~yuliats/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP for All",
+      "funding": "NSF CAREER Award, Sloan Research Fellowship",
+      "sample_publications": [
+        "Cold-Start Personalization via Training-Free Priors from Structured World Models (2026, ICML)",
+        "Privasis: Synthesizing the Largest 'Public' Private Dataset from Scratch (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://homes.cs.washington.edu/~yuliats/",
+        "https://www.cs.washington.edu/people/faculty/yulia-tsvetkov/"
+      ]
+    },
+    {
+      "name": "Tim Althoff",
+      "department": "Computer Science & Engineering; Information School",
+      "research_focus": "Data Science, NLP, behavioral data, mental health LLMs",
+      "email": "althoff@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~althoff/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Behavioral Data Science Group",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Gendered Mental Health Stigma in Masked Language Models (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile.",
+      "sources": [
+        "https://homes.cs.washington.edu/~althoff/",
+        "https://ischool.uw.edu/people/faculty/profile/talthoff"
+      ]
+    },
+    {
+      "name": "Chirag Shah",
+      "department": "Information School; Computer Science & Engineering",
+      "research_focus": "Information seeking, Generative AI, Conversational systems, NLP bias",
+      "email": "chirags@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chiragshah.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — very selectively looking for new students in generative AI, large language models",
+      "lab_or_projects": "InfoSeeking Lab, RAISE",
+      "funding": "NSF, IMLS, Google, Amazon",
+      "sample_publications": [
+        "Information Access in the Era of Generative AI (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://chiragshah.org/",
+        "https://ischool.uw.edu/people/faculty/profile/chirags",
+        "https://www.cs.washington.edu/people/faculty/shah-chirag/"
+      ]
+    },
+    {
+      "name": "Lucy Lu Wang",
+      "department": "Information School; Computer Science & Engineering",
+      "research_focus": "Medical NLP, scholarly content access, document understanding",
+      "email": "lucylw@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://llwang.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Lucy-Lu-Wang/31860505",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — The next application cycle to start in the 2027-28 school year will open in fall 2026. Looking for students interested in NLP, language modeling and reasoning for clinical/biomedical applications.",
+      "lab_or_projects": "Language Accessibility Research (LARCH) lab",
+      "funding": "Institute for Medical Data Science Pilot Award (2023)",
+      "sample_publications": [
+        "Know Your Limits: A Survey of Abstention in Large Language Models (2024, ACL)",
+        "Enhancing Extubation Failure Prediction with LLM-Derived Features (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://llwang.net/",
+        "https://ischool.uw.edu/people/faculty/profile/lucylw"
+      ]
+    },
+    {
+      "name": "Sheng Wang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "BioNLP, Generative AI for biomedical imaging, digital pathology",
+      "email": "swang@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~swang/",
+      "google_scholar": "https://scholar.google.com/citations?user=b6wGKhsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — openings for 3 Ph.D. students to work on developing generative AI methods",
+      "lab_or_projects": null,
+      "funding": "National Institutes of Health Research Project Grant (R01) and R21 grants",
+      "sample_publications": [
+        "GigaPath (2024, Nature)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://homes.cs.washington.edu/~swang/",
+        "https://www.cs.washington.edu/people/faculty/sheng-wang/"
+      ]
+    },
+    {
+      "name": "Sewoong Oh",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Machine Learning (ML), Tokenizers (SuperBPE), Multimodal datasets (DataComp), LLM Data",
+      "email": "sewoong@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~sewoong/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Institute for Agent-based Cyber Threat Intelligence",
+      "funding": "NSF CAREER award, Google Faculty Research Award",
+      "sample_publications": [
+        "Anchored Decoding: Provably Reducing Copyright Risk for Any Language Model (2026, ICLR)",
+        "DataComp: In search of the next generation of multimodal datasets (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://homes.cs.washington.edu/~sewoong/",
+        "https://www.cs.washington.edu/people/faculty/sewoong-oh/"
+      ]
+    },
+    {
+      "name": "Dieter Fox",
+      "department": "Computer Science & Engineering; Electrical & Computer Engineering",
+      "research_focus": "Robotics, Foundation models for robotics, Vision-Language Model (VLM) control",
+      "email": "fox@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://research.nvidia.com/labs/srl/authors/dieter-fox/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UW Robotics and State Estimation Lab (RSE-Lab)",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "AHA: A Vision-Language-Model for Detecting and Reasoning over Failures in Robotic Manipulation (2025, ICLR)",
+        "Guiding Long-Horizon Task and Motion Planning with Vision Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined AI2 in 2025 to lead robotics with foundation models. Also Senior Director of Robotics Research at NVIDIA.",
+      "sources": [
+        "https://www.cs.washington.edu/people/faculty/dieter-fox/",
+        "https://www.ece.uw.edu/people/dieter-fox/"
+      ]
+    },
+    {
+      "name": "Ranjay Krishna",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Vision-Language Models (VLMs, e.g., Molmo), Multimodal AI, Embodied AI",
+      "email": "ranjay@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ranjaykrishna.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=IcqahyAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reasoning, AI, and VisioN (RAIVN) lab",
+      "funding": "NSF Career Award '26",
+      "sample_publications": [
+        "MolmoAct: Action Reasoning Models that can Reason in Space (2026, ICRA)",
+        "Modeling Collaborator: Enabling Subjective Vision Classification With Minimal Human Effort via LLM Tool-Use (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.ranjaykrishna.com/",
+        "https://www.cs.washington.edu/people/faculty/ranjay-krishna/"
+      ]
+    },
+    {
+      "name": "Natasha Jaques",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Social Reinforcement Learning (RL), Reinforcement Learning from Human Feedback (RLHF), multi-agent training, Human-AI interaction",
+      "email": "nj@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://natashajaques.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=8iCb2TwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social RL Lab",
+      "funding": null,
+      "sample_publications": [
+        "Chasing Moving Targets with Online Self-Play Reinforcement Learning for Safer Language Models (2026, ICML)",
+        "Concept-based Understanding of Emergent Multi-Agent Behavior (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint position as a Senior Research Scientist at Google DeepMind.",
+      "sources": [
+        "https://natashajaques.ai/",
+        "https://www.cs.washington.edu/people/faculty/natasha-jaques/"
+      ]
+    },
+    {
+      "name": "Simon Shaolei Du",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Reinforcement Learning (RL), LLM reasoning, Representation learning, Foundation models",
+      "email": "ssdu@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://simonshaoleidu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=OttawxUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/176/5602",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students, postdocs, and visitors, please send me an email",
+      "lab_or_projects": "Apodex Reasoning Models",
+      "funding": "NSF CAREER Award (2022), Sloan Research Fellowship (2024)",
+      "sample_publications": [
+        "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments (2026, ICML)",
+        "Reinforcement learning for reasoning in large language models with one training example (2026, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Chief Scientist for Reasoning Models at Apodex.",
+      "sources": [
+        "https://simonshaoleidu.com/",
+        "https://www.cs.washington.edu/people/faculty/simon-du/"
+      ]
+    },
+    {
+      "name": "Banghua Zhu",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "LLM efficiency and safety, Reinforcement Learning from Human Feedback (RLHF), Foundation Models",
+      "email": "banghua@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.ece.uw.edu/people/banghua-zhu/",
+      "google_scholar": "https://scholar.google.com/citations?user=iyDxq0EAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking forward to collaborating with students to push boundaries of AI and LLMs as an incoming professor building his inaugural lab.",
+      "lab_or_projects": "RadixArk",
+      "funding": null,
+      "sample_publications": [
+        "The Measure of All Measures: Quantifying LLM Benchmark Quality (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Assistant Professor at UW starting Fall 2025 (currently active as of 2026).",
+      "sources": [
+        "https://www.ece.uw.edu/people/banghua-zhu/",
+        "https://openreview.net/profile?id=~Banghua_Zhu1"
+      ]
+    },
+    {
+      "name": "Amy X. Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Human-Computer Interaction (HCI), Human-AI interaction, Social computing, LLM discourse",
+      "email": "axz@cs.uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~axz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/133/8390",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Futures Lab",
+      "funding": "NSF CAREER grant (2023), Sloan Research Fellowship (2025)",
+      "sample_publications": [
+        "Language Models as Critical Thinking Tools: A Case Study of Philosophers (2024, arXiv)",
+        "Chain of Alignment: Integrating Public Will with Expert Intelligence for Language Model Alignment (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Promoted to Associate Professor at UW with tenure in Aug 2025.",
+      "sources": [
+        "https://homes.cs.washington.edu/~axz/",
+        "https://www.cs.washington.edu/research/artificial-intelligence/ai-faculty-members/"
+      ]
+    },
+    {
+      "name": "Zaid Harchaoui",
+      "department": "Statistics; Computer Science & Engineering; Mathematics",
+      "research_focus": "Machine Learning, GenAI text generation, Distributional shift, Zero-shot prediction",
+      "email": "zaid@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/uw.edu/zaid-harchaoui/bio",
+      "google_scholar": "https://scholar.google.com/citations?user=yCyR-TsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "IFML",
+      "funding": "NSF-AI Institute on Foundations of Machine Learning (IFML)",
+      "sample_publications": [
+        "JAMDEC: Unsupervised Authorship Obfuscation using Constrained Decoding over Small Language Models (2024, NAACL)",
+        "Inference time Algorithms for Large Language Models (2024, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments.",
+      "sources": [
+        "https://stat.uw.edu/people/zaid-harchaoui",
+        "https://simons.berkeley.edu/people/zaid-harchaoui"
+      ]
+    },
+    {
+      "name": "Mari Ostendorf",
+      "department": "Electrical & Computer Engineering; Computer Science & Engineering; Linguistics",
+      "research_focus": "Speech, Conversational AI, NLP, Speech Large Language Models (SpeechLLMs)",
+      "email": "ostendor@ece.uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.ece.uw.edu/ostendorf/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automatic analysis of human-human call center conversations",
+      "funding": null,
+      "sample_publications": [
+        "OrchestraLLM: Efficient Orchestration of Language Models for Dialogue State Tracking (2024, NAACL)",
+        "Just ASR + LLM? A Study on Speech Large Language Models' Ability to Identify And Understand Speaker in Spoken Dialogue (2024, SLT)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vice Provost for Research.",
+      "sources": [
+        "https://people.ece.uw.edu/ostendorf/",
+        "https://www.washington.edu/research/or/associate-vice-provosts/vice-provost-for-research/"
+      ]
+    },
+    {
+      "name": "Emily M. Bender",
+      "department": "Linguistics; Computer Science & Engineering; Information School",
+      "research_focus": "NLP ethics, computational semantics, LLM impacts, AI safety",
+      "email": "ebender@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.washington.edu/ebender/",
+      "google_scholar": "https://scholar.google.com/citations?user=9r_f1w4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics Laboratory",
+      "funding": null,
+      "sample_publications": [
+        "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? (2021, FAcct)",
+        "Data statements: From technical concept to community practice (2024, ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments.",
+      "sources": [
+        "https://faculty.washington.edu/ebender/",
+        "https://ischool.uw.edu/people/faculty/profile/ebender"
+      ]
+    },
+    {
+      "name": "Pang Wei Koh",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Reliable ML systems, RL for LMs, Multimodal datasets",
+      "email": "pangwei@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://koh.pw/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'If you are interested in joining us, please read this.' on personal page",
+      "lab_or_projects": "UW ML and NLP",
+      "funding": "Google ML and Systems Junior Faculty Award",
+      "sample_publications": [
+        "RLVE: Scaling up reinforcement learning for language models with adaptive verifiable environments (2026)",
+        "Anchored decoding: Provably reducing copyright risk for any language model (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Visiting research scientist at AI2.",
+      "sources": [
+        "https://koh.pw/",
+        "https://www.cs.washington.edu/people/faculty/pang-wei-koh/"
+      ]
+    },
+    {
+      "name": "Ali Farhadi",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Computer vision, visual reasoning, intersection of natural language and vision, Vision-Language Models",
+      "email": "ali@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.washington.edu/people/faculty/ali-farhadi/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CEO of AI2",
+      "funding": "NSF CAREER Award (2017)",
+      "sample_publications": [
+        "OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (2025, ACL)",
+        "Evaluating and Advancing Multimodal Large Language Models in Ability Lens (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently serves as the CEO of the Allen Institute for Artificial Intelligence (AI2).",
+      "sources": [
+        "https://www.cs.washington.edu/people/faculty/ali-farhadi/",
+        "https://en.wikipedia.org/wiki/Ali_Farhadi"
+      ]
+    },
+    {
+      "name": "Aylin Caliskan",
+      "department": "Information School; Computer Science & Engineering",
+      "research_focus": "NLP ethics, multimodal ML, human-AI collaboration, bias in LLMs/VLMs",
+      "email": "aylin@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.washington.edu/aylin/",
+      "google_scholar": "https://scholar.google.com/citations?user=zxzZAi0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — admitting Ph.D. students who are highly self-motivated and experienced in trustworthy AI, natural language processing",
+      "lab_or_projects": "UW Tech Policy Lab",
+      "funding": "NSF CAREER Award, Schmidt Sciences Award on AI & Advanced Computing",
+      "sample_publications": [
+        "Persona-Assigned Large Language Models Exhibit Human-Like Motivated Reasoning (2026, ACL Findings)",
+        "Extracting intersectional stereotypes from embeddings (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://faculty.washington.edu/aylin/",
+        "https://ischool.uw.edu/people/faculty/profile/aylin"
+      ]
+    },
+    {
+      "name": "Amandalynne Paullada",
+      "department": "Linguistics",
+      "research_focus": "NLP ethics, BioNLP, Machine Translation",
+      "email": "paullada@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=qewZGkoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Machine Translation Shifts Power (2021, The Gradient)",
+        "AI and the Everything in the Whole Wide World Benchmark (2021, NeurIPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Acting Assistant Professor.",
+      "sources": [
+        "https://linguistics.washington.edu/news/2024/10/16/welcome-amandalynne-paullada",
+        "https://linguistics.washington.edu/news/2022/09/02/alumni-news-amandalynne-paullada"
+      ]
+    },
+    {
+      "name": "Melanie Walsh",
+      "department": "Information School",
+      "research_focus": "Cultural analytics, literature AI, LLM critique",
+      "email": "melwalsh@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://melaniewalsh.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for Humanists",
+      "funding": "NEH, Mozilla Foundation, Schmidt Sciences",
+      "sample_publications": [
+        "Sonnet or Not, Bot? (EMNLP Findings)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://melaniewalsh.org/",
+        "https://ischool.uw.edu/people/faculty/profile/melwalsh"
+      ]
+    },
+    {
+      "name": "Bill Howe",
+      "department": "Information School; Computer Science & Engineering; Electrical & Computer Engineering",
+      "research_focus": "AI systems, Algorithmic fairness, Data equity",
+      "email": "billhowe@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.washington.edu/billhowe/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Listed under iSchool Faculty Currently Seeking Ph.D. Students",
+      "lab_or_projects": "Center for Responsible AI Systems and Experiences (RAISE)",
+      "funding": "MacArthur Foundation, Microsoft",
+      "sample_publications": [
+        "Do Language Models Mirror Human Confidence? (2025, TACL)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Work involves broad AI systems rather than core NLP/LLM focus.",
+      "sources": [
+        "https://faculty.washington.edu/billhowe/",
+        "https://ischool.uw.edu/people/faculty/profile/billhowe"
+      ]
+    },
+    {
+      "name": "Kevin Jamieson",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Machine Learning, Reinforcement Learning (RL), Active learning, Markov Decision Processes (MDPs)",
+      "email": "jamieson@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~jamieson/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Washington AI Lab (WAIL)",
+      "funding": "NSF CAREER award, Amazon Faculty Research award",
+      "sample_publications": [
+        "Adapting to Stochastic and Adversarial Losses in Episodic MDPs with Aggregate Bandit Feedback (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain.",
+      "sources": [
+        "https://homes.cs.washington.edu/~jamieson/",
+        "https://www.cs.washington.edu/people/faculty/kevin-jamieson/"
+      ]
+    },
+    {
+      "name": "Pedro Domingos",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Machine Learning, Markov logic networks",
+      "email": "pedrod@cs.washington.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homes.cs.washington.edu/~pedrod/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Master Algorithm (2015, Basic Books)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Professor Emeritus. Legacy/borderline — verify manually.",
+      "sources": [
+        "https://homes.cs.washington.edu/~pedrod/",
+        "https://www.cs.washington.edu/people/faculty/pedro-domingos/"
+      ]
+    },
+    {
+      "name": "Jeff Bilmes",
+      "department": "Electrical & Computer Engineering; Computer Science & Engineering; Linguistics",
+      "research_focus": "Machine Learning, graphical models, speech recognition",
+      "email": "bilmes@uw.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.ece.uw.edu/bilmes/p/pgs/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MELODI Lab",
+      "funding": null,
+      "sample_publications": [
+        "OMNIGUARD: An Efficient Approach for AI Safety Moderation Across Modalities (2025, EMNLP)",
+        "An End-to-End Submodular Framework for Data-Efficient In-Context Learning (2024, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://people.ece.uw.edu/bilmes/p/pgs/index.html",
+        "https://simons.berkeley.edu/people/jeff-bilmes"
+      ]
+    }
+  ]
+}

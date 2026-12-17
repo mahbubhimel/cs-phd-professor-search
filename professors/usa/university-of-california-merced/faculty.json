@@ -1,0 +1,362 @@
+{
+  "university": "University of California, Merced",
+  "short_name": "UC Merced",
+  "country": "United States",
+  "domain": "ucmerced.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-28",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Yiwei Wang",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Natural Language Processing (NLP); Multimodal Large Language Models (LLMs); Controllable Generation; Reasoning Agents",
+      "email": "yiweiwang2@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wangywust.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting Ph.D. students and Research Interns (onsite or remotely) with guaranteed one-on-one meetings",
+      "lab_or_projects": "UC Merced NLP Lab — cutting-edge approaches to diffusion Large Language Models (LLMs) and reasoning multi-modal LLMs using divide-and-conquer methodologies and test-time scaling architectures for chart generation.",
+      "funding": null,
+      "sample_publications": [
+        "Context-DPO (Direct Preference Optimization): Aligning Language Models for Context-Faithfulness (2025, ACL - Association for Computational Linguistics)",
+        "METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling (2025, EMNLP - Empirical Methods in Natural Language Processing)",
+        "Control Large Language Models (LLMs) via Divide-and-Conquer (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.ucmerced.edu/content/yiwei-wang",
+        "https://wangywust.github.io/"
+      ]
+    },
+    {
+      "name": "Ming-Hsuan Yang",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Computer Vision; Vision-Language Models (VLMs); Multimodal Foundation Models; Video Understanding and Generation",
+      "email": "mhyang@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.ucmerced.edu/mhyang/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=p9-ohHsAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective PhD students. Please see this for details (on website)",
+      "lab_or_projects": "Vision and Learning Lab — focusing on unified visual relationship detection, semantic pyramid autoencoders (SPAE) for multimodal generation, and optimizing tokenizers for visual generation.",
+      "funding": "NSF CAREER Award (2012)",
+      "sample_publications": [
+        "Language Model Beats Diffusion - Tokenizer Is Key to Visual Generation (2024, ICLR - International Conference on Learning Representations)",
+        "Unified Visual Relationship Detection with Vision and Language Models (2024, Google Research)",
+        "SPAE: Semantic Pyramid AutoEncoder for Multimodal Generation with Frozen LLMs (2024, Google Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment as Research Scientist at Google DeepMind",
+      "sources": [
+        "https://engineering.ucmerced.edu/content/ming-hsuan-yang",
+        "https://faculty.ucmerced.edu/mhyang/"
+      ]
+    },
+    {
+      "name": "Meng Tang",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Generative AI; Diffusion Models; Text-to-Image Synthesis; Computer Vision",
+      "email": "mtang4@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.mengtang.org/",
+      "google_scholar": "https://scholar.google.com.cu/citations?user=6DmW9v0AAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative Spatial Intelligence Lab — investigating long-tailed diffusion models, spatial reasoning with minimal sufficiency, and self-cross diffusion guidance for text-to-image synthesis.",
+      "funding": "Department of Defense — Learning to See by Learning to Synthesize Images ($798,960); 2026 NVIDIA Academic Grant",
+      "sample_publications": [
+        "Contrastive Conditional-Unconditional Alignment For Long-tailed Diffusion Model (2026, ECCV - European Conference on Computer Vision)",
+        "Pursuing Minimal Sufficiency in Spatial Reasoning (2026, ICLR - International Conference on Learning Representations)",
+        "Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects (2025, CVPR - Conference on Computer Vision and Pattern Recognition)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.ucmerced.edu/content/meng-tang",
+        "http://mengtang.org/CV_MengTang.pdf"
+      ]
+    },
+    {
+      "name": "Ross Greer",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Multimodal Machine Learning; Vision-Language Models (VLMs) for Autonomous Driving; Human-Robot Interaction",
+      "email": "rossgreer@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rossgreer.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mi³ Lab (Machine Intelligence, Interaction, and Imagination) — evaluating multimodal prompting strategies for road scene understanding and context-aware navigation support for visually impaired individuals.",
+      "funding": "2026 ASCENDR Seed Grant ($200K); 2026 NVIDIA Academic Research Grant",
+      "sample_publications": [
+        "Automated Context-Aware Navigation Support for Individuals with Visual Impairment Using Multimodal Language Models in Urban Environments (2025, CVPR Workshop)",
+        "Evaluating Multimodal Vision-Language Model Prompting Strategies for Visual Question Answering in Road Scene Understanding (2025, WACV - Winter Conference on Applications of Computer Vision Workshop)",
+        "doScenes: A Novel Dataset for Human-Vehicle Instruction Interactions (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engineering.ucmerced.edu/content/ross-greer",
+        "https://rossgreer.com/"
+      ]
+    },
+    {
+      "name": "Xiaofan Yu",
+      "department": "Department of Electrical Engineering",
+      "research_focus": "Edge AI; Vision Language Models (VLMs) for Autonomous Systems; Multimodal Sensor Interactions (SensorQA/NLP)",
+      "email": "xiaofanyu@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuccalab.ucmerced.edu/",
+      "google_scholar": "https://scholar.google.com/citations?hl=en&user=HVMRUWoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am happy to work with highly motivated and talented Research Assistants! Learn more here.",
+      "lab_or_projects": "YuCCA Lab (Yu's Cognitive Computing and Automation Lab) — developing intelligent autonomous embedded systems and Multimodal Large Language Models (LLMs) for SensorQA and edge devices with hyperdimensional computing.",
+      "funding": null,
+      "sample_publications": [
+        "SensorChat: Answering Qualitative and Quantative Questions during Long-Term Multimodal Sensor Interactions (2025, IMWUT - Interactive, Mobile, Wearable and Ubiquitous Technologies)",
+        "SensorQA: A Question Answering Benchmark for Daily-Life Monitoring (2025, SenSys - Conference on Embedded Networked Sensor Systems)",
+        "Lifelong Intelligence beyond the Edge using Hyperdimensional Computing (2024, IPSN - International Conference on Information Processing in Sensor Networks)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yuccalab.ucmerced.edu/members/xiaofan/index.html",
+        "https://yuccalab.ucmerced.edu/members/xiaofan/docs/cv/cv_xfyu.pdf"
+      ]
+    },
+    {
+      "name": "Miguel A. Carreira-Perpiñán",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Machine Learning; Parameter-Efficient Fine-Tuning for LLMs; Low-Rank Adaptation (LoRA)",
+      "email": "mcarreira-perpinan@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EECS Machine Learning Group — focusing on the Tree Alternating Optimisation (TAO) algorithm, the learning-compression (LC) algorithm for neural networks, and the method of auxiliary coordinates (MAC).",
+      "funding": null,
+      "sample_publications": [
+        "NLoRA's Intermediate Matrix Fine-Tuning: A Minimalist Approach (2025, EMNLP Findings)",
+        "Interpretable image classification using sparse oblique decision trees (2022, ICASSP - International Conference on Acoustics, Speech and Signal Processing)",
+        "Learning interpretable, tree-based projection mappings for nonlinear embeddings (2022, AISTATS - Artificial Intelligence and Statistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Low-Rank Adaptation (LoRA) is a Parameter-Efficient Fine-Tuning technique. Core Definition: It freezes pre-trained model weights and injects trainable rank decomposition matrices into each layer, vastly reducing trainable parameters. Analogy: Like learning a new skill without rewriting the entire brain's structure. Relevance to PhD: Allows students to fine-tune massive foundational models on limited academic computing budgets.",
+      "sources": [
+        "https://engineering.ucmerced.edu/departments/computer-science-engineering-cse",
+        "https://uc-merced.foleon.com/grad-division/eecs/faculty"
+      ]
+    },
+    {
+      "name": "Xiaoyi Lu",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "High-Performance Computing (HPC); Systems for LLM Inference (AIBrix); Distributed LLM Training",
+      "email": "xiaoyi.lu@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Parallel and Distributed Systems Laboratory (PADSYS Lab) — designing scalable message brokers, high-performance communication technologies for Big Data/AI, and compression-accelerated collective communication for GPU clusters.",
+      "funding": "NSF CAREER Award (2024)",
+      "sample_publications": [
+        "High-Speed Data Communication With Advanced Networks in Large Language Model Training (2024, IEEE Micro - IEEE Micro Magazine)",
+        "gZCCL: Compression-Accelerated Collective Communication Framework for GPU Clusters (2024, ACM - Association for Computing Machinery)",
+        "Accelerating TensorFlow with Adaptive RDMA-Based gRPC (2018, HiPC - International Conference on High Performance Computing, Data, and Analytics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: HPC (High-Performance Computing) and systems optimizations specifically for Large Language Models.",
+      "sources": [
+        "https://engineering.ucmerced.edu/departments/computer-science-engineering-cse",
+        "https://uc-merced.foleon.com/grad-division/eecs/faculty"
+      ]
+    },
+    {
+      "name": "Shijia Pan",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Ubiquitous Computing; LLM Planning Capabilities; Foundation Models for IoT (Internet of Things)",
+      "email": "span24@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.panslab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=oauqR3wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PANS Lab (Pervasive Autonomous Networked Systems) — investigating cross-modal association for indoor occupant sensing, IoT foundation models, and cyber-physical augmentation.",
+      "funding": "UC Merced Spring 2023 Climate Action Seed Competition Grant; Hellman Fellowship (2023)",
+      "sample_publications": [
+        "PlanGenLLMs: A Modern Survey of LLM Planning Capabilities (2025, ACM - Association for Computing Machinery)",
+        "A Survey of Foundation Models for IoT: Taxonomy and Criteria-Based Analysis (2025, ACM)",
+        "Cma: Cross-modal association between wearable and structural vibration signal segments for indoor occupant sensing (2023, IPSN - International Conference on Information Processing in Sensor Networks)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: IoT (Internet of Things) and CPS (Cyber-Physical Systems) but increasingly active in LLM integration.",
+      "sources": [
+        "https://engineering.ucmerced.edu/content/shijia-pan",
+        "https://www.panslab.com/people"
+      ]
+    },
+    {
+      "name": "Shawn Newsam",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Computer Vision; Vision-Language Models for Image Annotation; Post-disaster Building Damage Assessment with LMMs (Large Multimodal Models)",
+      "email": "snewsam@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.ucmerced.edu/snewsam/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Vision Lab — applying machine learning to geospatial data, estimating spatial resolution of overhead imagery, and multimodal disaster impact assessment.",
+      "funding": "NSF — Multimodal Disaster Impact Assessment Models for Enhanced Resilience ($399,933)",
+      "sample_publications": [
+        "SatCLA: A Collaborative LLM-Driven Framework for Annotation of LEO Satellite Imagery (2026, RSIR - Remote Sensing and Information Retrieval)",
+        "Leveraging Large Multimodal Models to Augment Image-Based Building Damage Assessment (2024, GeoAI@SIGSPATIAL - Geospatial Artificial Intelligence at Special Interest Group on Spatial Information)",
+        "Estimating the spatial resolution of overhead imagery using convolutional neural networks (2019, ICIP - International Conference on Image Processing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: Geospatial machine learning applying Large Multimodal Models.",
+      "sources": [
+        "https://engineering.ucmerced.edu/departments/computer-science-engineering-cse",
+        "https://faculty.ucmerced.edu/snewsam/documents/CV/newsam.pdf"
+      ]
+    },
+    {
+      "name": "Ahmed Sabbir Arif",
+      "department": "Department of Computer Science and Engineering",
+      "research_focus": "Human-Computer Interaction (HCI); Predictive Language Models for Text Entry; Silent Speech Recognition",
+      "email": "asarif@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.asarif.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Inclusive Interaction Lab — designing head-up display feedback, gesture typing in virtual reality, and real-time silent speech recognizers for mobile devices.",
+      "funding": "NSF CAREER Award (2024)",
+      "sample_publications": [
+        "MELDER: The Design and Evaluation of a Real-time Silent Speech Recognizer for Mobile Devices (2024, CHI - Conference on Human Factors in Computing Systems)",
+        "Effects of Speaking Rate on Speech and Silent Speech Recognition (2022, CHI EA - CHI Extended Abstracts)",
+        "LipType: A Silent Speech Recognizer Augmented with an Independent Repair Model (2021, CHI - Conference on Human Factors in Computing Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain: Uses language models significantly in HCI (Human-Computer Interaction) typing architectures.",
+      "sources": [
+        "https://engineering.ucmerced.edu/departments/computer-science-engineering-cse",
+        "http://www.asarif.com/pub/Pandey_CHI2021_LipType.pdf"
+      ]
+    },
+    {
+      "name": "Rachel Ryskin",
+      "department": "Department of Cognitive and Information Sciences",
+      "research_focus": "Language Comprehension; Communication with Large Language Models (LLMs); Efficient Audience Design in LLMs",
+      "email": "rryskin@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://raryskin.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language, Interaction, & Cognition (LInC) lab — utilizing behavioral experiments, eye-tracking, and EEG to investigate real-time linguistic prediction, adaptation to noise, and communication with Large Language Models.",
+      "funding": "NSF CAREER award, NIH",
+      "sample_publications": [
+        "Noisy-channel language comprehension in aphasia: A Bayesian mixture modeling approach (2025, Psychonomic Bulletin & Review)",
+        "Efficient Audience Design in LLMs (2025, CogSci - Cognitive Science Society)",
+        "Language experience and prediction across the lifespan: evidence from diachronic fine-tuning of language models (2025, CogSci - Cognitive Science Society)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment or allied with computational linguistics; Cognitive Science department but CS-facing ML/LLM research.",
+      "sources": [
+        "https://ssha.ucmerced.edu/content/rachel-ryskin",
+        "https://raryskin.github.io/"
+      ]
+    },
+    {
+      "name": "Christopher Kello",
+      "department": "Department of Cognitive and Information Sciences",
+      "research_focus": "Emergent Mental Lexicon Functions in LLMs; Concept Alignment in Conversational LLM Agents",
+      "email": "ckello@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognitive Mechanics Lab — researching emergent mental lexicon functions in conversational agents and multilevel rhythms in multimodal communication.",
+      "funding": null,
+      "sample_publications": [
+        "Concept Alignment (2024, arXiv)",
+        "Emergent Mental Lexicon Functions in ChatGPT (2024, CogSci - Cognitive Science Society)",
+        "Multilevel rhythms in multimodal communication (2020, Philosophical Transactions of the Royal Society B)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Cognitive Science department with strong focus on modeling language processing via LLMs.",
+      "sources": [
+        "https://www.researchgate.net/profile/Christopher-Kello",
+        "https://escholarship.org/uc/item/5m9098b5"
+      ]
+    },
+    {
+      "name": "David Noelle",
+      "department": "Department of Computer Science and Engineering; Cognitive and Information Sciences",
+      "research_focus": "Computational Cognitive Neuroscience; Language Models for Belief Structures; Artificial Neural Networks",
+      "email": "dnoelle@ucmerced.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Cognitive Neuroscience Lab — modeling prefrontal cortex cognitive control states, attention shifting in multi-feature decision making, and recovering belief structures using language models.",
+      "funding": null,
+      "sample_publications": [
+        "Adaptive Attention and Memory in Multi-Option Multi-Feature Decision Making (2025, CogSci - Cognitive Science Society)",
+        "Recovering belief structures using a language model on a naturalistic dataset of attitude change (2024, arXiv)",
+        "Relation between confidence in yes–no and forced-choice tasks (2022, Psychological Review)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment: Listed in EECS faculty; interdisciplinary focus.",
+      "sources": [
+        "https://eecs.ucmerced.edu/faculty",
+        "https://escholarship.org/uc/item/8p41g617"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "university": "Macquarie University",
+  "short_name": "Macquarie",
+  "country": "Australia",
+  "domain": "mq.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Yuankai Qi",
+      "department": "School of Computing",
+      "research_focus": "Vision-Language Navigation, Text-to-Image Generation, Video Captioning, Multimodal Learning",
+      "email": "yuankai.qi@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/yuankiqi/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for highly motivated PhD and Master (research) students; notes university scholarship application dates (March-April, June-July, Sept-Oct)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "CoSyncDiT: Cognitive Synchronous Diffusion Transformer for Movie Dubbing (2026, Preprint)",
+        "SeqCount: A sequence modeling framework for class-agnostic counting (2026, Journal of Visual Communication and Image Representation)",
+        "REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments (2020, CVPR [Conference on Computer Vision and Pattern Recognition])"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also an adjunct Lecturer at the Australian Institute for Machine Learning (AIML). Area Chair for ICML (International Conference on Machine Learning), CVPR, AAAI, and ICLR (International Conference on Learning Representations) 2026.",
+      "sources": [
+        "https://researchers.mq.edu.au/en/persons/yuankai-qi/",
+        "https://sites.google.com/site/yuankiqi/home"
+      ]
+    },
+    {
+      "name": "Mark Dras",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, LLM Safety, Mechanistic Interpretability, Attribute Anonymisation",
+      "email": "mark.dras@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mark-dras.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=r1gJsmAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SafeConstellations: Steering LLM Safety to Reduce Over-Refusals through Task-Specific Trajectory (2025, arXiv)",
+        "Alignment of large language models with human preferences and values (2026, IEEE Transactions on Artificial Intelligence)",
+        "IDT: Dual-Task Adversarial Rewriting for Attribute Anonymisation (2025, Computational Linguistics)",
+        "SHIELD: Classifier-Guided Prompting for Robust and Safer LVLMs (2025, CoRR)",
+        "De-identification of clinical data: a systematic review of free text, image and tabular data approaches (2026, International Journal of Medical Informatics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Confirmed via co-authorship on recent major LLM safety/alignment papers with Usman Naseem and Yanqiu Wu.",
+      "sources": [
+        "https://usmaann.github.io/",
+        "https://mark-dras.github.io/",
+        "https://researchers.mq.edu.au/en/persons/mark-dras/"
+      ]
+    },
+    {
+      "name": "Yanqiu (Autumn) Wu",
+      "department": "School of Computing",
+      "research_focus": "Artificial Intelligence, LLM Alignment, Deep Reinforcement Learning, Quantum Machine Learning",
+      "email": "yanqiu.wu@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/nyu.edu/yanqiu-autumn-wu/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Alignment of large language models with human preferences and values (2026, IEEE Transactions on Artificial Intelligence)",
+        "Aggressive Q-Learning with Ensembles: Achieving Both High Sample Efficiency and High Asymptotic Performance (2022, NeurIPS Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined Macquarie in Jan 2024 from CSIRO Data61.",
+      "sources": [
+        "https://www.mq.edu.au/research/research-centres-institutes-and-initiatives/applied-ai/our-people",
+        "https://usmaann.github.io/",
+        "https://researchers.mq.edu.au/en/persons/yanqiu-wu/",
+        "https://sites.google.com/nyu.edu/yanqiu-autumn-wu/home"
+      ]
+    },
+    {
+      "name": "Amin Beheshti",
+      "department": "School of Computing",
+      "research_focus": "Applied Artificial Intelligence, Cognitive Computing, NLP Applications",
+      "email": "amin.beheshti@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=nl4wL14AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Applied Artificial Intelligence - Founding Director",
+      "funding": null,
+      "sample_publications": [
+        "PersoPilot: An Adaptive AI-Copilot for Transparent Contextualized Persona Classification and Personalized Response Generation (2025, ICDM [International Conference on Data Mining] Demo)",
+        "ImVision: Adapting Pretrained Vision Models for Time-Series Imputation (2026, Conference Paper)",
+        "HAM-Net: Predictive Business Process Monitoring with a hierarchical attention mechanism (2022, Knowledge-Based Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Interim Head of the School of Computing. Publishes in NLP application intersections.",
+      "sources": [
+        "https://www.mq.edu.au/research/research-centres-institutes-and-initiatives/applied-ai/our-people",
+        "https://usmaann.github.io/"
+      ]
+    },
+    {
+      "name": "Shan (Emma) Xue",
+      "department": "School of Computing",
+      "research_focus": "Generative Artificial Intelligence, Deep Probabilistic Models, Machine Learning, Graph Representation",
+      "email": "emma.xue@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=sQ3V9VIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Deep graph level anomaly detection with contrastive learning (2022, Scientific Reports / Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Listed expertise explicitly includes Generative Artificial Intelligence. Warning: Single-source confirmation used for candidate and single-source for department eligibility.",
+      "sources": [
+        "https://www.mq.edu.au/faculty-of-science-and-engineering/departments-and-schools/school-of-computing/our-people"
+      ]
+    },
+    {
+      "name": "Antonio Di Ieva",
+      "department": "Macquarie Medical School; Joint appointment: Centre for Applied Artificial Intelligence, School of Computing",
+      "research_focus": "Medical NLP, Large Language Models in Neurosurgery",
+      "email": "Antonio.diieva@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large language models in neurosurgery (2024, Adv Exp Med Biol)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment. Borderline — applied domain: Clinical applications of LLMs in neurosurgery rather than core architecture development.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39523266/",
+        "https://researchers.mq.edu.au/en/publications/large-language-models-in-neurosurgery/"
+      ]
+    },
+    {
+      "name": "Mark Johnson",
+      "department": "School of Computing",
+      "research_focus": "Computational Linguistics, Large Language Models, Agentic Architectures",
+      "email": "mark.johnson@mq.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://researchers.mq.edu.au/en/persons/mark-johnson/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chief Scientific Officer of Voicebox Technologies Australia",
+      "funding": "ARC DP [DP160102156] (2016 – 2018)",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Chief AI Scientist at Oracle Digital Assistant. Prominent NLP legacy figure delivering contemporary talks on LLMs, though primary capacity may lean toward industry. Verify manual availability for PhD supervision. Warning: Single-source confirmation used for candidate and single-source for department eligibility.",
+      "sources": [
+        "https://www.mq.edu.au/__data/assets/pdf_file/0006/1332870/Mark-Johnson.pdf"
+      ]
+    },
+    {
+      "name": "Diego Molla-Aliod",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Question Answering, Medical Texts, Agentic Design",
+      "email": "diego.molla-aliod@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://comp.mq.edu.au/~diego/",
+      "google_scholar": "https://scholar.google.com/citations?user=g5hZcUgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Towards Visually Grounded Multimodal Summarization via Cross-Modal Transformer and Gated Attention (2026, Preprint)",
+        "From Informal Descriptions to Formal MILP Models Through a Multi-Agent Approach with Structured Knowledge Integration (2026)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Historical NLP faculty at Macquarie. More recently working on the use of LLMs and agentic design to develop task-oriented conversational agents. Verify manual availability for PhD supervision. Warning: Single-source confirmation used for candidate and single-source for department eligibility.",
+      "sources": [
+        "http://web.science.mq.edu.au/~rolfs/papers/nlp_curriculum.pdf"
+      ]
+    },
+    {
+      "name": "Rolf Schwitter",
+      "department": "School of Computing",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Language Technology, Controlled Natural Languages",
+      "email": "Rolf.Schwitter@mq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://web.science.mq.edu.au/~rolfs/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Specifying Optimisation Problems for Declarative Programs in Precise Natural Language (2022, ALTA)",
+        "Generating and Modifying Natural Language Explanations (2021, ALTA)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Historical NLP faculty at Macquarie. Verify recent LLM-era publication record manually. Warning: Single-source confirmation used for candidate and single-source for department eligibility.",
+      "sources": [
+        "http://web.science.mq.edu.au/~rolfs/papers/nlp_curriculum.pdf"
+      ]
+    }
+  ]
+}

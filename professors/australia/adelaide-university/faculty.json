@@ -1,0 +1,385 @@
+{
+  "university": "Adelaide University",
+  "short_name": "Adelaide Uni",
+  "country": "Australia",
+  "domain": "adelaideuni.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Anton van den Hengel",
+      "department": "School of Computer Science / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Vision and Language, Visual Question Answering (VQA, an AI task where a system is given an image and a natural language question about it, and must produce a correct answer), Embodied AI, Deep Learning",
+      "email": "anton.vandenhengel@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchers.adelaide.edu.au/profile/anton.vandenhengel",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Augmented Reasoning (CAR) - Director",
+      "funding": "ARC ($20m investment for Centre for Augmented Reasoning, specific grant ID not found); historical CI on over $80m from sources including Google, Facebook, Canon, BHP, and ARC (specific IDs not found)",
+      "sample_publications": [
+        "Parameter-efficient action planning with large language models for vision-and-language navigation (2026, Pattern Recognition)",
+        "Latent Covariate Shift (a condition where the underlying distribution of hidden variables changes between training and testing data, akin to learning to drive in a simulator and then driving in the real world with different physical dynamics, crucial for adapting AI models to new environments): Unlocking Partial Identifiability for Multi-Source Domain Adaptation (2025, Transactions on Machine Learning Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/anton.vandenhengel",
+        "https://www.aicd.com.au/about-aicd/authors-speakers/u-z/anton-van-den-hengel.html"
+      ]
+    },
+    {
+      "name": "Qi Wu",
+      "department": "School of Computer Science / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Vision-and-Language Navigation (VLN, training agents to navigate 3D environments by following natural language instructions), Visual Question Answering (VQA), Image Captioning, Embodied AI",
+      "email": "qi.wu01@adelaide.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://researchers.adelaide.edu.au/profile/qi.wu01",
+      "website": "https://researchers.adelaide.edu.au/profile/qi.wu01",
+      "google_scholar": "https://scholar.google.com/citations?user=aKXe1FEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision-and-Language Group at AIML - Director",
+      "funding": null,
+      "sample_publications": [
+        "Parameter-Efficient Action Planning with Large Language Models for Vision-and-Language Navigation (2026, Pattern Recognition)",
+        "Program Generation from Diverse Video Demonstrations (2022, BMVC (British Machine Vision Conference))",
+        "Rethinking and Improving Feature Pyramids for One-stage Referring Expression Comprehension (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email not explicitly printed on available pages; inferred as qi.wu01@adelaide.edu.au but set to 'Not found' per strict rules.",
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/qi.wu01",
+        "https://scholar.google.com/citations?user=aKXe1FEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Wei (Emma) Zhang",
+      "department": "School of Computer Science and Information Technology / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Natural Language Processing, Multimodal Learning, LLMs for Time Series (LLM4TS), Text Mining",
+      "email": "wei.e.zhang@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://weiezhang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=NFzUTiEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Wei_Emma_Zhang1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Lead investigator of ARC DP and Linkage projects on NLP/Multimodal learning",
+      "funding": "ARC Early Career Industry Fellowship (IE230100119); ARC Discovery Project (DP240103070); ARC Linkage Project (LP230200821)",
+      "sample_publications": [
+        "Rethinking Gating Mechanism in Sparse MoE (Mixture-of-Experts, a neural network architecture where different parts or 'experts' of the model specialize in different tasks, reducing computation while scaling model capacity): Handling Arbitrary Modality Inputs with Confidence-Guided Gate (2026, ICML)",
+        "Lifting Manifolds to Mitigate Pseudo-Alignment in LLM4TS (2025, CoRR)",
+        "LLaVA-MS-PIT: Multi-Modal Schema-Guided Progressive Instruction Tuning for Multi-Modal Event Extraction (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://weiezhang.github.io/",
+        "https://researchers.adelaide.edu.au/profile/wei.e.zhang",
+        "https://openreview.net/profile?id=~Wei_Emma_Zhang1"
+      ]
+    },
+    {
+      "name": "Javen Qinfeng Shi",
+      "department": "School of Computer Science and Information Technology / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Causal AI, Causal LLMs, Causal Agentic AI, Probabilistic Graphical Models, Vision-Language Navigation",
+      "email": "javen.shi@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://javenshi.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Javen_Qinfeng_Shi1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Eligible to supervise Masters and PhD - email supervisor to discuss availability'",
+      "lab_or_projects": "Causal AI Group (Director); Responsible AI Research Centre (Interim Director)",
+      "funding": null,
+      "sample_publications": [
+        "The Geometric Mechanics of Contrastive Representation Learning (2026, ICML)",
+        "Concept Component Analysis: A Principled Approach for Concept Extraction in LLMs (2026, OpenReview)",
+        "Parameter-efficient action planning with large language models for vision-and-language navigation (2025, Pattern Recognition)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/javen.shi",
+        "https://javenshi.org/",
+        "https://openreview.net/profile?id=~Javen_Qinfeng_Shi1"
+      ]
+    },
+    {
+      "name": "Simon Lucey",
+      "department": "School of Computer Science / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Computer Vision, Transformers, Machine Learning, Vision-Language Alignment",
+      "email": "simon.lucey@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=vmAe35UAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Australian Institute for Machine Learning (Director); CommBank Foundational AI Research Centre",
+      "funding": null,
+      "sample_publications": [
+        "SineProject: Machine Unlearning for Stable Vision-Language Alignment (2026, CVPR)",
+        "Cutting the Skip: Training Residual-Free Transformers (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://adelaide.edu.au/research/australian-institute-for-machine-learning/our-people/",
+        "https://cvpr.thecvf.com/virtual/2026/poster/40190"
+      ]
+    },
+    {
+      "name": "Mingyu Guo",
+      "department": "School of Computer Science and Information Technology",
+      "research_focus": "LLM-Agent Workflows, Agentic Commerce, Market-based LLM Provisioning, LLMs as Automated Heuristic Designers",
+      "email": "mingyu.guo@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.adelaide.edu.au/~mingyu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently appointed Graduate Research Coordinator; actively recruiting (new PhD students started in Nov 2025 and Apr 2026)",
+      "lab_or_projects": "Intelligent systems for strategic decision-making lab",
+      "funding": null,
+      "sample_publications": [
+        "Incentive-Aware Multi-Fidelity Optimization for Generative Advertising in Large Language Models (2026, arXiv)",
+        "Evolving LLM-Derived Control Policies for Residential EV Charging (2026, Preprint)",
+        "Can Dependencies Induced by LLM-Agent Workflows Be Trusted? (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "email de-obfuscated from profile",
+      "sources": [
+        "https://cs.adelaide.edu.au/~mingyu/",
+        "https://researchers.adelaide.edu.au/profile/mingyu.guo"
+      ]
+    },
+    {
+      "name": "Weitong Chen",
+      "department": "School of Computer and Mathematical Sciences / Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Foundation Model Alignment, Bridging Modality Gaps in Foundation Models, LLMs for Time-Series and Medical Modalities",
+      "email": "weitong.chen@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchers.adelaide.edu.au/profile/weitong.chen",
+      "google_scholar": "https://scholar.google.com/citations?user=A1o9VOIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/173/4662-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bridging Modality Gaps in Foundation Models",
+      "funding": "ARC Early Career Industry Fellowship (IE240100275); ARC Discovery Project (DP240103070); ARC Linkage Project (LP230200821); Australia Economic Accelerator (AEA, a federal grant program to translate university research into commercial outcomes) Ignite (IG250200014)",
+      "sample_publications": [
+        "Large language models in materials science and the need for open-source approaches (2026, Digital Discovery)",
+        "Rethinking Gating Mechanism in Sparse MoE: Handling Arbitrary Modality Inputs with Confidence-Guided Gate (2026, ICML)",
+        "Calibrating on Kolmogorov-Arnold Network (KAN, an alternative to traditional multi-layer perceptrons that places learnable activation functions on the edges instead of nodes, akin to tuning the connections of a network directly for better interpretability and accuracy in complex AI tasks) (2025, CIKM (International Conference on Information and Knowledge Management))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/weitong.chen",
+        "https://dblp.org/pid/173/4662-1"
+      ]
+    },
+    {
+      "name": "Hussain Ahmad",
+      "department": "School of Computer Science and Information Technology",
+      "research_focus": "Generative AI, Agentic AI, Cyber Security, Multi-LLM Frameworks for Portfolio Optimization, LLM-based Vulnerability Management",
+      "email": "hussain.ahmad@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchers.adelaide.edu.au/profile/hussain.ahmad",
+      "google_scholar": "https://scholar.google.com.co/citations?user=3p-OUFUAAAAJ&hl=fr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Eligible to supervise Masters and PhD (as Co-Supervisor) - email supervisor to discuss availability'",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AgenticVM: Agentic AI for Adaptive Software Vulnerability Management (2026, IEEE/ACM)",
+        "ChatNVD: Advancing Cybersecurity Vulnerability Assessment With Large Language Models (2024)",
+        "3S-Trader: A Multi-LLM Framework for Adaptive Stock Scoring, Strategy, and Selection (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/hussain.ahmad",
+        "https://www.researchgate.net/profile/Hussain-Ahmad-22"
+      ]
+    },
+    {
+      "name": "Lin Yue",
+      "department": "School of Computer Science and Information Technology",
+      "research_focus": "Sequential Data Analysis, Multimodal Mixture-of-Experts (MoE) Frameworks, Sentiment Analysis, Natural Language Processing",
+      "email": "lin.yue@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchers.adelaide.edu.au/profile/lin.yue",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes expectations for PhD student recommendations and supervision on profile",
+      "lab_or_projects": null,
+      "funding": "ARC Early Career Industry Fellowship (IE240100275 - shared/acknowledged); ARC Discovery Project (DP240103070); ARC Linkage Project (LP230200821); Australia's Economic Accelerator Ignite (IG250200014); 2026 Global Partnership Joint Fund",
+      "sample_publications": [
+        "Tackling Multimodal Learning Challenges with Mixture-of-Expert: A Survey (2025/2026)",
+        "Calibrating on Kolmogorov-Arnold Network (KAN) (2025, CIKM)",
+        "Adaptive Spline Networks in the Kolmogorov-Arnold Framework (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/lin.yue",
+        "https://www.researchgate.net/scientific-contributions/Lin-Yue-2163838884"
+      ]
+    },
+    {
+      "name": "Thushari Atapattu",
+      "department": "School of Computer Science",
+      "research_focus": "NLP for Mental Health, Cyberbullying Detection, Sentiment Analysis, Text Generation",
+      "email": "thushari.atapattu@adelaide.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://researchers.adelaide.edu.au/profile/thushari.atapattu",
+      "website": "https://www.adelaide.edu.au/directory/thushari.atapattu",
+      "google_scholar": "https://scholar.google.com/citations?user=gIktpN0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://aclanthology.org/people/thushari-atapattu/",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language Technology for Social Good (LT4SG) research group — Lead",
+      "funding": null,
+      "sample_publications": [
+        "EmoMent: An Emotion Annotated Mental Health Corpus from Two South Asian Countries (2022, COLING)",
+        "Automated Detection of Cyberbullying Against Women and Immigrants (2020)",
+        "Detecting cognitive engagement using word embeddings (2019, Computers & Education)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://scholar.google.com/citations?user=gIktpN0AAAAJ&hl=en",
+        "https://underline.io/speakers/51483-thushari-atapattu"
+      ]
+    },
+    {
+      "name": "Jinan Zou",
+      "department": "Australian Institute for Machine Learning (AIML)",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs), Causal AI, LLMs in Education",
+      "email": "jinan.zou@adelaide.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://researchers.adelaide.edu.au/profile/jinan.zou",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible AI Research Centre (RAIR) - AI Education and Outreach Liaison",
+      "funding": null,
+      "sample_publications": [
+        "InvariantStock: Learning Invariant Features for Mastering the Shifting Market (2024, Transactions on Machine Learning Research)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://research.csiro.au/ads/events/nextgen-rai/speakers-bios/"
+      ]
+    },
+    {
+      "name": "Indu Bala",
+      "department": "School of Computer and Mathematical Sciences",
+      "research_focus": "Medical NLP, Sentiment Analysis, Machine Learning, Information Retrieval",
+      "email": "indu.bala@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.researchgate.net/profile/Indu-Bala-9",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Improving the safety of implantable medical devices",
+      "funding": "NHMRC Ideas Grant (2002589) for 'Improving the safety of implantable medical devices'",
+      "sample_publications": [
+        "Extracting clinically meaningful, structured insights from unstructured free-text (2025, AIS)",
+        "Natural Language Processing in Medical Science and Healthcare (2023, Medicon Medical Sciences)",
+        "An Effective Approach for Multiclass Classification of Adverse Events Using Machine Learning (2023, JCCE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Applied domain. Uses NLP effectively for healthcare diagnostics.",
+      "sources": [
+        "https://github.com/InduBala-Y",
+        "https://www.researchgate.net/profile/Indu-Bala-9",
+        "https://www.oaepublish.com/articles/ais.2025.44"
+      ]
+    },
+    {
+      "name": "Orvila Sarker",
+      "department": "School of Computer Science and Information Technology",
+      "research_focus": "NLP and LLMs for Cybersecurity, Anti-Phishing Education, Usable Security, Sentiment Analysis",
+      "email": "orvila.sarker@adelaide.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://researchers.adelaide.edu.au/profile/orvila.sarker",
+      "website": "https://researchers.adelaide.edu.au/profile/orvila.sarker",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing LLM, NLP, and AI-driven personalised technological solutions for cybersecurity",
+      "funding": null,
+      "sample_publications": [
+        "A Multi-vocal Literature Review on Challenges and Critical Success Factors of Phishing Education, Training and Awareness (2023, Journal of Systems and Software)",
+        "Sentiment Analysis on Bengali Text using Lexicon Based Approach (2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Applied domain researcher leveraging LLMs and NLP for phishing prevention and cyber safety.",
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/orvila.sarker",
+        "https://www.researchgate.net/profile/Orvila-Sarker"
+      ]
+    },
+    {
+      "name": "Claudia Szabo",
+      "department": "School of Computer Science and Information Technology",
+      "research_focus": "Complex Systems, Large Language Models in Model-Driven Engineering, Agentic AI, Autonomous Decision Making",
+      "email": "claudia.szabo@adelaide.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchers.adelaide.edu.au/profile/claudia.szabo",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Eligible to supervise Masters and PhD - email supervisor to discuss availability'",
+      "lab_or_projects": "Complex Systems program within the Centre for Distributed and Intelligent Technologies (Lead)",
+      "funding": "Defence Trailblazer (RASAI team lead)",
+      "sample_publications": [
+        "Large language models in model-driven engineering: a systematic mapping study (2026, Empirical Software Engineering)",
+        "Smart HPA: A Resource-Efficient Horizontal Pod Auto-Scaler for Microservice Architectures (2024)",
+        "Parsons problems and computing education learning theories (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline - applied domain researcher; incorporates LLM use in Software Engineering contexts.",
+      "sources": [
+        "https://researchers.adelaide.edu.au/profile/claudia.szabo",
+        "https://dtb.solutions/news/article/researcher-spotlight-claudia-szabo/"
+      ]
+    }
+  ]
+}

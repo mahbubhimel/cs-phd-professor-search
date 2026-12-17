@@ -1,0 +1,281 @@
+{
+  "university": "Lakehead University",
+  "short_name": "Lakehead",
+  "country": "Canada",
+  "domain": "lakeheadu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Sabah Mohammed",
+      "department": "Department of Computer Science",
+      "research_focus": "Medical NLP, Large Language Models (LLM), Generative AI (PICO questioning format (Patient, Intervention, Comparison, Outcome framework used to formulate clinical questions)), Clinical Narratives Summarization (BioBERT (A biomedical language representation model designed for biomedical text mining tasks), GPT), Graph-Based Data Analytics",
+      "email": "sabah.mohammed@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lakeheadu.ca/users/M/mohammed/node/17391",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Sabah-Mohammed/87511051",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Translational Medical Informatics (QL4POMR) — Medical Q&A systems using Transformers",
+      "funding": "NSERC and MITACS — connected healthcare through translational medicine",
+      "sample_publications": [
+        "Using Meta-Transformers for Multimodal Clinical Decision Support and Evidence-Based Medicine (2024, medRxiv)",
+        "Empowering Transformers for Evidence-Based Medicine (2023, medRxiv)",
+        "Detecting Anomalies in Logs by Combining NLP features with Embedding or TF-IDF (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Former Department Chair (2022-2025). Highly active in applied LLM for healthcare, having published over 58 publications in his career and directing the Smart Health Laboratory (AT4003).",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/computer-science/faculty-staff",
+        "https://www.lakeheadu.ca/users/M/mohammed/node/17391",
+        "https://www.medrxiv.org/content/10.1101/2023.12.25.23300520v1"
+      ]
+    },
+    {
+      "name": "Jinan Fiaidhi",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI, Deep Learning, Thick Data Analytics, Collaborative Learning, LLMs for Medical Q&A, Siamese Neural Network (An artificial neural network that uses the same weights while working in tandem on two different input vectors to compute comparable output vectors)",
+      "email": "jfiaidhi@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lakeheadu.ca/users/F/jfiaidhi/node/17390",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Thick Data Analytics — Collaborative learning utilizing Conversational AI and Deep Learning",
+      "funding": "NSERC and MITACS — Thick Data Analytics",
+      "sample_publications": [
+        "Using Meta-Transformers for Multimodal Clinical Decision Support and Evidence-Based Medicine (2024, medRxiv)",
+        "Empowering Transformers for Evidence-Based Medicine (2023, medRxiv)",
+        "Thick Data Analytics for Small Training Samples Using Siamese Neural Network (An artificial neural network that uses the same weights while working in tandem on two different input vectors to compute comparable output vectors) and Image Augmentation (2022, LISS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Frequent co-author with Sabah Mohammed on clinical LLM architectures.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/computer-science/faculty-staff",
+        "https://www.lakeheadu.ca/users/F/jfiaidhi/node/17390",
+        "https://sciprofiles.com/profile/1385407"
+      ]
+    },
+    {
+      "name": "Saad B. Ahmed",
+      "department": "Department of Computer Science",
+      "research_focus": "Hyperspectral Image Analysis, Semantic Segmentation, Explainable AI, Generative Models, Medical Imaging",
+      "email": "sbinahm@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://iapi-rl.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=6QZM-vIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Mentoring Master's/PhD students noted on profile",
+      "lab_or_projects": "Image Analysis & Pattern Identification – Research Lab (IAPI-RL) — Medical image analysis and scene segmentation",
+      "funding": null,
+      "sample_publications": [
+        "Glaucoma Detection Using Deep Learning and Prompt-Based Explainable Report Generation (2025, medRxiv)",
+        "Evaluating Architecture Scalability and Transfer Learning in Urban Scene Segmentation Using Explainable AI (2026, Scientific Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong focus on computer vision and explainable AI, authoring over 50 publications cited in top-tier journals; directs the IAPI-RL lab. Recent 2025 work explicitly utilizes Google Gemini 1.5 Flash for clinician-style diagnostic report generation.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/computer-science/faculty-staff",
+        "https://iapi-rl.com/",
+        "https://www.lakeheadu.ca/users/A/sbinahm"
+      ]
+    },
+    {
+      "name": "T. Akilan",
+      "department": "Department of Software Engineering",
+      "research_focus": "Natural Language Processing, Computer Vision, Deep Learning, Image/Video Segmentation, Information Fusion",
+      "email": "takilan@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vidlab.github.io/vid-lab/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Intelligence and Data Laboratory (VIDLab) — Image/video semantic segmentation and multimodal fusion",
+      "funding": null,
+      "sample_publications": [
+        "Self-Supervised Learning for Image Segmentation: A Comprehensive Survey (2025)",
+        "Low-light-pedestrian-detection (Project)",
+        "GAT-brain-tumor-segmenation (Project) (GAT (Graph Attention Network, a neural network architecture that operates on graph-structured data))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Explicitly lists NLP as a core research focus and teaches COMP-5413 Topics in Natural Language Processing.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/software-engineering/people",
+        "https://www.lakeheadu.ca/users/A/takilan",
+        "https://vidlab.github.io/vid-lab/index.html"
+      ]
+    },
+    {
+      "name": "Garima Bajwa",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, AI-generated Image Detection (Diffusion Models), Brain-Computer Interfaces, Deep Learning",
+      "email": "garima.bajwa@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vidlab.github.io/vid-lab/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=tCs2ilgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Intelligence and Data Laboratory (VIDLab) — Co-director",
+      "funding": null,
+      "sample_publications": [
+        "Q-DP-GAN: Improving EEG Data Privacy Through Quantum-Inspired Differential Privacy-Based GAN (2026)",
+        "Synergy of machine and deep learning models for multi-painter recognition (2023, arXiv)",
+        "A new approach to visual classification using concatenated deep learning for multimode fusion of eeg and image data (2022, ISVC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works on distinguishing real vs AI-generated imagery (DALL-E, diffusion models) and privacy-based GANs; co-organizer of NLP seminars on LLMs/Generative AI.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/computer-science/faculty-staff",
+        "https://scholar.google.com/citations?user=tCs2ilgAAAAJ&hl=en",
+        "https://vidlab.github.io/vid-lab/index.html"
+      ]
+    },
+    {
+      "name": "Amir Ameli",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "LLM-based constraint processing through prompt engineering, Large Language Models as Explainable Cyberattack Detectors, AI-driven energy management",
+      "email": "aameli@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.applykite.com/positions/postdoctoral-fellow-in-ai-driven-energy-management-and-electricity-markets-at-lakehead-university-0lay6n7ugv",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/4648",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting Postdoctoral Fellows and researchers for LLM/RL projects as of 2026",
+      "lab_or_projects": "SPEARS Research Group — Developing AI-based Energy CoPilot leveraging LLMs for energy management",
+      "funding": null,
+      "sample_publications": [
+        "Large Language Model-Based Framework for Explainable Cyberattack Detection in Automatic Generation Control Systems (2025, CoRR)",
+        "LLM-GridEval: Measuring the Evaluation Validity Gap in Smart Grid Security with Adaptive LLM Attackers (2026, EnergySP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Explicit and heavy use of LLMs in power grids/cybersecurity. Prospective applicants can contact him directly at aameli@lakeheadu.ca or apply for positions via the ApplyKite link provided. Alternatively, contact the ECE department administrative assistant.",
+      "sources": [
+        "https://dblp.org/pid/01/4648",
+        "https://energysp.github.io/",
+        "https://www.applykite.com/positions/postdoctoral-fellow-in-ai-driven-energy-management-and-electricity-markets-at-lakehead-university-0lay6n7ugv"
+      ]
+    },
+    {
+      "name": "Mahzabeen Emu",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-driven automation of MILP-to-QUBO pipelines (MILP-to-QUBO pipelines (Mixed-Integer Linear Programming to Quadratic Unconstrained Binary Optimization conversions for quantum algorithms)), Combinatorial Optimization, Quantum Computing",
+      "email": "memu@lakeheadu.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.researchgate.net/publication/386601158_Quantum_Long_Short-Term_Memory-Assisted_Optimization_for_Efficient_Vehicle_Platooning_in_Connected_and_Autonomous_Systems",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ao56DlAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/271/3075",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Quantum Long Short-Term Memory-Assisted Optimization for Efficient Vehicle Platooning in ITS (2024, IEEE Trans. ITS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. She was a Vanier Scholar PhD student who recently transitioned to Assistant Professor at Lakehead. Supervises research actively incorporating LLMs for pipeline automation. If direct email is unresponsive or unlisted, prospective students should contact the CS department administration or reach out via her linked academic profiles.",
+      "sources": [
+        "https://scholar.google.com/citations?user=ao56DlAAAAAJ&hl=en",
+        "https://www.lakeheadu.ca/about/news-and-events/events/events-archive/2026/node/348773",
+        "https://www.computer.org/csdl/journal/oj/2025/01/10783047/22xb3u9rsXe"
+      ]
+    },
+    {
+      "name": "Abdelhamid Tayebi",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Generative AI and NLP in Education, LLM applications (ChatGPT), Autonomous Navigation, Unmanned Aerial Vehicles (UAVs), Deep Learning",
+      "email": "tayebi@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://coreacad.org/Member.aspx?ProId=154",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AI-Powered Lifelong Learning System: AI-Driven Mobile Learning for a Transformative Educational Landscape (2025)",
+        "The Eclectic Approach in English Language Teaching Applications: A Qualitative Synthesis of the Literature (2023, Sustainability)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is control systems and UAVs, but recently researching NLP/LLMs (ChatGPT) in educational frameworks and editing special issues on NLP.",
+      "sources": [
+        "https://coreacad.org/Member.aspx?ProId=154",
+        "https://www.mdpi.com/journal/applsci/special_issues/Q28LQZ3RU5",
+        "https://www.researchgate.net/publication/394011364_AI-Powered_Lifelong_Learning_System_AI-Driven_Mobile_Learning_for_a_Transformative_Educational_Landscape"
+      ]
+    },
+    {
+      "name": "M. Mazhar Rathore",
+      "department": "Department of Computer Science",
+      "research_focus": "Digital Twinning (incorporating NLP/AI), Deep Learning, Computer Vision, Cybersecurity",
+      "email": "mazhar.rathore@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lakeheadu.ca/users/R/mrathor1/node/252445",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Role of AI, Machine Learning, and Big Data in Digital Twinning: A Systematic Literature Review, Challenges, and Opportunities (2021, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Co-chairing AI tracks (including NLP/LLM) at CCIDSA 2026.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/computer-science/faculty-staff",
+        "https://www.lakeheadu.ca/users/R/mrathor1/node/252445",
+        "https://www.researchgate.net/publication/349508978_The_Role_of_AI_Machine_Learning_and_Big_Data_in_Digital_Twinning_A_Systematic_Literature_Review_Challenges_and_Opportunities"
+      ]
+    },
+    {
+      "name": "Yong Deng",
+      "department": "Department of Software Engineering",
+      "research_focus": "Coded Distributed Computing for Machine Learning, Deep Visual Similarity, Siamese Networks (Siamese Neural Network (An artificial neural network that uses the same weights while working in tandem on two different input vectors to compute comparable output vectors))",
+      "email": "yong.deng@lakeheadu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vidlab.github.io/vid-lab/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Intelligence and Data Laboratory (VIDLab) — Co-director",
+      "funding": null,
+      "sample_publications": [
+        "Design and Optimization of Heterogeneous Coded Distributed Computing with Nonuniform File Popularity (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — core ML infrastructure. Distributed computing architecture optimized specifically for large-scale machine learning.",
+      "sources": [
+        "https://www.lakeheadu.ca/programs/departments/software-engineering/people",
+        "https://arxiv.org/pdf/2310.03142",
+        "https://vidlab.github.io/vid-lab/index.html"
+      ]
+    }
+  ]
+}

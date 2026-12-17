@@ -1,0 +1,56 @@
+{
+  "university": "Trent University",
+  "short_name": "Trent",
+  "country": "Canada",
+  "domain": "trentu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 2,
+  "professors": [
+    {
+      "name": "Wenying Feng",
+      "department": "Department of Computer Science; Department of Mathematics",
+      "research_focus": "Machine Learning, Deep Neural Networks, Applied NLP (Hate Speech Detection)",
+      "email": "wfeng@trentu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://trentu-gta-wfeng.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=biQHkhAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Opening Positions for Graduate Students (B.Sc. or M.Sc.)",
+      "lab_or_projects": null,
+      "funding": "NSERC Undergraduate Summer Research Awards (USRA)",
+      "sample_publications": [
+        "Optimized Large Language Model for Hate Speech Detection (2025, AMOD MSc Thesis Supervision)",
+        "Evaluation of parallel and sequential deep learning models for music subgenre classification (2021, Math Fdn Comput)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Holds a joint appointment. Core research is deeply rooted in mathematical theory and deep learning, but she actively co-supervises graduate students performing explicit LLM fine-tuning and NLP tasks",
+      "sources": []
+    },
+    {
+      "name": "Alaa Alslaity",
+      "department": "Department of Computer Science",
+      "research_focus": "Applied ML, Recommender Systems, Text Analytics, HCI (Human-Computer Interaction - the study of how people interact with computers and to what extent computers are developed for successful interaction with human beings), Persuasive Technologies",
+      "email": "alaaalslaity@trentu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=DczlHEUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM App Reviews Analytics — Analyzing over 146,000 reviews of large language model (LLM) mobile applications to understand user trust and satisfaction",
+      "funding": null,
+      "sample_publications": [
+        "ComPer: A Comprehensive Performance Evaluation Method for Recommender Systems (2019, IJITCS)",
+        "Text data mining: a proposed framework and future perspectives (2015, IJBIS)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline applied domain. Recently engaged in active research analyzing LLM systems from an HCI and text-analytics perspective. Located at the Durham GTA campus.",
+      "sources": []
+    }
+  ]
+}

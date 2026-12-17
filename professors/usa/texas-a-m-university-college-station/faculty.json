@@ -1,0 +1,487 @@
+{
+  "university": "Texas A&M University, College Station",
+  "short_name": "TAMU",
+  "country": "United States",
+  "domain": "tamu.edu",
+  "us_news_cs_rank": 39,
+  "collected": "2026-06-28",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Kuan-Hao Huang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "NLP, LLM/VLM robustness, Multimodal reasoning, Multilingual understanding",
+      "email": "khhuang@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://khhuang.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Kuan-Hao-Huang/3137324",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am considering hiring one PhD student to join my group in Fall 2027",
+      "lab_or_projects": "FLAIR Lab — trustworthy and generalizable language AI systems",
+      "funding": "Google Research Scholar Award, 2025",
+      "sample_publications": [
+        "Eliminating Position Bias of Language Models: A Mechanistic Approach (2025, ICLR)",
+        "Visually Descriptive Language Model for Vector Graphics Reasoning (2025, TMLR)",
+        "TextEE: Benchmark, Reevaluation, Reflections, and Future Challenges in Event Extraction (2024, ACL-Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-organizer of the 1st Texas NLP Symposium (2026).",
+      "sources": [
+        "https://engineering.tamu.edu/cse/profiles/huang-kuan-hao.html",
+        "https://khhuang.me/"
+      ]
+    },
+    {
+      "name": "Ruihong Huang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Event-centric NLP, discourse analysis, narrative understanding, safety and morality of LLMs",
+      "email": "huangrh@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.engr.tamu.edu/huangrh/index.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for passionate PhD students to work with me",
+      "lab_or_projects": "TAMU NLP Group — Event causal relation detection",
+      "funding": "NSF CAREER award",
+      "sample_publications": [
+        "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing (2024, EMNLP)",
+        "Discourse Structures Guided Fine-grained Propaganda Identification (2023, EMNLP)",
+        "TAMU-NLP at ArchEHR-QA 2026: Grounded Clinical QA with Evidence Identification and Intent-Aware Answer Generation (2026, BioNLP Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-organizer of the 1st Texas NLP Symposium (2026).",
+      "sources": [
+        "https://people.engr.tamu.edu/huangrh/index.html",
+        "https://engineering.tamu.edu/cse/profiles/huang-ruihong.html"
+      ]
+    },
+    {
+      "name": "Zhengzhong Tu",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Agentic AI, Multimodal AI, Embodied AI, Trustworthy VLMs, Text-to-image generation",
+      "email": "tzz@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://taco-group.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated students... Fall 2026/Spring 2026",
+      "lab_or_projects": "TACO-Group — Trustworthy, Autonomous, Human-Centered, and Embodied Intelligence Group",
+      "funding": "NVIDIA Academic Grant Program Award (2025); Google Research Scholar Award (2025)",
+      "sample_publications": [
+        "Multimodal Agents for Vision-Centric Tasks (2025, NeurIPS)",
+        "High-Res Video Generation (2025, ICLR)",
+        "VLM Post-Training Alignment (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined TAMU in 2024. Former Google Research AI researcher.",
+      "sources": [
+        "https://taco-group.github.io/",
+        "https://engineering.tamu.edu/cse/profiles/tu-zhengzhong.html"
+      ]
+    },
+    {
+      "name": "Cheng Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Generative models, visual synthesis, vision and language, multimodal learning",
+      "email": "chzhang@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://czhang0528.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PhysHuman workshop organization at CVPR 2026",
+      "funding": "NVIDIA Academic Grant Program Award (2025)",
+      "sample_publications": [
+        "Continual Unlearning for Text-to-Image Diffusion Models: A Regularization Perspective (2026, ICLR)",
+        "TaxaDiffusion: Progressively Trained Diffusion Model for Fine-Grained Species Generation (2025, ICCV)",
+        "Visual Data Diagnosis and Debiasing with Concept Graphs (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined TAMU around 2024. Active in Diffusion models and multimodal learning.",
+      "sources": [
+        "https://czhang0528.github.io/",
+        "https://engineering.tamu.edu/cse/profiles/zhang-cheng.html"
+      ]
+    },
+    {
+      "name": "Zhiwen Fan",
+      "department": "Electrical & Computer Engineering",
+      "research_focus": "Multi-modal learning, generative AI, spatial computing, real-time spatial reasoning with vision-language systems",
+      "email": "zhiwenfan@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhiwenfan.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD Positions Available for Spring 2026, and Fall 2026",
+      "lab_or_projects": "VITA-Group — AI foundation models for 3D reconstruction and generative AI",
+      "funding": "NVIDIA Academic Grant Program (2026)",
+      "sample_publications": [
+        "VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction (2026, CVPR)",
+        "Can Test-Time Scaling Improve World Foundation Model? (2025, COLM)",
+        "Expressive Gaussian Human Avatars from Monocular RGB Video (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Organized the End-to-End 3D Learning Workshop at ICCV 2025.",
+      "sources": [
+        "https://zhiwenfan.github.io/",
+        "https://engineering.tamu.edu/electrical/profiles/fan-zhiwen.html"
+      ]
+    },
+    {
+      "name": "Yu Zhang",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Data mining, NLP, AI for science, LLM-based scientific literature understanding",
+      "email": "yuzhang@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuzhimanhua.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SKY Lab — Assisting Scientific Research with Structure-Aware Large Language Models",
+      "funding": null,
+      "sample_publications": [
+        "Pre-training Multi-task Contrastive Learning Models for Scientific Literature Understanding (2023, EMNLP)",
+        "Weakly Supervised Multi-Label Classification of Full-Text Scientific Papers (2023, KDD)",
+        "Patton: Language Model Pretraining on Text-rich Networks (2024, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined TAMU in Jan 2025. Co-organizer of SKnowLLM@KDD 2025.",
+      "sources": [
+        "https://yuzhimanhua.github.io/",
+        "https://engineering.tamu.edu/cse/profiles/zhang-yu.html"
+      ]
+    },
+    {
+      "name": "Tomer Galanti",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Theoretical and algorithmic foundations of deep learning and large language models",
+      "email": "galanti@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tomergalanti.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Foundations of reusable intelligence / Agentic boosting",
+      "funding": null,
+      "sample_publications": [
+        "LLM-ERM: Sample-Efficient Program Learning via LLM-Guided Search (2026, ICLR)",
+        "On the Alignment Between Supervised and Self-Supervised Contrastive Learning (2026, ICLR)",
+        "Reverse Engineering Self-Supervised Learning (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focus on theoretical mechanisms of LLMs and generative representations.",
+      "sources": [
+        "https://tomergalanti.github.io/",
+        "https://engineering.tamu.edu/cse/profiles/galanti-tomer.html"
+      ]
+    },
+    {
+      "name": "Shuiwang Ji",
+      "department": "Computer Science & Engineering",
+      "research_focus": "AI for science and engineering, physics-informed machine learning, language models and agents",
+      "email": "sji@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.tamu.edu/~sji/",
+      "google_scholar": "https://scholar.google.com/citations?user=BZGj6sAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DIVE Lab / The RAISE Initiative",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Learnability-Informed Fine-Tuning of Diffusion Language Models (2026, ICML)",
+        "Invariant Tokenization of Crystalline Materials for Language Model Enabled Generation (2024, NeurIPS)",
+        "Trustllm: Trustworthiness in large language models"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extensive publication volume applying LLMs to domain sciences and evaluating LLM trustworthiness.",
+      "sources": [
+        "https://people.tamu.edu/~sji/",
+        "https://engineering.tamu.edu/cse/profiles/Ji-Shuiwang.html"
+      ]
+    },
+    {
+      "name": "Yi Zhou",
+      "department": "Computer Science & Engineering",
+      "research_focus": "LLM learning theory, in-context learning, nonconvex optimization, reinforcement learning",
+      "email": "yi.zhou@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/yizhouhomepage/home",
+      "google_scholar": "https://scholar.google.com/citations?user=4fK8bYIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/1901",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Students with solid background in LLMs are encouraged to apply",
+      "lab_or_projects": "Optimization and learning theory for big models",
+      "funding": "NSF CAREER Award (2023)",
+      "sample_publications": [
+        "KARLM: Enhancing LLM-based Recommendation Systems with Knowledge Bases (2025, ICASSP)",
+        "Large-Scale Non-convex Stochastic Constrained Distributionally Robust Optimization (2024, AAAI)",
+        "On the Duality Gap of Constrained Cooperative Multi-Agent Reinforcement Learning (2024, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "There are multiple scholars named Yi Zhou; verified TAMU CSE profile.",
+      "sources": [
+        "https://sites.google.com/site/yizhouhomepage/home",
+        "https://engineering.tamu.edu/cse/profiles/zhou-yi.html"
+      ]
+    },
+    {
+      "name": "James Caverlee",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Recommender systems, natural language processing",
+      "email": "caverlee@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Infolab",
+      "funding": null,
+      "sample_publications": [
+        "Learnability-Informed Fine-Tuning of Diffusion Language Models (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-organizer of the Texas NLP Symposium 2026.",
+      "sources": [
+        "https://texas-nlp.github.io/"
+      ]
+    },
+    {
+      "name": "Xiaoning Qian",
+      "department": "Electrical & Computer Engineering; joint Computer Science & Engineering",
+      "research_focus": "Bayesian methods, bioinformatics, uncertainty quantification for LLMs, prompt optimization",
+      "email": "xqian@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xqian37.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — We have multiple openings for postdoc and graduate student research assistants",
+      "lab_or_projects": "Mathematical Foundations of Machine Learning group (BNL joint appt)",
+      "funding": null,
+      "sample_publications": [
+        "Pareto Prompt Optimization (2025, ICLR)",
+        "BayReL: Bayesian Relational learning for multi-omics data integration (2020, NeurIPS)",
+        "Uncertainty-aware active learning for optimal Bayesian classifier (2021, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: Bioinformatics and Prompt Optimization.",
+      "sources": [
+        "https://xqian37.github.io/",
+        "https://engineering.tamu.edu/electrical/profiles/qian-xiaoning.html"
+      ]
+    },
+    {
+      "name": "Dileep Kalathil",
+      "department": "Electrical & Computer Engineering; joint Computer Science & Engineering",
+      "research_focus": "Reinforcement learning theory, deep reinforcement learning, fine-tuning of language models",
+      "email": "dileep.kalathil@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://people.tamu.edu/~dileep.kalathil/",
+      "google_scholar": "https://scholar.google.com/citations?user=S24XFwwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ONR grant — EdgeRIC",
+      "sample_publications": [
+        "Learnability-Informed Fine-Tuning of Diffusion Language Models (2026, ICML)",
+        "Robust Reinforcement Learning using Offline Data (2022, NeurIPS)",
+        "Anchor-Changing Regularized Natural Policy Gradient for Multi-Objective Reinforcement Learning (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core RL researcher with recent crossover into diffusion language models.",
+      "sources": [
+        "http://people.tamu.edu/~dileep.kalathil/",
+        "https://engineering.tamu.edu/electrical/profiles/kalathil-dileep.html"
+      ]
+    },
+    {
+      "name": "Nitesh Saxena",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Cybersecurity, AI Security, LLM jailbreaks, phishing detection using LLM reasoning frameworks",
+      "email": "nsaxena@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nsaxena.engr.tamu.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPIES Research Lab",
+      "funding": "NSF SFS CyberCorps",
+      "sample_publications": [
+        "BitBypass: A New Direction in Jailbreaking Aligned Large Language Models with Bitstream Camouflage (2026, EACL)",
+        "SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework (2026, USENIX Security)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: Cyber Security and LLMs.",
+      "sources": [
+        "https://nsaxena.engr.tamu.edu/",
+        "https://www.researchgate.net/scientific-contributions/Nitesh-Saxena-12349658"
+      ]
+    },
+    {
+      "name": "Zhiyuan Yu",
+      "department": "Computer Science & Engineering",
+      "research_focus": "AI Security, jailbreak prompts against LLMs, cyber-physical systems",
+      "email": "zhiyuanyu@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhiyuanyu.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models (2024, USENIX Security)",
+        "PhySense: Defending Physically Realizable Attacks for Autonomous Systems via Consistency Reasoning (2024, CCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: Cyber Security. Winner of Distinguished Paper Award for LLM jailbreak analysis.",
+      "sources": [
+        "https://zhiyuanyu.org/"
+      ]
+    },
+    {
+      "name": "Hadi Salman",
+      "department": "Statistics",
+      "research_focus": "Applied Machine Learning, LLM reasoning, LLM security, Bioinformatics",
+      "email": "hadi.salman@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TAMIDS Knowledge Development Lab",
+      "funding": null,
+      "sample_publications": [
+        "A New Era in LLM Security: Exploring Security Concerns in Real-World LLM-based Systems (2024, arXiv)",
+        "When does Bias Transfer in Transfer Learning? (2022, arXiv)",
+        "Certified patch robustness via smoothed vision transformers (2021, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also an OpenAI researcher. Department of Statistics satisfies ML/Data Science eligibility.",
+      "sources": [
+        "https://artsci.tamu.edu/statistics/contact/profiles/hadi-salman.html",
+        "https://tamids.tamu.edu/about/meet-our-team/"
+      ]
+    },
+    {
+      "name": "Nick Duffield",
+      "department": "Electrical & Computer Engineering; joint Computer Science & Engineering",
+      "research_focus": "Data and network science, natural language processing for Earth Science data, graph stream sampling",
+      "email": "duffieldng@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nickduffield.net/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director, Texas A&M Institute of Data Science (TAMIDS)",
+      "funding": "NASA grant ($1.5M) for NLP engine for Earth Science; NSF TRIPODS",
+      "sample_publications": [
+        "DIEP model... a natural language processing (NLP) model trained on FEMA data (2024, ResearchGate)",
+        "Revealing the linguistic and geographical disparities of public awareness to Covid-19 outbreak through social media (2022, Int'l J. Digital Earth)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy network/data science focus using NLP frameworks for auxiliary processing.",
+      "sources": [
+        "https://nickduffield.net/",
+        "https://engineering.tamu.edu/electrical/profiles/duffield-nick.html"
+      ]
+    },
+    {
+      "name": "Ricardo Gutierrez-Osuna",
+      "department": "Computer Science & Engineering",
+      "research_focus": "Speech processing, affective computing, integrating emotion nuance into LLM responses",
+      "email": "rgutier@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "RE-LLM: Refining Empathetic Speech-LLM Responses by Integrating Emotion Nuance (2025, ASRU)",
+        "End-to-end streaming model for low-latency speech anonymization (2024, SLT)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain (speech and affective computing applications of LLMs).",
+      "sources": [
+        "https://engineering.tamu.edu/cse/profiles/gutierrez-osuna-ricardo.html"
+      ]
+    },
+    {
+      "name": "Jian Tao",
+      "department": "Performance, Visualization & Fine Arts; joint Electrical & Computer Engineering",
+      "research_focus": "Digital twins, agentic architectures, multi-modal retrieval-augmented generation (RAG)",
+      "email": "jtao@tamu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tx.ag/jtao",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Twin Lab",
+      "funding": "Department of Commerce",
+      "sample_publications": [
+        "RADIANT-LLM: Retrieval-Augmented Domain Intelligent LLM Framework for Safe, Secure, and Safeguarded Design of Advanced Nuclear Reactor Technologies (2026, INMM)",
+        "Autofluka: A large language model based framework for automating monte carlo simulations in fluka (2024, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment with ECE satisfies eligibility. Borderline — applied domain.",
+      "sources": [
+        "https://engineering.tamu.edu/electrical/profiles/tao-jian.html",
+        "https://orcid.org/0000-0003-4228-6089"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "university": "Duke University",
+  "short_name": "Duke",
+  "country": "United States",
+  "domain": "duke.edu",
+  "us_news_cs_rank": 25,
+  "collected": "2026-06-27",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Bhuwan Dhingra",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Knowledge-Intensive Tasks, Retrieval-Augmented Generation (RAG)",
+      "email": "bdhingra@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.duke.edu/~bdhingra/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Bhuwan_Dhingra1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students tab on personal page",
+      "lab_or_projects": "DukeNLP Lab — Investigates how language models acquire and store knowledge from imperfect sources",
+      "funding": "NSF, Amazon, Procter & Gamble, Learning Engineering Virtual Institute",
+      "sample_publications": [
+        "When Greedy Wins: Emergent Exploitation Bias in Meta-Bandit LLM Training (2026, ICLR)",
+        "Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models (2026, ICLR)",
+        "Over-Searching in Retrieval-Augmented Large Language Models (2026, EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://users.cs.duke.edu/~bdhingra/",
+        "https://cs.duke.edu/research/natural-language-processing-nlp"
+      ]
+    },
+    {
+      "name": "Shuyan Zhou",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models, AI Agents, Tool Use, Web Agents",
+      "email": "shuyan.zhou@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.shuyanzhou.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=t6YzEpgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Shuyan_Zhou1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Newly joined Assistant Professor (Aug 2025) likely building lab",
+      "lab_or_projects": "DukeNLP — Working on Llama general purpose computer use agents",
+      "funding": null,
+      "sample_publications": [
+        "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents (2026, ICLR)",
+        "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution (2026, ICLR)",
+        "WebCanvas: Benchmarking Web Agents in Online Environments (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.shuyanzhou.com/",
+        "https://scholar.google.com/citations?user=t6YzEpgAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Jian Pei",
+      "department": "Department of Computer Science; Biostatistics & Bioinformatics; Electrical and Computer Engineering",
+      "research_focus": "LLM-Based Agents, Data Engineering with LLMs, Pretrained Foundation Models, Clinical Abstraction via LLMs",
+      "email": "j.pei@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scholars.duke.edu/person/Jian.Pei",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/p/JianPei",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Generalizability of Large Language Model-Based Agents: A Comprehensive Survey (2026, ACM Computing Surveys)",
+        "Evaluating Large Language Models for Automated Clinical Abstraction in Pulmonary Embolism Registries (2026, LNCS)",
+        "A comprehensive survey on pretrained foundation models: a history from BERT to ChatGPT (2025, IJMLC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment across CS, Biostats, and ECE",
+      "sources": [
+        "https://scholars.duke.edu/person/Jian.Pei",
+        "https://dblp.org/pid/p/JianPei"
+      ]
+    },
+    {
+      "name": "Yiran Chen",
+      "department": "Department of Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Edge Computing, ML Acceleration, Efficient LLM Inference, Vision-Language Models",
+      "email": "yiran.chen@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ece.duke.edu/people/yiran-chen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/80/1641",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Athena AI Institute — Director of multi-university center on edge AI",
+      "funding": "NSF AI Institute for Edge Computing Leveraging Next Generation Networks (Athena)",
+      "sample_publications": [
+        "SparseInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation (2026, ICML)",
+        "Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models (2026, HPCA)",
+        "DPad: Efficient Diffusion Language Models with Suffix Dropout (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.duke.edu/people/yiran-chen/",
+        "https://athena.duke.edu/people/yiran-chen"
+      ]
+    },
+    {
+      "name": "Hai (Helen) Li",
+      "department": "Department of Electrical and Computer Engineering; Computer Science",
+      "research_focus": "Neuromorphic Computing, ML Acceleration, Efficient Vision-Language Models, Federated Learning with MLLMs",
+      "email": "hai.li@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ece.duke.edu/people/hai-helen-li/",
+      "google_scholar": "https://scholar.google.com/citations?user=E6Tpfq8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Computational Evolutionary Intelligence (CEI)",
+      "funding": "TUM-IAS Hans Fischer Fellowship",
+      "sample_publications": [
+        "MLLM-LLaVA-FL: Multimodal Large Language Model Assisted Federated Learning (2025, WACV)",
+        "Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models (2026, HPCA)",
+        "A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models (2025, IEEE Circuits and Systems Magazine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ece.duke.edu/people/hai-helen-li/",
+        "https://scholar.google.com/citations?user=E6Tpfq8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Rong Ge",
+      "department": "Department of Computer Science",
+      "research_focus": "Theoretical Machine Learning, In-Context Learning in LLMs, Transformers Training Dynamics",
+      "email": "rongge@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.duke.edu/~rongge/research.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/89/6869-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF-Simons Research Collaborations on the Mathematical and Scientific Foundations of Deep Learning",
+      "sample_publications": [
+        "Fine-Tuning Dynamics of In-Context Factual Recall in Transformers (2024, arXiv)",
+        "Connecting Pre-trained Language Model and Downstream Task via Properties of Representation (2023, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://users.cs.duke.edu/~rongge/research.html",
+        "https://dblp.org/pid/89/6869-1"
+      ]
+    },
+    {
+      "name": "Neil Zhenqiang Gong",
+      "department": "Department of Electrical and Computer Engineering; Computer Science",
+      "research_focus": "AI Security, LLM Safety, Prompt Injection Attacks, Web Agents",
+      "email": "neil.gong@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Neil_Zhenqiang_Gong1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data (2026, NDSS)",
+        "PromptLocate: Localizing Prompt Injection Attacks (2026, IEEE S&P)",
+        "A Framework for Formalizing LLM Agent Security (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://openreview.net/profile?id=~Neil_Zhenqiang_Gong1",
+        "https://www.ndss-symposium.org/wp-content/uploads/2026-f702-paper.pdf"
+      ]
+    },
+    {
+      "name": "Monica Agrawal",
+      "department": "Department of Biostatistics & Bioinformatics; Department of Computer Science",
+      "research_focus": "Clinical NLP, Clinical LLMs, Electronic Health Records, Machine Learning for Healthcare",
+      "email": "monica.agrawal@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.monicaagrawal.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Monica_Agrawal1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Clinical Machine Learning Research Group / Co-founder of Layer Health",
+      "funding": "Takeda Fellowship, MIT EECS Edgerton Fellowship",
+      "sample_publications": [
+        "Diagnosing our datasets: How does my language model learn clinical information? (2025, CHIL)",
+        "Position: Retrieval-augmented systems can be dangerous medical communicators (2025, ICML)",
+        "Large language models are few-shot clinical information extractors (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://www.monicaagrawal.com/home",
+        "https://bme.duke.edu/people/monica-agrawal/"
+      ]
+    },
+    {
+      "name": "Ricardo Henao",
+      "department": "Department of Biostatistics & Bioinformatics; Department of Electrical and Computer Engineering",
+      "research_focus": "Clinical NLP, Vision-Language Models, Healthcare AI, Sequence Labeling",
+      "email": "ricardo.henao@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ece.duke.edu/people/ricardo-henao/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Ricardo_Henao1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Duke AI Health Faculty Council",
+      "funding": null,
+      "sample_publications": [
+        "Fallback-Enabled Closed-Set Classification: Cross-Modal Consistency in Vision-Language Models (2026, TMLR)",
+        "Development of a natural language processing algorithm to extract social determinants of health from clinician notes (2025, Am J Transplant)",
+        "Mechanistic Study of Transformer In-Context Learning with Categorical Outputs (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://ece.duke.edu/people/ricardo-henao/",
+        "https://openreview.net/profile?id=~Ricardo_Henao1"
+      ]
+    },
+    {
+      "name": "Cynthia Rudin",
+      "department": "Department of Computer Science; Electrical and Computer Engineering; Statistical Science; Mathematics",
+      "research_focus": "Interpretable Machine Learning, LLM Optimization, Explainable AI, Applied NLP",
+      "email": "cynthia@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.duke.edu/~cynthia/",
+      "google_scholar": "https://scholar.google.com/citations?user=mezKJyoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interpretable Machine Learning Lab",
+      "funding": "NSF, DARPA, National Institute of Justice",
+      "sample_publications": [
+        "Reliability-Optimized LLMs with Inspectable Tools (2025, NeurIPS MTI-LLM Workshop)",
+        "Cosine Distance is Almost All You Need (for Prototypical-Part Models) (2026, WACV)",
+        "Reducing Noise in Labels and Features... Application of NLP Corpus Annotation Methods (2009, CICLing)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://users.cs.duke.edu/~cynthia/",
+        "https://scholar.google.com/citations?user=mezKJyoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Sudeepa Roy",
+      "department": "Department of Computer Science",
+      "research_focus": "Data Engineering with LLMs, Natural Language Queries, Interpretable Data Analysis",
+      "email": "sudeepa@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.duke.edu/~sudeepa/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Generalizability of Large Language Model-Based Agents: A Comprehensive Survey (2026, ACM Computing Surveys)",
+        "Leveraging Large Language Models for Concept Graph Recovery and Question Answering in NLP Education (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://users.cs.duke.edu/~sudeepa/papers/RuleRepair-SIGMOD2020.pdf",
+        "https://kdd.org/kdd2025/research-track-papers-2/"
+      ]
+    },
+    {
+      "name": "Pardis Emami-Naeini",
+      "department": "Department of Computer Science",
+      "research_focus": "Usable Privacy and Security, Privacy Expectations of LLMs, Chatbots for Mental Health, Social Robots",
+      "email": "pardis@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.duke.edu/~pardis/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Duke InSPIre Lab",
+      "funding": null,
+      "sample_publications": [
+        "Exploring User Security and Privacy Attitudes and Concerns Toward the Use of General-Purpose LLM Chatbots for Mental Health (2025, USENIX Security)",
+        "Is it always watching? Is it always listening? Exploring Contextual Privacy and Security Concerns Toward Domestic Social Robots (2025, SOUPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://users.cs.duke.edu/~pardis/",
+        "https://inspire.cs.duke.edu/"
+      ]
+    },
+    {
+      "name": "Kristin Stephens-Martinez",
+      "department": "Department of Computer Science",
+      "research_focus": "CS Education, Education Technology, LLM-powered Programming Assistants, Help-seeking with LLMs",
+      "email": "ksm@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scholars.duke.edu/person/ksm",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Patterns of Student Help-Seeking When Using a Large Language Model-Powered Programming Assistant (2025, ACM ACE)",
+        "Connecting Computing Students' External Help Resource Preferences and Internal Help Resource Usage (2026, SIGCSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain (EdTech focus with strong recent LLM application)",
+      "sources": [
+        "https://users.cs.duke.edu/~ksm/pubs/sigcse-ko2026connecting.pdf",
+        "https://ksm-csed.medium.com/brainstorming-with-an-llm-student-activity-2c7a9e7424b3"
+      ]
+    },
+    {
+      "name": "Lisa Wills",
+      "department": "Department of Computer Science; Department of Electrical and Computer Engineering",
+      "research_focus": "Hardware Acceleration for NLP/LLMs, Computer Architecture, VLM Architecture",
+      "email": "lisa.wills@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ece.duke.edu/people/lisa-wills/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "APEX Lab @ Duke | Application-driven Programmable Efficient Accelerated Systems Lab",
+      "funding": "NSF CAREER Award, Meta Research Award",
+      "sample_publications": [
+        "LLM.265: Video Codecs are Secretly Tensor Codecs (2025, MICRO)",
+        "Athena: A Plug-and-Play Advisor for Retrieval-Augmented Generation using VectorDB (2025)",
+        "Characterizing the Efficiency vs. Accuracy Trade-off for Long-Context NLP Models (2022, NLP Power Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://ece.duke.edu/people/lisa-wills/",
+        "https://cs.duke.edu/research/natural-language-processing-nlp"
+      ]
+    },
+    {
+      "name": "David Carlson",
+      "department": "Department of Civil and Environmental Engineering; Department of Computer Science",
+      "research_focus": "Machine Learning, LLM Bias, Causal Discovery with LLMs, Predictive Modeling",
+      "email": "david.carlson@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cee.duke.edu/people/david-carlson/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "CARE: Causal Discovery with Large Language Models (2025, ICLR)",
+        "Prevalence of bias against neurodivergence-related terms in artificial intelligence language models (2024, Autism Res)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://cee.duke.edu/people/david-carlson/",
+        "https://arxiv.org/html/2511.16016v1"
+      ]
+    },
+    {
+      "name": "Chuan Hong",
+      "department": "Department of Biostatistics & Bioinformatics",
+      "research_focus": "Health LLM Evaluation, Clinical NLP",
+      "email": "chuan.hong@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://biostat.duke.edu/profile/chuan-hong",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Duke AI Health Evaluation of AI Tools",
+      "funding": null,
+      "sample_publications": [
+        "Application of unified health large language model evaluation framework to In-Basket message replies (2025, JAMIA)",
+        "Enabling inclusive systematic reviews: incorporating preprint articles with large language model-driven evaluations (2025, JAMIA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12005619/",
+        "https://academic.oup.com/jamia/article-abstract/32/11/1718/8244908"
+      ]
+    },
+    {
+      "name": "Matthew Engelhard",
+      "department": "Department of Biostatistics & Bioinformatics; Department of Electrical and Computer Engineering",
+      "research_focus": "Clinical NLP, Machine Learning for Health, LLMs for Translating Clinical Notes",
+      "email": "m.engelhard@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://biostat.duke.edu/profile/matthew-m-engelhard",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Health Data Science Fellowship Program (Director)",
+      "funding": "NIMH, NIDA",
+      "sample_publications": [
+        "A Cross-Sectional Study of GPT-4–Based Plain Language Translation of Clinical Notes (2024, NIH Collaboratory Grand Rounds)",
+        "Balancing Interpretability and Flexibility in Modeling Diagnostic Trajectories with an Embedded Neural Hawkes Process Model (2025, MLHC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment; Borderline — applied domain",
+      "sources": [
+        "https://biostat.duke.edu/profile/matthew-m-engelhard",
+        "https://aihealth.duke.edu/news_and_events/"
+      ]
+    },
+    {
+      "name": "Carlo Tomasi",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Foundation Models, Multimodal Learning",
+      "email": "tomasi@cs.duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scholars.duke.edu/person/tomasi",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "UOTA: Unsupervised Open-Set Task Adaptation Using a Vision-Language Foundation Model (2023, ICML Workshop)",
+        "Pose Splatter: A 3D Gaussian splatting model for quantifying animal pose and appearance (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually; mostly traditional CV but recent VLM co-authorships",
+      "sources": [
+        "https://scholars.duke.edu/person/tomasi",
+        "https://sites.google.com/view/youngjo-min"
+      ]
+    },
+    {
+      "name": "Lawrence Carin",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "AI, Machine Learning, LLM Bias Detection, NLP",
+      "email": "lcarin@duke.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scholars.duke.edu/person/lcarin",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/23/2168",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF (NQVL:QTSD)",
+      "sample_publications": [
+        "Detecting implicit biases of large language models with Bayesian hypothesis testing (2025, Scientific Reports)",
+        "Neural Doubly Robust Proximal Causal Estimation (2026, AISTATS)",
+        "Topic Compositional Neural Language Model (2018, AISTATS)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually; functionally departed Duke VP of Research role in 2021 to serve as Provost at KAUST, though retains Duke affiliation and continues to co-author on LLM research.",
+      "sources": [
+        "https://scholars.duke.edu/person/lcarin",
+        "https://www.researchgate.net/scientific-contributions/Lawrence-Carin-10135830"
+      ]
+    }
+  ]
+}

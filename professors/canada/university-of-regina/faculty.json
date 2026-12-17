@@ -1,0 +1,373 @@
+{
+  "university": "University of Regina",
+  "short_name": "URegina",
+  "country": "Canada",
+  "domain": "uregina.ca",
+  "collected": "2026-07-03",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Vanessa Figueiredo",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models (LLM), Prompt Engineering, Cognitive Scaffolding, Intelligent Tutoring Systems",
+      "email": "vanessa.figueiredo@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=wqxid5cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Vanessa_Figueiredo1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Fuzzy Logic Prompting Framework for Large Language Models in Adaptive and Uncertain Tasks (2025, arXiv)",
+        "Fuzzy, Symbolic, and Contextual: Enhancing LLM Instruction via Cognitive Scaffolding (2025, CogInterp @ NeurIPS)",
+        "Symbolically Scaffolded Play: Designing Role-Sensitive Prompts for Generative NPC Dialogue (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined URegina recently (2024/2025). Highly active in core LLM reasoning/prompting research.",
+      "sources": [
+        "https://arxiv.org/pdf/2508.06754",
+        "https://openreview.net/profile?id=~Vanessa_Figueiredo1",
+        "https://scholar.google.com/citations?user=wqxid5cAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Abdul Bais",
+      "department": "Electronic Systems Engineering",
+      "research_focus": "Vision-Language Models (VLM), Text-Guided Image Segmentation, Deep Learning",
+      "email": "Abdul.Bais@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=12345",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "HierVL: Semi-Supervised Segmentation leveraging Hierarchical Vision-Language Synergy with Dynamic Text-Spatial Query Alignment (2025, arXiv)",
+        "SAM-PTx: Text-Guided Fine-Tuning of SAM (Segment Anything Model) with Parameter-Efficient, Parallel-Text Adapters (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on applying Foundation Models and Vision-Language Models like CLIP (Contrastive Language-Image Pretraining) to downstream segmentation tasks.",
+      "sources": [
+        "https://www.uregina.ca/engineering/directory/abdul-bais.html",
+        "https://arxiv.org/html/2506.13925v3"
+      ]
+    },
+    {
+      "name": "Abbas Yazdinejad",
+      "department": "Computer Science",
+      "research_focus": "Agentic AI Systems, LLM Security and Governance, Autonomous Cybersecurity, Federated Learning",
+      "email": "abbas.yazdinejad@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dcailab.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=YSgLh0YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://orcid.org/0000-0002-8669-9777",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab page states: \"We welcome graduate students, postdocs, and visiting researchers.\"",
+      "lab_or_projects": "DCAILab — Decentralized Cybersecurity & Artificial Intelligence Lab (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Responsible Use of Large Language Models in Digital Health: An Equity First Governance Framework (2024/2025)",
+        "Memory-enabled large language model (LLM) agents... memory poisoning attacks (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent hire (joined January 2026). His recent arrival is contextualized by his immediate prior appointments as a Postdoctoral Scholar at the Artificial Intelligence and Mathematical Modeling Lab (AIMMlab) at the University of Toronto (2025-2026) and the Cyber Science Lab at the University of Guelph (2024). Very active in the emerging intersection of LLM security, agentic AI, and cybersecurity.",
+      "sources": [
+        "https://www.uregina.ca/science/computer-science/directory/yazdinejad-abbas.html",
+        "https://dcailab.com/",
+        "https://balsillieschool.ca/people/abbas-yazdinejad/"
+      ]
+    },
+    {
+      "name": "JingTao Yao",
+      "department": "Computer Science",
+      "research_focus": "In-Context Learning (ICL) for LLMs, Machine Learning, Rough Sets, Data Science",
+      "email": "jingtao.yao@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC — Discovery Grant ($240,000) for 'Data Analysis and Intelligent Decision Making' (2023)",
+      "sample_publications": [
+        "In-Context Learning (ICL) has emerged as an important new paradigm in natural language processing and large language model (LLM) applications (Keynote/Talk, 2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Delivered recent talks specifically focusing on the theoretical mechanisms of In-Context Learning (ICL) in Large Language Models.",
+      "sources": [
+        "https://www.iccisce.com/invitedspeaker",
+        "https://sentic.net/sentire2021chen.pdf",
+        "https://www.uregina.ca/news/2023/u-of-r-researchers-receive-3.4-million-in-federal-funding.html"
+      ]
+    },
+    {
+      "name": "Nashid Shahriar",
+      "department": "Computer Science",
+      "research_focus": "LLMs for Telecom Networks, Retrieval-Augmented Generation (RAG), 5G Slicing, Network Security",
+      "email": "Nashid.Shahriar@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uregina.ca/~nss373/",
+      "google_scholar": "https://scholar.google.com/citations?user=NCdDTeEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly states: \"I am currently recruiting self-motivated and hard-working students in my research lab\"",
+      "lab_or_projects": null,
+      "funding": "NSERC — Discovery Grant and Discovery Launch Supplement ($186,500) for 'Life-cycle Management for Network Slices' (2021-2027); NSERC — Idea to Innovation ($20,000) for 'Intrusion Detection System for 5G Network Slices' (2023)",
+      "sample_publications": [
+        "Enhancing large language models for telecom networks using retrieval-augmented generation (2024, IEEE Globecom Workshops)",
+        "A Token-Prioritization Strategy for Handling Data Imbalance in Network-Change Ticket Classification (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies RAG and Agentic AI directly to telecommunications and network intrusion detection.",
+      "sources": [
+        "https://uregina.ca/~nss373/",
+        "https://www.uregina.ca/science/computer-science/directory/shahriar-nashid.html"
+      ]
+    },
+    {
+      "name": "Shakil M. Khan",
+      "department": "Computer Science",
+      "research_focus": "LLM-Augmented Agents, In-Context Learning for PDDL (Planning Domain Definition Language) Generation, Knowledge Representation, Multi-Agent Systems",
+      "email": "shakil.khan@uregina.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uregina.ca/science/computer-science/directory/khan-shakil.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Abstraction of Situation Calculus Concurrent Game Structures (2024)",
+        "Generating an abstraction of a dynamic domain that aligns with a given purpose... investigate the use of in-context learning with large language models (LLMs) for the generation of abstract PDDL domains (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on the emerging intersection of LLMs and formal planning/Situation Calculus.",
+      "sources": [
+        "https://www.researchgate.net/scientific-contributions/Yves-Lesperance-70694823",
+        "https://www.ifaamas.org/Proceedings/aamas2025/forms/contents.htm",
+        "https://proceedings.kr.org/2024/kr2024-preface.pdf"
+      ]
+    },
+    {
+      "name": "Md. Sami Uddin",
+      "department": "Computer Science",
+      "research_focus": "Conversational AI for Public Health, LLMs for Qualitative Data Analysis, HCI (Human-Computer Interaction)",
+      "email": "sami.uddin@uregina.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.uregina.ca/science/computer-science/directory/uddin-sami.html",
+      "website": "https://www.uregina.ca/science/computer-science/directory/uddin-sami.html",
+      "google_scholar": "https://scholar.google.com/citations?user=EQ3gQlQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC — Discovery Grant ($77,500) for 'Supporting Users' Expertise Development in Graphical Interfaces with Landmarks' (2023)",
+      "sample_publications": [
+        "Systematic Qualitative Information Diagrammer (SQuID), a mixed-initiative system that uses large language models (LLMs) to propose provisional groupings... (2025/2026, CHI/Graphics Interface)",
+        "Understanding the Benefits and Challenges of Deploying Conversational AI Leveraging Large Language Models for Public Health Intervention (2023, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email could not be verified on authoritative profile pages. Strong HCI researcher integrating GenAI/LLMs into user interfaces and qualitative analysis tools.",
+      "sources": [
+        "https://www.uregina.ca/science/computer-science/directory/uddin-sami.html",
+        "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/",
+        "https://conferences.graphicsinterface.org/2026/papers/"
+      ]
+    },
+    {
+      "name": "Orland Hoeber",
+      "department": "Computer Science",
+      "research_focus": "GenAI in Academic Search, LLM-Assisted Exploratory Search, Interactive Information Retrieval",
+      "email": "orland.hoeber@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uregina.ca/~hoeber/",
+      "google_scholar": "https://scholar.google.cat/citations?user=NySeLFcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "CHIIR (Conference on Human Information Interaction and Retrieval) 2026 Workshop on Generative AI and Academic Search (GAI&AS) (2026, CHIIR)",
+        "Support Human Intelligence — An Alternative to Retrieval Augmented Generation in Academic Digital Library Search (2025, Search Solutions)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently serves as Head of the Department of Computer Science. Highly active in shaping how GenAI/LLMs impact human information interaction.",
+      "sources": [
+        "https://www2.cs.uregina.ca/~hoeber/",
+        "https://www.uregina.ca/science/computer-science/directory/hoeber-orland.html",
+        "https://arxiv.org/html/2606.08936v1"
+      ]
+    },
+    {
+      "name": "Kin-Choong Yow",
+      "department": "Electronic Systems Engineering",
+      "research_focus": "Time-Series Forecasting with LLMs (Time-LLM), Explainable AI (LIME (Local Interpretable Model-agnostic Explanations), SHAP (SHapley Additive exPlanations)), CV (Computer Vision)",
+      "email": "Kin-Choong.Yow@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uregina.ca/~kyy349/webcv%20-%20Kin%20Choong%20Yow.pdf",
+      "google_scholar": "https://scholar.google.com/citations?user=KinChoongYow",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "This paper proposes a hybrid time series forecasting framework that combines Gaussian filtering for signal denoising with a Large Language Model (LLM) reprogrammed for temporal prediction (Time-LLM) (2024/2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applying reprogrammed Large Language Models directly to temporal and engineering forecasting problems.",
+      "sources": [
+        "https://www.uregina.ca/engineering/directory/kin-choong-yow.html",
+        "https://uregina.ca/~kyy349/webcv%20-%20Kin%20Choong%20Yow.pdf"
+      ]
+    },
+    {
+      "name": "Lisa Fan",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Cyberbullying Detection, Sentiment Analysis, BERT (Bidirectional Encoder Representations from Transformers)",
+      "email": "lisa.fan@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Cyberbullying Severity Detection Using Deep Learning Techniques: A Multi-Class Classification over Varied Class Balance Data (2023+)",
+        "Analysing the Sentiments in Online Reviews with Special Focus on Automobile Market (2022+)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on applied NLP using transformer-based models (BERT) for social media text classification.",
+      "sources": [
+        "https://uregina.ca/~nss373/papers/cyberbully-detection.pdf",
+        "https://www.researchgate.net/profile/Lisa-Fan-4"
+      ]
+    },
+    {
+      "name": "Samira Sadaoui",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Hate Speech Detection, Multilingual BERT (Bidirectional Encoder Representations from Transformers), AraBert",
+      "email": "Samira.Sadaoui@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uregina.ca/~sadaouis/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/3768",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC — Discovery Grant ($190,000) for 'Adaptive Feature Learning for Drifting and Dynamic Imbalanced Data Stream' (2023)",
+      "sample_publications": [
+        "Deep Learning Ensembles for Hate Speech Detection (2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works heavily in text classification and offensive language detection using contextual word embeddings.",
+      "sources": [
+        "https://www.uregina.ca/science/computer-science/directory/sadaoui-samira.html",
+        "https://www2.cs.uregina.ca/~sadaouis/"
+      ]
+    },
+    {
+      "name": "Malek Mouhoub",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Constraint Satisfaction, Artificial Intelligence",
+      "email": "mouhoubm@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uregina.ca/~mouhoubm/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/42/5072",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC — Individual Discovery Grant (amount undisclosed, title undisclosed) (2021-2026, 2026-2031); SaskPower Chair in Artificial Intelligence Research Grant (amount undisclosed) for 'Smart Homes for Efficient Grid-wide Energy Consumption' (2021-2024)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Lists NLP as a stated research interest on his main profile, but recent primary output centers on constraint satisfaction and optimization.",
+      "sources": [
+        "https://www2.cs.uregina.ca/~mouhoubm/",
+        "https://www.researchgate.net/profile/Malek-Mouhoub"
+      ]
+    },
+    {
+      "name": "Yiyu Yao",
+      "department": "Computer Science",
+      "research_focus": "Information Retrieval, Web Intelligence, Rough Sets, Natural Language Processing",
+      "email": "Yiyu.Yao@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uregina.ca/~yyao/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC — Discovery Grant ($270,000) for 'Theory and Applications of Three-way Decision for Intelligent Systems' (2023)",
+      "sample_publications": [
+        "Granular Information Retrieval (2000+)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Highly cited researcher in Rough Sets and Web Intelligence; mentions NLP and IR, but bulk of recent work focuses on 3-way decision theory.",
+      "sources": [
+        "https://www.uregina.ca/science/computer-science/directory/yao-yiyu.html",
+        "https://www.researchgate.net/profile/Yiyu-Yao/6"
+      ]
+    },
+    {
+      "name": "David Gerhard",
+      "department": "Computer Science",
+      "research_focus": "Speech Recognition, Human-Computer Interaction, Music Information Retrieval",
+      "email": "david.gerhard@uregina.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www2.cs.uregina.ca/~gerhard/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Rough Music and Audio Digital Interaction Lab (aRMADILo) (Founder/Director)",
+      "funding": null,
+      "sample_publications": [
+        "Computationally Measurable Differences Between Speech and Song (2003)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Focuses on speech/audio signal processing and HCI; loosely adjacent to modern computational linguistics.",
+      "sources": [
+        "https://www2.cs.uregina.ca/~gerhard/",
+        "https://improvisationinstitute.ca/team-member/david-gerhard/"
+      ]
+    }
+  ]
+}

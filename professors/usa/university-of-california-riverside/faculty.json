@@ -1,0 +1,527 @@
+{
+  "university": "University of California, Riverside",
+  "short_name": "UCR",
+  "country": "United States",
+  "domain": "ucr.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Jiachen Li",
+      "department": "Electrical and Computer Engineering; Computer Science and Engineering (Cooperating)",
+      "research_focus": "Robotics, Foundation Models, Vision and Language Models, Trustworthy AI, Embodied AI, Multi-Agent Systems. Specifically focuses on utilizing PDDL (Planning Domain Definition Language, a standardized AI planning language) alongside LLMs.",
+      "email": "jiachen.li@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiachenli94.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=1_f79vUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for Ph.D. students (fully funded, starting in Fall 2026). [Data Transparency Limitation: Diligent search yields no specific integer target; public postings only specify 'multiple' candidates.]",
+      "lab_or_projects": "Trustworthy Autonomous Systems Laboratory (TASL) - Director",
+      "funding": "UC Regents Faculty Fellowship (2024)",
+      "sample_publications": [
+        "RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks (2025, NeurIPS)",
+        "LaMMA-P: Generalizable Multi-Agent Long-Horizon Task Allocation and Planning with LM-Driven PDDL Planner (2024, OpenReview)",
+        "A Robust Conformal Uncertainty Handling Framework for Safe Crowd Navigation (2025, RSS Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (jiachen.li AT ucr.edu). Holds joint/cooperating appointment.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/jiachenl",
+        "https://jiachenli94.github.io/",
+        "http://tasl.ucr.edu/members/jiachen-li.html"
+      ]
+    },
+    {
+      "name": "Yue Dong",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, LLM Safety, Hallucination Reduction, Controllable Text Generation, Adversarial Robustness",
+      "email": "yue.dong@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuedong.us/",
+      "google_scholar": "https://scholar.google.com/citations?user=WYkn4loAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — planning to hire 1-2 co-advised PhD student for Fall 2026 via UCRNLP PhD application form",
+      "lab_or_projects": "Natural Language Processing Group - Lead",
+      "funding": "UC Regents Faculty Fellowship grant (2023-2025)",
+      "sample_publications": [
+        "Jailbreak in Pieces: Compositional Adversarial Attacks on Multi-Modal Language Models (2024, ICLR)",
+        "Attention Eclipse: Manipulating Attention to Bypass LLM Safety-Alignment (2025, EMNLP)",
+        "Faithful to the Document or to the World? Mitigating Hallucinations via Entity-Linked Knowledge in Abstractive Summarization (2022, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the core UCR NLP group. Listed email as yue.dong[AT]ucr.edu, yued@ucr.edu also documented.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/yued",
+        "https://yuedong.us/",
+        "https://yuedong.us/lab/lablist/"
+      ]
+    },
+    {
+      "name": "Yinglun Zhu",
+      "department": "Electrical and Computer Engineering; Computer Science and Engineering (Cooperating); Statistics (Cooperating)",
+      "research_focus": "Large Language Models, Multimodal Models, Reinforcement Learning, Active Learning, Test-time Training",
+      "email": "yzhu@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yinglunz.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=9cboKEYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Zhu AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models (2026, ICLR)",
+        "Strategic Scaling of Test-Time Compute: A Bandit Learning Approach (2026, ICLR)",
+        "An Experimental Design Framework for Label-Efficient Supervised Finetuning of Large Language Models (2024, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in CSE and Statistics.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/yzhu",
+        "https://yinglunz.com/",
+        "https://openreview.net/profile?id=~Yinglun_Zhu1"
+      ]
+    },
+    {
+      "name": "Amit K. Roy-Chowdhury",
+      "department": "Electrical and Computer Engineering; Computer Science and Engineering (Cooperating)",
+      "research_focus": "Computer Vision, Multimodal Machine Learning, VLM Safety Alignment, Agentic AI",
+      "email": "amitrc@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vcg.ece.ucr.edu/amit",
+      "google_scholar": "https://scholar.google.com/citations?user=oLtbYekAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision and Learning Group - Lead; Co-Director of RAISE@UCR AI Institute",
+      "funding": "PI on the DoD Adaptive Autonomous and Secure Heterogeneous Integrated (AASHI) System of Systems grant ($8,000,000, 2024-2028), following a previous $7,500,000 DoD grant. Also supported by unspecified grants from NSF, ONR, ARO, and DARPA.",
+      "sample_publications": [
+        "Examining Safety Alignment Across Image Encoder Layers in VLMs (2025, ICML)",
+        "Cross-Modal Safety Alignment: Is textual unlearning all you need? (2024, EMNLP Findings)",
+        "GAMA: Generative Adversarial Multi-Object Scene Attacks (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent strong pivot into VLM safety and agentic AI.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/amitrc",
+        "https://vcg.ece.ucr.edu/amit"
+      ]
+    },
+    {
+      "name": "M. Salman Asif",
+      "department": "Electrical and Computer Engineering; Computer Science and Engineering (Cooperating)",
+      "research_focus": "Multi-modal machine learning, Vision-Language Models, Adversarial Computer Vision, Targeted Unlearning in VLMs",
+      "email": "sasif@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://intra.ece.ucr.edu/~sasif/",
+      "google_scholar": "https://scholar.google.com/citations?user=1_f79vUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF CAREER Award (2021)",
+      "sample_publications": [
+        "Targeted Unlearning with Single Layer Unlearning Gradient (2025, ICML)",
+        "SSAM: Singular Subspace Alignment for Merging Multimodal Large Language Models (2025, Submitted)",
+        "GAMA: Generative Adversarial Multi-Object Scene Attacks (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Heavily involved in recent VLM safety/unlearning research. Targeted unlearning in VLMs focuses on strategically removing sensitive or unwanted information (e.g., identities, copyrighted art) from trained models without degrading overall performance on unrelated tasks. Analogy: Surgically excising a specific memory without causing general amnesia. This is directly relevant to VLM safety by addressing privacy leakage and preventing hallucinations of harmful data.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/sasif",
+        "https://intra.ece.ucr.edu/~sasif/"
+      ]
+    },
+    {
+      "name": "Chengyu Song",
+      "department": "Computer Science and Engineering",
+      "research_focus": "System Security, LLM Vulnerabilities, Exploit Generation, Hallucinations in Embodied Agents",
+      "email": "csong@cs.ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ucr.edu/~csong/",
+      "google_scholar": "https://scholar.google.com/citations?user=EoypoXAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/69/6818",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "HEAL: An Empirical Study on Hallucinations in Embodied Agents Driven by Large Language Models (2025, EMNLP Findings)",
+        "Cross-Modal Safety Alignment: Is textual unlearning all you need? (2024, EMNLP)",
+        "Parse-LLM: A Prior-Free LLM Parser for Unknown Logs (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-advises PhD students working on LLM security.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/csong",
+        "https://www.cs.ucr.edu/~csong/"
+      ]
+    },
+    {
+      "name": "Nael Abu-Ghazaleh",
+      "department": "Computer Science and Engineering; Electrical & Computer Engineering",
+      "research_focus": "Cybersecurity, LLM Security, Jailbreak Attacks, Architecture support for Machine Learning",
+      "email": "nael@cs.ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.ucr.edu/~nael/",
+      "google_scholar": "https://scholar.google.com/citations?user=WYkn4loAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Attention Eclipse: Manipulating Attention to Bypass LLM Safety-Alignment (2025, EMNLP)",
+        "Jailbreak in pieces: Compositional Adversarial Attacks on Multi-Modal Language Models (2024, ICLR)",
+        "ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking (2026, NDSS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments across CSE and ECE. Heavy focus on LLM hardware/software security.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/naelag",
+        "https://www.computer.org/profiles/nael-abu-ghazaleh"
+      ]
+    },
+    {
+      "name": "Evangelos E. Papalexakis",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Data Mining, Tensor Decomposition, Graph Learning + LLMs, LLM Hallucination Detection. Focuses on n-gram subspaces leveraging ROUGE (Recall-Oriented Understudy for Gisting Evaluation, a set of metrics for evaluating automatic summarization).",
+      "email": "epapalex@cs.ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.ucr.edu/~epapalex/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RAISE@UCR AI Institute - Thrust Lead",
+      "funding": "NSF CAREER (2021); NSF HSI grant for AI education (2025, $400K UCR portion)",
+      "sample_publications": [
+        "Beyond ROUGE: N-Gram Subspace Features for LLM Hallucination Detection (2025, arXiv)",
+        "Uncertainty Quantification of Large Language Models through Multi-Dimensional Responses (2025)",
+        "Graph Minds: Exploring Social Structures Through LLM-Based Community Detection (2025, CNA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Hold the Ross Family Term Chair in Computer Science.",
+      "sources": [
+        "https://profiles.ucr.edu/app/home/profile/epapalex",
+        "https://www.cs.ucr.edu/~epapalex/papalexakisCV.pdf"
+      ]
+    },
+    {
+      "name": "Qian Zhang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Software Engineering AI, LLMs for code, LLM-based fault localization, Generative AI Fuzzing",
+      "email": "qian.zhang@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/04/2024",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SemLoc",
+      "funding": null,
+      "sample_publications": [
+        "LLM-EvRep: Learning an LLM-Compatible Event Representation Using a Self-Supervised Framework (2025, WWW)",
+        "SemLoc: Structured Grounding of Free-Form LLM Reasoning for Fault Localization (2025)",
+        "Augmenting Greybox Fuzzing with Generative AI (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research highly oriented around using LLMs for software testing and verification.",
+      "sources": [
+        "https://www1.cs.ucr.edu/people/faculty",
+        "https://dblp.org/pid/04/2024"
+      ]
+    },
+    {
+      "name": "Heng Yin",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Cybersecurity, LLM Security, Multi-tenant LLM serving, Generative AI for Fuzzing. Heavy research into KV-Cache (Key-Value Cache, an optimization technique in transformer models to store previously computed tokens) side-channels.",
+      "email": "heng.yin@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Research and Education in Cyber Security and Privacy (CRESP) - Director",
+      "funding": null,
+      "sample_publications": [
+        "I Know What You Asked: Prompt Leakage via KV-Cache Sharing in Multi-Tenant LLM Serving (2025, NDSS)",
+        "Rethink Custom Transformers for Binary Analysis (2025, NDSS)",
+        "Augmenting Greybox Fuzzing with Generative AI (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on applying Transformer models to binary analysis and evaluating LLM infrastructure security.",
+      "sources": [
+        "https://www1.cs.ucr.edu/people/faculty",
+        "https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/"
+      ]
+    },
+    {
+      "name": "Zizhong Chen",
+      "department": "Computer Science and Engineering",
+      "research_focus": "High Performance Computing, Distributed Computing, LLM Serving on Heterogeneous Clusters, LLM Training Optimizations",
+      "email": "zizhong.chen@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/zizhong",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLM-PQ:Serving LLM on Heterogeneous Clusters with Phase-Aware Partition and Adaptive Quantization (2024, PPoPP)",
+        "Amsp: Reducing communication overhead of zero for efficient llm training (2024)",
+        "CliZ: Optimizing Lossy Compression for Climate Datasets with Adaptive Fine-tuned Data Prediction (2024, IPDPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on the systems and HPC backend necessary for large language model deployment and training.",
+      "sources": [
+        "https://www1.cs.ucr.edu/people/faculty",
+        "https://conf.researchr.org/details/PPoPP-2024/PPoPP-2024-papers/33/POSTER-gZCCL-Compression-Accelerated-Collective-Communication-Framework-for-GPU-Cl"
+      ]
+    },
+    {
+      "name": "Ahmed Eldawy",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Spatial Data, LLM-Assisted Geospatial Visualization, Natural Language Maps, Big Data Management",
+      "email": "ahmed.eldawy@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/eldawy",
+      "website": "https://www.cs.ucr.edu/~eldawy/",
+      "google_scholar": "https://scholar.google.com/citations?user=2ykYqQgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UCR-Star",
+      "funding": "NSF CAREER Award (2021-2026); USDA NIFA Grant",
+      "sample_publications": [
+        "LASEK: LLM-Assisted Style Exploration Kit for Geospatial Data (2025, VLDB)",
+        "Learning from Spatio-Temporal Data in the LLM Era: Foundations, Models, and Emerging (2025, SSTD)",
+        "SynopsisLake and spatial graph visualization (2025, SIGSPATIAL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying LLM architectures to spatial computing and generative AI map production.",
+      "sources": [
+        "https://www.cs.ucr.edu/~eldawy/",
+        "https://llmspatial.github.io/2025/"
+      ]
+    },
+    {
+      "name": "Stefano Lonardi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Bioinformatics, Computational Biology, Protein/Antibody Language Models",
+      "email": "stelo@cs.ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ucr.edu/~stelo/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AbAffinity: A Large Language Model for Predicting Antibody Binding Affinity against SARS-CoV-2 (2026, arXiv)",
+        "L-MAP: a transformer-based large language model (LLM) that utilizes contextual sequence information to predict the enzymatic activity (2025, Briefings in Bioinformatics)",
+        "[Explicit Note: Diligent search yields no additional recent LLM/NLP-specific publications for this author; legacy work focuses heavily on general bioinformatics without LLM architecture.]"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Strong applied LLM focus in genomics and molecular biology.",
+      "sources": [
+        "https://academic.oup.com/bib/article/26/2/bbaf092/8074756",
+        "https://apro.ucr.edu/2026-faculty-research-list"
+      ]
+    },
+    {
+      "name": "Zhe Fei",
+      "department": "Statistics",
+      "research_focus": "Medical & Clinical NLP, BioNLP. Extracts data from EHR (Electronic Health Record, digital version of a patient's chart) systems using LLMs.",
+      "email": "zhe.fei@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://feizhe.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large Language Models (LLM) for user modeling and recommendation (2025, NeurIPS Workshop on GenAI for Health)",
+        "A vision transformer model for the detection of glaucoma from optic disc photographs (2026, Scientific Reports)",
+        "Customizing Open Source LLMs for Quantitative Medication Attribute Extraction across Heterogeneous EHR Systems (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment in Statistics, but eligible due to ML/AI-facing computational clinical NLP work at CS venues (NeurIPS). Email de-obfuscated.",
+      "sources": [
+        "https://feizhe.github.io/",
+        "https://www.newx.sg/paper/detail/022f83d9-f824-11f0-b84c-00163e10baa7"
+      ]
+    },
+    {
+      "name": "Jia Chen",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Machine Learning, LLM Uncertainty Quantification, LLM-Generated Text Detection, Robust Vision-Language Models",
+      "email": "jia.chen@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/jiac",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/99/6879",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF Collaborative Research: Promoting Regional Opportunities for Practical and Engaged Learning in AI ($400K, 2025-2030)",
+      "sample_publications": [
+        "Uncertainty Quantification of Large Language Models through Multi-Dimensional Responses (2025)",
+        "MFGAF: Multi-faceted Granular Analysis Framework for LLM-Generated Text Detection (2025, SMC)",
+        "Robust Vision-Language Models via Tensor Decomposition: A Defense Against Adversarial Attacks (2025, ICCV Workshop)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Associate Professor of Teaching, extensively involved in LLM grants and co-advising PhD students in LLM uncertainty quantification.",
+      "sources": [
+        "https://dblp.org/pid/99/6879",
+        "https://sites.google.com/view/jiachen-research/research"
+      ]
+    },
+    {
+      "name": "Paea LePendu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Education Technology & LLMs, LLM prompt engineering for educational applications",
+      "email": "paea.lependu@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/paealp",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF 'The Computing Scholars Experience Lab Program' (2024-2030, $2M)",
+      "sample_publications": [
+        "Evaluating LLaMA LLMs and Prompt Engineering for Educational Applications (2026, SIGCSE)",
+        "An Evaluation of Large Language Models for Geological Named Entity Recognition (2024, ICTAI)",
+        "[Explicit Note: Diligent search yields no additional recent LLM/NLP-specific publications.]"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Research primarily focused on CS education interventions, employing LLMs for applied academic feedback.",
+      "sources": [
+        "https://sigcse2026.sigcse.org/details/sigcse-ts-2026-posters/171/Evaluating-LLaMA-LLMs-and-Prompt-Engineering-for-Educational-Applications",
+        "https://www.proceedings.com/content/078/078659webtoc.pdf"
+      ]
+    },
+    {
+      "name": "Zhaowei Tan",
+      "department": "Computer Science and Engineering; Electrical & Computer Engineering (Cooperating)",
+      "research_focus": "Networking, 5G/O-RAN (Open Radio Access Network, a non-proprietary standard for mobile networks), Cybersecurity, LLM applied to 5G",
+      "email": "ztan@ucr.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.ucr.edu/~ztan/",
+      "google_scholar": "https://scholar.google.com/citations?user=7NC41JMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Next-Gen Networking Lab (GeNeLa)",
+      "funding": "UCR Regents Faculty Fellowship (2024)",
+      "sample_publications": [
+        "Automated Model-Based Fuzzing for 5G O-RAN (2025, MobiCom)",
+        "M2HO: Mitigating the Adverse Effects of 5G Handovers on TCP (2024, MobiCom)",
+        "Beyond the Horizon: Uncovering Hosts and Services behind Misconfigured Firewalls (2025, S&P)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Core focus is mobile networking security; LLM usage is incidental (e.g., applying LLMs to analyze technical 5G documents/specifications).",
+      "sources": [
+        "https://cs.ucr.edu/~ztan/",
+        "https://profiles.ucr.edu/app/home/profile/ztan"
+      ]
+    },
+    {
+      "name": "Amr Magdy",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Geospatial Data, Spatio-Temporal Data in the LLM Era, Geospatial QA",
+      "email": "amr.ahmed@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/amrmagdy",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Geospatial Sciences - Co-founder",
+      "funding": null,
+      "sample_publications": [
+        "Learning from Spatio-Temporal Data in the LLM Era: Foundations, Models, and Emerging (2025, SSTD)",
+        "[Explicit Note: Diligent search yields no additional recent LLM/NLP-specific publications.]",
+        "[Explicit Note: Faculty retained under borderline applied domain criteria.]"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Primarily geospatial DB researcher newly migrating into LLM geospatial QA tracks.",
+      "sources": [
+        "https://www1.cs.ucr.edu/people/faculty",
+        "https://sstd2025.github.io/program_full_detail.html"
+      ]
+    },
+    {
+      "name": "Evangelos Christidis",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing, Information Retrieval",
+      "email": "evangelos.christidis@ucr.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.ucr.edu/app/home/profile/evangelo",
+      "website": null,
+      "google_scholar": "https://scholar.google.co.id/citations?user=m4Ol3Q8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Proceedings of the 1st Workshop on Customizable NLP: Progress and Challenges (2024)",
+        "[Explicit Note: No additional recent LLM/NLP publications exist; legacy NLP/IR work constitutes the bulk of this author's profile.]",
+        "[Explicit Note: Retained per borderline applied rules.]"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Also publishes under Vagelis Hristidis. Highly cited legacy NLP/IR work, maintaining some active community presence but less modern LLM focus detected.",
+      "sources": [
+        "https://www1.cs.ucr.edu/people/faculty",
+        "https://scholar.google.co.id/citations?user=m4Ol3Q8AAAAJ"
+      ]
+    }
+  ]
+}

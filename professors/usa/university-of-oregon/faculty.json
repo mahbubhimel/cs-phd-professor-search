@@ -1,0 +1,248 @@
+{
+  "university": "University of Oregon",
+  "short_name": "UO",
+  "country": "United States",
+  "domain": "uoregon.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-28",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Thien Huu Nguyen",
+      "department": "Computer Science",
+      "research_focus": "Information Extraction, Natural Language Processing, Large Language Models, Deep Learning",
+      "email": "thienn@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ix.cs.uoregon.edu/~thien/",
+      "google_scholar": "https://scholar.google.com/citations?user=Da2FhegAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Come and talk with him if you want to do research!'",
+      "lab_or_projects": "UO NLP Group, Center for Big Learning (CBL)",
+      "funding": "NSF CAREER Award: Multilingual Learning for Event Structures from Text (2023-2028)",
+      "sample_publications": [
+        "LUSIFER: Language Universal Space Integration for Enhanced Representation in Multilingual Text Embedding Models (2025, SIGIR)",
+        "Cross-lingual topic modeling... (2025, AAAI)",
+        "Culturax: A cleaned, enormous, and multilingual dataset for large language models in 167 languages (2023, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of NSF IUCRC Center for Big Learning at UO. Leads the weekly NLP reading group.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/computer-science/all/thienn",
+        "https://ix.cs.uoregon.edu/~thien/"
+      ]
+    },
+    {
+      "name": "Yu Wang",
+      "department": "Computer Science",
+      "research_focus": "Agentic AI (LLMs), Structured Knowledge, Document Intelligence, Graph Machine Learning",
+      "email": "yuwang@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuwang0103.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=XPCmiz4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking highly motivated students for Ph.D. or Research intern positions with full scholarship funding (TA/RA).",
+      "lab_or_projects": "Knowledge Intelligence for Discovery and Decision-Making (KIDD) lab",
+      "funding": null,
+      "sample_publications": [
+        "Democratizing RAG with Structured Knowledge Intelligence (2026, WSDM)",
+        "Knowledge Filtering and Integration for GraphRAG (2025, EMNLP)",
+        "Knowledge graph prompting for multi-document question answering (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "None.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/computer-and-data-sciences/all/yuwang",
+        "https://yuwang0103.github.io/"
+      ]
+    },
+    {
+      "name": "Jieyang Chen",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models System Optimizations, Distributed Machine Learning, High-Performance Computing, GPU Computing",
+      "email": "jieyang@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jieyangchen7.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=8kSmgzYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for outstanding Ph.D. students interested in HPC, LLM, GPU computing, and distributed systems.",
+      "lab_or_projects": "Co-Director of the Computing and Data Understanding at eXtreme Scale (CDUX) lab. Leads projects on ATTNChecker (mitigating INF and NaN errors in LLM training).",
+      "funding": "NSF CAREER award for co-optimizing performance, energy, and reliability for large language model training (2026); ORNL research grant for advanced data reduction framework (2026)",
+      "sample_publications": [
+        "Algorithm-Based Fault Tolerance for LLM Attention Mechanisms (ATTNChecker) (2025, PPoPP)",
+        "Two papers accepted by HPDC'26 (2026, HPDC)",
+        "Two papers accepted by SC'25 (2025, SC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined CDUX as Co-Director in Jan 2025. Mentors students specializing in LLM sparse attention and fault tolerance (e.g., Yuhang Liang, Huy Nguyen).",
+      "sources": [
+        "https://cas.uoregon.edu/directory/computer-and-data-sciences/all/jieyang",
+        "https://jieyangchen7.github.io/",
+        "https://cdux.cs.uoregon.edu/"
+      ]
+    },
+    {
+      "name": "Daniel Lowd",
+      "department": "Computer Science",
+      "research_focus": "Adversarial machine learning, AI vulnerabilities, text model poisoning, backdoor attacks on text classifiers (LLMBkd)",
+      "email": "lowd@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lowd.cc/",
+      "google_scholar": "https://scholar.google.com/citations?user=IrcFO1AAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Daniel-Lowd/3021654",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — prospective students directed to read the FAQ first.",
+      "lab_or_projects": "Lowd Group — Adversarial Machine Learning and Statistical Relational Learning",
+      "funding": "NSF grant for Inclusive Intelligent Technologies for Education Institute",
+      "sample_publications": [
+        "Reducing Certified Regression to Certified Classification for General Poisoning Attacks (2023, SaTML)",
+        "Instance-Based Uncertainty Estimation for Gradient-Boosted Regression Trees (2022, NeurIPS)",
+        "Machine Unlearning for Random Forests (2021, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "None.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/computer-science/all/lowd",
+        "https://lowd.cc/"
+      ]
+    },
+    {
+      "name": "Nika Jurov",
+      "department": "Linguistics",
+      "research_focus": "Computational psycholinguistics, speech perception, computational cognitive science",
+      "email": "jurov@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://n-ika.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=IqLhsrwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for a graduate student starting in Fall 2027 interested in intersection between cognitive science and artificial intelligence (speech modeling).",
+      "lab_or_projects": "Modeling active attention in bats; perceptual implicit memory of speech",
+      "funding": null,
+      "sample_publications": [
+        "A neural architecture for selective attention to speech features (2023, Interspeech)",
+        "Speech features are weighted by selective attention (2023, CCN)",
+        "Modeling Adaptability Mechanisms of Speech Perception (2024, PhD Thesis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined as Assistant Professor in 2025.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/linguistics/all/jurov",
+        "https://n-ika.github.io/"
+      ]
+    },
+    {
+      "name": "Kristopher Kyle",
+      "department": "Linguistics",
+      "research_focus": "Natural Language Processing for Social Sciences, Learner Corpora, Automated Assessment of Lexical Diversity",
+      "email": "kkyle2@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kristopherkyle.github.io/professional-webpage/",
+      "google_scholar": "https://scholar.google.com/citations?user=iYNbsfcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director of the Learner Corpus Research and Applied Data Science (LCR-ADS) lab",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating NLP models with written and spoken L2 samples (2024, Research Methods in Applied Linguistics)",
+        "The Relationship Between L2 Spanish Proficiency and Features of Written Lexical and Lexicogrammatical Use (2024, Applied Linguistics)",
+        "Crowd-Sourcing Human Ratings of Linguistic Production (2023, CogSci)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary developer of TAASSC (Tool for the Automatic Analysis of Syntactic Sophistication and Complexity) and SEANCE NLP tools.",
+      "sources": [
+        "https://kristopherkyle.github.io/professional-webpage/",
+        "https://www.linguisticanalysistools.org/bios.html"
+      ]
+    },
+    {
+      "name": "Thanh H. Nguyen",
+      "department": "Computer Science",
+      "research_focus": "Artificial Intelligence, Multi-Agent Systems, Reinforcement Learning, Generative AI",
+      "email": "thanhhng@cs.uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ix.cs.uoregon.edu/~thanhhng/",
+      "google_scholar": "https://scholar.google.com/citations?user=5Bee3PgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data-Driven Decision Making in Adversarial Environments",
+      "funding": null,
+      "sample_publications": [
+        "CAPTURE: A New Predictive Anti-Poaching Tool for Wildlife Protection (2016, AAMAS)",
+        "The Power of Modeling Human Adversary Behaviors in Security Games (2015, AAMAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Generative AI was added as a primary research interest in 2026, marking an active shift toward target areas alongside multi-agent RL.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/computer-science/all/tnguye11",
+        "https://ix.cs.uoregon.edu/~thanhhng/"
+      ]
+    },
+    {
+      "name": "Jake Searcy",
+      "department": "Data Science, Institute for Fundamental Science",
+      "research_focus": "Deep learning, Attention-based multi-instance learning for legal transcripts and pathology",
+      "email": "jsearcy@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://searcylab.github.io/searcylab-website/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science Initiative applied ML",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies deep learning to natural language domains such as 'long legal transcripts', but broader focus is general applied data science.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/data-science/S",
+        "https://scds.uoregon.edu/making-better-decisions-data"
+      ]
+    },
+    {
+      "name": "Keli Yerian",
+      "department": "Linguistics",
+      "research_focus": "Generative AI and pedagogical choices, language teacher education",
+      "email": "yerian@uoregon.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lts.uoregon.edu/faculty/keli-d-yerian",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Integrating Generative AI into curriculum updates",
+      "funding": null,
+      "sample_publications": [
+        "Learning how to learn languages: A theoretical and practical guide for learning additional languages (2024, Pressbooks)",
+        "Learning to embody the teacher (2024, Routledge)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Distinguished Teaching Professor whose work actively incorporates Generative AI into pedagogical methodologies.",
+      "sources": [
+        "https://cas.uoregon.edu/directory/linguistics/all/yerian"
+      ]
+    }
+  ]
+}

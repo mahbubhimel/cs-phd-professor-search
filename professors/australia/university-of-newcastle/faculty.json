@@ -1,0 +1,339 @@
+{
+  "university": "University of Newcastle",
+  "short_name": "UON",
+  "country": "Australia",
+  "domain": "newcastle.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Zhenghao Chen",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Generative AI, Large Language Models (LLMs), AI Agents, Vision-Language Models, 3D/Point Cloud + Language",
+      "email": "zhenghao.chen@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://z-chen.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=BThVCu8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Zhenghao_Chen2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "InfoAgent / Agentic AI — Advancing Autonomous Information-Seeking Agents with Microsoft Research",
+      "funding": "Microsoft Research Asia StarTrack Fellowship (2025) on Agentic AI / InfoAgent; Google Australia Prize",
+      "sample_publications": [
+        "CoverAssert: An Iterative Framework mapping semantic and AST (Abstract Syntax Tree) features to guide LLMs for Assertion Generation (2026, DATE - Design, Automation and Test in Europe)",
+        "Partition, Transmit, Reconstruct, and Aggregate (PTRA) latent representation for machine vision tasks (2023, Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.newcastle.edu.au/profile/zhenghao-chen",
+        "https://www.microsoft.com/en-us/research/articles/agentic-ai-reimagining-future-human-agent-communication-and-collaboration/"
+      ]
+    },
+    {
+      "name": "Xiao Chen",
+      "department": "School of Computer and Information Sciences (Computing and Information Technology)",
+      "research_focus": "LLMs for Software Engineering (LLM4SE) [using large language models to automate software development tasks, acting like an advanced autocomplete for entire codebases], AI Security, Trustworthy AI, Context-Free Grammar Inference [inferring the hidden rules of complex programming languages purely from black-box observations, akin to deducing the rules of chess merely by observing matches, allowing AI to parse undocumented code].",
+      "email": "xiao.chen@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/xiao-chen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Xiao-Chen-184",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Not found. Real-world operational constraint involves ensuring LLM-generated enterprise code is free from vulnerabilities before integration.",
+      "funding": null,
+      "sample_publications": [
+        "Context-Free Grammar Inference for Complex Programming Languages in Black Box Settings (2026, ICSE - International Conference on Software Engineering)",
+        "Fine-Grained and Efficient Self-Unlearning with Layered Iteration (2025, IJCAI - International Joint Conference on Artificial Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar profile blocked; verified via ICSE 2026 author profile and ResearchGate.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/xiao-chen",
+        "https://conf.researchr.org/profile/icse-2026/xiaochen"
+      ]
+    },
+    {
+      "name": "Hongyu Zhang",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Software analytics, LLMs for code generation, bug fixing, text summarization hallucinations, AI in Software Engineering. Operational constraint: mitigating LLM hallucinations during code summarization (preventing AI from inventing fake documentation for complex source code), ensuring high-fidelity outputs.",
+      "email": "hongyu.zhang@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/hongyujohn/",
+      "google_scholar": "https://scholar.google.com/citations?user=zsUN6PkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Hongyu_Zhang1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Hallucinations in LLM-based Code Summarization: Unveiling, Detection, and Mitigation (2027, ESEC/FSE - European Software Engineering Conference and Symposium on the Foundations of Software Engineering)",
+        "SmartLLMs Scheduler: A Framework for Cost-Effective LLMs Utilization (2025, arXiv)",
+        "Chiseling Out Efficiency: Structured Skeleton Supervision for Efficient Code Generation (2027, ESEC/FSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Honorary Professor at UON, primary appointment is at Chongqing University. Retained as per 'current active profile' rules, but requires manual check on supervision capacity.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/hongyu-zhang",
+        "https://openreview.net/profile?id=~Hongyu_Zhang1"
+      ]
+    },
+    {
+      "name": "Yuantian (Sky) Miao",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Security and Privacy in Machine Learning, SmartLLMs, LLM robust vulnerability detection, Graph Neural Networks.",
+      "email": "sky.miao@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/sky-miao",
+      "google_scholar": "https://scholar.google.com/citations?user=O0xZHawAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/196/4261",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Not found. Real-world case study application involves robust vulnerability detection in SmartLLMs to prevent adversarial attacks on AI code generation.",
+      "funding": "CSIRO Data61 Trustworthy Machine Learning (TML) project (2021-2022)",
+      "sample_publications": [
+        "SmartLLMs Scheduler: A Framework for Cost-Effective LLMs Utilization (2025, arXiv)",
+        "Prompting Instability: An Empirical Study of LLM Robustness in Code Vulnerability Detection (2026, Conference)",
+        "A Comprehensive Review on Graph-Based Anomaly Detection: Approaches for Intrusion Detection (2026, Applied Sciences)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.newcastle.edu.au/profile/sky-miao",
+        "https://sciprofiles.com/profile/5064310"
+      ]
+    },
+    {
+      "name": "Yuqing Lin",
+      "department": "School of Computer and Information Sciences (Computing and Information Technology)",
+      "research_focus": "Fake news detection using LLMs, conversational intention detection, source code plagiarism detection, Graph theory + Deep Learning.",
+      "email": "yuqing.lin@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/yuqing-lin",
+      "google_scholar": "https://scholar.google.com/citations?user=0plHMiIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/58/5440-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Applied and Responsible AI (CARA) - Industrial transformation lead. Real-world case study: multilingual fake news detection on social media platforms during global public health events.",
+      "funding": "Chief Investigator of a large ARC Discovery grant",
+      "sample_publications": [
+        "Machine learning and deep learning approaches for fake news detection and related topics in multilingual contexts (2026, Multimedia Tools and Applications)",
+        "Towards COVID-19 fake news detection using transformer-based models (2023, Knowledge-Based Systems)",
+        "Detecting Pervasive Source Code Plagiarism through Dynamic Program Behaviours (2020, ACM)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.newcastle.edu.au/profile/yuqing-lin",
+        "https://www.researchgate.net/scientific-contributions/Suhuai-Luo-2174886261"
+      ]
+    },
+    {
+      "name": "Suhuai Luo",
+      "department": "School of Computer and Information Sciences (Data Science and Statistics)",
+      "research_focus": "Media data mining, fake news detection using transformer models, event detection in Twitter using multimedia data mining, Vision-Language multimodal applications.",
+      "email": "suhuai.luo@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/suhuai-luo",
+      "google_scholar": "https://scholar.google.com/citations?user=mOEp1z8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Suhuai-Luo",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Applied and Responsible AI (CARA) - Health and society co-lead. Focuses on extracting credible intelligence from noisy multimedia Twitter feeds.",
+      "funding": null,
+      "sample_publications": [
+        "Machine learning and deep learning approaches for fake news detection and related topics in multilingual contexts (2026, Multimedia Tools and Applications)",
+        "Towards COVID-19 fake news detection using transformer-based models (2023, Knowledge-Based Systems)",
+        "Domain specific lexicon generation through sentiment analysis (2025, Open Research Newcastle)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.newcastle.edu.au/profile/suhuai-luo",
+        "https://openresearch.newcastle.edu.au/authors/Suhuai_Luo/21136190"
+      ]
+    },
+    {
+      "name": "Raymond Chiong",
+      "department": "School of Medicine and Public Health (Data Science and Statistics)",
+      "research_focus": "Textual content and sentiment analysis for depression detection, natural language processing for social media text, commodity price forecasting via text.",
+      "email": "raymond.chiong@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/raymond-chiong",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Raymond-Chiong",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine learning models for depression detection using social media posts",
+      "funding": null,
+      "sample_publications": [
+        "AI for Agricultural Research: commodity price forecasting (text) (2025, Invited Talk/Paper)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Honorary Professor; joint/affiliated with School of EECS / Data Science and Statistics.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/raymond-chiong",
+        "https://english.dufe.edu.cn/content_95428.html"
+      ]
+    },
+    {
+      "name": "Saiful Islam",
+      "department": "School of Computer and Information Sciences (Data Science and Statistics)",
+      "research_focus": "Mental health NLP, Deep Depression Detection via text, medical informatics, predictive analytics.",
+      "email": "saiful.islam@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/saiful-islam",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://loop.frontiersin.org/people/3221645/overview",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'In collaboration with a PhD student, I am currently engaged in the development of AI and data-analytics-driven solutions'",
+      "lab_or_projects": "Centre for Applied and Responsible AI (CARA) member. Real-world operational context: using AI to screen social media text for early signs of clinical depression to assist psychologists.",
+      "funding": null,
+      "sample_publications": [
+        "AI-Enabled Deep Depression Detection and Evaluation Informed by DSM-5-TR (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision) (2024, IEEE Transactions on Computational Social Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy ML/Data Science focus with specific applied sentiment/NLP outputs.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/saiful-islam",
+        "https://www.newcastle.edu.au/school/computer-and-information-sciences/people"
+      ]
+    },
+    {
+      "name": "Shaleeza Sohail",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Generative AI in reflective assessment [using AI to evaluate student self-reflections while preserving authentic student voice, analogous to an AI tutor identifying genuine insight versus machine-generated text], Ethical AI [ensuring algorithmic fairness], NLP for mental health chat/support, precision agriculture AI. Addressing the real-world constraint of maintaining academic integrity amidst the rise of generative text tools.",
+      "email": "shaleeza.sohail@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/shaleeza-sohail",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Shaleeza-Sohail",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Authentic voice in reflective assessment in the age of Generative AI",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Profile explicitly mentions evaluating Generative AI for assessments and NLP/AI for mental health.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/shaleeza-sohail",
+        "https://www.researchgate.net/profile/Shaleeza-Sohail"
+      ]
+    },
+    {
+      "name": "Nasimul Noman",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Sentence classification via deep neuroevolution [optimizing the architecture and weights of neural networks using evolutionary algorithms inspired by natural selection, akin to selectively breeding the best-performing AI models for text analysis], automated construction of machine learning models.",
+      "email": "nasimul.noman@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/nasimul-noman",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Nasimul-Noman",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes supervising 8 current PhD theses (as of 2025 profile updates)",
+      "lab_or_projects": "Centre for Applied and Responsible AI (CARA) - Health and society co-lead",
+      "funding": null,
+      "sample_publications": [
+        "Evolving Intelligence with Nature's Recipe – From Pixels to Paragraph and Beyond (2025, Invited Talk / Presentation)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Primary focus is evolutionary computation, but explicitly applied to sentence classification.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/nasimul-noman",
+        "https://cs.acadiau.ca/files/sites/cs/resources/images/Talk_DrNoman_April14th.pdf"
+      ]
+    },
+    {
+      "name": "Karen Blackmore",
+      "department": "School of Information and Physical Sciences",
+      "research_focus": "Virtual humans for information delivery, immersive tutoring platforms, conversational AI interfaces in AR/VR (Augmented Reality/Virtual Reality).",
+      "email": "karen.blackmore@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/karen-blackmore",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Karen-Blackmore-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Applied and Responsible AI (CARA). Real-world grounding: deploying virtual human tutors in immersive environments for specialized communication training.",
+      "funding": "Director of the Centre for Applied and Responsible AI (CARA)",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Human-computer interaction with 'virtual humans' / AI assistants.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/karen-blackmore",
+        "https://www.researchgate.net/lab/i3-Lab-Karen-Blackmore"
+      ]
+    },
+    {
+      "name": "Stephan Chalup",
+      "department": "School of Computer and Information Sciences",
+      "research_focus": "Neural manifolds [analyzing the underlying geometric shape of complex, high-dimensional data spaces, much like mapping the surface of a crumpled sheet of paper to understand its structure], artificial neural networks for sequence prediction (context-sensitive language via RNNs - Recurrent Neural Networks), machine learning, Vision.",
+      "email": "stephan.chalup@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/stephan-chalup",
+      "google_scholar": "https://scholar.google.com/citations?user=61q7GXYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Stephan-Chalup",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Visitors and prospective Honours, Masters, and PhD students are also welcome.' (IMLRG Lab Page)",
+      "lab_or_projects": "Interdisciplinary Machine Learning Research Group (IMLRG)",
+      "funding": "ARC Discovery Project - Estimating the Topology of Low-Dimensional Data Using Deep Neural Networks",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Early pioneer in context-sensitive language prediction with RNNs, but current primary focus is computer vision and topological data analysis.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/stephan-chalup",
+        "https://www.newcastle.edu.au/college/engineering-science-environment/research/groups/interdisciplinary-machine-learning"
+      ]
+    },
+    {
+      "name": "Kiwako Ito",
+      "department": "School of Humanities, Creative Ind and Social Sci (Linguistics)",
+      "research_focus": "Psycholinguistics, computational approaches to language processing, eye tracking for language processing, speech signal processing.",
+      "email": "kiwako.ito@newcastle.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.newcastle.edu.au/profile/kiwako-ito",
+      "google_scholar": "https://scholar.google.com/citations?user=Xs1QVoQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Kiwako-Ito",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'PhD and Masters by Research proposals are invited in the following areas: Language documentation and description...'",
+      "lab_or_projects": "Director of Lab for Applied Language Sciences (LALS). Applying computational psycholinguistics to real-world eye-tracking data to map human language comprehension.",
+      "funding": null,
+      "sample_publications": [
+        "Comprehension and processing of the universal quantifier in children, adolescents and adults (2023, Journal of Child Language)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — Linguistics department. Profile explicitly invites collaboration with Computer Science and engineers on language processing tools.",
+      "sources": [
+        "https://www.newcastle.edu.au/profile/kiwako-ito",
+        "https://www.newcastle.edu.au/school/humanities-creative-industries-social-sciences/research/centres-and-networks/lab-for-applied-language-science"
+      ]
+    }
+  ]
+}

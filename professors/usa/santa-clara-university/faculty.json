@@ -1,0 +1,346 @@
+{
+  "university": "Santa Clara University",
+  "short_name": "SCU",
+  "country": "United States",
+  "domain": "scu.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Oana Ignat",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Multimodal AI, Multilingual NLP, Emotion Recognition, Fairness in VLMs",
+      "email": "oignat@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://oanaignat.github.io/aim/",
+      "google_scholar": "https://scholar.google.es/citations?user=RzK4fWkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AIM Research Lab - Building inclusive, responsible, and culturally aware AI at the intersection of NLP and CV",
+      "funding": "NSF - Global Health Equity Grant (Co-PI)",
+      "sample_publications": [
+        "When Cultures Meet: Multicultural Text-to-Image Generation (2025, ACL)",
+        "Brighter: Bridging the gap in human-annotated textual emotion recognition datasets for 28 languages (2025, ACL)",
+        "Why AI Is WEIRD and Shouldn't Be This Way: Towards AI for Everyone, with Everyone, by Everyone (2026, AIM Lab Pre-print)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly stated on website: 'We will not be recruiting students for Fall-Winter 2026. Prospective graduate students can explore the MS in AI at SCU.' Focuses on reducing bias in global VLM deployments.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/ignat-oana/",
+        "https://oanaignat.github.io/"
+      ]
+    },
+    {
+      "name": "Kai Lukoff",
+      "department": "Computer Science and Engineering",
+      "research_focus": "HCI, Digital Wellbeing, Generative AI, LLM-Generated Personas and Fairness",
+      "email": "klukoff@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kailukoff.com/",
+      "google_scholar": "https://scholar.google.pt/citations?user=o4EFr8EAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/199/3119",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Computer Interaction Lab - Investigating LLM representations and digital wellbeing interventions",
+      "funding": null,
+      "sample_publications": [
+        "Generating the Modal Worker: A Cross-Model Audit of Race and Gender in LLM-Generated Personas Across 41 Occupations (2026, FAccT)",
+        "Dialogues with Digital Wisdom: Can LLMs Help Us Put Down the Phone? (2024, CHI Extended Abstracts)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in generative AI fairness, specifically focusing on the cross-disciplinary applications of LLMs in Human-Computer Interaction and persona generation.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/lukoff-kai/",
+        "https://kailukoff.com/publications/"
+      ]
+    },
+    {
+      "name": "Ying Liu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Vision-Language Models, Video Compression, Generative AI",
+      "email": "yliu15@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cse.scu.edu/~yliu1/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/91/112",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting PhD students for Fall 2026 in vision-language models and deep learning",
+      "lab_or_projects": "Video and Image Processing (VIP) Lab - AI For Versatile Visual Coding",
+      "funding": "NSF - ERI: Generative Adversarial Networks for Video Coding",
+      "sample_publications": [
+        "A Hybrid Transformer-LSTM Model With 3D Separable Convolution for Video Prediction (2024, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in VLM recruitment, making this profile an ideal match for a prospective PhD student seeking immediate lab placement and funding.",
+      "sources": [
+        "https://www.scu.edu/engineering/academic-programs/department-of-computer-engineering/faculty--staff-directory/",
+        "https://www.cse.scu.edu/~yliu1/"
+      ]
+    },
+    {
+      "name": "Hoeseok Yang",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Hardware-Software Co-design, LLM Inference Acceleration, Activation Sparsity",
+      "email": "hyang8@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hyang1999.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=gmbtPpMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Embedded Machine Learning - Optimizing LLM inference speeds and efficiencies",
+      "funding": "SCU University Research Grant - From GPU to PIM: Smart Skipping Techniques for Efficient LLM Inference Acceleration",
+      "sample_publications": [
+        "oFFN: Outlier and Neuron-aware Structured FFN for Fast yet Accurate LLM Inference (2026, ASPLOS)",
+        "SparseInfer: Training-free Prediction of Activation Sparsity for Fast LLM Inference (2025, DATE)",
+        "Grasp: Group-based Prediction of Activation Sparsity for Fast LLM Inference (2025, DAC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on hardware-software co-design. Highly relevant for systems-level PhD candidates looking to optimize physical LLM deployment.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/yang-hoeseok/",
+        "https://hyang1999.github.io/"
+      ]
+    },
+    {
+      "name": "Sean Choi",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Cloud Computing, SmartNICs, LLM Inference Acceleration, LLM Reasoning",
+      "email": "sean.choi@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.scu.edu/engineering/faculty/choi-sean/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systems optimization for LLMs - accelerating tokenization on network data planes",
+      "funding": null,
+      "sample_publications": [
+        "Continual Benchmarking of LLM-Based Systems on Networking Operations (2025, SIGCOMM)",
+        "Reasoning ability of LLMs: An empirical evaluation on coding questions (2025, IJCNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email extracted from recent publication, confirmed functional mapping for university standard. Focuses on networking and cloud infrastructure for LLMs.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/choi-sean/",
+        "https://aclanthology.org/2025.ijcnlp-short.13.pdf"
+      ]
+    },
+    {
+      "name": "Younghyun Cho",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Parallel and High-Performance Computing, LLM Training and Fine-Tuning Performance Modeling",
+      "email": "younghyun.cho@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://younghyunc.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=xvCdmqIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systems & Performance Research Lab - HPC resource management for ML workloads",
+      "funding": "AMD HPC Cloud grant",
+      "sample_publications": [
+        "Empirical Training Time Prediction for LLM Fine-Tuning Using Scaling Laws (2025, MLArchSys @ ISCA)",
+        "QEFT: Quantization for Efficient Fine-Tuning of LLMs (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research focuses on the operational scaling laws and high-performance computing required for LLM fine-tuning, leveraging AMD partnerships.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/cho-younghyun/",
+        "https://younghyunc.github.io/"
+      ]
+    },
+    {
+      "name": "Maya (Margareta) Ackerman",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computational Creativity, Generative AI for Music and Art",
+      "email": "mackerman@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://maya-ackerman.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WaveAI - Generative AI systems for collaborative musical creativity",
+      "funding": "WaveAI (Industry Startup / Private Funding)",
+      "sample_publications": [
+        "Creative Machines: AI, Art & Us (2025, Wiley Book)",
+        "Algorithmic Songwriting with ALYSIA (2017, EvoMUSART)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Authored the foundational 2016/2017 EvoMUSART paper 'Algorithmic Songwriting with ALYSIA' (cited 41+ times) and serves as CEO of WaveAI. Retains active faculty status and publishes on therapeutic computational creativity.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/ackerman-maya/",
+        "https://maya-ackerman.com/"
+      ]
+    },
+    {
+      "name": "David Anastasiu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine Learning, Generative AI for Video Datasets, LLM Personas",
+      "email": "danastasiu@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://davidanastasiu.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=N9Lu6j8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "David C. Anastasiu's Lab - Investigating LLM reasoning, fairness, and video anomaly detection",
+      "funding": "NSF - CAREER: Explainable AI for Real-Time Video Anomaly Anticipation ($598,259)",
+      "sample_publications": [
+        "Generating the Modal Worker: A Cross-Model Audit of Race and Gender in LLM-Generated Personas Across 41 Occupations (2026, FAccT)",
+        "Video Anomaly Detection Dataset Generation via Digital Twin and Generative AI (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "A major NSF CAREER awardee whose lab integrates generative AI and LLM reasoning into practical video anomaly detection frameworks.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/anastasiu-david/",
+        "https://davidanastasiu.net/"
+      ]
+    },
+    {
+      "name": "Yuhong Liu",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Trustworthy Computing, Generative AI Privacy, LLM Chain-of-Thought Verification",
+      "email": "yhliu@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.scu.edu/engineering/faculty/liu-yuhong/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ko__6sIAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/18/5833",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EuReCa Global Center (Director) - Trust and privacy models for generative AI and autonomous systems",
+      "funding": null,
+      "sample_publications": [
+        "OPV: Outcome-based Process Verifier for Efficient Long Chain-of-Thought Verification (2026, ICLR submitted)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Director of EuReCa Global Center. Focuses on securing generative AI against vulnerabilities (e.g., prompt injection, RAG data leakage) and ensuring verifiable Chain-of-Thought reasoning.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/liu-yuhong/",
+        "https://www.scu.edu/news-and-events/feature-stories/2025-feature-stories/stories/five-questions-with--yuhong-liu.html"
+      ]
+    },
+    {
+      "name": "Maria Kyrarini",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Human-Robot Interaction, Vision-Language Models in Robotics, Assistive AI",
+      "email": "mkyrarini@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/mariakyrarini/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Machine Interaction & Innovation (HMI2) Lab - Deploying NLP/LLM instruction mapping for assistive robot control",
+      "funding": "NSF - 2226165 Collaborative",
+      "sample_publications": [
+        "Scalable Clinical Informatics Frameworks for AI-Enabled Assistive Systems in Mental Health Care (2026, FLAIRS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly interdisciplinary researcher applying VLMs directly to physical human-robot interaction and assistive healthcare AI.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/kyrarini-maria/",
+        "https://sites.google.com/view/mariakyrarini/home"
+      ]
+    },
+    {
+      "name": "Shiva Jahangiri",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Databases for AI/ML, Vector Databases, Big Data Management",
+      "email": "sjahangiri@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.scu.edu/engineering/faculty/jahangiri-shiva/dbis/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings for PhD students (including industry track/part-time) in databases for AI/ML",
+      "lab_or_projects": "Databases and Information Systems (DBIS) Lab - Vectorized Data Processing and AI/ML DB optimization",
+      "funding": "SCU Grant - Multi-modal Vector Analytics for Precision Medicine and Health",
+      "sample_publications": [
+        "Introducing Schema Inference as a Scalable SQL Function (2025, EDBT submitted)",
+        "Big Data Management System Architectures: From Opportunities to Challenges (2023, IEEE BigData)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Email de-obfuscated from profile (sjahangiri[AT]scu[DOT]edu). Actively recruiting for data-management infrastructure essential to AI pipelines.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/jahangiri-shiva/",
+        "https://www.scu.edu/engineering/faculty/jahangiri-shiva/dbis/"
+      ]
+    },
+    {
+      "name": "Xiao Li",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Applied Data Science, LLM-generated summaries, Cybersecurity Disclosures",
+      "email": "xli18@scu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.xiaoli-personal.com/",
+      "website": "https://www.xiaoli-personal.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Cybersecurity risk disclosures... using large language model (LLM)–generated summaries (2026, Information Systems Frontiers)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Email obfuscated via JS on all scraped directories ('Login to view'). Borderline profile applying LLMs strictly within a cybersecurity disclosure context.",
+      "sources": [
+        "https://www.scu.edu/engineering/faculty/li-xiao/",
+        "https://www.researchgate.net/institution/Santa-Clara-University"
+      ]
+    },
+    {
+      "name": "Yi Fang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Information Retrieval, Natural Language Processing, Machine Learning",
+      "email": "yfang@scu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.scu.edu/phonebook/2790/Fang-Yi",
+      "google_scholar": "https://scholar.google.com/citations?user=H9RTiHoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A Submodular Optimization Framework for Imbalanced Text Classification with Data Augmentation (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Historically very active in IR and NLP, but lacks explicit verified LLM-era publications post-2023 on accessible public platforms. Retained per instructions.",
+      "sources": [
+        "https://www.scu.edu/phonebook/2790/Fang-Yi",
+        "https://www.scu.edu/engineering/academic-programs/department-of-computer-engineering/faculty--staff/"
+      ]
+    }
+  ]
+}

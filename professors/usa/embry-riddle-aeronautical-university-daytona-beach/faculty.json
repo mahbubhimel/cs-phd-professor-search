@@ -1,0 +1,170 @@
+{
+  "university": "Embry-Riddle Aeronautical University, Daytona Beach",
+  "short_name": "ERAU",
+  "country": "United States",
+  "domain": "erau.edu",
+  "us_news_cs_rank": 160,
+  "collected": "2026-06-29",
+  "professor_count": 6,
+  "professors": [
+    {
+      "name": "Berker Peköz",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "LLM replication, transformer authentication, black-box LLM distillation, logit leakage, AI-driven secure cyber-physical systems",
+      "email": "Berker.Pekoz@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://erau.edu/faculty/Berker.Pekoz",
+      "google_scholar": "https://scholar.google.com/citations?user=VnsKBw8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SPECTRE Lab / FICS Lab collaborator — Research on AI-driven secure cyber-physical systems and LLM security",
+      "funding": null,
+      "sample_publications": [
+        "Clone What You Can't Steal: Black-Box LLM Replication via Logit Leakage and Distillation (2025, IEEE TPS-ISA)",
+        "Keys in the Weights: Transformer Authentication Using Model-Bound Latent Representations (2025, IEEE CARS)",
+        "Seed-Induced Uniqueness in Transformer Models: Subspace Alignment Governs Subliminal Transfer (2025, IEEE CARS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://erau.edu/faculty/Berker.Pekoz",
+        "https://arxiv.org/html/2509.00973v1"
+      ]
+    },
+    {
+      "name": "Shafika Showkat Moni",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "LLM security, jailbreaking LLMs, black-box LLM replication, cybersecurity",
+      "email": "monis@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://erau.edu/faculty/ShafikaShowkat.Moni",
+      "google_scholar": "https://scholar.google.com/citations?user=1juQ0D4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Development Lab (Director) — Integration of theoretical applied knowledge and LLM security research",
+      "funding": null,
+      "sample_publications": [
+        "Jailbreaking LLMs: A Survey of Attacks, Defenses and Evaluation (2026, Preprint)",
+        "Clone What You Can't Steal: Black-Box LLM Replication via Logit Leakage and Distillation (2025, IEEE TPS-ISA)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://erau.edu/faculty/ShafikaShowkat.Moni",
+        "https://erau.edu/research-and-innovation/labs/software-development-lab"
+      ]
+    },
+    {
+      "name": "Mustafa İlhan Akbaş",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Multimodal large language models for autonomous agents, transformer uniqueness, complex systems AI",
+      "email": "akbasm@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://miakbas.wordpress.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I'm always willing to work with motivated graduate and undergraduate students on topics related to my research interests' (stated on personal site)",
+      "lab_or_projects": "Flexible & Intelligent Complex Systems (FICS) Group (Director) — Cyber-physical systems and autonomous LLM agents",
+      "funding": "National Science Foundation (NSF) (Participant in multiple grants; supported by NSF and Florida Cyber); Federal Aviation Administration (FAA); US Air Force; Office of Naval Research (ONR)",
+      "sample_publications": [
+        "An Advanced Driving Agent with the Multimodal Large Language Model (2024, IEEE MOST)",
+        "Seed-Induced Uniqueness in Transformer Models: Subspace Alignment Governs Subliminal Transfer (2025, IEEE CARS)",
+        "Keys in the Weights: Transformer Authentication Using Model-Bound Latent Representations (2025, IEEE CARS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://miakbas.wordpress.com/",
+        "https://www.researchgate.net/profile/Mustafa-Akbas-2"
+      ]
+    },
+    {
+      "name": "Omar Ochoa",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "LLM prompt provenance, confidence framing in prompt engineering, LLMs as Scrum Masters, AI software engineering",
+      "email": "ochoao@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://erau.edu/faculty/Omar.Ochoa",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Agile Research Group (Director) — Trustworthy AI engineering, secure LLM/RAG evaluation, dataset provenance",
+      "funding": "National Science Foundation (NSF) Grant #2221602 'Expanding the Nation's STEM Talent Pool...' (PI); NSF Grant #2146462 'CyberCorps Scholarship for Service...' (Co-PI, $3,875,000 total); Federal Aviation Administration (FAA); U.S. Navy; Air Force Research Lab (AFRL)",
+      "sample_publications": [
+        "Study of Output and Behavior of LLMs Using Confidence Framing in Prompt Engineering (2026, Thesis advising)",
+        "Prompt Provenance: Toward Traceable LLM Interactions (2025, AMLDS)",
+        "Large Language Models, the New Scrum Masters (2024, RED Innovation)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://erau.edu/faculty/Omar.Ochoa",
+        "https://erau.edu/research-and-innovation/labs/agile-research-group"
+      ]
+    },
+    {
+      "name": "Laxima Niure Kandel",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Transformer authentication, AI-enabled cybersecurity, hardware security",
+      "email": "Laxima.NiureKandel@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/laximakandel/home",
+      "google_scholar": "https://scholar.google.com.au/citations?user=bFbOV4IAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CANDEL Research Group (Director) / CyBASE (Director) — Cybersecurity and Assured Systems Engineering",
+      "funding": "National Science Foundation (NSF) REU Site grant ($400,000+); Federal Aviation Administration (FAA) Aviation Ecosystem Cyber Security Data Science (CSDS)",
+      "sample_publications": [
+        "Keys in the Weights: Transformer Authentication Using Model-Bound Latent Representations (2025, IEEE CARS)",
+        "Seed-Induced Uniqueness in Transformer Models: Subspace Alignment Governs Subliminal Transfer (2025, IEEE CARS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Main focus is hardware/cybersecurity, but recently actively co-authoring on Transformer/LLM security properties.",
+      "sources": [
+        "https://erau.edu/faculty/Laxima.NiureKandel",
+        "https://sites.google.com/view/laximakandel/home"
+      ]
+    },
+    {
+      "name": "Jianhua Liu",
+      "department": "Electrical Engineering and Computer Science",
+      "research_focus": "Aviation ASR, natural language processing for ATC communications, applied LLMs in radiotelephony",
+      "email": "Jianhua.Liu@erau.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://erau.edu/faculty/Jianhua.Liu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Speech and Language AI Lab (SaLAI) (Co-Director) — Automatic Speech Recognition and NLP for Flight Safety",
+      "funding": "Boeing Center for Aviation and Aerospace Safety (BCAAS) grants ($30,000)",
+      "sample_publications": [
+        "Monitoring ATC Communication Issues with ASR and NLP (2025, BCAAS Symposium)",
+        "Showcasing Speech and Language AI (SaLAI) in Aviation and Aerospace Applications (2024, AI Summit)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Applied domain researcher but highly active in aviation NLP.",
+      "sources": [
+        "https://erau.edu/faculty/Jianhua.Liu",
+        "https://erau.edu/research-and-innovation/labs/speech-and-language-ai-lab"
+      ]
+    }
+  ]
+}

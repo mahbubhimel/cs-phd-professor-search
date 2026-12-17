@@ -1,0 +1,464 @@
+{
+  "university": "University of Texas, Dallas",
+  "short_name": "UTD",
+  "country": "United States",
+  "domain": "utdallas.edu",
+  "us_news_cs_rank": 61,
+  "collected": "2026-06-28",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Xinya Du",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Vision-Language Models, Reasoning, LLM Safety, Autonomous Agents",
+      "email": "xinya.du@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xinyadu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=R-lKQqkAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/14/4229",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting via UTD CS summer/intern program and personal site",
+      "lab_or_projects": "MLR-Copilot: Autonomous Machine Learning Research with LLM agents",
+      "funding": "NSF CAREER Award (2024), Amazon Research Award (2024), Cisco Faculty Research Award (2024)",
+      "sample_publications": [
+        "A Skill-augmented Agentic Framework and Benchmark for Multi-Video Understanding (2026, CoRR)",
+        "RESIN-11: Schema-guided Event Prediction for 11 Newsworthy Scenarios (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://xinyadu.github.io/",
+        "https://profiles.utdallas.edu/xinya.du"
+      ]
+    },
+    {
+      "name": "Jessica Ouyang",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Automatic Summarization, Computational Narrative, Retrieval Augmented Generation (RAG), Scientific Citation Generation",
+      "email": "jessica.ouyang@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://personal.utdallas.edu/~jessica.ouyang/",
+      "google_scholar": "https://scholar.google.com/citations?user=fQ6T_eAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/59/9256-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — notes that students must take a course with her before being accepted for research",
+      "lab_or_projects": null,
+      "funding": "UTD SPIRe Grant (Machine Learning Guided Molecular Design)",
+      "sample_publications": [
+        "GRASP: Graph-Reasoning Aided Survey Planning for High-Fidelity Related Work Generation (2026, ACL Findings)",
+        "How Does Knowledge Selection Help Retrieval Augmented Generation? (2025, EMNLP Findings)",
+        "Explaining Relationships Among Research Papers (2025, COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Do not confuse with medical MD Jessica Ouyang.",
+      "sources": [
+        "https://personal.utdallas.edu/~jessica.ouyang/",
+        "https://profiles.utdallas.edu/jessica.ouyang"
+      ]
+    },
+    {
+      "name": "Sanda Harabagiu",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Medical Informatics, LLMs for reasoning about controversial information, Misinformation Detection",
+      "email": "sanda@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.utdallas.edu/~sanda/",
+      "google_scholar": "https://scholar.google.com/citations?user=RexO7ecAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am actively looking for strong and motivated PhD students to join our group!'",
+      "lab_or_projects": "Human Language Technology Research Institute — Director",
+      "funding": "NSF CAREER Grant",
+      "sample_publications": [
+        "Identifying the Adoption or Rejection of Misinformation Targeting COVID-19 Vaccines in Twitter Discourse (2022, ACM Web Conference)",
+        "From Hesitancy Framings to Vaccine Hesitancy Profiles: A Journey of Stance, Ontological Commitments and Moral Foundations (2022, arXiv)",
+        "The impact of learning Unified Medical Language System knowledge embeddings in relation extraction from biomedical texts (2020, JAMIA (Journal of the American Medical Informatics Association))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.utdallas.edu/~sanda/",
+        "https://profiles.utdallas.edu/sanda"
+      ]
+    },
+    {
+      "name": "Zhiyu (Zoey) Chen",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, AI for Health, Multimodal AI Assistants, Foundation Models, Abductive Reasoning",
+      "email": "zhiyu.chen2@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Wusd9LgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — listed as mentor in the UTD CS global research internship program",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "General Evaluation for Abductive Reasoning (GEAR) (2025, arXiv)",
+        "FinQA: A Dataset of Numerical Reasoning over Financial Data (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.utdallas.edu/zhiyu.chen2",
+        "https://arxiv.org/html/2509.24096v1"
+      ]
+    },
+    {
+      "name": "Yunhui Guo",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Multimodal Large Language Models (LLMs), Test-Time Adaptation, Few-Shot Learning",
+      "email": "yunhui.guo@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yunhuiguo.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yunhui_Guo2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am looking for self-motivated PhD students and Research Interns'",
+      "lab_or_projects": "Constructing intelligent agents that can continuously learn and dynamically adapt",
+      "funding": null,
+      "sample_publications": [
+        "Modality-Inconsistent Continual Learning of Multimodal Large Language Models (2026, TMLR)",
+        "Segment Every Out-of-Distribution Object (2024, CVPR)",
+        "A Skill-augmented Agentic Framework and Benchmark for Multi-Video Understanding (2026, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yunhuiguo.github.io/",
+        "https://openreview.net/profile?id=~Yunhui_Guo2"
+      ]
+    },
+    {
+      "name": "Yapeng Tian",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Multimodal Computing, Audio-Visual Learning, Language-Guided Editing",
+      "email": "yapeng.tian@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.yapengtian.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=lxCqdpoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively taking students",
+      "lab_or_projects": "Computer Vision and Multimodal Computing (CVMC) Lab",
+      "funding": "Amazon Research Award (2024), Cisco Faculty Research Award (2023)",
+      "sample_publications": [
+        "Language-guided audio-visual editing (2024, ACCV)",
+        "Audio-Visual Class-Incremental Learning (2023, ICCV)",
+        "Audio-Visual Interpretable and Controllable Video Captioning (2019, CVPR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.yapengtian.com/",
+        "https://profiles.utdallas.edu/yapeng.tian"
+      ]
+    },
+    {
+      "name": "Yu Xiang",
+      "department": "Computer Science",
+      "research_focus": "Robotics, Computer Vision, Vision-Language-Action (VLA) models, Multimodal object detection",
+      "email": "yu.xiang@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuxng.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=9cZUlEYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Intelligent Robotics and Vision Lab (IRVL)",
+      "funding": "NVIDIA Academic Grant Program Award (2024), Sony Research Award (2022)",
+      "sample_publications": [
+        "VLA-REPLICA: A low-cost, reproducible real-world benchmark for evaluating VLA models (2026, arXiv)",
+        "PROTO-CLIP: Vision-Language Prototypical Network for Few-Shot Learning (2024, IROS)",
+        "Novel Instance Detection and Segmentation (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://yuxng.github.io/",
+        "https://profiles.utdallas.edu/yu.xiang"
+      ]
+    },
+    {
+      "name": "Wei Yang",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering AI, Code Models, LLM Security, VLM Agent Serving, Intelligent Software Testing",
+      "email": "wei.yang@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://youngwei.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab with multiple PhD students",
+      "lab_or_projects": "Team ASTRO (AI Security and Trustworthiness Operations)",
+      "funding": "NSF CAREER Award (2022)",
+      "sample_publications": [
+        "AstraGame: Effective and Efficient VLM Agent Serving for Large-Scale Game Testing (2026, FSE (Foundations of Software Engineering))",
+        "PPM: Automated Generation of Diverse Programming Problems for Benchmarking Code Generation Models (2024, FSE (Foundations of Software Engineering))",
+        "RT-LM: Uncertainty-Aware Resource Management for Real-Time Inference of Language Models (2023, RTSS (Real-Time Systems Symposium))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain — AI for SE.",
+      "sources": [
+        "https://youngwei.com/",
+        "https://profiles.utdallas.edu/wei.yang"
+      ]
+    },
+    {
+      "name": "Soneya Binta Hossain",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI for Software Engineering, LLMs for Software Engineering, Automated Debugging & Repair",
+      "email": "sbhossain@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://soneyahossain.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=xDDfwB8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'We are hiring PhD students!'",
+      "lab_or_projects": "AS²ERT Lab (AI for Safe Software Engineering and Testing)",
+      "funding": null,
+      "sample_publications": [
+        "Trustworthy AI for Software Engineering (2026, arXiv)",
+        "Automated Debugging & Repair (2024, NeurIPS/FSE (Foundations of Software Engineering))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain — SE/AI intersections.",
+      "sources": [
+        "https://soneyahossain.github.io/",
+        "https://profiles.utdallas.edu/sbhossain"
+      ]
+    },
+    {
+      "name": "Latifur Khan",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, Large Language Models (LLMs) for Cybersecurity, Political NLP, RAG, Threat Modeling",
+      "email": "lkhan@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://personal.utdallas.edu/~lkhan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/k/LatifurKhan",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Generative AI-Enhanced Threat Modeling in ITS; Political Violence Monitoring LLMs",
+      "funding": "NSF, IBM Faculty Award",
+      "sample_publications": [
+        "Density2R: Efficient Document Re-Ranking via Embedding Density Over Parametric Knowledge of Large Language Models (2025, IEEE BigData)",
+        "Extractive Question Answering for Spanish and Arabic Political Text (2024, SBP-BRiMS)",
+        "ConfliBERT-Arabic: A Pre-trained Arabic Language Model for Politics, Conflicts and Violence (2023, RANLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://personal.utdallas.edu/~lkhan/",
+        "https://computing.smu.edu.sg/newsletter/research-seminar-dr-latifur-khan"
+      ]
+    },
+    {
+      "name": "Feng Chen",
+      "department": "Computer Science",
+      "research_focus": "AI Safety, Fairness in LLMs, Explainable NLP, LLM-Guided Search, Robust Machine Learning",
+      "email": "feng.chen@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://personal.utdallas.edu/~fxc190007/",
+      "google_scholar": "https://scholar.google.com/citations?user=KOQ-SSYAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/21/3047-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "AI Safety Laboratory",
+      "funding": "NSF",
+      "sample_publications": [
+        "SolverLLM: Leveraging Test-Time Scaling for Optimization Problem via LLM-Guided Search (2025, NeurIPS)",
+        "Explainable Sexism Detection using LLMs (2025, COLING)",
+        "Boosting Cross-Lingual Transfer via Self-Learning with Uncertainty Estimation (2021, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://personal.utdallas.edu/~fxc190007/",
+        "https://dblp.org/pid/21/3047-1"
+      ]
+    },
+    {
+      "name": "Sriraam Natarajan",
+      "department": "Computer Science",
+      "research_focus": "Medical LLMs, Causal Reasoning, Relational Learning, Neuro-symbolic AI",
+      "email": "Sriraam.Natarajan@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://personal.utdallas.edu/~sriraam.natarajan/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Sriraam_Natarajan1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Statistical Artificial Intelligence and Relational Learning Group (StARLinG Lab)",
+      "funding": "NSF CAREER, NIH, DARPA, ONR, ARO, IARPA",
+      "sample_publications": [
+        "LLMs for Causal Reasoning in Medicine? A Call for Caution (2025, AIA)",
+        "Credibility-Aware Multimodal Fusion Using Probabilistic Circuits (2025, AISTATS)",
+        "Causal Bayesian Network construction for patients on ECMO using Large Language Models (2025, PSB (Pacific Symposium on Biocomputing))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://personal.utdallas.edu/~sriraam.natarajan/",
+        "https://profiles.utdallas.edu/sriraam.natarajan"
+      ]
+    },
+    {
+      "name": "Rishabh Iyer",
+      "department": "Computer Science",
+      "research_focus": "Data-centric AI, LLM Efficiency, Combinatorial Representation Learning, Data Subset Selection",
+      "email": "Rishabh.Iyer@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/rishabhiyer/",
+      "google_scholar": "https://scholar.google.com/citations?user=l_XxJ1kAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Rishabh_K_Iyer2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "CARAML Lab (Combinatorial And Relational Machine Learning Lab)",
+      "funding": "NSF Medium Grant, Adobe Data Science Research Award, Amazon Research Award",
+      "sample_publications": [
+        "Looking Beyond the Known: Towards a Data Discovery Guided Open-World Object Detection (2025)",
+        "INGENIOUS: Using Informative Data Subsets for Efficient Pre-Training of Large Language Models (2023, EMNLP)",
+        "PLATINUM: Semi-Supervised Model Agnostic Meta-Learning using Submodular Mutual Information (2022, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/view/rishabhiyer/",
+        "https://profiles.utdallas.edu/Rishabh.Iyer"
+      ]
+    },
+    {
+      "name": "Vibhav Gogate",
+      "department": "Computer Science",
+      "research_focus": "Probabilistic Graphical Models, Neuro-symbolic AI, Multi-Video Understanding Agents",
+      "email": "vibhav.gogate@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://personal.utdallas.edu/~vibhav.gogate/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/14/4229",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes",
+      "lab_or_projects": "Center for Machine Learning",
+      "funding": "NSF CAREER, DARPA",
+      "sample_publications": [
+        "A Skill-augmented Agentic Framework and Benchmark for Multi-Video Understanding (2026, CoRR)",
+        "Lifting WALKSAT-based Local Search Algorithms for MAP Inference (2013, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://personal.utdallas.edu/~vibhav.gogate/",
+        "https://profiles.utdallas.edu/vibhav.gogate"
+      ]
+    },
+    {
+      "name": "Liang He",
+      "department": "Computer Science",
+      "research_focus": "Human-Computer Interaction (HCI), Physical Intelligence, LLM-Based Adaptive Coaching Feedback",
+      "email": "liang.he@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lianghe.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=AXIunRIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recently started taking PhD students",
+      "lab_or_projects": "Design & Engineering for Making (DE4M) Lab",
+      "funding": null,
+      "sample_publications": [
+        "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning (2026, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is HCI/fabrication, but recently published on LLM agents for coaching.",
+      "sources": [
+        "https://www.lianghe.me/",
+        "https://profiles.utdallas.edu/liang.he"
+      ]
+    },
+    {
+      "name": "Dan Moldovan",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Textual Entailment, Automated Question Answering",
+      "email": "moldovan@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Automatic Discovery of Manner Relations and its Applications (2010, EMNLP)",
+        "The structure and performance of an open-domain question answering system (2003, ACL)",
+        "Retrieving implicit positive meaning from negated statements (2013, NLE)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually; publications are pre-2018. Flag: Confirmed through only one source (and lack of official department verification).",
+      "sources": [
+        "http://ccc.inaoep.mx/~villasen/bib/molovan.pdf",
+        "https://www.researchgate.net/profile/Dan-Moldovan"
+      ]
+    },
+    {
+      "name": "Vincent Ng",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Automated Essay Grading, Event Coreference Resolution, LLM-based Intelligent Tutoring Systems, Issue Reproduction",
+      "email": "vince@utdallas.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vince-nlp.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Vincent-Ng-13",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human Language Technology Research Institute",
+      "funding": "UTD SPIRe Grant",
+      "sample_publications": [
+        "LLM-based Intelligent Tutoring Systems: A Survey (2026, ACL)",
+        "Echo: Graph-Enhanced Retrieval and Execution Feedback for Issue Reproduction Test Generation (2026, ACM/arXiv)",
+        "MemeQA: Holistic Evaluation for Meme Understanding (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — primarily pre-2023 with some recent LLM tutoring surveys; retain and flag as per directives. Joint appointment/legacy borderline.",
+      "sources": [
+        "https://profiles.utdallas.edu/vince",
+        "https://vince-nlp.github.io/"
+      ]
+    }
+  ]
+}

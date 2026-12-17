@@ -1,0 +1,505 @@
+{
+  "university": "Rensselaer Polytechnic Institute",
+  "short_name": "RPI",
+  "country": "United States",
+  "domain": "rpi.edu",
+  "us_news_cs_rank": 64,
+  "collected": "2026-06-28",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Yao Ma",
+      "department": "Computer Science",
+      "research_focus": "Graph Neural Networks, Large Language Models, GraphRAG, Knowledge Graphs for LLMs, Trustworthy AI",
+      "email": "may13@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yaoma24.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=UUZngyQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — fully-funded PhD positions available",
+      "lab_or_projects": "Foundation Models for Graph-Structured Data + Exploring LLM applications on graph tasks",
+      "funding": "DHS + Adaptive Graph-based Framework for Multi-Source Digital Forensic Analysis; NSF + CRII (IIS-2153326)",
+      "sample_publications": [
+        "Comparison of VRM-based LLM interpolation with standard LLM augmentation (2026, arXiv)",
+        "Data Centric-AI: Data Augmentation, Active Learning, Data Valuation, Data Condensation (2025, ICLR)",
+        "A Survey on Safe Multi-Modal Learning System (2024, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://yaoma24.github.io/"
+      ]
+    },
+    {
+      "name": "Mohammad Mohammadi Amiri",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models, Agentic AI, Federated Learning, Trustworthy and Safe AI, Data-Centric AI",
+      "email": "mohamm11@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mmamiri.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=jpJy6SEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings listed on lab website",
+      "lab_or_projects": "Data-Centric AI Lab + Developing frameworks for synthetic data generation and LLM efficiency",
+      "funding": null,
+      "sample_publications": [
+        "Fundamentals of task-agnostic data valuation (2023, AAAI)",
+        "Federated learning with downlink device selection (2021, SPAWC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://faculty.rpi.edu/mohammad-mohammadi-amiri",
+        "https://mmamiri.github.io/"
+      ]
+    },
+    {
+      "name": "Mohammed Zaki",
+      "department": "Computer Science",
+      "research_focus": "Data Mining, NLP, LLMs, Graph-based text reasoning, Biological LLMs",
+      "email": "zakim@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.rpi.edu/~zaki/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bio-LLM + Developing a Biological Large Language Model to predict circadian clock output",
+      "funding": "NSF + CAREER Award; DOE + Early Career Principal Investigator Award",
+      "sample_publications": [
+        "Multi-sense embeddings for language models and knowledge distillation (2025, ACL Findings)",
+        "ZEROSUMEVAL: An Extensible Framework For Scaling LLM Evaluation with Inter-Model Competition (2024, ACL)",
+        "Graph-based visual document classification (2023, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department Head of Computer Science.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "http://www.cs.rpi.edu/~zaki/publications/"
+      ]
+    },
+    {
+      "name": "James Hendler",
+      "department": "Computer Science; Cognitive Science",
+      "research_focus": "Semantic Web, AI, LLMs for Mental Health, Vision-Language Models, Agentic AI",
+      "email": "hendler@cs.rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cs.rpi.edu/~hendler",
+      "google_scholar": "https://openreview.net/profile?id=~James_A._Hendler1",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ChatBS + A Context-aware LLM Exploratory Sandbox",
+      "funding": "IBM + RPI-IBM Artificial Intelligence Research Collaboration",
+      "sample_publications": [
+        "Red Teaming Vision Language Models Under Change (2025, COLM)",
+        "Mental-LLM: Leveraging Large Language Models for Mental Health Prediction via Online Text Data (2024, ACM IMWUT)",
+        "ChatBS: An Exploratory Sandbox for Bridging Large Language Models with the Open Web (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Computer Science and Cognitive Science. Substituted Google Scholar with OpenReview due to access limitations.",
+      "sources": [
+        "https://faculty.rpi.edu/james-hendler",
+        "https://tw.rpi.edu/person/JimHendler"
+      ]
+    },
+    {
+      "name": "Alex Gittens",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy ML, LLM Safety, Alignment, Patching LLMs",
+      "email": "gittea@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=misWmOwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/22/10359.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Safeguards Using Agentic AI + Researching LLM safety vulnerabilities and efficient patching methods",
+      "funding": null,
+      "sample_publications": [
+        "Patching LLMs Like Software: A Lightweight Method for Improving Safety Policies in Large Language Models (2026, ICLR)",
+        "Decoupling LLMs and Alignment (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://arxiv.org/html/2511.08484v1"
+      ]
+    },
+    {
+      "name": "Jianxi Gao",
+      "department": "Computer Science",
+      "research_focus": "LLM Workflows, Agentic AI, Tabular Question Answering (TQA)",
+      "email": "gaoj8@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.co.uk/citations?user=jt5mkqsAAAAJ&hl=hr",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Workflow optimization for LLM-centered agentic systems + Analyzing LLM robustness under value perturbations",
+      "funding": null,
+      "sample_publications": [
+        "A survey on workflow optimization for LLM Agents (2026, arXiv)",
+        "Large Language Models(LLMs) on Tabular Data: Prediction, Generation, and Understanding (2025, ACL BlackboxNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://arxiv.org/html/2603.22386v1"
+      ]
+    },
+    {
+      "name": "Lei Yu",
+      "department": "Computer Science",
+      "research_focus": "AI Security, Trustworthy AI, Privacy-Preserving NLP, Membership Inference Attacks on LLMs",
+      "email": "yul9@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://leiyucs.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/2775",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systematic Failure Analysis for LLM Agents + Identifying privacy threats and backdoor attacks in LLMs",
+      "funding": "IBM + AIRC RPI-IBM research grant",
+      "sample_publications": [
+        "Anonymous-by-Construction: An LLM-Driven Framework for Privacy-Preserving Text (2024, arXiv)",
+        "Privacy-Preserving Redaction of Diagnosis Data through Source Code Analysis (2023, SSDBM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://leiyucs.github.io/"
+      ]
+    },
+    {
+      "name": "Oshani Seneviratne",
+      "department": "Computer Science",
+      "research_focus": "Decentralized AI, LLM Representations for Tabular Classification, Federated Knowledge Graphs",
+      "email": "senevo@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/oshani-seneviratne",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BRAINS (Bridging Resilient, Accountable, Intelligent Networked Systems) Lab + Research in decentralized learning and NLP integration",
+      "funding": null,
+      "sample_publications": [
+        "Language Model Representations for Efficient Few-Shot Tabular Classification (2026, WWW)",
+        "Federated Personal Knowledge Graph Completion with Lightweight Large Language Models for Personalized Recommendations (2026, LNCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://faculty.rpi.edu/oshani-seneviratne"
+      ]
+    },
+    {
+      "name": "Deborah McGuinness",
+      "department": "Computer Science; Cognitive Science; Industrial and Systems Engineering",
+      "research_focus": "Semantic Web, Knowledge Representation, Explainable AI, LLMs in Healthcare, Dialogue Systems",
+      "email": "dlm@cs.rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/deborah-mcguinness",
+      "google_scholar": "https://www.researchgate.net/profile/Deborah-Mcguinness",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently advising PhD student Kelsey Rook on conversational AI and LLMs",
+      "lab_or_projects": "Tetherless World Constellation + Detecting Ambiguity in Question Answering over Financial Documents using LLMs",
+      "funding": "IBM + HEALS project",
+      "sample_publications": [
+        "Large Language Models (LLMs) hold considerable promise for healthcare applications (2024, ResearchGate)",
+        "Designing a strong test for measuring true common-sense reasoning (2022, Nature Machine Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments across CS, Cognitive Science, and ISE. Substituted Google Scholar with ResearchGate.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://faculty.rpi.edu/deborah-mcguinness"
+      ]
+    },
+    {
+      "name": "Chris Carothers",
+      "department": "Computer Science",
+      "research_focus": "High-Performance Computing, Combining GNNs and LLMs for Simulation, Agentic Systems",
+      "email": "chrisc@cs.rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.rpi.edu/~chrisc/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Future of Computing Institute (FOCI) + Using LLMs for context-driven spatial-temporal pattern recognition in HPC",
+      "funding": "NSF + High-fidelity network simulation; DOE; ARL",
+      "sample_publications": [
+        "SMART: A surrogate model that combines graph neural networks and large language models for network forecasting (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain: HPC. Employs LLMs centrally in AAAI 2024 work to enhance spatial-temporal modeling.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/39864/43825"
+      ]
+    },
+    {
+      "name": "Richard J. Radke",
+      "department": "Electrical, Computer, and Systems Engineering",
+      "research_focus": "Computer Vision, Multimodal Interaction, 3D Segmentation",
+      "email": "rjradke@ecse.rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/rich-radke",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Distributed and Multidimensional Computer Vision Lab + Research in multimodal analysis",
+      "funding": "NSF + CAREER Award",
+      "sample_publications": [
+        "Proceedings of the 27th International Conference on Multimodal Interaction (2025, ICMI)",
+        "Few-Shot 3D Volumetric Segmentation with Multi-surrogate Fusion (2024, LNCS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core Computer Vision and Multimodal Learning.",
+      "sources": [
+        "https://faculty.rpi.edu/rich-radke",
+        "https://www.researchgate.net/profile/Lingyu-Zhang-3"
+      ]
+    },
+    {
+      "name": "Qiang Ji",
+      "department": "Electrical, Computer, and Systems Engineering",
+      "research_focus": "Computer Vision, Multimodal Information Fusion, Affective Computing, Probabilistic Machine Learning",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/qiang-ji",
+      "google_scholar": "https://scholar.google.com/citations?user=vAXmpVIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Systems Laboratory (ISL) + Research on multimodal fusion for situation awareness",
+      "funding": null,
+      "sample_publications": [
+        "Joint Top-down and Bottom-up Inference for Data Efficient and Generalizable Visual Learning (2023, IEEE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official university email could not be located; external verified Gmail address used from IEEE distinguished visitor profile.",
+      "sources": [
+        "https://faculty.rpi.edu/qiang-ji",
+        "https://www.computer.org/profiles/qiang-ji"
+      ]
+    },
+    {
+      "name": "Barbara Cutler",
+      "department": "Computer Science",
+      "research_focus": "CSCW, Interface Design, Integrating ML/NLP for Moderation, LLM Code Generation for Scientific Visualization",
+      "email": "cutleb@rpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://faculty.rpi.edu/barbara-cutler",
+      "website": "http://www.cs.rpi.edu/~cutler/",
+      "google_scholar": "https://www.researchgate.net/publication/394174820_ChatVis_Large_Language_Model_Agent_for_Generating_Scientific_Visualizations",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Developing tools integrating NLP to augment moderation + ChatVis LLM integration",
+      "funding": null,
+      "sample_publications": [
+        "ChatVis: Large Language Model Agent for Generating Scientific Visualizations (2026, Preprint)",
+        "ConvEx: A Visual Conversation Exploration tool for Discord Moderators (2023, CSCW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active applied NLP/LLM domain. Uses LLMs for specific visual/HCI tasks. Substituted Google Scholar with ResearchGate.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://fred-choi.com/cv/"
+      ]
+    },
+    {
+      "name": "Sibel Adali",
+      "department": "Computer Science",
+      "research_focus": "NLP, Fake News Assessment, Lexical Semantic Change, LLM Ambiguity",
+      "email": "adalis@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.rpi.edu/~sibel/",
+      "google_scholar": "https://scholar.google.com/citations?user=gP9mIoUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently advising PhD candidate Clare Arrington on NLP and LLMs",
+      "lab_or_projects": "Detecting Ambiguity in Question Answering over Financial Documents using LLMs",
+      "funding": null,
+      "sample_publications": [
+        "Tailoring heuristics and timing AI interventions for supporting news veracity assessments (2020, Computers in Human Behavior Reports)",
+        "SChME at SemEval-2020 Task 1: A Model Ensemble for Detecting Lexical Semantic Change (2020, SemEval)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Serves as Associate Dean of Science for Research and Graduate Studies.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://tw.rpi.edu/media/twed-talk-detecting-ambiguity-question-answering-over-financial-documents-using-llms-4p-weds"
+      ]
+    },
+    {
+      "name": "Sergei Nirenburg",
+      "department": "Cognitive Science",
+      "research_focus": "Cognitive Modeling, NLP, Ontological Semantics, LLMs for Semantic Lexicons, Robotic Language Learning",
+      "email": "nirens@rpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://faculty.rpi.edu/sergei-nirenburg",
+      "website": "https://faculty.rpi.edu/sergei-nirenburg",
+      "google_scholar": "https://www.researchgate.net/profile/Sergei-Nirenburg",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OntoAgent cognitive architecture environment",
+      "funding": "ONR + MURI project on artificial intelligent agents with language capabilities",
+      "sample_publications": [
+        "Toward Human-Like Robot Learning (2023)",
+        "Hybrid ML/KB systems learning through NL dialog with DL models (2023)",
+        "A neurosymbolic approach to authorship anonymization (2025, Cognitive Systems Research)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "CS-facing Cognitive Science appointment. Substituted Google Scholar with ResearchGate.",
+      "sources": [
+        "https://hass.rpi.edu/departments-cognitive-science/cognitive-science-faculty",
+        "https://faculty.rpi.edu/sergei-nirenburg"
+      ]
+    },
+    {
+      "name": "Marjorie McShane",
+      "department": "Cognitive Science",
+      "research_focus": "NLP, Computational Semantics, Language-Endowed Intelligent Agents, Dialogue Systems",
+      "email": "mcsham2@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/marjorie-mcshane",
+      "google_scholar": "https://www.researchgate.net/profile/Marjorie-Mcshane",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language-Endowed Intelligent Agents (LEIA) Lab",
+      "funding": "ONR + The Language of Learning (Award #N00014-19-1-2708)",
+      "sample_publications": [
+        "Agents in the Long Game of AI: Computational Cognitive Modeling for Trustworthy, Hybrid AI (2024, MIT Press)",
+        "Cognitive modeling of paraphrase for authorship anonymization (2024, Advances in Cognitive Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "CS-facing Cognitive Science appointment. Substituted Google Scholar with ResearchGate.",
+      "sources": [
+        "https://hass.rpi.edu/departments-cognitive-science/cognitive-science-faculty",
+        "https://homepages.hass.rpi.edu/mcsham2/index.html"
+      ]
+    },
+    {
+      "name": "Tomek Strzalkowski",
+      "department": "Cognitive Science; Computer Science",
+      "research_focus": "NLP, Dialogue Systems, Social Media Analytics, Figurative Language Modeling, Info Spread Defenses",
+      "email": "tomek@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.rpi.edu/tomek-strzalkowski",
+      "google_scholar": "https://www.researchgate.net/profile/Tomek-Strzalkowski",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Panacea system + GATOR (Goal-oriented Autonomous Dialogue System)",
+      "funding": "IARPA, DARPA, ARL, AFRL + NLP for active defenses against social engineering attacks",
+      "sample_publications": [
+        "Figuratively Speaking: Authorship Attribution via Multi-Task Figurative Language Modeling",
+        "Social Convos: Capturing Agendas and Emotions on Social Media"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in Cognitive Science and Computer Science. Substituted Google Scholar with ResearchGate.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://faculty.rpi.edu/tomek-strzalkowski"
+      ]
+    },
+    {
+      "name": "Selmer Bringsjord",
+      "department": "Cognitive Science; Computer Science",
+      "research_focus": "Logic-based AI, Machine/Robot Ethics, Reasoning, Formal Logic applied to NLP and LLMs",
+      "email": "selmer@rpi.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kryten.mm.rpi.edu/",
+      "google_scholar": "https://philpeople.org/profiles/selmer-bringsjord",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeks qualified grad students on lab website",
+      "lab_or_projects": "Rensselaer AI & Reasoning (RAIR) Lab + Bridging NLP and symbolic AI reasoning techniques",
+      "funding": "AFOSR, ONR + Automated machine reading and complex question answering",
+      "sample_publications": [
+        "The Zombie Attack on the Computational Conception of Mind... properties to an LLM (2022, IEEE Spectrum)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline/Applied: Focuses deeply on computational logic but actively evaluates modern LLMs and reasoning limits. Substituted Google Scholar with PhilPeople.",
+      "sources": [
+        "https://compsci.rpi.edu/people",
+        "https://kryten.mm.rpi.edu/"
+      ]
+    },
+    {
+      "name": "Mei Si",
+      "department": "Cognitive Science",
+      "research_focus": "Cognitive Modeling, Virtual Agents, Incremental Learning from 2D Images, NLP",
+      "email": "sim@rpi.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://faculty.rpi.edu/mei-si",
+      "website": "https://hass.rpi.edu/departments-cognitive-science/cognitive-science-faculty",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SimLab + Virtual Agents",
+      "funding": null,
+      "sample_publications": [
+        "Convolutional Cobweb: A Model of Incremental Learning from 2D Images (2021, ACS)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Recommended by current graduate students as having NLP-focused students, but specific recent publications on LLM/NLP are sparse in provided records.",
+      "sources": [
+        "https://hass.rpi.edu/departments-cognitive-science/cognitive-science-faculty",
+        "https://www.reddit.com/r/RPI/comments/14r1xd3/course_recommendations_for_an_incoming_cs_phd/"
+      ]
+    }
+  ]
+}

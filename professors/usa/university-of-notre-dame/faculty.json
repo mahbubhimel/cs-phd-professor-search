@@ -1,0 +1,366 @@
+{
+  "university": "University of Notre Dame",
+  "short_name": "Notre Dame",
+  "country": "United States",
+  "domain": "nd.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "David Chiang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Natural Language Processing (NLP), machine translation, formal language theory, speech processing for low-resource languages, LLMs.",
+      "email": "dchiang@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.nd.edu/~dchiang/",
+      "google_scholar": "https://scholar.google.com/citations?user=dok0514AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervises multiple active PhD students.",
+      "lab_or_projects": "Expressivity of neural sequence models; Natural Language Processing Group",
+      "funding": "NSF, DARPA, Google, Amazon, ETEN Innovation Lab ($144,433)",
+      "sample_publications": [
+        "Length Generalization Bounds for Transformers (2026, ICML)",
+        "We're Calling an Intervention: Exploring Fundamental Hurdles in Adapting Language Models to Nonstandard Text (2025, WNUT)",
+        "DIALECTBENCH: An NLP Benchmark for Dialects, Varieties, and Closely-Related Languages (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile format.",
+      "sources": [
+        "https://openreview.net/profile?id=~David_Chiang1",
+        "https://scholar.google.com/citations?user=dok0514AAAAJ&hl=en",
+        "https://www3.nd.edu/~dchiang/"
+      ]
+    },
+    {
+      "name": "Meng Jiang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "NLP, LLMs, knowledge-augmented NLP, text generation, graph neural networks + NLP, machine unlearning.",
+      "email": "mjiang2@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.meng-jiang.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=LZIPfCkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly recruiting PhD students for Fall 2026 and seeking a postdoc for 2027.",
+      "lab_or_projects": "DM2 Lab and FAML Lab",
+      "funding": "NSF CAREER Award (2022) for mental health intelligent assistance; IBM Research collaboration",
+      "sample_publications": [
+        "Protecting Privacy in Multimodal Large Language Models with MLLMU-Bench (2025, NAACL)",
+        "UniConv: Unifying Retrieval and Response Generation for Large Language Model in Conversation (2025, ACL)",
+        "Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning (2026, ACL Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly prolific; publications span across text, graph, and multimodal modalities.",
+      "sources": [
+        "http://www.meng-jiang.com/",
+        "https://scholar.google.com/citations?user=LZIPfCkAAAAJ&hl=en",
+        "http://www.meng-jiang.com/cv/cv_jiang.pdf"
+      ]
+    },
+    {
+      "name": "Nitesh V. Chawla",
+      "department": "Computer Science and Engineering; IT, Analytics, and Operations (Joint); Applied and Computational Mathematics and Statistics (Joint)",
+      "research_focus": "AI, data science, network science, LLMs for graphs, synthetic data generation with LLMs, responsible foundation models.",
+      "email": "nchawla@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://niteshchawla.nd.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=hDLBEhkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/c/NiteshVChawla.html",
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found specifically for the Fall 2027 intake cycle (lab notes it is 'often looking' but unconfirmed for the current cycle).",
+      "lab_or_projects": "Director of Data, Inference, Analytics, and Learning (DIAL) Lab; Lucy Family Institute for Data & Society; C-CAS.",
+      "funding": "NSF Center for Computer Assisted Synthesis (C-CAS) grant CHE-2202693; ExLENT Data Crossings NSF award (~$1 million, 2025-2026); IBM Watson Faculty Award; 1st Source Bank Technology Commercialization Award.",
+      "sample_publications": [
+        "Benchmarking Large Language Models on Safety Risks in Scientific Labs (2025, NeurIPS)",
+        "Dynamic Noise Preference Optimization: Self-Improvement of Large Language Models with Self-Synthetic Data (2026, ICLR Workshop)",
+        "Emergent Social Intelligence Risks in Generative Multi-Agent Systems (2026, ICML Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointments in Business and Science. Directs major institutional AI initiatives.",
+      "sources": [
+        "https://niteshchawla.nd.edu/",
+        "https://openreview.net/profile?id=~Nitesh_V_Chawla1",
+        "https://lucyinstitute.nd.edu/people/the-lucy-family-core-team/nitesh-chawla/"
+      ]
+    },
+    {
+      "name": "Toby Jia-Jun Li",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Human-Computer Interaction (HCI), End-User Software Engineering, Machine Learning, NLP applications (LLM-powered task automation, conversational agents).",
+      "email": "toby.j.li@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://toby.li/",
+      "google_scholar": "https://scholar.google.com/citations?user=-qCUO0kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — personal website explicitly states 'I am recruiting Ph.D. students, undergraduate researchers, and visiting researchers.'",
+      "lab_or_projects": "SaNDwich Lab; Human-Centered Responsible AI Lab",
+      "funding": "NSF FW-HTF-RM (Future of Work at the Human-Technology Frontier: Research Methods) ($999,980), NSF EAGER (EArly-concept Grants for Exploratory Research) ($299,997), Google Research Scholar Award (2022)",
+      "sample_publications": [
+        "OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation (2025, NeurIPS)",
+        "MultEval: Collaboratively Creating Criteria for LLM-as-a-Judge Systems (2026, CHIWORK)",
+        "The Obvious Invisible Threat: LLM-Powered GUI Agents' Vulnerability to Fine-Print Injections (2026, TAISAP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Exceptional publication record bridging top HCI venues and NLP venues.",
+      "sources": [
+        "https://toby.li/",
+        "https://hci.nd.edu/people/professors/toby-jia-jun-li/",
+        "https://openreview.net/profile?id=~Toby_Jia-Jun_Li1"
+      ]
+    },
+    {
+      "name": "Diego Gómez-Zará",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computational social science, HCI, LLM-as-a-judge, multi-agent systems with LLMs, team dynamics.",
+      "email": "dgomezara@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.dgomezara.cl/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RINGZ Lab (Research in Networks and Groups)",
+      "funding": "Sloan Foundation G-2024-22427, U.S. National Science Foundation under grant CNS-2426395, Google Research Scholar Award, NVIDIA Academic Hardware Grant, Amazon Science Award, and a gift from Adobe Inc.",
+      "sample_publications": [
+        "MultEval: Collaboratively Creating Criteria for LLM-as-a-Judge Systems (2026, CHIWORK)",
+        "VIRT-LAB: An AI-Powered System for Flexible, Customizable, and Large-scale Team Simulations (2025, UIST Adjunct)",
+        "VirTLab: Augmented Intelligence for Modeling and Evaluating Human-AI Teaming Through Agent Interactions (2025, HCI International)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Collaborates on LLM-as-a-judge and multi-agent simulation research.",
+      "sources": [
+        "https://engineering.nd.edu/faculty/diego-gomez-zara/",
+        "https://arxiv.org/html/2604.26679v1"
+      ]
+    },
+    {
+      "name": "Yanfang (Fanny) Ye",
+      "department": "Computer Science and Engineering",
+      "research_focus": "AI, ML, Cybersecurity, Public Health, LLM-powered GUI agents, foundation models, trustworthy LLMs.",
+      "email": "yye7@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://yes-lab.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=B_M9WPsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly aims to recruit 1 postdoc and 5 Ph.D. students for Spring/Fall 2026 (until filled).",
+      "lab_or_projects": "Yes-Lab; AI-augmented framework for collaborative decision making to combat infectious disease outbreaks",
+      "funding": "NSF S&CC (Smart & Connected Communities) Award (2024); NSF III (Information Integration and Informatics) Award (2023); NSF IIS (Information and Intelligent Systems) Award (2023); NSF D-ISN (Designing Accountable Software Systems) Award (2022); $1.2M NSF Grant for AI-Augmented Framework to Combat Infectious Disease Outbreaks.",
+      "sample_publications": [
+        "The Obvious Invisible Threat: LLM-Powered GUI Agents' Vulnerability to Fine-Print Injections (2026, TAISAP)",
+        "Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight (2025, CoRR)",
+        "My Favorite Streamer is an LLM: Discovering, Bonding, and Co-Creating in AI VTuber Fandom (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Cross-disciplinary focus bridging AI safety, adversarial robustness, and biomedical data.",
+      "sources": [
+        "http://yes-lab.org/",
+        "https://openreview.net/profile?id=~Yanfang_Ye1",
+        "https://case.edu/issacs/news/dr-yanfang-ye-awarded-nsf-grant-ai-augmented-framework-combat-infectious-disease-outbreaks"
+      ]
+    },
+    {
+      "name": "John P. Lalor",
+      "department": "IT, Analytics, and Operations (Primary); Computer Science and Engineering (Joint)",
+      "research_focus": "ML, NLP, biomedical informatics, clinical NLP, model evaluation, quantifying uncertainty.",
+      "email": "john.lalor@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://johnlalor.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=d7r0R14AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Notre Dame Business Analytics, Learning, and Language Lab (ND-BALL)",
+      "funding": "Leads the Notre Dame Business Analytics, Learning, and Language Lab (ND-BALL)",
+      "sample_publications": [
+        "Carefully Considering Culture: Analyzing LLM Alignment in Single- and Multi-Cultural Settings using Cultural Consensus Theory (2026, ACL Findings)",
+        "TopoCL: Topological Contrastive Learning for Medical Imaging (2026, CVPR)",
+        "Textagon: Boosting Language Models with Theory-guided Parallel Representations (2025, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Research ensures NLP leaderboards and psychometric evaluations accurately reflect capabilities.",
+      "sources": [
+        "https://johnlalor.net/",
+        "https://mendoza.nd.edu/mendoza-directory/profile/john-lalor/",
+        "https://scholar.google.com/citations?user=d7r0R14AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Collin McMillan",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Software engineering, NLP for source code, neural code summarization, language models of Java methods, AI for SE.",
+      "email": "collin.mcmillan@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sdf.org/~cmc/",
+      "google_scholar": "https://scholar.google.com/citations?user=xaoz3-gAAAAJ&hl=bg",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automatic Program Comprehension Lab (APCL); AI-enabled developer tools for code summarization",
+      "funding": "NSF grant ($1.3 million, 4-year, collaborative with Yu Huang) to study human-like AI models of source code",
+      "sample_publications": [
+        "A Language Model of Java Methods with Train/Test Deduplication (2023, FSE)",
+        "Modeling Programmer Attention as Scanpath Prediction (2023, ASE)",
+        "A Neural Model for Generating Natural Language Summaries of Program Subroutines (2019, ICPC/ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "FSE (Foundations of Software Engineering), ASE (Automated Software Engineering), ICPC/ICSE (International Conference on Program Comprehension / International Conference on Software Engineering).",
+      "sources": [
+        "https://sdf.org/~cmc/",
+        "https://engineering.nd.edu/faculty/collin-mcmillan/"
+      ]
+    },
+    {
+      "name": "Jane Cleland-Huang",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Software engineering, requirements engineering, NLP for requirements tracing, safety assurance for cyber-physical systems.",
+      "email": "jhuang13@nd.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.nd.edu/faculty/jane-cleland-huang/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=IQ5XCgYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software and Requirements Engineering Research Lab (SwRE); DroneResponse project",
+      "funding": "NSF CNS 0959924 (TraceLab - Traceability Instrument, $2 Million MRI); NSF CAREER award; NSF Award 1931962 (Interactive Human-Drone Partnerships).",
+      "sample_publications": [
+        "Validating Terrain Models in Digital Twins for Trustworthy sUAS Operations (2025, arXiv)",
+        "Tackling the term-mismatch problem in automated trace retrieval (2016, Empirical Software Engineering)",
+        "Recovering Traceability Links in Requirements Documents (2015, CoNLL)"
+      ],
+      "venue_tier": "A/B",
+      "activity": "active",
+      "notes": "Applies machine learning and NLP/IR techniques to automate traceability links in large-scale software systems.",
+      "sources": [
+        "https://engineering.nd.edu/faculty/jane-cleland-huang/",
+        "https://en.wikipedia.org/wiki/Jane_Cleland-Huang",
+        "https://scholar.google.com/citations?user=IQ5XCgYAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Walter J. Scheirer",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Computer vision, ML, digital humanities, media forensics, AI safety, LLMs for qualitative transcript analysis.",
+      "email": "walter.scheirer@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.wjscheirer.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=dlV-qnUAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Disinformation detection at scale (Red Hat Research-supported project)",
+      "funding": "NSF CAREER Award (2020) for 'Learning at the edge: An extreme value theory for visual recognition'; NIH Grant R01 EY01363; NSF IIS Award #0963668; NSF SBIR Award #IIP-1621689; NSF CNS RET Award #1609394",
+      "sample_publications": [
+        "Informing Machine Perception With Psychophysics (2024, Proceedings of the IEEE)",
+        "Psychophysically-Guided Training for Fingerprint Presentation Attack Detection (2026, T-BIOM)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Borderline candidate. Primarily computer vision, but intersects with AI ethics, disinformation, and digital humanities using ML.",
+      "sources": [
+        "https://www.wjscheirer.com/",
+        "https://scholar.google.com/citations?user=dlV-qnUAAAAJ&hl=en",
+        "https://research.redhat.com/blog/article/future-vision-on-the-internet-technopanic-and-the-limits-of-ai/"
+      ]
+    },
+    {
+      "name": "Paul Brenner",
+      "department": "Center for Research Computing; CS-adjacent institutes",
+      "research_focus": "Computational infrastructure, computational social science, LLMs in digital discourse, agent-based modeling.",
+      "email": "pbrenne1@nd.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://crc.nd.edu/about/people/paul-brenner/",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=zCsBL7sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Research Computing",
+      "funding": null,
+      "sample_publications": [
+        "Modeling economic migration on a global scale (2023)",
+        "Parallel Python for Agent-Based Modeling at a Global Scale (2017)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline candidate. Work focuses on the sociological impact of generative AI rather than algorithmic architecture.",
+      "sources": [
+        "https://www.researchgate.net/publication/374552911_Modeling_economic_migration_on_a_global_scale"
+      ]
+    },
+    {
+      "name": "Tijana Milenkovic",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Network science, computational biology, graph algorithms, social networks.",
+      "email": "tmilenko@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www3.nd.edu/~tmilenko/",
+      "google_scholar": "https://scholar.google.com/citations?user=QrS2y5sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Milenkovic lab (Network Biology, Bioinformatics)",
+      "funding": "NSF CAREER (2015) and Air Force Office of Scientific Research Young Investigator Program (AFOSR YIP) (2016) awards; total $19.2 million across 14 awards/grants by NSF or NIH.",
+      "sample_publications": [
+        "Modeling multi-scale data via a network of networks (2022, Bioinformatics)",
+        "Networks characteristics are important for systems biology"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline. Highly cited researcher (over 5,885 citations, h-index of 35). LLM/NLP work is incidental (applying language processing logic to biological networks).",
+      "sources": [
+        "https://www3.nd.edu/~tmilenko/",
+        "https://scholar.google.com/citations?user=QrS2y5sAAAAJ&hl=en",
+        "https://cra.org/crae/awards/faculty-mentoring-award/"
+      ]
+    },
+    {
+      "name": "Tim Weninger",
+      "department": "Computer Science and Engineering",
+      "research_focus": "Machine learning, network science, social media, LLMs as human surrogates, fact-checking LLMs.",
+      "email": "tweninge@nd.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://timweninger.com/",
+      "google_scholar": "https://scholar.google.pt/citations?user=V1js0MUAAAAJ&hl=vi",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Weninger Lab; Comp-HuSim project",
+      "funding": "DARPA Comp-HuSim (2024-2026), NSF CAREER",
+      "sample_publications": [
+        "VirTLab: Augmented Intelligence for Modeling and Evaluating Human-AI Teaming Through Agent Interactions (2025, HCI International)",
+        "VIRT-LAB: An AI-Powered System for Flexible, Customizable, and Large-scale Team Simulations (2025, UIST Adjunct)",
+        "MEWS: Real-time Social Media Manipulation Detection and Analysis (2021, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Frequently collaborates with Diego Gómez-Zará on multi-agent simulation research.",
+      "sources": [
+        "https://tford9.github.io/publications/"
+      ]
+    }
+  ]
+}

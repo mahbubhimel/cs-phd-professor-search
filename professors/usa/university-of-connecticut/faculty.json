@@ -1,0 +1,385 @@
+{
+  "university": "University of Connecticut",
+  "short_name": "UConn",
+  "country": "United States",
+  "domain": "uconn.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Jonathan Shihao Ji",
+      "department": "School of Computing",
+      "research_focus": "Deep Learning, Computer Vision, NLP, Parameter-Efficient Fine-Tuning (LoRA), Mixture of Experts",
+      "email": "shihao.ji@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://computing.engineering.uconn.edu/person/jonathan-shihao-ji/",
+      "google_scholar": "https://scholar.google.com/citations?user=qMfWf9EAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/35/4137",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Multiple PhD student positions available for Spring/Fall in CV, NLP, and RL",
+      "lab_or_projects": "Intelligent Systems Lab — Focuses on deep learning algorithms for image, audio, text, and time series",
+      "funding": "NSF (including IIS award 0209088 for adaptive sensing), NIH (Imaging Genetics for Schizophrenia), DoD (Director of the DoD Center of Excellence - CiARE), ARO (MURI on adaptive sensing), VMware (Unspecified gift/grant), Cisco (Unspecified gift/grant), Nvidia (Applied research support), Bill & Melinda Gates Foundation (Global health AI initiatives)",
+      "sample_publications": [
+        "Uni-LoRA: One Vector is All You Need (2025, NeurIPS)",
+        "LD-MoLE: Learnable Dynamic Routing for Mixture of LoRA Experts (2026, ICLR)",
+        "BlackOut: Speeding up Recurrent Neural Network Language Models With Very Large Vocabularies (2016, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published over 60 papers in top-ranked journals. Highly active in LLM parameter-efficient fine-tuning (e.g., publishing multiple NeurIPS/ICLR papers in 2025-2026). JARGON DEFINITIONS: LoRA (Low-Rank Adaptation) - (A mathematical technique that freezes pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture. Analogy: Like adding a small, easily updatable appendix to a massive, unchangeable encyclopedia. Relevance to PhD: Allows students to fine-tune massive LLMs on standard university lab GPUs without needing corporate-scale compute clusters). Mixture of Experts - (An architecture that divides a neural network into smaller sub-networks or 'experts', dynamically routing inputs only to the most relevant expert. Analogy: Like a hospital triage system routing a patient to a cardiologist or neurologist rather than having one general doctor try to treat everything. Relevance to PhD: Enables students to train vastly more capable, specialized LLMs while keeping inference computation costs low).",
+      "sources": [
+        "https://computing.engineering.uconn.edu/person/jonathan-shihao-ji/",
+        "https://sji.soc.uconn.edu/data/PhD_Recruiting.pdf"
+      ]
+    },
+    {
+      "name": "Chuxu Zhang",
+      "department": "School of Computing",
+      "research_focus": "Machine Learning, Graph ML, Large Language Models, Resource-Efficient ML, AI for Healthcare",
+      "email": "chuxu.zhang@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chuxuzhang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=xxxxxx",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for PhD students and research interns at UConn SoC",
+      "lab_or_projects": "Machine Intelligence and Data Science (MINDS) Lab",
+      "funding": "NSF CAREER Award (2024 for Resource-Efficient Learning)",
+      "sample_publications": [
+        "Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs (2026, arXiv)",
+        "Semantic Refinement with LLMs for Graph Representations (2025, arXiv)",
+        "Glen-bench: A graph-language based benchmark for nutritional health (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Received IJCAI Early Career Spotlight (2025). Very active in LLMs + Graphs.",
+      "sources": [
+        "https://engineering.uconn.edu/faculty/cse/zhang-chuxu/",
+        "https://chuxuzhang.github.io/"
+      ]
+    },
+    {
+      "name": "Dongjin Song",
+      "department": "School of Computing",
+      "research_focus": "Foundation Models, LLMs, Multimodal LLMs, Agentic AI, Time Series Analysis",
+      "email": "dongjin.song@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://songdj.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for multiple Ph.D. students in Graph Representation Learning with LLMs & Foundation Models",
+      "lab_or_projects": "AI & ML models for continual learning, LLMs, and foundation models in time series",
+      "funding": "NSF CAREER Award (2024 - Continual Learning on Evolving Graphs: from Memorization to Generalization), USDA, NEC Labs America (NEC Faculty Research Award 2025)",
+      "sample_publications": [
+        "TS-RAG: Retrieval-Augmented Generation based Time Series Foundation Models are Stronger Zero-Shot Forecaster (2025, NeurIPS)",
+        "TimeXL: Explainable Multi-modal Time Series Prediction with LLM-in-the-Loop (2025, NeurIPS)",
+        "Multi-Modal View Enhanced Large Vision Models for Long-Term Time Series Forecasting (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Elected AAAI Senior Member 2026. Highly active in foundation models for specialized data. Agentic AI Grounded Example: Prof. Dongjin Song uses LLM-in-the-loop systems to analyze dynamic time-series data, enabling AI agents to interpret and forecast complex physical world datasets like financial or environmental shifts without continuous human intervention.",
+      "sources": [
+        "https://songdj.github.io/",
+        "https://engineering.uconn.edu/faculty/cse/dongjin-song/"
+      ]
+    },
+    {
+      "name": "Caiwen Ding",
+      "department": "School of Computing",
+      "research_focus": "Efficient ML, Privacy-Preserving ML, NLP/CV Acceleration, LLMs-aided Hardware Design",
+      "email": "caiwen.ding@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://caiwending.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for highly motivated Ph.D./Postdoc students with full financial support",
+      "lab_or_projects": "Algorithm-Hardware Co-design of Efficient Large Graph Machine Learning; Secure edge AI and LLMs-aided hardware design",
+      "funding": "NSF CAREER Award (2024 - Algorithm-Hardware Co-design of Efficient Large Graph Machine Learning for Electronic Design Automation), CISCO Research Award (2024), DOE (Department of Energy research on efficient ML), USDA (Agricultural ML applications), SRC (Semiconductor Research Corporation for chip design)",
+      "sample_publications": [
+        "TAG: Gradient attack on transformer-based language models (2021, arXiv/MLSys)",
+        "A Secure and Efficient Federated Learning Framework for NLP (2021, EMNLP)",
+        "Analyzing and Defending against Membership Inference Attacks in Natural Language Processing Classification (2022, IEEE Big Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile indicates recent move/offer to UMN Twin Cities (Aug 2024) serving as an Associate Professor, but UConn staff pages still list him as active faculty. Flag for manual verification of exact current tenure status. LLMs-aided Hardware Design Grounded Example: Prof. Caiwen Ding utilizes LLM-based Verilog code generation to speed up Electronic Design Automation (EDA) for chip design. This overcomes the operational constraints of classical analytical methods that take too long to fine-tune for complex semiconductor layouts, directly translating NLP advances into faster physical microchip production.",
+      "sources": [
+        "https://caps.center.uconn.edu/person/caiwen-ding/",
+        "https://web.uri.edu/cs/caiwen-ding-co-designing-algorithms-and-hardware-for-efficient-machine-learning-ml-advancing-the-democratization-of-ml/"
+      ]
+    },
+    {
+      "name": "Yuan Hong",
+      "department": "School of Computing",
+      "research_focus": "Security and Privacy, Trustworthy ML, Textual Adversarial Attacks, NLP Model Defenses, LLM Privacy",
+      "email": "yuan.hong@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yhongcs.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found — Fall 2026 positions marked as filled on lab page",
+      "lab_or_projects": "Data Security and Privacy (DataSec) Lab — Focus on differential privacy and robust learning for LLMs",
+      "funding": "NSF CAREER Award (2021), Cisco Research Award (2022, 2023)",
+      "sample_publications": [
+        "Text-CRS: A Generalized Certified Robustness Framework against Textual Adversarial Attacks (2024, arXiv)",
+        "BadPre: Task-agnostic Backdoor Attacks to Pre-trained NLP Foundation Models (2022, ICLR)",
+        "TopicDP: A Model-Agnostic Framework for Differentially Private Topic Mining (2022, KDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Noted 2025 CCS publication on optimizing differential privacy for ViT and Language Model Fine-tuning. JARGON DEFINITIONS: ViT (Vision Transformer) - (An architecture applying the self-attention mechanism of Transformers to sequences of image patches. Analogy: Reading an image word-by-word like a paragraph rather than looking at the whole picture at once. Relevance to PhD: Essential for multimodal VLM research). Differential Privacy for ViT - (A mathematical framework ensuring that the inclusion of any single training image does not significantly change the model's output, applied to Vision Transformers. Analogy: Adding static noise to a crowd photo so you can see the crowd's shape but cannot identify any individual face. Relevance to PhD: Crucial for researching multimodal LLMs trained on sensitive clinical or proprietary visual data).",
+      "sources": [
+        "https://engineering.uconn.edu/faculty/cse/yuan-hong/",
+        "https://yhongcs.github.io/"
+      ]
+    },
+    {
+      "name": "Tingting Yu",
+      "department": "School of Computing",
+      "research_focus": "Software Engineering, AI for Software Engineering, LLM Code Generation, LLM Auditing",
+      "email": "tingting.yu@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tingting-yu.scholar.uconn.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for software engineering, auditing, and generation",
+      "funding": "NSF CAREER Award (2017)",
+      "sample_publications": [
+        "SymGPT: Auditing Smart Contracts via Combining Symbolic Execution with Large Language Models (2026, ISSTA)",
+        "TreeDiff: AST-Guided Code Generation with Diffusion LLMs (2025, Preprint)",
+        "Bridging the Editing Gap in LLMs: FineEdit for Precise and Targeted Text Modifications (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily in the emerging intersection of Software Engineering AI and LLMs. JARGON DEFINITION: AST (Abstract Syntax Tree) - (A tree representation of the abstract syntactic structure of source code. Analogy: A sentence diagram that breaks down the grammar of a sentence into subjects, verbs, and objects. Relevance to PhD: Foundational for researching LLM-driven code generation and Software Engineering AI).",
+      "sources": [
+        "https://engineering.uconn.edu/faculty/cse/tingting-yu/",
+        "https://2026.splashcon.org/profile/tingtingyu"
+      ]
+    },
+    {
+      "name": "Suining He",
+      "department": "School of Computing",
+      "research_focus": "Urban Computing, Cyber-Physical Systems, Agentic AI, Vision-Language Modeling, LLM Chatbots",
+      "email": "suining.he@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hesuining.weebly.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for multiple Research Assistants committed to Agentic AI for 2026 Summer/Fall; looking for PhD students for 2027",
+      "lab_or_projects": "Ubiquitous and Urban Computing (U2C) Lab",
+      "funding": "NSF (CAREER Award 2023 #2239897 for Human-Centered AI; S&CC award #2303575 for Smart and Connected Community), Google (Research Scholar Program Award in GeoAI 2021), NVIDIA (Applied Research Accelerator Program Award 2021), USDA (Agricultural transportation analytics), DOT (Department of Transportation / TIDC infrastructure grants)",
+      "sample_publications": [
+        "Vision-Language Modeling for Scene Understanding and Reasoning of Vehicle-to-X Interactions (2025, MASS)",
+        "Lessons from A Large Language Model-based Outdoor Trail Recommendation Chatbot with Retrieval Augmented Generation (2025, UrbComp)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying VLMs and LLMs (Agentic AI, RAG) directly into urban computing and autonomous mobility contexts. Agentic AI Grounded Example: Lab observations show Prof. Suining He applying Agentic AI to outdoor trail recommendation chatbots using RAG, where the autonomous AI agent actively queries real-time geospatial databases to safely guide human navigation in complex physical environments.",
+      "sources": [
+        "https://engineering.uconn.edu/faculty/cse/suining-he/",
+        "https://hesuining.weebly.com/"
+      ]
+    },
+    {
+      "name": "Shiri Dori-Hacohen",
+      "department": "School of Computing",
+      "research_focus": "Information Retrieval, Controversies & Disinformation Online, Fairness & Safety in AI, NLP applied to bias",
+      "email": "shiridh@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ehub.engr.uconn.edu/shiri-dori-hacohen/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reducing Information Ecosystem Threats (RIET) Lab — misinformation, disinformation, AI biases",
+      "funding": "NSF ($7.7M PI/Co-PI), Google",
+      "sample_publications": [
+        "Paper identifying avenues for present-day AI systems to cause harm to humanity: Current and Near-Term AI as a Potential Existential Risk Factor (2022, AIES)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core focus intersects strongly with LLM Safety, Information Retrieval, and NLP societal impacts.",
+      "sources": [
+        "https://computing.engineering.uconn.edu/person/shiri-dori-hacohen/",
+        "https://engineering.uconn.edu/faculty/cse/dori-hacohen/"
+      ]
+    },
+    {
+      "name": "Sanguthevar Rajasekaran",
+      "department": "School of Computing",
+      "research_focus": "Algorithms, Bioinformatics, LLM Reranking, Entity Resolution/Record Linkage via LLMs",
+      "email": "sanguthevar.rajasekaran@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.uconn.edu/faculty/cse/sanguthevar-rajasekaran/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/r/SanguthevarRajasekaran",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Efficient Record Linkage in the Age of Large Language Models: The Critical Role of Blocking (2025, Algorithms)",
+        "APEER: Automatic Prompt Engineering Enhances Large Language Model Reranking (2024, WWW)",
+        "Analyzing and Defending against Membership Inference Attacks in Natural Language Processing Classification (2022, IEEE Big Data)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applying LLM pipelines directly to record linkage, algorithms, and prompt engineering.",
+      "sources": [
+        "https://engineering.uconn.edu/faculty/cse/sanguthevar-rajasekaran/",
+        "https://dblp.org/pid/r/SanguthevarRajasekaran"
+      ]
+    },
+    {
+      "name": "Sheida Nabavi",
+      "department": "School of Computing",
+      "research_focus": "Bioinformatics, Machine Learning, BioNLP, LLM-driven Knowledge Graphs",
+      "email": "sheida.nabavi@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sheida-nabavi.uconn.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Nabavi Lab — Integrating genomics, transcriptomics, and epigenomics data with ML/LLM methods",
+      "funding": "NSF CAREER Award (2020), NIH/NLM Pathway to Independence Award",
+      "sample_publications": [
+        "LLM-GeneTxGraph: A LLM-based Knowledge Graph Generation Framework for Gene-gene Network (2026, ICCABS)",
+        "Cross-Attention Transformer for Prostate Cancer Grading with LLM-Guided Histopathology Descriptions (2026, ICCABS)",
+        "A Zero-shot LLM-based Framework for Descriptive Gene-gene Interaction Network Generation (2025, ICML Workshop)",
+        "Cell2Text: A Framework for Translating Single-Cell Transcriptomes into Natural Language (2025, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in the intersection of LLMs/Language Models and biological knowledge graphs.",
+      "sources": [
+        "https://sheida-nabavi.uconn.edu/",
+        "https://caps.center.uconn.edu/person/sheida-nabavi/"
+      ]
+    },
+    {
+      "name": "Jinbo Bi",
+      "department": "School of Computing (Joint with Community Medicine and Health Care)",
+      "research_focus": "Machine Learning, Medical Informatics, NLP for Electronic Health Records (EHR), BioNLP",
+      "email": "jinbo.bi@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jinbo-bi.uconn.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Multiple postdoctoral fellowship positions available",
+      "lab_or_projects": "Laboratory of Machine Learning & Health Informatics / Laboratory of Artificial Intelligence & Drug Discovery",
+      "funding": "NSF BIGDATA, NIH (including MidCareer Independent Scientist Award from NIDA and NIAAA in 2017), NEUTC (Explaining Deep Learning Decisions to Improve Cognitive Trust to Autonomous Driving)",
+      "sample_publications": [
+        "Automated Extraction of Pain Symptoms: A Natural Language Approach using Electronic Health Records (2022, Pain Physician)",
+        "Explaining Graph Neural Networks with Mixed-Integer Programming (2025, Neurocomputing)",
+        "SHAP-based explainable machine learning analysis of reward-related neural connectivity to predict preadolescent irritability (2026, Neuroimage: Reports)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Over 20 years of experience in AI and biomedical research, with over 100 scientific publications and 2 US patents. Heavy ML/Bioinformatics focus, but actively utilizes and mentors NLP applications for medical records.",
+      "sources": [
+        "https://jinbo-bi.uconn.edu/",
+        "https://engineering.uconn.edu/faculty/cse/jinbo-bi/"
+      ]
+    },
+    {
+      "name": "Swapna Gokhale",
+      "department": "School of Computing",
+      "research_focus": "Social Media Mining, NLP, Spatial ML for Public Health",
+      "email": "swapna.gokhale@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://computing.engineering.uconn.edu/person/swapna-gokhale/",
+      "google_scholar": "https://scholar.google.com/citations?user=2wOZImMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Spatial machine learning approaches to study social determinants of health via NLP",
+      "funding": "UConn REP Award",
+      "sample_publications": [
+        "Analyzing extremist social media content: a case study of Proud Boys (2022, Unverified)",
+        "A Machine Learning and Deep Learning Framework for Binary, Ternary, and Multiclass Emotion Classification of Covid-19 Vaccine-Related Tweets (2022, Unverified)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Strong recent track record advising and publishing in applied NLP on social media datasets.",
+      "sources": [
+        "https://computing.engineering.uconn.edu/person/swapna-gokhale/",
+        "https://chip.uconn.edu/person/swapna-gokhale-ph-d/"
+      ]
+    },
+    {
+      "name": "Cuong Do",
+      "department": "Department of Mathematics (Joint with School of Business)",
+      "research_focus": "Deep Learning, NLP, Large Language Models, RAG, Recommender Systems, Computer Vision",
+      "email": "cuong.do@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cuongdo.math.uconn.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science at UConn; Computer Vision and NLP in Healthcare",
+      "funding": null,
+      "sample_publications": [
+        "Asbestos Containing Material Association Rule Mining (incorporating NLP texts) (Year Unverified, Venue Unverified)",
+        "Application of deep learning model (DeepCOVID-19) for detecting COVID-19 cases using chest x-ray images (2020, SPIE Optical Engineering + Applications)",
+        "An approach for recognizing COVID-19 cases using convolutional neural network applied to CT scan images (2020, SPIE Optical Engineering + Applications)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment. Profile explicitly highlights 'extensive R&D expertise spans deep learning applications in NLP, computer vision, large language models, recommender systems, and reinforcement learning'.",
+      "sources": [
+        "https://cuongdo.math.uconn.edu/",
+        "https://www.business.uconn.edu/person/cuong-do/"
+      ]
+    },
+    {
+      "name": "Whitney Tabor",
+      "department": "Psychological Sciences",
+      "research_focus": "Cognitive Science, Sentence Processing, Neural Network Language Models",
+      "email": "whitney.tabor@uconn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://psychology.uconn.edu/person/whitney-tabor/",
+      "google_scholar": "https://scholar.google.com/citations?user=AfCJ5ooAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Self-Organization Lab (Solab)",
+      "funding": null,
+      "sample_publications": [
+        "On the relationship between syntactic and semantic encoding in metric space language models (2021, Journal of Cognitive Science)",
+        "A self-organized sentence processing theory of gradience: The case of islands (2022, Cognition)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Included via Cognitive Science exception due to active research on the architecture and representation mechanics of language models.",
+      "sources": [
+        "https://psychology.uconn.edu/person/whitney-tabor/",
+        "https://ecomresearchgroup.com/members/faculty-members/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "university": "Georgetown University",
+  "short_name": "Georgetown",
+  "country": "United States",
+  "domain": "georgetown.edu",
+  "us_news_cs_rank": 71,
+  "collected": "2026-06-27",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Nathan Schneider",
+      "department": "Department of Linguistics, joint with Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Computational Linguistics, Legal NLP, Large Language Models (LLM)",
+      "email": "nathan.schneider@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.georgetown.edu/nschneid/",
+      "google_scholar": "https://scholar.google.com/citations?user=3cozMf4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Information about opportunities in the lab appears on the Advising page; assume the answer is yes!",
+      "lab_or_projects": "NERT Lab (Nathan's Excellent Research Team) & LegIT Lab",
+      "funding": "National Science Foundation (NSF) Faculty Early Career Development Program (CAREER) Award",
+      "sample_publications": [
+        "Large language models for legal interpretation? Don't take their word for it. (2025, Georgetown Law Journal)",
+        "Natural Language Processing RELIES on Linguistics (2025, Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS and Linguistics. Tier A Justification: Due to publishing in top-tier venues such as the Association for Computational Linguistics (ACL) and the Computational Linguistics journal.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://people.cs.georgetown.edu/nschneid/",
+        "https://linguistics.georgetown.edu/about/people/faculty/"
+      ]
+    },
+    {
+      "name": "Grace Hui Yang",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep Reinforcement Learning, Conversational Agents, Privacy-preserving Information Retrieval (IR), Large Language Models (LLM)",
+      "email": "grace.yang@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://infosense.cs.georgetown.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=nafo_HAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/04/999-1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for highly motivated PhD students with a strong mathematics background",
+      "lab_or_projects": "InfoSense (Information Retrieval and Sense-Making) Lab",
+      "funding": "National Science Foundation (NSF) CAREER Award, Defense Advanced Research Projects Agency (DARPA)",
+      "sample_publications": [
+        "YIELD: A Large-Scale Dataset and Evaluation Framework for Information Elicitation Agents (2026, Association for Computational Linguistics (ACL))",
+        "Dual Hierarchical Dialogue Policy Learning for Legal Inquisitive Conversational Agents (2026, Association for Computational Linguistics (ACL))",
+        "Proactive Conversational AI: A Comprehensive Survey of Advancements and Opportunities (2025, Association for Computing Machinery Transactions on Information Systems (ACM TOIS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "General Co-Chair for Special Interest Group on Information Retrieval (SIGIR) 2024. Tier A Justification: Due to publishing in leading venues like ACL and ACM TOIS.",
+      "sources": [
+        "https://infosense.cs.georgetown.edu/grace",
+        "https://cs.georgetown.edu/faculty/"
+      ]
+    },
+    {
+      "name": "Ethan Wilcox",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Psycholinguistics, Large Language Model (LLM) Analysis and Interpretability, Cognitive Modeling",
+      "email": "ethan.wilcox@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wilcoxeg.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PICoL Lab",
+      "funding": null,
+      "sample_publications": [
+        "Language Models Learn Constructional Semantics, Not To Mention Syntax: Investigating LM Understanding of Paired-Focus Constructions (2026, Conference on Computational Natural Language Learning (CoNLL))",
+        "Testing the Predictions of Surprisal Theory in 11 Languages (2023, Transactions of the Association for Computational Linguistics (TACL))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Georgetown faculty in 2024; research focuses heavily on LLM interpretability and language acquisition. Tier A Justification: Due to publishing in rigorous venues like CoNLL and TACL.",
+      "sources": [
+        "https://linguistics.georgetown.edu/about/people/faculty/",
+        "https://wilcoxeg.github.io/images/EGW_CV.pdf"
+      ]
+    },
+    {
+      "name": "Amir Zeldes",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational models of discourse, Coreference, Universal Dependencies, Large Language Model (LLM) Inferences",
+      "email": "amir.zeldes@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gucorpling.org/amir/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Corpling@GU (Georgetown University Corpus Linguistics lab)",
+      "funding": null,
+      "sample_publications": [
+        "DeDisCo system for multilingual discourse relation classification (2025, Empirical Methods in Natural Language Processing (EMNLP))",
+        "eRST: A Signaled Graph Theory of Discourse Relations and Organization (2025, Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "President of the ACL Special Interest Group on Annotation (SIGANN). Email de-obfuscated from profile. Tier A Justification: Due to publishing in top-tier journals and conferences like Computational Linguistics and EMNLP.",
+      "sources": [
+        "https://gucorpling.org/amir/",
+        "https://linguistics.georgetown.edu/about/people/faculty/"
+      ]
+    },
+    {
+      "name": "Sarah Adel Bargal",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Text-to-Image Diffusion Models, Generative Artificial Intelligence (GenAI), Explainable AI",
+      "email": "sarah.bargal@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bargal.georgetown.domains/",
+      "google_scholar": "https://scholar.google.com/citations?user=zjlFcrEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Socio-Technical Interventions Against AI-Generated Abuse (NSF project)",
+      "funding": "National Science Foundation (NSF) Secure and Trustworthy Cyberspace (SaTC) grant ($542K for Georgetown)",
+      "sample_publications": [
+        "VisTA: Visual Storytelling using Multi-modal Adapters for Text-to-Image Diffusion Models (2026, Winter Conference on Applications of Computer Vision (WACV))",
+        "Gen-AFFECT: Generation of Avatar Fine-grained Facial Expressions with Consistent identiTy (2026, Winter Conference on Applications of Computer Vision (WACV))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on GenAI and Vision-Language Model (VLM) evaluation/generation. Tier A Justification: Due to publishing in top computer vision venues like WACV.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://bargal.georgetown.domains/SarahAdelBargal_CV.pdf"
+      ]
+    },
+    {
+      "name": "Nazli Goharian",
+      "department": "Department of Computer Science",
+      "research_focus": "Information Retrieval (IR), Natural Language Processing (NLP), Text Mining, Medical/Health text understanding",
+      "email": "nazli@ir.cs.georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nazlig.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — accepting motivated Ph.D. students interested in Information Retrieval, NLP, and Text Mining.",
+      "lab_or_projects": "Information Retrieval Lab (IRLab)",
+      "funding": null,
+      "sample_publications": [
+        "Depression and Self-Harm Risk Assessment in Online Forums (2017, Empirical Methods in Natural Language Processing (EMNLP))",
+        "Contextualizing Citations for Scientific Summarization using Word Embeddings and Domain Knowledge (2017, Special Interest Group on Information Retrieval (SIGIR))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Publications listed are slightly older, but remains highly active as Program co-Chair of ECIR 2024. Tier A Justification: Due to publishing in and chairing premier NLP/IR venues like EMNLP and SIGIR.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://nazlig.github.io/"
+      ]
+    },
+    {
+      "name": "Elissa Redmiles",
+      "department": "Department of Computer Science",
+      "research_focus": "Security, Privacy, Generative Artificial Intelligence (GenAI) Safety, AI-generated Intimate Imagery, Algorithmic Fairness",
+      "email": "elissa.redmiles@georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://elissaredmiles.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SafeDigitalIntimacy.org",
+      "funding": "National Science Foundation (NSF) Secure and Trustworthy Cyberspace (SaTC) Grant (Socio-Technical Interventions Against AI-Generated Abuse)",
+      "sample_publications": [
+        "Public Opinions About Copyright for AI-Generated Art (2025, ACM Conference on Human Factors in Computing Systems (ACM CHI))",
+        "Violation of my body: Perceptions of AI-generated non-consensual (intimate) imagery (2024, Symposium on Usable Privacy and Security (SOUPS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works at the intersection of AI safety, ethics, and security. Named MIT Technology Review 2025 Innovator Under 35. Email de-obfuscated from profile. Tier A Justification: Due to publishing in premier human-computer interaction and security venues such as ACM CHI and SOUPS.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://elissaredmiles.com/"
+      ]
+    },
+    {
+      "name": "Yoshi Kohno",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Bias, Ethics, AI Safety, Security",
+      "email": "yoshi.kohno@georgetown.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.georgetown.edu/faculty/",
+      "website": "https://sites.google.com/view/yoshi-kohno/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Digital Ethics; Tech Policy Lab",
+      "funding": "National Science Foundation (NSF) Secure and Trustworthy Cyberspace (SaTC) Grant (Socio-Technical Interventions Against AI-Generated Abuse)",
+      "sample_publications": [
+        "Violation of my body: Perceptions of AI-generated non-consensual (intimate) imagery (2024, Symposium on Usable Privacy and Security (SOUPS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "McDevitt Chair in Computer Science, Ethics, and Society. Previously at UW; recently joined Georgetown. Tier A Justification: Due to pioneering usable security research and publishing in leading venues like SOUPS.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://sites.google.com/view/yoshi-kohno/home"
+      ]
+    },
+    {
+      "name": "Lisa Singh",
+      "department": "Department of Computer Science, joint with McCourt School of Public Policy",
+      "research_focus": "Data mining, Social Media Analysis, Text Generation Capabilities of Large Language Models (LLMs)",
+      "email": "singh@cs.georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.georgetown.edu/~singh/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Massive Data Institute (MDI)",
+      "funding": "National Science Foundation (NSF), National Institutes of Health (NIH), Office of Naval Research (ONR), Department of Defense (DoD)",
+      "sample_publications": [
+        "Contextualized Capabilities: Strengths and Limitations of LLMs in Factual and Human-Like Text Generation (2025, PhD Thesis Supervised)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Serves as advisor for PhD students directly researching LLM capabilities. Tier B Justification: Due to strong interdisciplinary and applied data mining publication record.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://people.cs.georgetown.edu/~singh/"
+      ]
+    },
+    {
+      "name": "Ophir Frieder",
+      "department": "Department of Computer Science, joint with Department of Biostatistics, Bioinformatics and Biomathematics",
+      "research_focus": "Information Retrieval (IR), Health Informatics, Text Sentiment Detection",
+      "email": "ophir@ir.cs.georgetown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.cs.georgetown.edu/~ophir/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber SMART Center",
+      "funding": "Cyber SMART Center funding",
+      "sample_publications": [
+        "Information Retrieval: Algorithms and Heuristics (Pre-2018, Academic Press/Springer)",
+        "AI-Driven Optimization for Nuclear Reactor Operation and Isotope Production (2020, Patent 2020-047)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Highly cited in classical IR and health informatics, but less recent focus on deep learning/LLMs. Tier A Justification: Due to highly cited, foundational textbooks and patents in classical Information Retrieval.",
+      "sources": [
+        "https://cs.georgetown.edu/faculty/",
+        "https://people.cs.georgetown.edu/~ophir/"
+      ]
+    }
+  ]
+}

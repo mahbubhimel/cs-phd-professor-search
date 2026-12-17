@@ -1,0 +1,150 @@
+{
+  "university": "University of Lethbridge",
+  "short_name": "ULethbridge",
+  "country": "Canada",
+  "domain": "ulethbridge.ca",
+  "collected": "2026-07-03",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Yllias Chali",
+      "department": "Department of Mathematics & Computer Science",
+      "research_focus": "Natural Language Processing, text summarization, multi-document summarization, text generation, question answering",
+      "email": "yllias.chali@uleth.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.uleth.ca/~chali/",
+      "google_scholar": "https://scholar.google.com/citations?user=u4bGRBkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP Lab focusing on query-focused summarization and automatic text generation",
+      "funding": "NSERC (Discovery Grant for natural language processing projects)",
+      "sample_publications": [
+        "Transfer-Learning based on Extract, Paraphrase and Compress Models for Neural Abstractive Multi-Document Summarization (2024, INLG)",
+        "Query-Focused Multi-Document Summarization: Automatic Data Annotations and Supervised Learning Approaches (2012, Natural Language Engineering)",
+        "Complex Question Answering: Unsupervised Learning Approaches and Experiments (2009, Journal of Artificial Intelligence Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP researcher with 86 research works and 1001 citations. Notably active in generating query-focused summarization datasets and abstractive NLP models.",
+      "sources": [
+        "https://www.ulethbridge.ca/directory/person/yllias.chali",
+        "https://www.cs.uleth.ca/~chali/",
+        "https://www.ulethbridge.ca/future-student/graduate-studies/chali-yllias"
+      ]
+    },
+    {
+      "name": "John Anvik",
+      "department": "Department of Mathematics & Computer Science",
+      "research_focus": "Software Engineering AI, Bug report summarization, Recommendation systems using NLP/ML",
+      "email": "john.anvik@uleth.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/SibylLab",
+      "google_scholar": "https://scholar.google.ca/citations?user=cvZuNgoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — accepts graduate applications for Fall and Spring semesters. Requires highly specific email instructions to prove attention to detail (applicants must include 'I should go.' at the end of the Introduction).",
+      "lab_or_projects": "Sibyl Lab — A software engineering research lab focused on using recommendation systems for supporting developer information needs",
+      "funding": null,
+      "sample_publications": [
+        "Automatically annotating sentences for task-specific bug report summarization (2021, IEEE/ACM International Conference on Automated Software Engineering - ICSE)",
+        "Who should fix this bug? (2006/2016 Most Influential Paper, ICSE)",
+        "Spark-Based Cluster Implementation of a Bug Report Assignment Recommender System (2017)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain (Target Area 7: Software Engineering AI). Strong recruiting signals for prospective students but strict contact protocol applies.",
+      "sources": [
+        "https://www.ulethbridge.ca/future-student/graduate-studies/anvik-john",
+        "https://www.ulethbridge.ca/directory/person/john.anvik",
+        "https://github.com/SibylLab"
+      ]
+    },
+    {
+      "name": "Sidney Shapiro",
+      "department": "Dhillon School of Business; Joint appointment in Department of Computer Science",
+      "research_focus": "Generative AI applications, AI adoption, data analytics, AI Story Idea Generation",
+      "email": "sidney.shapiro@uleth.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.sidneyshapiro.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Story Idea Generator (interdisciplinary project combining narrative elements using GenAI)",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging Generative Artificial Intelligence (GenAI) in Academic Libraries: A Case Study of the AI Story Idea Generator at the University of Lethbridge (2025, Journal of Open Initiatives in Academic Libraries)",
+        "Pattern-Based File and Data Access with Python Glob: A Comprehensive Guide for Computational Research (2025, arXiv)",
+        "Understanding and Deobfuscating Textual Data: Managerial Insights and Computational Challenges (2025, IEEE Engineering Management Review)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment confirmed. Interdisciplinary research bridging business analytics, community analytics, and Generative AI applications.",
+      "sources": [
+        "https://www.ulethbridge.ca/directory/person/sidney.shapiro",
+        "https://sidneyshapiro.com/",
+        "https://sidneyshapiro.com/publications.html"
+      ]
+    },
+    {
+      "name": "Inge Genee",
+      "department": "Department of Modern Languages and Linguistics; Department of Indigenous Studies",
+      "research_focus": "Documentary Linguistics, Language Revitalization, Blackfoot Language Documentation, Computational Linguistic Tools",
+      "email": "inge.genee@uleth.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.blackfoot.atlas-ling.ca",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found (Explicitly states 'I am currently not accepting new graduate students' on profile)",
+      "lab_or_projects": "21st Century Tools for Indigenous Languages; Blackfoot Language Resources project",
+      "funding": "SSHRC ($2,500,000 Partnership Grant for '21st Century Tools for Indigenous Languages')",
+      "sample_publications": [
+        "What's in a morpheme? Obviation morphology in Blackfoot (2009, Linguistics)",
+        "The Blackfoot Language Resources and Digital Dictionary project: Creating integrated web resources for language documentation and revitalization (2018, Language Documentation & Conservation)",
+        "Voice Onset Time in a language without voicing contrast: An acoustic analysis of Blackfoot oral stops (2023, Article)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Relevant to Target Area 19 (Low-resource/Cross-lingual NLP). Included due to massive SSHRC grant for computational language tools, despite not actively recruiting.",
+      "sources": [
+        "https://www.ulethbridge.ca/directory/person/inge.genee",
+        "https://www.ulethbridge.ca/experts-database/expert/genee-inge",
+        "https://www.researchgate.net/profile/Inge-Genee-3"
+      ]
+    },
+    {
+      "name": "Jackie Rice",
+      "department": "Department of Mathematics & Computer Science",
+      "research_focus": "Sociolinguistics applied to programming languages, machine learning for code analysis, software quality",
+      "email": "j.rice@uleth.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applying AI/NLP techniques (sociolinguistics) to the analysis of programming languages",
+      "funding": "Alberta Innovates - Data Enabled Innovation (AI-DEI) (via supervised graduate research)",
+      "sample_publications": [
+        "Concept Vocabularies in Programmer Sociolects (2015, Work in Progress / Conference)",
+        "An ESOP-based Toffoli gate cascade synthesis algorithm (2006, Reversible logic synthesis)",
+        "A technique using a systolic array structure is proposed for solving the common approximate substring (CAS) problem (Conference)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline. Currently serves as Associate Vice-President (Research) and Dean of the School of Graduate Studies and Postdoctoral Affairs. Research applies NLP concepts to code analysis.",
+      "sources": [
+        "https://www.ulethbridge.ca/future-student/graduate-studies/rice-jackie",
+        "https://www.ulethbridge.ca/artsci/math-computer-science/computer-science-faculty",
+        "https://www.researchgate.net/profile/Jacqueline-Rice"
+      ]
+    }
+  ]
+}

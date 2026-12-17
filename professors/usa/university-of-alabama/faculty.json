@@ -1,0 +1,268 @@
+{
+  "university": "University of Alabama",
+  "short_name": "UA",
+  "country": "United States",
+  "domain": "ua.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Runlong Yu",
+      "department": "Computer Science",
+      "research_focus": "AI for Science, Generative AI, Foundation Models, LLMs, Multimodal Large Language Models",
+      "email": "ryu5@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://runlongyu.github.io/",
+      "google_scholar": "https://scholar.google.com.tr/citations?user=3KpAv9AAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Runlong_Yu2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for Science Lab — Develops algorithms and platforms for interdisciplinary scientific discovery",
+      "funding": null,
+      "sample_publications": [
+        "Harnessing Multimodal Large Language Models for Multimodal Sequential Recommendation (2025, AAAI)",
+        "LLM-based Evaluation Policy Extraction for Ecological Modeling (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UA in 2025",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-runlong-yu/",
+        "https://runlongyu.github.io/"
+      ]
+    },
+    {
+      "name": "Sudip Mittal",
+      "department": "Computer Science",
+      "research_focus": "LLMs in Cybersecurity, Multi-agent Systems (MAS) (a system composed of multiple interacting intelligent agents) powered by LLMs, Generative AI for Fashion, Patient Journey Knowledge Graphs via LLMs",
+      "email": "sudip.mittal@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.sudipmittal.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=HxIicawAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/240/4274",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — funding opportunities available, contact via email",
+      "lab_or_projects": "Secure and Trustworthy Cyberspace (SECRETS) Lab",
+      "funding": "NSF, NIH, NSA, USAF, USACE funded (historical and active)",
+      "sample_publications": [
+        "From Patient Consultations to Graphs: Leveraging LLMs for Patient Journey Knowledge Graph Construction (2025, IEEE CAI)",
+        "ReVisE: Emulated Visual Outfit Generation from User Reviews using Generative-AI (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-sudip-mittal/",
+        "https://www.sudipmittal.com/"
+      ]
+    },
+    {
+      "name": "Sayanton Dibbo",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, LLM & Multimodal Modeling Security, Privacy Attacks, Adversarial ML",
+      "email": "sdibbo@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sayantondibbo.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=NSQiQFAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for highly motivated undergraduate and graduate students, email with subject line 'Prospective AI/ML/Cyber Student'",
+      "lab_or_projects": "Trustworthy AI (TAI) research Lab",
+      "funding": "Received a Google Cloud Research Program Award and an NVIDIA Academic Grant in support of Trustworthy AI research.",
+      "sample_publications": [
+        "Improving Robustness against Privacy Attacks (2024, ECCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently joined UA; previously at Dartmouth.",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-sayanton-dibbo/",
+        "https://sayantondibbo.github.io/"
+      ]
+    },
+    {
+      "name": "Md Rayhanur Rahman",
+      "department": "Computer Science",
+      "research_focus": "Cyberthreat Intelligence Extraction via NLP, Software Engineering, Static Analysis",
+      "email": "mdrayhanur.rahman@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rayhanur-rahman.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Md.-Rayhanur-Rahman/9449596",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively looking for prospective students to join research",
+      "lab_or_projects": "Software Security and Cyberthreat Intelligence research",
+      "funding": null,
+      "sample_publications": [
+        "From Threat Reports to Continuous Threat Intelligence: A Comparison of Attack Technique Extraction Methods from Textual Artifacts (2022, arXiv)",
+        "What Are the Attackers Doing Now? Automating Cyberthreat Intelligence Extraction from Text on Pace with the Changing Threat Landscape: A Survey (2021, ACM Computing Surveys)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UA in 2024",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-md-rayhanur-rahman/",
+        "https://rayhanur-rahman.github.io/"
+      ]
+    },
+    {
+      "name": "Jiaqi (Jackey) Gong",
+      "department": "Computer Science; Joint appointment: Mechanical Engineering",
+      "research_focus": "Multimodal Classification, LLMs in Educational Assessment, Retrieval-Augmented Generation (RAG) (an AI framework that improves the quality of LLM-generated responses by grounding the model on external sources of knowledge) for Hydrology, NLP in Healthcare",
+      "email": "jiaqi.gong@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.ua.edu/sail/",
+      "google_scholar": "https://scholar.google.com/citations?user=FbwuQlUAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/133/9381",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sensor-Accelerated Intelligent Learning Laboratory (SAIL Lab)",
+      "funding": "NIH R01 and NIH research center grant",
+      "sample_publications": [
+        "Show and Tell: Exploring Large Language Model's Potential in Formative Educational Assessment of Data Stories (2024, GEN4DS@VIS)",
+        "An AI-powered conversational bot to address this challenge [using Retrieval-Augmented Generation for large language models] (2026, World Environmental and Water Resources Congress)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Director for the Alabama Center for the Advancement of Artificial Intelligence (ACAAI); alternate email jgong5@ua.edu",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-jiaqi-jackey-gong/",
+        "https://sites.ua.edu/sail/"
+      ]
+    },
+    {
+      "name": "Shahram Rahimi",
+      "department": "Computer Science",
+      "research_focus": "Generative AI, LLMs for Patient Journey Knowledge Graph Construction, Multi-agent Systems (MAS) (a system composed of multiple interacting intelligent agents), Artificial Intelligence",
+      "email": "shahram.rahimi@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/shahramrahimi/home",
+      "google_scholar": "https://scholar.google.com/citations?user=cRqh6lwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Patient Journey Knowledge Graphs (PJKG) framework using LLMs",
+      "funding": "Funding from Datacast Technologies for the project 'Verification of DCTI's CTS/SBE \"Ticker\" Implementation for Pricing at the Edge!'. Also received a nearly $1.7 million award from the U.S. Department of Energy for work in second-life battery pack manufacturing. Historical funding includes over $25 million in federally and industry-funded research projects.",
+      "sample_publications": [
+        "From Patient Consultations to Graphs: Leveraging LLMs for Patient Journey Knowledge Graph Construction (2025, IEEE CAI)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Head of the Department of Computer Science (Started Jan 2025)",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-shahram-rahimi/",
+        "https://news.eng.ua.edu/2024/11/10804/"
+      ]
+    },
+    {
+      "name": "Ahmad Alsharif",
+      "department": "Computer Science",
+      "research_focus": "Small Language Models (SLM) (compact AI models designed to understand and generate human language with fewer parameters than large models) for Navigation, Retrieval-Augmented Generation (RAG) (an AI framework that improves the quality of LLM-generated responses by grounding the model on external sources of knowledge)-based LLMs for Cybersecurity Policy Analysis, AI in Smart Transportation",
+      "email": "ahmad.alsharif@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aalsharif-ua.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TraCR AI — constructing a domain-specific large language model (LLM) capable of analyzing cybersecurity legislation",
+      "funding": "Federal $245,425 (Clemson University subaward/partner for TraCR AI)",
+      "sample_publications": [
+        "Grid2Guide: A hybrid navigation framework that combines the A* search algorithm (a popular pathfinding and graph traversal algorithm) with a Small Language Model (SLM) (2024)",
+        "A Retrieval-Augmented Generation (RAG) based Large Language Model (LLM) framework designed to support cybersecurity and data privacy in transportation (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-ahmad-alsharif/",
+        "https://aalsharif-ua.github.io/"
+      ]
+    },
+    {
+      "name": "Kun Lu",
+      "department": "School of Library and Information Studies",
+      "research_focus": "Applied Natural Language Processing, Large Language Models, Text Mining, Information Retrieval",
+      "email": "klu@ua.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://issr.ua.edu/people/kun-lu/",
+      "website": "https://kunlu-ou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=hCBWfYYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Applying NLP and LLMs to materials science, health, education, and humanities",
+      "funding": null,
+      "sample_publications": [
+        "Paradigmatic relations and syntagmatic relations: How are they related? (Google Scholar)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Associate Director of Undergraduate Programs in the School of Library and Information Studies. Email address not verified on UA domain.",
+      "sources": [
+        "https://kunlu-ou.github.io/",
+        "https://scholar.google.com/citations?user=hCBWfYYAAAAJ"
+      ]
+    },
+    {
+      "name": "Noorbakhsh Amiri Golilarz",
+      "department": "Computer Science",
+      "research_focus": "Neurocognitive-Inspired AI, Multimodal Machine Learning, Large Language and Vision Models, Computer Vision",
+      "email": "noor.amiri@ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.ua.edu/brains/team/",
+      "google_scholar": "https://scholar.google.com/citations?user=aNPnv24AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BRAINS Lab (Brain-Inspired Autonomous & Intelligent Systems)",
+      "funding": null,
+      "sample_publications": [
+        "Neurocognitive-Inspired Intelligence (NII) (2025, arXiv)",
+        "Accurate classification of cancer-related medical abstracts (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joined UA in 2025",
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-noorbakhsh-amiri-golilarz/",
+        "https://sites.ua.edu/brains/team/"
+      ]
+    },
+    {
+      "name": "Travis Atkison",
+      "department": "Computer Science",
+      "research_focus": "Legal NLP, Clustering of Cybersecurity Policy Documents via BERT-based embeddings (Bidirectional Encoder Representations from Transformers, a technique for NLP pre-training that generates context-aware word representations), AI-driven Threat Intelligence",
+      "email": "atkison@cs.ua.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Travis-Atkison-2154674960",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The clustering of cybersecurity policy documents... using BERT-based embeddings (Bidirectional Encoder Representations from Transformers, a technique for NLP pre-training that generates context-aware word representations) (2025, AIRRES)",
+        "AI-driven threat intelligence: real-time cybersecurity frameworks, tools, and future directions (2024, OARJST)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://eng.ua.edu/eng-directory/dr-travis-atkison/",
+        "https://www.researchgate.net/scientific-contributions/Travis-Atkison-2154674960"
+      ]
+    }
+  ]
+}

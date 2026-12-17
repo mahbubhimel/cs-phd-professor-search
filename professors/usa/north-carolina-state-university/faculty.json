@@ -1,0 +1,324 @@
+{
+  "university": "North Carolina State University",
+  "short_name": "NC State",
+  "country": "United States",
+  "domain": "ncsu.edu",
+  "us_news_cs_rank": 51,
+  "collected": "2026-06-28",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Dongkuan \"DK\" Xu",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep learning, large language models (LLMs), agentic AI, efficient inference-time LLM reasoning, computer vision",
+      "email": "dxu27@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://i.dk-lab.xyz/",
+      "google_scholar": "https://scholar.google.com/citations?user=2mJ7jpcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative Intelligent Computing (GIC) Lab — building efficient and reliable agentic AI systems",
+      "funding": "NC State College of Engineering Dean's Applied AI Research Accelerator Award (2026), Microsoft Accelerating Foundation Models Research Award (2024), NVIDIA Academic Grant Program Award (2025)",
+      "sample_publications": [
+        "Dynamic early exiting for accelerating unified vision language model (CVPR (Conference on Computer Vision and Pattern Recognition), 2023)",
+        "Sparse progressive distillation (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLMs and agentic AI.",
+      "sources": [
+        "https://csc.ncsu.edu/people/dxu27/",
+        "https://scholar.google.com/citations?user=2mJ7jpcAAAAJ"
+      ]
+    },
+    {
+      "name": "Xiaorui Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Large-scale machine learning, generative AI, deep learning on graphs, large language models, trustworthy AI",
+      "email": "xliu96@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/ncsu.edu/xiaorui/",
+      "google_scholar": "https://scholar.google.com/citations?user=NhvN1KoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Scalable machine learning systems and AI security research",
+      "funding": "NSF CAREER Award (2025) for Robust Machine Learning, Amazon Research Awards (2023, 2024, 2026), Snap Research Grant",
+      "sample_publications": [
+        "Graph Machine Learning in the Era of Large Language Models (LLMs) (ACM TIST (Association for Computing Machinery Transactions on Intelligent Systems and Technology), 2025)",
+        "Harnessing Trust in Directed Graphs (TKDD (Transactions on Knowledge Discovery from Data), 2026)",
+        "Efficient End-to-end Language Model Fine-tuning on Graphs (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recruited PhD students in recent past cycles and has students pursuing internships; active lab.",
+      "sources": [
+        "https://csc.ncsu.edu/people/xliu96/",
+        "https://sites.google.com/ncsu.edu/xiaorui/"
+      ]
+    },
+    {
+      "name": "Tianfu Wu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Computer vision, interpretable visual modeling, language model fine-tuning (WeGeFT), multimodal image fusion, vision-language models",
+      "email": "tianfu_wu@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tfwu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=V3efzbgAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Tianfu-Wu/47353858",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Laboratory of Interpretable Visual Modeling, Computing and Learning (iVMCL) — representation learning in vision and NLP",
+      "funding": "U.S. DoD (Department of Defense) Impact Award ($1M, 2025), NSF Grants (1909644, 2024688, 2013451), Army Research Office (ARO)",
+      "sample_publications": [
+        "WeGeFT: Weight-Generative Fine-Tuning for Multi-Faceted Efficient Adaptation of Large Models (2025)",
+        "Conceal, Reconstruct, Jailbreak: Exploiting the Reconstruction-Concealment Tradeoff in MLLMs (CoRR, 2026)",
+        "Holistically-Attracted Wireframe Parsing (CVPR (Conference on Computer Vision and Pattern Recognition), 2020)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email tianfu_wu@ncsu.edu reported on CV/website. Significant recent work in efficient fine-tuning of LLMs.",
+      "sources": [
+        "https://ece.ncsu.edu/people/twu19/",
+        "https://tfwu.github.io/"
+      ]
+    },
+    {
+      "name": "Jung-Eun Kim",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy, interpretable, and efficient AI, AI safety, vulnerabilities of deep learning, LLM safety and jailbreak attacks",
+      "email": "jung-eun.kim@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jungeunkim.wordpress.ncsu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=8HpZmN0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for genuinely motivated PhD students. If you are interested in working with me for a PhD program, please contact me with your CV",
+      "lab_or_projects": "Cyber-Physical Systems Integration Lab (CPSIL) — verifying invariant architectures and safety risks in neural networks",
+      "funding": "IBM Faculty Award (2023), NSF SaTC (2020-2024)",
+      "sample_publications": [
+        "Min-k%++: Improved baseline for detecting pre-training data from large language models (ICLR (International Conference on Learning Representations), 2025)",
+        "Partition-Oblivious Real-Time Hierarchical Scheduling (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Supervises graduate students actively working on LLM safety and agentic AI.",
+      "sources": [
+        "https://csc.ncsu.edu/people/jkim227/",
+        "https://jungeunkim.wordpress.ncsu.edu/"
+      ]
+    },
+    {
+      "name": "Bowen Xu",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine learning and software engineering, AI for Code, LLM robustness for programming, backdoor attacks on code models",
+      "email": "bxu22@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.bowenxu.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=tLWbczIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SoftMax Lab — safeguarding the security and privacy of AI techniques in SE contexts, maintaining the Evaloop framework",
+      "funding": null,
+      "sample_publications": [
+        "EVALOOOP: A Self-Consistency-Centered Framework for Assessing Large Language Model Robustness in Programming (2025)",
+        "Stealthy Backdoor Attack for Code Models (IEEE TSE, 2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active at the intersection of applied LLMs and Software Engineering (AI4SE).",
+      "sources": [
+        "https://csc.ncsu.edu/people/bxu22/",
+        "https://www.bowenxu.me/"
+      ]
+    },
+    {
+      "name": "Min Chi",
+      "department": "Department of Computer Science",
+      "research_focus": "Applied machine learning, educational data mining, reinforcement learning, intelligent tutoring systems, NLP in adaptive learning, Medical & Clinical NLP (Electronic Health Records (EHR) analysis)",
+      "email": "mchi@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cei.ncsu.edu/people/mchi/",
+      "google_scholar": "https://scholar.google.com/citations?user=gJmbChYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Transformation of Education Cluster / Center for Educational Informatics",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "Iterative Counterfactual Data Augmentation (AAAI, 2025)",
+        "Predicting patient enrollment in a telephone-based principal care management service using topic modeling (PLOS Digital Health, 2025)",
+        "Meta-cognitive strategy instruction in intelligent tutoring systems: How, when, and why"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Uses AI and NLP techniques extensively in the context of educational technologies and interactive learning environments.",
+      "sources": [
+        "https://csc.ncsu.edu/people/mchi/",
+        "https://cei.ncsu.edu/people/mchi/"
+      ]
+    },
+    {
+      "name": "James C. Lester",
+      "department": "Department of Computer Science",
+      "research_focus": "AI in Education, narrative-centered learning environments, natural language tutorial dialogue, multimodal learning analytics",
+      "email": "lester@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/learnerdatainstitute/james-lester",
+      "google_scholar": "https://scholar.google.com/citations?user=wM2u-08AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Educational Informatics (Director) — transforming education with AI and NLP-based learning environments",
+      "funding": "NSF AI Institute for Engaged Learning, NSF CAREER Award, NIH, Army Research Laboratory (ARL)",
+      "sample_publications": [
+        "TCAT and TeamCoach: Tools for Natural Language-Based Team Communication Assessment and Team Feedback in Collective Synthetic Training Environments (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar URL manually reconstructed based on standard patterns; noted as Goodnight Distinguished University Professor.",
+      "sources": [
+        "https://csc.ncsu.edu/people/lester/",
+        "https://sites.google.com/view/learnerdatainstitute/james-lester"
+      ]
+    },
+    {
+      "name": "Yuchen Liu",
+      "department": "Department of Computer Science; Department of Electrical and Computer Engineering",
+      "research_focus": "Networked agentic systems, generative AI, LLMs, semantic communications, wireless systems, digital twins",
+      "email": "yliu322@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nicelab.us/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for Postdoc Researcher/Ph.D./M.S./Undergraduate students to work in the area of network intelligence, generative AI, digital twins... (in Fall 2026 and Spring/Fall 2027)",
+      "lab_or_projects": "Critical Networking Lab (NICELab) — intersection of networking and AI",
+      "funding": "NSF CAREER Award (2025), NSF NAIRR Pilot Demonstration (2025), NVIDIA Academic Grant (2025), NSF CNS, NSF SaTC",
+      "sample_publications": [
+        "Digital Network Twins for Next-Generation Wireless: Creation, Optimization, and Challenges (IEEE Network, 2025)",
+        "Unified Packet Compression and Model Adaptation for Integrated Sensing and Multi-Modal Communications (IEEE JSAC, 2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in CS and ECE. Both 'yliu322@ncsu.edu' and 'yuchen.liu@ncsu.edu' are valid; using primary directory email.",
+      "sources": [
+        "https://csc.ncsu.edu/people/yliu322/",
+        "https://nicelab.us/"
+      ]
+    },
+    {
+      "name": "Bradford Mott",
+      "department": "Department of Computer Science",
+      "research_focus": "AI and human-computer interaction, natural language processing, game-based learning environments, intelligent tutoring systems, interactive narrative",
+      "email": "bwmott@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Educational Informatics (Senior Research Scientist)",
+      "funding": "NSF (Transforming Introductory Computer Science Instruction with an AI-Driven Classroom Assistant), NIST, U.S. Army Research Laboratory",
+      "sample_publications": [
+        "AI Meets Storytime: Co-Designing Unplugged K–2 ELA-Aligned AI Lessons with Teachers (2026)",
+        "Co-Designing Unplugged Learning Activities with K-2 Teachers for Early AI Literacy Education (AAAI, 2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Senior Research Scientist & Adjunct Assistant Professor with an active research agenda integrating NLP in EdTech.",
+      "sources": [
+        "https://csc.ncsu.edu/people/bwmott/"
+      ]
+    },
+    {
+      "name": "Collin F. Lynch",
+      "department": "Department of Computer Science",
+      "research_focus": "Argument mining, natural language processing, intelligent tutoring systems, real-time classroom support",
+      "email": "cflynch@ncsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://csc.ncsu.edu/people/cflynch/",
+      "website": "https://research.csc.ncsu.edu/arglab/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ArgLab @ NC State — developing computational linguistics and NLP models for argumentative texts",
+      "funding": "NSF DRK-12 (National Science Foundation Discovery Research PreK-12) program (FLECKS), ETS collaboration for online writing task evaluation",
+      "sample_publications": [
+        "Are Argument Diagrams of Hypothetical Reasoning Diagnostic?",
+        "Borderline Cases of Ill-Definedness - and How Different Definitions Deal with Them"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Official email could not be definitively extracted from profiles; lab heavily focuses on NLP applied to argument structures.",
+      "sources": [
+        "https://csc.ncsu.edu/people/cflynch/",
+        "https://research.csc.ncsu.edu/arglab/people/ssdhakal.html"
+      ]
+    },
+    {
+      "name": "Bita Akram",
+      "department": "Department of Computer Science",
+      "research_focus": "AI in CS education, use of Large Language Models (LLMs) for extracting knowledge components, ChatGPT-generated code detection",
+      "email": "bakram@ncsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://research.csc.ncsu.edu/aial/home/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZEje0rwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI and Advanced Learning Technologies in CS Education",
+      "funding": "NSF DRK-12 (National Science Foundation Discovery Research PreK-12) program",
+      "sample_publications": [
+        "Use of Large Language Models for Extracting Knowledge Components in CS1 Programming Exercises (SIGCSE (Special Interest Group on Computer Science Education), 2024)",
+        "Detecting ChatGPT-Generated Code Submissions in a CS1 Course Using Machine Learning Models (SIGCSE, 2024)",
+        "Towards Attention-Based Automatic Misconception Identification in Introductory Programming Courses (SIGCSE, 2024)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Active at the intersection of Education Technology and LLMs.",
+      "sources": [
+        "https://csc.ncsu.edu/people/bakram/",
+        "https://sigcse2024.sigcse.org/profile/bitaakram",
+        "https://cei.ncsu.edu/people/bakram/"
+      ]
+    },
+    {
+      "name": "Hamid Krim",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Machine learning, deep learning, natural language processing",
+      "email": "ahk@ncsu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://ece.ncsu.edu/people/ahk/",
+      "website": "https://www.researchgate.net/profile/Hamid-Krim",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Achieving high performance on modern systems (2017)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. ResearchGate profile lists NLP, but recent active focus in target core areas is unclear; retained to cast a wide net. Confirmed via single source (ResearchGate).",
+      "sources": [
+        "https://www.researchgate.net/profile/Hamid-Krim"
+      ]
+    }
+  ]
+}

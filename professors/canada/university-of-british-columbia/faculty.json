@@ -1,0 +1,476 @@
+{
+  "university": "University of British Columbia",
+  "short_name": "UBC",
+  "country": "Canada",
+  "domain": "ubc.ca",
+  "collected": "2026-07-03",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Hila Gonen",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Multilinguality, Responsible AI, Bias Mitigation, Medical/Health NLP",
+      "email": "hgonen@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gonenhila.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=URThmtMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for Fall 2027. Apply directly to the department by December 15, 2026, and mention her name in the application. She requests no direct emails.",
+      "lab_or_projects": "UBC Natural Language Processing Group (Reliable and responsible language models)",
+      "funding": "Canada CIFAR AI Chair (via Amii)",
+      "sample_publications": [
+        "Demystifying prompts in language models via perplexity estimation (2023, Findings of EMNLP)",
+        "OMNIGUARD: An efficient approach for AI safety moderation across languages and modalities (2025, EMNLP)",
+        "Human and LLM judgments of cognitive impairment from language: An explainable AI approach (2026, Alzheimer's & Dementia)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined recently (2025/2026). Published at least 3 papers on LLM reliability since 2023 and holds a Canada CIFAR AI Chair grant funding this focus.",
+      "sources": [
+        "https://www.cs.ubc.ca/people/hila-gonen",
+        "https://gonenhila.github.io/",
+        "https://cifar.ca/bios/hila-gonen/"
+      ]
+    },
+    {
+      "name": "Peter West",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models, Generative AI capabilities and limits, Decoding algorithms, Distillation",
+      "email": "pwest@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://peterwestai.notion.site/Peter-West-10049587c6c380c08c4dd56e91b02f01",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC Natural Language Processing Group",
+      "funding": "AIM-SI Cluster hire",
+      "sample_publications": [
+        "Faith and Fate: Limits of Transformers on Compositionality (2023, arXiv)",
+        "Quark: Controllable Text Generation with Reinforced Unlearning (2022, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined recently (2025). Focuses on extreme-scale model capabilities and limitations.",
+      "sources": [
+        "https://www.cs.ubc.ca/people/peter-west",
+        "https://www.cs.ubc.ca/news/2025/11/dr-peter-west-joins-ubc-computer-science-research-program-large-language-models",
+        "https://caida.ubc.ca/faculty-members-caida"
+      ]
+    },
+    {
+      "name": "Isabel Papadimitriou",
+      "department": "Department of Linguistics, Computer Science (Courtesy/Joint)",
+      "research_focus": "Natural Language Processing, LLMs, Computational Cognitive Linguistics, Multilingual models, Interpretability",
+      "email": "isabel.papadimitriou@ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.isabelpapad.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Isabel-Papadimitriou/1665756307",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting PhD and master's students for the upcoming cycle. Applicants can apply through Linguistics or Computer Science.",
+      "lab_or_projects": "UBC NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "Mission: Impossible Language Models (2024, ACL Best Paper)",
+        "Injecting structural hints: Using language models to study inductive biases in language learning (2023, Findings of EMNLP)",
+        "Vocabulary embeddings organize linguistic structure early in language model training (2025, Submitted to ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined recently (2025). Strong cognitive and interpretability focus for LLMs.",
+      "sources": [
+        "https://linguistics.ubc.ca/profile/isabel-papadimitriou/",
+        "https://www.isabelpapad.com/",
+        "https://nlp.cs.ubc.ca/people"
+      ]
+    },
+    {
+      "name": "Jian Zhu",
+      "department": "Department of Linguistics, Computer Science (Associate Member)",
+      "research_focus": "Spoken Language Processing, Multilingual Speech, Natural Language Processing, LLMs for Narrative Understanding, Computational Social Science",
+      "email": "jian.zhu@ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lingjzhu.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting PhD/MA students. Instructs applicants to apply to UBC Linguistics Department and mention his name in their statement.",
+      "lab_or_projects": "UBC NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "LingGym: How Far Are LLMs from Thinking Like Field Linguists? (2025, EMNLP)",
+        "The taste of IPA: Towards open-vocabulary keyword spotting and forced alignment in any language (2024, NAACL)",
+        "StarCoder 2 and The Stack v2 (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Significant focus on multilingual, low-resource speech, and computational social science. Joint/Associate CS appointment.",
+      "sources": [
+        "https://linguistics.ubc.ca/profile/jian-zhu/",
+        "https://lingjzhu.github.io/",
+        "https://nlp.cs.ubc.ca/people"
+      ]
+    },
+    {
+      "name": "Vered Shwartz",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Commonsense Reasoning, Culturally Competent AI, Vision-Language Models",
+      "email": "vshwartz@cs.ubc.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.ubc.ca/people/vered-shwartz",
+      "website": "https://www.cs.ubc.ca/~vshwartz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC NLP Group",
+      "funding": "Vector Institute Affiliation",
+      "sample_publications": [
+        "Follow the Evidence: Diagnosing the What, Where, and Why of Generative Model Failures (2026, GEM at ACL)",
+        "Mind the InfoGap: Uncovering cultural bias in Wikipedia (2025, UBC Science)",
+        "Should an LLM grade your students' exams? (2024, NeurIPS Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Key figure in the UBC NLP Group.",
+      "sources": [
+        "https://nlp.cs.ubc.ca/people",
+        "https://www.cs.ubc.ca/~vshwartz/courses/CPSC436N-22/index.html",
+        "https://caida.ubc.ca/faculty-members-caida"
+      ]
+    },
+    {
+      "name": "Giuseppe Carenini",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Summarization, Discourse Parsing, Natural Language Generation, Interactive Topic Modeling",
+      "email": "carenini@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ubc.ca/~carenini/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "BCAmirs at SemEval-2024 Task 4: Beyond Words: A Multimodal and Multilingual Exploration of Persuasion in Memes (2024, SemEval)",
+        "Multi-modal Video Topic Segmentation with Dual-Contrastive Domain Adaptation (2024, MMM)",
+        "Personalized Abstractive Summarization by Tri-agent Generation Pipeline (2024, Findings of EACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior faculty with an h-index of 56 and over 4,400 citations in discourse and summarization research at UBC.",
+      "sources": [
+        "https://nlp.cs.ubc.ca/people",
+        "https://caida.ubc.ca/faculty-members-caida",
+        "https://nlp.cs.ubc.ca/publications"
+      ]
+    },
+    {
+      "name": "Muhammad Abdul-Mageed",
+      "department": "School of Information & Department of Linguistics, Computer Science (Associate Member)",
+      "research_focus": "Deep Learning, NLP, Social Media Mining, Arabic NLP, Machine Translation, African LLMs",
+      "email": "muhammad.mageed@ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mageed.arts.ubc.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC Deep Learning & NLP Group (DLNLP); Learnera.ai; SERENGETI African NLP models",
+      "funding": "Canada Research Chair (Tier 2); SSHRC (Social Sciences and Humanities Research Council) Partnership Grant ($2.5M for I Trust AI); CFI (Canada Foundation for Innovation)",
+      "sample_publications": [
+        "ARBERT & MARBERT: Deep Bidirectional Transformers for Arabic (2021, ACL)",
+        "Speech Technology for Everyone: Automatic Speech Recognition for Non-Native English with Transfer Learning (2021, arXiv)",
+        "IndT5: A Text-to-Text Transformer for 10 Indigenous Languages (2021, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directs the UBC DLNLP group. Major funding via Canada Research Chair and SSHRC.",
+      "sources": [
+        "https://mageed.arts.ubc.ca/",
+        "https://linguistics.ubc.ca/profile/muhammad-abdul-mageed/",
+        "https://ensuringliteracy.ca/news-and-events/dr-abdul-mageed-named-canada-research-chair-in-natural-language-processing-and-machine-learning/"
+      ]
+    },
+    {
+      "name": "Xiaoxiao Li",
+      "department": "Department of Electrical and Computer Engineering, Computer Science (Associate Member)",
+      "research_focus": "Trustworthy AI, Multimodal Foundation Models, AI for Healthcare, Medical VQA (Visual Question Answering), Federated Learning",
+      "email": "xiaoxiao.li@ece.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ece.ubc.ca/xiaoxiao-li/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Always looking for self-motivated M.Sc., Ph.D., and postdoc candidates interested in multimodal foundation models and AI trustworthiness.",
+      "lab_or_projects": "Trusted and Efficient AI (TEA) Group",
+      "funding": "Canada Research Chair (Tier II); CIFAR AI Chair; Amazon Research Award (2025); Google Gemini Research Award (2025)",
+      "sample_publications": [
+        "Directional Alignment Mitigates Reward Hacking in Reinforcement Learning for Language Models (2026, ICML)",
+        "CPInj: Uncovering Prompt Injection Risks in Textual Collaborative Prompt Optimization (2026, AI4GOOD Workshop)",
+        "TextResNet: Decoupling and Routing Optimization Signals in Compound AI Systems via Deep Residual Tuning (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty member at Vector Institute. Canada Research Chair in Responsible AI.",
+      "sources": [
+        "https://ece.ubc.ca/xiaoxiao-li/",
+        "https://vectorinstitute.ai/team/xiaoxiao-li/",
+        "https://cifar.ca/bios/xiaoxiao-li/"
+      ]
+    },
+    {
+      "name": "Kevin Leyton-Brown",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM evaluations, Agent architectures, Machine Learning, Economic Rationality of LLMs, Multi-agent Systems",
+      "email": "kevinlb@cs.ubc.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.ubc.ca/people/kevin-leyton-brown",
+      "website": "https://www.cs.ubc.ca/~kevinlb/publications.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/81/1149",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Artificial Intelligence Decision-Making and Action (CAIDA) - Director",
+      "funding": "Canada CIFAR AI Chair (Amii)",
+      "sample_publications": [
+        "QuickScope: Certifying Hard Questions in Dynamic LLM Benchmarks (2026, Working Paper)",
+        "Evaluating LLMs in Information Economics (2025, ACM-EC)",
+        "Planning Actions, Not Predicting Tokens: The Best Reasoning Money Can Buy (2025, Working Paper)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of CAIDA. Transitioned to heavy focus on LLM capabilities and LLM-agent reasoning in recent years.",
+      "sources": [
+        "https://cifar.ca/bios/kevin-leyton-brown/",
+        "https://www.cs.ubc.ca/~kevinlb/publications.html",
+        "https://foundationsofai.github.io/"
+      ]
+    },
+    {
+      "name": "Laks V.S. Lakshmanan",
+      "department": "Department of Computer Science",
+      "research_focus": "Efficient Deep Learning, NLP, Data Mining, LLM Detoxification, Neural Architecture Search (NAS) for Language Models",
+      "email": "laks@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ubc.ca/~laks/",
+      "google_scholar": "https://scholar.google.com/citations?user=_RCsaOsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC Data Management & Mining Research",
+      "funding": null,
+      "sample_publications": [
+        "Mixture-of-Supernets: Improving Weight-Sharing Supernet Training with Architecture-Routed Mixture-of-Experts (2024, Findings of ACL)",
+        "LLM Performance Predictors are good initializers for Architecture Search (2024, arXiv)",
+        "DetoxLLM: A Framework for Detoxification with Explanations (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('laks [AT]this department[DOT]this university[DOT]this country'). Strong recent work on making LLMs efficient.",
+      "sources": [
+        "https://www.cs.ubc.ca/~laks/",
+        "https://aclanthology.org/people/laks-v-s-lakshmanan/",
+        "https://nlp.cs.ubc.ca/people"
+      ]
+    },
+    {
+      "name": "Kelsey Allen",
+      "department": "Department of Computer Science, Department of Psychology (Joint)",
+      "research_focus": "Cognitive AI, Vision-Language Foundation Models, World Modeling, Robotics, Embodied AI",
+      "email": "krallen@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://k-r-allen.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UBC Perception and Cognition Lab / Vector Institute Affiliate",
+      "funding": "CIFAR Global Scholar (2026-2028)",
+      "sample_publications": [
+        "Using games to understand the mind (2024, Nature Human Behavior)",
+        "Neural assets: 3d-aware multi-object scene synthesis with image diffusion models (2024, Unknown Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Cross-disciplinary focus between cognitive science and ML/Robotics. Vector Institute member.",
+      "sources": [
+        "https://k-r-allen.github.io/",
+        "https://psych.ubc.ca/profile/kelsey-allen/",
+        "https://vectorinstitute.ai/team/kelsey-allen/"
+      ]
+    },
+    {
+      "name": "Xin Tang",
+      "department": "Department of Computer Science, Michael Smith Laboratories",
+      "research_focus": "Biological LLMs, Computational Cell Biology, Single-cell neurobiology, Explainable AI",
+      "email": "xin.tang@msl.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tangxinlab.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting researchers at all levels.",
+      "lab_or_projects": "Tang Lab",
+      "funding": "Canada Research Chair (Tier II); CFI JELF (John R. Evans Leaders Fund) ($240k)",
+      "sample_publications": [
+        "Biophysics in tumor growth and progression: from single mechano-sensitive molecules to mechanomedicine (2023, Oncogene)",
+        "Human cancer cells generate spontaneous calcium transients and intercellular waves that modulate tumor growth (2022, Biomaterials)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also reachable at xtang19@cs.ubc.ca. Research explicitly integrates Biological LLMs into cell biology.",
+      "sources": [
+        "https://tangxinlab.org/people",
+        "https://www.msl.ubc.ca/people/dr-xin-tang/",
+        "https://caida.ubc.ca/faculty-members-caida"
+      ]
+    },
+    {
+      "name": "Serena Wang",
+      "department": "Department of Computer Science",
+      "research_focus": "Societal impacts of Machine Learning, LLM Evaluation Processes, Algorithmic Game Theory, ML Fairness",
+      "email": "serenalw@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://serenalwang.com/research",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair (Amii)",
+      "sample_publications": [
+        "Metritocracy: Representative Metrics for Lite Benchmarks (2025, NeurIPS)",
+        "Robust AI Evaluation through Maximal Lotteries (2026, Working paper)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming CS faculty in 2026. Highly active in ML metrics and societal impact/evaluation.",
+      "sources": [
+        "https://www.cs.ubc.ca/people/serena-wang",
+        "https://serenalwang.com/research",
+        "https://www.cs.ubc.ca/news/2026/05/cifar-ai-chairs-global-scholar"
+      ]
+    },
+    {
+      "name": "Geoff Pleiss",
+      "department": "Department of Statistics",
+      "research_focus": "Uncertainty Quantification, Bayesian Optimization, Probabilistic Modeling, Deep Learning",
+      "email": "geoff.pleiss@stat.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://geoffpleiss.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AIM-SI Cluster (AI Methods for Scientific Impact)",
+      "funding": "Canada CIFAR AI Chair (Vector Institute)",
+      "sample_publications": [
+        "Ensembles in the Age of Overparameterization: Promises and Pathologies (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate member of CS. Integral to AIM-SI cluster.",
+      "sources": [
+        "https://geoffpleiss.com/",
+        "https://vectorinstitute.ai/team/geoff-pleiss/",
+        "https://www.cs.ubc.ca/people/geoff-pleiss"
+      ]
+    },
+    {
+      "name": "Saifuddin Syed",
+      "department": "Department of Statistics",
+      "research_focus": "Generative AI, Scalable Bayesian Inference, Generative Modelling, Annealing Algorithms",
+      "email": "saif.syed@stat.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.saifsyed.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Saifuddin-Syed",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting MSc and PhD students with very strong mathematical and programming ability. Email with CV and brief description.",
+      "lab_or_projects": "AIM-SI Cluster (AI Methods for Scientific Impact)",
+      "funding": null,
+      "sample_publications": [
+        "CREPE: Controlling Diffusion with Replica Exchange (2025, Preprint)",
+        "CREPE and APT accepted at ICLR 2026 (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UBC Statistics in Sept 2025. Strong generative modeling focus.",
+      "sources": [
+        "https://www.saifsyed.com/",
+        "https://www.stat.ubc.ca/news/dr-saifuddin-syed-joins-ubc-statistics-assistant-professor",
+        "https://www.stat.ubc.ca/users/saifuddin-syed"
+      ]
+    },
+    {
+      "name": "Raymond Ng",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Text Mining, Health Informatics, Data Mining",
+      "email": "rng@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.ubc.ca/people/raymond-ng",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science Institute (Director) / UBC NLP Lab",
+      "funding": "Canadian Research Chair on Data Science and Analytics",
+      "sample_publications": [
+        "NLP for conversations: Sentiment, summarization, and group dynamics (2018, Unknown Venue)",
+        "Discourse processing and its applications in text mining (2018, Unknown Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Heavy focus on bioinformatics, but retains listed interest and historical ties to the NLP group.",
+      "sources": [
+        "https://www.cs.ubc.ca/people/raymond-ng",
+        "https://datascienceandhealth.ubc.ca/people/raymond-ng",
+        "https://caida.ubc.ca/faculty-members-caida"
+      ]
+    },
+    {
+      "name": "Gabriel Murray",
+      "department": "Department of Computer Science (Affiliate)",
+      "research_focus": "Natural Language Processing, Computational Social Science, Conversational Data Summarization, Sentiment Detection",
+      "email": "gabrielm@cs.ubc.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gabrielmurray.ca/",
+      "google_scholar": "https://scholar.google.es/citations?user=8dzFxBkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSERC Discovery grant",
+      "sample_publications": [
+        "Extractive summarization of meeting recordings (2005, Interspeech)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Primary appointment is at University of the Fraser Valley (UFV); holds Affiliate status at UBC.",
+      "sources": [
+        "https://www.cs.ubc.ca/people/gabriel-murray",
+        "https://gabrielmurray.ca/",
+        "https://nlp.cs.ubc.ca/people"
+      ]
+    }
+  ]
+}

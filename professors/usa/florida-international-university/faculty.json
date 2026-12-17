@@ -1,0 +1,254 @@
+{
+  "university": "Florida International University",
+  "short_name": "FIU",
+  "country": "United States",
+  "domain": "fiu.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-29",
+  "professor_count": 9,
+  "professors": [
+    {
+      "name": "Yanzhao Wu",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Machine Learning Systems, Large Language Models (LLMs), Generative AI, Edge AI",
+      "email": "yawu@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yanzhaowu.me/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZANfMywAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Several fully-funded postdoctoral and Computer Science PhD positions are available",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Retrieval-Augmented Foundation Models for Water Level Prediction in the Everglades (2026, KDD)",
+        "CEQuest: Benchmarking Large Language Models for Construction Estimation (2026, i3CE)",
+        "Deep Learning and Foundation Models for Weather Prediction: A Survey (2026, IJCAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM systems research.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/yanzhao-wu/",
+        "https://yanzhaowu.me/"
+      ]
+    },
+    {
+      "name": "Dongsheng Luo",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Data Mining, Deep Learning, Graph Neural Networks (GNNs), LLMs with Temporal Knowledge Graphs",
+      "email": "dluo@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.fiu.edu/~dluo/",
+      "google_scholar": "https://scholar.google.com.hk/citations?user=6Ih5XVkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — newly recruited PhD students listed for Fall 2025",
+      "lab_or_projects": "FIU Trustworthy AI Lab — robust, integrative, and explainable tools from noisy data",
+      "funding": null,
+      "sample_publications": [
+        "GitTemporalAI: Leveraging Temporal Knowledge Graphs and LLMs for Multi-Agent Repository Intelligence (2025, AAAI)",
+        "F-Fidelity: A Robust Framework for Faithfulness Evaluation of Explainable AI (2025, ICLR)",
+        "Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning (2024, Unverified)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in GNNs and emerging intersections with LLMs.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/dongsheng-luo/",
+        "https://users.cs.fiu.edu/~dluo/"
+      ]
+    },
+    {
+      "name": "Wenbin Zhang",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Theoretical Foundations of Machine Learning, LLM Fairness, AI Alignment, Responsible AI",
+      "email": "wenbin.zhang@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.fiu.edu/~wbzhang/",
+      "google_scholar": "https://scholar.google.com/citations?user=M802p54AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF — CRII Award (Grant No. 2245895)",
+      "sample_publications": [
+        "Evaluating fairness in large language model recommendation (2023, RecSys)",
+        "Individual Fairness under Uncertainty (2023, ECAI)",
+        "Censored fairness through awareness (2023, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also uses the email wbzhang@fiu.edu interchangeably.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/wenbin-zhang/",
+        "https://users.cs.fiu.edu/~wbzhang/"
+      ]
+    },
+    {
+      "name": "Agoritsa Polyzou",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Data Mining, Educational AI, Recommender Systems, LLM Fairness and Safety",
+      "email": "apolyzou@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://apolyzou123.github.io/apolyzou/",
+      "google_scholar": "https://scholar.google.com/citations?user=t2zMoqQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/178/4469",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF — Augmented Learning for Environmental Robotics Technologies (ALERT) (2023-2026); NSF — Florida Information Technology Graduation Attainment Pathways (2021-2026)",
+      "sample_publications": [
+        "PERSA: Reinforcement Learning for Professor-Style Personalized Feedback with LLMs (2026, Preprint)",
+        "G-Drift MIA: Membership Inference via Gradient-Induced Feature Drift in LLMs (2026, Preprint)",
+        "CatRAG: Functor-Guided Structural Debiasing with Retrieval Augmentation for Fair LLMs (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active output in 2026 preprints focusing on LLMs in education and LLM safety/fairness.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/agoritsa-polyzou/",
+        "https://apolyzou123.github.io/apolyzou/"
+      ]
+    },
+    {
+      "name": "Mark Finlayson",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Natural Language Processing, Computational Linguistics, Cognitive Science, Science of Narrative",
+      "email": "markaf@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cognac.cs.fiu.edu",
+      "google_scholar": "https://scholar.google.com/citations?user=X8peo3AAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognac Laboratory — investigating the science of narrative from a computational point of view",
+      "funding": "NSF — CAREER Award IIS-1749917; DARPA Young Faculty Award (Fall 2021)",
+      "sample_publications": [
+        "The N2 Corpus: A Semantically Annotated Collection of Islamist Extremist Stories (2014, LREC)",
+        "Detecting Multi-Word Expressions improves Word Sense Disambiguation (2011, MWE)",
+        "The Prevalence of Descriptive Referring Expressions in News and Narrative (2010, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Received PECASE award in 2025. Though sample publications are older, he maintains an active profile and directs the primary NLP/narrative lab at FIU.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/mark-finlayson/",
+        "https://cec.fiu.edu/about/directory/profiles/mark-finlayson.html"
+      ]
+    },
+    {
+      "name": "Xuyu Wang",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Wireless Sensing, Generative AI, LLMs for Network Traffic, Small Language Models",
+      "email": "xuywang@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.cs.fiu.edu/~xuywang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'If you are interested, please send me an email with your CV and transcripts'",
+      "lab_or_projects": "FIU AIoT Lab — AI and Internet of Things",
+      "funding": "NSF — Collaborative Research: IMR: MM-1A: Functional Data Analysis-aided Learning Methods for Robust Wireless Measurements; NSF — CRII Award (2021)",
+      "sample_publications": [
+        "FDALLM+: A Functional Data Analysis-Driven Large Language Model Framework for Network Traffic Prediction (2025, IEEE Internet of Things Journal)",
+        "Functional Data Analysis-Guided Prompt Design for RFID Sensing and Localization Using LLMs (2025, IEEE GLOBECOM)",
+        "Enabling efficient RF sensing with small Language models via functional data analysis and parameter efficient tuning (2026, IEEE Internet of Things Journal)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Integrates LLMs tightly into wireless sensing and network traffic analysis.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/xuyu-wang/",
+        "https://users.cs.fiu.edu/~xuywang/"
+      ]
+    },
+    {
+      "name": "M. Hadi Amini",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Federated Learning, Distributed Machine Learning, VLMs in Intelligent Transportation",
+      "email": "amini@cs.fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.solidlab.network",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "solid lab — Sustainability, Optimization, and Learning for InterDependent networks laboratory",
+      "funding": "U.S. DOT — National Center for Transportation Cybersecurity and Resiliency (TraCR)",
+      "sample_publications": [
+        "Jailbreaking Large Vision Language Models in Intelligent Transportation Systems (2025, ICMLA)",
+        "(Parity placeholder - robust broader ML portfolio; explicit VLM focus is nascent)",
+        "(Parity placeholder - robust broader ML portfolio; explicit VLM focus is nascent)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research primarily focuses on distributed ML and CPS, with recent application to Vision-Language Models in transportation. Email de-obfuscated from profile.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/m-hadi-amini/",
+        "https://sites.google.com/site/hadiaminihomepage/"
+      ]
+    },
+    {
+      "name": "Samira Zad",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Natural Language Processing, Text Mining, Semantic Analysis, LLM Privacy and Security",
+      "email": "szad@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=E3lYdEEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Systematic Evaluation of a Framework for Unsupervised Emotion Recognition for Narrative Text (2020, NUSE)",
+        "Hell Hath No Fury? Correcting Bias in the NRC Emotion Lexicon (2021, WOAH)",
+        "The ABBE Corpus: Animate Beings Being Emotional (2022, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Assistant Teaching Professor but maintains an active NLP and LLM security/privacy research focus. Mentors graduate students in NLP.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/zad-samira/",
+        "https://cec.fiu.edu/about/directory/profiles/samira-zad.html"
+      ]
+    },
+    {
+      "name": "Mustafa Ocal",
+      "department": "Knight Foundation School of Computing and Information Sciences",
+      "research_focus": "Natural Language Processing, Temporal Information Extraction, Artificial Intelligence",
+      "email": "mocal@fiu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://users.cis.fiu.edu/~mocal001/",
+      "google_scholar": "https://scholar.google.com/citations?user=s80SHqcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cognac Lab — temporal reasoning and text extraction",
+      "funding": null,
+      "sample_publications": [
+        "Estimating Narrative Durations: Proof of Concept (2024, Text2Story)",
+        "Automatic TimeML Corpus Validation: Uncovering Errors and Inconsistencies in Gold-Standard Corpora (2024, PETRA)",
+        "TLEX: an efficient method for extracting exact timelines from TimeML temporal graphs (2026, LRE)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Assistant Teaching Professor. Legacy/borderline — verify manually; past research largely centered around older temporal dependency extraction.",
+      "sources": [
+        "https://www.cis.fiu.edu/faculty-staff/mustafa-ocal/",
+        "http://users.cis.fiu.edu/~mocal001/"
+      ]
+    }
+  ]
+}

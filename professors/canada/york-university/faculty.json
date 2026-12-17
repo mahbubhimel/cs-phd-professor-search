@@ -1,0 +1,606 @@
+{
+  "university": "York University",
+  "short_name": "York",
+  "country": "Canada",
+  "domain": "yorku.ca",
+  "collected": "2026-07-02",
+  "professor_count": 23,
+  "professors": [
+    {
+      "name": "Ines Arous",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Human-centered NLP, LLMs, human feedback in LLMs, Generative AI",
+      "email": "inesar@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://inesarous.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=RWXHLa8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings listed on personal page",
+      "lab_or_projects": "ARIN research lab — human-centered NLP that is explainable and effective",
+      "funding": null,
+      "sample_publications": [
+        "Partial Perspectives: How LLMs Handle Logically Inconsistent Knowledge in Reasoning Tasks (2025, COLM)",
+        "GLIMPSE: Pragmatically Informative Multi-Document Summarization for Scholarly Reviews (2024, ACL)",
+        "Marta: Leveraging human rationales for explainable text classification (2021, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Previously postdoc at Mila. Publications include Tier A venues such as AAAI (2021) and ACL (2024).",
+      "sources": [
+        "https://discover.academics.yorku.ca/Ines.Arous",
+        "https://inesarous.github.io/"
+      ]
+    },
+    {
+      "name": "Song Wang",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "LLM reliability, AI agent reliability, LLM-based Software Engineering, LLM reasoning",
+      "email": "wangsong@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eecs.yorku.ca/~wangsong/",
+      "google_scholar": "https://scholar.google.com/citations?user=gzyZhcgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/2030-se-2025/songwang",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I have several cool projects, and I am looking for hard-working students to drive them! Email me",
+      "lab_or_projects": "AI Agent Reliability, Safety, and Security; LLM-based Software Engineering",
+      "funding": null,
+      "sample_publications": [
+        "Demystifying Errors in LLM Reasoning Traces: An Empirical Study of Code Execution Simulation (2026, TOSEM)",
+        "ClarifyGPT: Empowering LLM-based Code Generation with Intention Clarification (2024, FSE)",
+        "SWE-Bench+: Enhanced LLM Coding Benchmark (2026, AIware)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Published in highly competitive venues including FSE (2024, 2026) and TOSEM (2026). General Co-Chair for ICSME 2027.",
+      "sources": [
+        "https://www.eecs.yorku.ca/~wangsong/",
+        "https://lassonde.yorku.ca/users/wangsong"
+      ]
+    },
+    {
+      "name": "Enamul Hoque (Prince)",
+      "department": "School of Information Technology",
+      "research_focus": "NLP + HCI, Multimodal LLMs, natural language interfaces for visualizations, agentic frameworks",
+      "email": "enamulh@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.yorku.ca/enamulh/",
+      "google_scholar": "https://scholar.google.com/citations?user=NySeLFcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Please consult my research Lab's website for our active projects and openings",
+      "lab_or_projects": "Intelligent Visualization Lab — multimodal AI and data analytics",
+      "funding": "NSERC + CFI + NRC — Towards inclusive and accessible data visualizations and analytics",
+      "sample_publications": [
+        "Multimodal and conversational agents that perform dialogue-driven reasoning (2026, EACL Tutorial)",
+        "Advances in multimodal large language models (LLMs) and agentic frameworks (2024, Internal grant)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "School of IT is an eligible CS-adjacent department. Secures extensive national funding via NSERC, CFI, and NRC.",
+      "sources": [
+        "https://www.yorku.ca/enamulh/",
+        "https://www.yorku.ca/dighr/person/enamul-hoque-prince/"
+      ]
+    },
+    {
+      "name": "Xiangji (Jimmy) Huang",
+      "department": "School of Information Technology",
+      "research_focus": "Information Retrieval, NLP, Retrieval-Augmented Generation (RAG), LLM Evaluation",
+      "email": "jhuang@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.hk/citations?user=EBeIYOwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Task-oriented and context-sensitive information retrieval (conversational search, ChatGPT, BERT)",
+      "funding": "NSERC Discovery Grant",
+      "sample_publications": [
+        "A Systematic Survey and Critical Review on Evaluating Large Language Models (2024, EMNLP)",
+        "A Survey on Retrieval-Augmented Text Generation for Large Language Models (2024, ACM Computing Surveys)",
+        "A comprehensive evaluation of large Language models on benchmark biomedical text processing tasks (2024, Comput Biol Med)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Tier 1 York Research Chair with prominent publications in EMNLP and ACM Computing Surveys. Served as General Conference Chair for ACM SIGIR 2020.",
+      "sources": [
+        "https://orcid.org/0000-0003-1292-1491",
+        "https://pubmed.ncbi.nlm.nih.gov/38447502/"
+      ]
+    },
+    {
+      "name": "Hadi Hemmati",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "AI for Software Engineering, Large Language Models for Code, Coding Agents, Trustworthy AI",
+      "email": "hemmati@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lassonde.yorku.ca/users/hhemmati",
+      "google_scholar": "https://scholar.google.com/citations?user=TznXpSIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/92/4860",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Accepting domestic and visa Master's and PhD students for Automated software engineering using AI (LLMs) and Trustworthy AI",
+      "lab_or_projects": "Trustworthy AI and Automated Software Engineering",
+      "funding": null,
+      "sample_publications": [
+        "Prompt Engineering or Fine-Tuning: An Empirical Assessment of LLMs for Code (2025, MSR)",
+        "LLM-Based Program Slicing (2024, arXiv/FSE)",
+        "Assessing Evaluation Metrics for Neural Test Oracle Generation (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Jointly affiliated as Research Scientist at Google Research with a robust publication record in top-tier software engineering venues (ICSE, FSE, MSR).",
+      "sources": [
+        "https://lassonde.yorku.ca/users/hhemmati",
+        "https://2025.msrconf.org/profile/hadihemmati"
+      ]
+    },
+    {
+      "name": "Hung Viet Pham",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Software testing, ML reliability, LLM-based program repair, Benchmarking LLMs",
+      "email": "hvpham@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hvpham.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=26p4-74AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reliability of machine learning and deep learning systems",
+      "funding": null,
+      "sample_publications": [
+        "Engineering Pitfalls in AI Coding Tools: An Empirical Study of Bugs in Claude Code, Codex, and Gemini CLI (2026, FSE)",
+        "SecVulEval: Context-Aware Benchmarking of LLMs for Vulnerability Detection (2026, AIware)",
+        "On the Role of Fault Localization Context for LLM-Based Program Repair (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active publisher in absolute top-tier venues (FSE, ICSE, AAAI) regarding the intersection of LLMs and software engineering reliability.",
+      "sources": [
+        "https://hvpham.github.io/",
+        "https://2026.aiwareconf.org/profile/hungvietpham"
+      ]
+    },
+    {
+      "name": "Gias Uddin",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "AI-assisted Software Engineering, LLMs for Code, LLM confidence and Metamorphic Relations",
+      "email": "guddin@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://giasuddin.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Usable Developer and Data Science Products",
+      "funding": null,
+      "sample_publications": [
+        "An Empirical Study of Issues in Large Language Model Training Systems (2025, FSE)",
+        "Evaluating LLM confidence for text classification using Metamorphic Relations (2025, arXiv)",
+        "Generating and repairing loop invariants using Large Language Models (2025, preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily at the intersection of HCI, SE, and NLP/LLMs, publishing in elite venues like FSE.",
+      "sources": [
+        "https://lassonde.yorku.ca/users/guddin",
+        "https://chatpaper.com/paper/207927"
+      ]
+    },
+    {
+      "name": "Laleh Seyyed-Kalantari",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "AI fairness, LLM fairness, Generative AI, Medical NLP, Foundation models",
+      "email": "lsk@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://responsibleai.eecs.yorku.ca/About.html",
+      "google_scholar": "https://scholar.google.pt/citations?user=yE4NJFoAAAAJ&hl=ja",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Responsible AI Lab — fairness of AI in medical imaging and large language models",
+      "funding": "Google Research Scholar Award (2024)",
+      "sample_publications": [
+        "Responsible Language Models (ReLM 2024) workshop (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at the Vector Institute; recently organized the AAAI Responsible Language Models (ReLM) workshop.",
+      "sources": [
+        "https://lassonde.yorku.ca/users/lskalantari",
+        "https://responsibleai.eecs.yorku.ca/About.html"
+      ]
+    },
+    {
+      "name": "Divya Sharma",
+      "department": "Department of Mathematics and Statistics / Public Health",
+      "research_focus": "GenAI in healthcare, Agentic AI, Medical NLP, LLM fairness in precision medicine",
+      "email": "divya03@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://divya-sharma-york.github.io/",
+      "google_scholar": "https://scholar.google.ca/citations?hl=en&user=vc73OAkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings on lab site",
+      "lab_or_projects": "IMPACT-AI Lab — integrating generative and multimodal modeling with clinical insight",
+      "funding": "Petro-Canada Emerging Innovator Award (2025); NFRF-Exploration Grant (2025) for generative AI in cancer research",
+      "sample_publications": [
+        "Agentic AI multi-agent systems reflecting clinical decision-making (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department is strictly eligible as research is highly ML/AI-facing. Cross-appointed at UHN/Toronto, focusing exclusively on operational Generative AI in healthcare.",
+      "sources": [
+        "https://www.yorku.ca/science/profiles/faculty/divya-sharma/",
+        "https://divya-sharma-york.github.io/"
+      ]
+    },
+    {
+      "name": "Jarek Szlichta",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Responsible Data Science, RAG, LLM Agents",
+      "email": "szlichta@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.yorku.ca/lassonde/lab/data-and-ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=LKV_hJIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data & AI Lab — Responsible AI, large-scale machine learning",
+      "funding": "NSERC, MITACS, IBM, AT&T",
+      "sample_publications": [
+        "LADYBUG: an LLM Agent DeBUGger for data-driven applications (2025, EDBT)",
+        "RUBEN: Rule-Based Explanations for Retrieval-Augmented LLM Systems (2026, ICDE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IBM CAS Faculty Fellow with strong Tier A publications in leading database and data-engineering venues (EDBT, ICDE).",
+      "sources": [
+        "https://lassonde.yorku.ca/users/jszlichta",
+        "https://openproceedings.org/2025/conf/edbt/paper-313.pdf"
+      ]
+    },
+    {
+      "name": "Alvine Boaye Belle",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "GenAI, NLP, System assurance via LLMs",
+      "email": "alvine.belle@lassonde.yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lassonde.yorku.ca/users/alvinebelle",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/esem-2024/alvineboayebelle",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "DARE! research group — intersection of generative AI, safety assurance, and autonomous systems",
+      "funding": "York Black Research Seed Fund — LLM-based approach to build human trust in ML-enabled autonomous driving; Mitacs; IDRC",
+      "sample_publications": [
+        "LLM-Based Program Slicing (2024, arXiv/FSE)",
+        "Automatic Instantiation of Assurance Cases from Patterns Using Large Language Models (2024, Preprint)",
+        "On the use of large language models to automatically generate software models (2023, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on both NLP and ML safety paradigms using LLMs, publishing widely in ACM Computing Surveys.",
+      "sources": [
+        "https://lassonde.yorku.ca/users/alvinebelle",
+        "https://arxiv.org/html/2409.12369v1"
+      ]
+    },
+    {
+      "name": "Gene Cheung",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Efficient LLMs, Graph Signal Processing",
+      "email": "genec@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.academics.yorku.ca/Gene.Cheung",
+      "google_scholar": "https://scholar.google.cat/citations?user=K4bCJYcAAAAJ&hl=de",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Miniaturizing deep learning transformer models to lower training/operation costs of LLMs",
+      "funding": "Manulife Partnership for building advanced AI solutions with low energy consumption; NSERC DAS",
+      "sample_publications": [
+        "Interpretable and lightweight transformer-like neural networks (2025, GSP Workshop)",
+        "Graph Signal Processing and Advanced NLP for dynamic knowledge graphs using LLMs (2025, GSP Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Tier-2 York Research Chair (2023-2028). Research highly focused on the foundational efficiency architecture of LLMs and graph signal processing.",
+      "sources": [
+        "https://www.yorku.ca/yfile/2026/02/06/york-prof-innovating-smaller-faster-and-more-sustainable-ai/",
+        "https://gsp2025.github.io/schedule/"
+      ]
+    },
+    {
+      "name": "Shweta Mahajan",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Diffusion models, Vision-Language Models",
+      "email": "shwemaha@yorku.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://lassonde.yorku.ca/users/shwemaha",
+      "website": "https://s-mahajan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=DUKzkPMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Deep generative models for multimodal representation learning",
+      "funding": null,
+      "sample_publications": [
+        "Attention Guided Alignment in Efficient Vision-Language Models (2025, NeurIPS Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Vector Institute Faculty Affiliate. Strong VLM/Multimodal background publishing in Tier A NeurIPS workshops.",
+      "sources": [
+        "https://s-mahajan.github.io/",
+        "https://lassonde.yorku.ca/users/shwemaha"
+      ]
+    },
+    {
+      "name": "Emily Kuang",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Human-AI Collaboration, GenAI, Assistive tech",
+      "email": "ekuang@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://emilykuang.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Read Prospective page",
+      "lab_or_projects": "COCOA (CO-Designing COllaborations with AI) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Human-AI Collaborative Tools (2024, CHI Best Paper Honorable Mention)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on the human-computer interaction (HCI) side of Generative AI, publishing in top-tier ACM CHI.",
+      "sources": [
+        "https://emilykuang.github.io/",
+        "https://lassonde.yorku.ca/eecs/faculty/"
+      ]
+    },
+    {
+      "name": "Manos Papagelis",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "NLP, Transformer architectures, Data Mining",
+      "email": "papaggel@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.academics.yorku.ca/Manos.Papagelis",
+      "google_scholar": "https://scholar.google.com/citations?user=1WtE__IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Mining Lab — Graph mining and natural language processing",
+      "funding": "OMNI-RÉUNIs project grant",
+      "sample_publications": [
+        "Trajectory Prediction Learning Using Transformer Architectures (2025, arXiv)",
+        "Signal Detection from Social Media utilizing NLP techniques like BERT (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "NLP methodologies are heavily applied for complex data mining and disease surveillance frameworks.",
+      "sources": [
+        "https://discover.academics.yorku.ca/Manos.Papagelis",
+        "https://omni-reunis.ca/layout/right-sidebar/"
+      ]
+    },
+    {
+      "name": "Aijun An",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "NLP, Neural Question Generation",
+      "email": "aan@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.yorku.ca/~aan/",
+      "google_scholar": "https://scholar.google.com/citations?user=SzRPvicAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Knowledge-based Neural Question Generation from Text; Automatic Question Generation from Automotive Manuals for Conversational Systems",
+      "funding": "NSERC Alliance grant; OCI TalentEdge grant",
+      "sample_publications": [
+        "Knowledge-based Neural Question Generation from Text"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Tier 1 York Research Chair holding significant NSERC Alliance grants.",
+      "sources": [
+        "http://www.cse.yorku.ca/~aan/",
+        "https://lassonde.yorku.ca/users/aan"
+      ]
+    },
+    {
+      "name": "Hina Tabassum",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "LLMs for vehicular networks/autonomous driving",
+      "email": "hinat@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lassonde.yorku.ca/users/hina",
+      "google_scholar": "https://scholar.google.com/citations?user=WAljqloAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Hina-Tabassum-3",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NGWN research lab",
+      "funding": "NSERC Discovery Grant (2025-2030); York Research Chair",
+      "sample_publications": [
+        "Hybrid LLM-DDQN Based Joint Optimization of V2I Communication and Autonomous Driving (2025)",
+        "Hierarchical and Collaborative LLM-Based Control for Multi-UAV Motion and Communication (2025, ICML Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Represents a critical applied-LLM domain intersection. Holds significant NSERC Discovery Grants and a York Research Chair (2023-2028).",
+      "sources": [
+        "https://lassonde.yorku.ca/users/hina",
+        "https://arxiv.org/html/2411.04136v1"
+      ]
+    },
+    {
+      "name": "Maleknaz Nayebi",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "VLM for Software Engineering",
+      "email": "mnayebi@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.maleknazn.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=uSWqDhwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/fse-2025/maleknaznayebi1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software analytics and empirical SE",
+      "funding": "DEEL Collaborative Research and Development Grants",
+      "sample_publications": [
+        "Do multimodal LLMs understand programming screenshots? Inferring questions and extracting relevant content (2026, Empirical Software Engineering)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Designated as an IVADO data science institute professor.",
+      "sources": [
+        "https://lassonde.yorku.ca/users/mnayebi",
+        "https://scholar.google.com/citations?user=XAfPk3sAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Suprakash Datta",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Multimodal LLMs for programming screenshots",
+      "email": "datta@cs.yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cse.yorku.ca/~datta/",
+      "google_scholar": "https://scholar.google.com/citations?user=oh1TpjoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Do multimodal LLMs understand programming screenshots? Inferring questions and extracting relevant content (2026, Empirical Software Engineering)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Concurrently serves as Associate Dean Academic and Students.",
+      "sources": [
+        "http://www.cse.yorku.ca/~datta/",
+        "https://www.researchgate.net/profile/Suprakash_Datta/2"
+      ]
+    },
+    {
+      "name": "Konstantinos Derpanis",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Generative NVS, Visual Inference Scaling",
+      "email": "kosta@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lassonde.yorku.ca/users/kosta",
+      "google_scholar": "https://scholar.google.com/citations?user=OB6vAtkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/scientific-contributions/Konstantinos-G-Derpanis-37751550",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer vision and Generative novel view synthesis",
+      "funding": null,
+      "sample_publications": [
+        "Adaptive Visual Inference Scaling (AVIS) (2024, CVPR)",
+        "Recent neural 3D scene representations and Generative NVS models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at Vector Institute with dominant publications in leading computer vision venues (e.g., CVPR).",
+      "sources": [
+        "https://lassonde.yorku.ca/users/kosta",
+        "https://vectorinstitute.ai/team/konstantinos-derpanis/"
+      ]
+    },
+    {
+      "name": "Marcus Brubaker",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Generative models, Computer Vision",
+      "email": "marcus.brubaker@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://discover.academics.yorku.ca/Marcus.Brubaker",
+      "google_scholar": "https://scholar.google.com/citations?user=x2wyjkAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative modelling",
+      "funding": null,
+      "sample_publications": [
+        "Generative modelling, 3d reconstruction (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "High-profile Faculty Member of the Vector Institute and formerly the Research Director of Borealis AI (RBC).",
+      "sources": [
+        "https://discover.academics.yorku.ca/Marcus.Brubaker",
+        "https://vectorinstitute.ai/team/marcus-brubaker/"
+      ]
+    },
+    {
+      "name": "Hui Jiang",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Speech/NLP, Named Entity Recognition",
+      "email": "hj@eecs.yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://incml.github.io/huijiang/",
+      "google_scholar": "https://scholar.google.com/citations?user=lQi05ZkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Email directly",
+      "lab_or_projects": "NCML Lab — neural models for machine learning, speech and language processing",
+      "funding": null,
+      "sample_publications": [
+        "Machine Learning Fundamentals (2021, Cambridge Univ Press)",
+        "Effective Context and Fragment Feature Usage for Named Entity Recognition (2019, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline profile — verify manually to ensure current alignment with modern GenAI architectures.",
+      "sources": [
+        "https://incml.github.io/huijiang/",
+        "https://lassonde.yorku.ca/users/hj"
+      ]
+    },
+    {
+      "name": "Vassilios Tzerpos",
+      "department": "Department of Electrical Engineering and Computer Science",
+      "research_focus": "Deepfakes, Synthetic speech detection",
+      "email": "bil@yorku.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bil.eecs.yorku.ca/wp-content/uploads/2018/05/cv.pdf",
+      "google_scholar": "https://scholar.google.com/citations?user=YGy4F6oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "FoR Dataset for evaluating Deep-learning speech synthesizers",
+      "funding": null,
+      "sample_publications": [
+        "FoR: A Dataset for Synthetic Speech Detection (2020)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Legacy/borderline — verify manually. Relevant primarily to deepfake detection logic rather than core LLM model creation.",
+      "sources": [
+        "https://bil.eecs.yorku.ca/wp-content/uploads/2020/01/FoR-Dataset_RR_VT_final.pdf",
+        "https://www.researchgate.net/scientific-contributions/Vassilios-Tzerpos-35598687"
+      ]
+    }
+  ]
+}

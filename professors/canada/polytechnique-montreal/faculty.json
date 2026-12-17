@@ -1,0 +1,524 @@
+{
+  "university": "Polytechnique Montréal",
+  "short_name": "Polytechnique",
+  "country": "Canada",
+  "domain": "polymtl.ca",
+  "collected": "2026-07-02",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Christopher J. Pal",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Natural language processing, large language models (LLMs), deep learning, generative models, multimodal VLM (Vision-Language Model)",
+      "email": "christopher.pal@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/christopher-pal",
+      "google_scholar": "https://scholar.google.com/citations?user=1ScWJOoAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/12/3218",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI Safety and Alignment group (IVADO) — Co-lead",
+      "funding": "Canada CIFAR AI Chair (Mila); ServiceNow Research",
+      "sample_publications": [
+        "LitLLMs, LLMs for Literature Review: Are we there yet? (2025, TMLR)",
+        "GeoCoder: Solving Geometry Problems by Generating Modular Code through Vision-Language Models (2025, NAACL Findings)",
+        "Measuring Systematic Generalization in Neural Proof Generation with Transformers (2020, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Core Faculty member. Distinguished Scientist at ServiceNow Research. Highly cited researcher in core NLP/LLM areas.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/pal-christopher-j",
+        "https://sites.google.com/view/christopher-pal",
+        "https://simons.berkeley.edu/people/christopher-pal"
+      ]
+    },
+    {
+      "name": "Sarath Chandar (Sarath Chandar Anbil Parthipan)",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Lifelong/Continual Learning, Natural Language Processing, Reinforcement Learning, Large Language Models",
+      "email": "sarath-chandar.anbil-parthipan@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sarathchandar.in/",
+      "google_scholar": "https://scholar.google.com/citations?user=yxWtZLAAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/45/8542",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Chandar Research Lab (CRL) — Director",
+      "funding": "Canada CIFAR AI Chair; Canada Research Chair in Lifelong Machine Learning",
+      "sample_publications": [
+        "Investigating the Multilingual Calibration Effects of Language Model Instruction Tuning (2026, EACL)",
+        "Neural Coherence : Find higher performance to out-of-distribution tasks from few samples (2025, CoRR)",
+        "Self-Influence Guided Data Reweighting for Language Model Pre-training (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Core Faculty member. Frequently publishes in top ML/NLP venues.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/anbil-parthipan-sarath-chandar",
+        "https://sarathchandar.in/"
+      ]
+    },
+    {
+      "name": "Matthew J. Kusner",
+      "department": "Department of Computer and Software Engineering",
+      "research_focus": "Foundations of ML in society, LLM safety, language model auditing, algorithmic bias, AI policy",
+      "email": "matthew-joseph.kusner@polymtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.polymtl.ca/expertises/en/kusner-matt-j",
+      "website": "https://mkusner.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Matt_J._Kusner2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine learning evaluation and machine learning for society",
+      "funding": "Canada CIFAR AI Chair (Mila)",
+      "sample_publications": [
+        "An Auditing Test to Detect Behavioral Shift in Language Models (2024, NeurIPS)",
+        "Agentic Uncertainty Reveals Agentic Overconfidence (2024, ICML)",
+        "When Can Proxies Improve the Sample Complexity of Preference Learning? (2025, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Core Academic Member. Appointed Canada CIFAR AI Chair in Dec 2025.",
+      "sources": [
+        "https://mkusner.github.io/",
+        "https://mila.quebec/en/directory/matt-kusner"
+      ]
+    },
+    {
+      "name": "Amine Mhedhbi",
+      "department": "Department of Computer and Software Engineering",
+      "research_focus": "Database systems, infrastructure for AI, integrating Large Language Models and RAG (Retrieval-Augmented Generation) into database systems, Text-to-SQL",
+      "email": "amine.mhedhbi@polymtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.polymtl.ca/expertises/en/mhedhbi-amine",
+      "website": "https://amine.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Amine-Mhedhbi/26391899",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data management and systems software lab",
+      "funding": "FRQ-IVADO Research Chair in AI; NSERC Discovery Grant",
+      "sample_publications": [
+        "Beyond Quacking: Deep Integration of Language Models and RAG into DuckDB (2025)",
+        "SQLMorph: Query Mutation and Fine-Grained Metrics for Text-to-SQL Evaluation (2026, ICDE)",
+        "GenEdit: Compounding Stages and Continuous Improvement to Tackle Text-to-SQL in the Enterprise (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Associate Academic Member. Heavy focus on Systems for ML/LLMs.",
+      "sources": [
+        "https://amine.io/"
+      ]
+    },
+    {
+      "name": "David Vázquez",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Foundation models, AI agents, multimodal learning, VLM, reasoning for enterprise applications",
+      "email": "david.vazquez@mila.quebec",
+      "email_status": "double-check",
+      "email_source_url": "https://david-vazquez.com/contact/",
+      "website": "https://david-vazquez.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for PhD and Master's students at the university; also hires interns at ServiceNow",
+      "lab_or_projects": "Fundamental AI Research (FAR) group at ServiceNow",
+      "funding": "NSERC Discovery Grant (Indigenous language AI tools)",
+      "sample_publications": [
+        "Grounding Computer Use Agents on Human Demonstrations (2026, ICLR)",
+        "AlignVLM accepted at NeurIPS 2025 (2025, NeurIPS)",
+        "WebMMU: A Benchmark for Multimodal Multilingual Website Understanding and Code Generation (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor. Associate Industry Member at Mila. Director of AI Research at ServiceNow Research.",
+      "sources": [
+        "https://david-vazquez.com/",
+        "https://www.servicenow.com/research/author/david-vazquez.html",
+        "https://mila.quebec/en/directory/david-vazquez"
+      ]
+    },
+    {
+      "name": "Foutse Khomh",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Software Engineering for ML/AI, LLMs for code generation, dependable LLM agents, logging in ML code",
+      "email": "foutse.khomh@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.khomh.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=YYXb3KIAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/32/147",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Accepting postdocs (email CV/research interests)",
+      "lab_or_projects": "SWAT Lab; Confiance IA (trustworthy AI consortium)",
+      "funding": "Canada CIFAR AI Chair (Trustworthy ML Software Systems); FRQ-IVADO Research Chair in Software Quality Assurance for ML Applications; NSERC",
+      "sample_publications": [
+        "Bugs in large language models generated code: an empirical study (2025, Empir. Softw. Eng.)",
+        "DeepSeek-Coder: When the Large Language Model Meets Programming–The Rise of Code Intelligence (2024, CoRR)",
+        "MMLU-ProX: A Multilingual Benchmark for Advanced Large Language Model Evaluation (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Academic Member. Focuses on empirical SE of LLMs/GenAI.",
+      "sources": [
+        "https://www.khomh.net/",
+        "https://mila.quebec/en/directory/foutse-khomh",
+        "https://en.wikipedia.org/wiki/Foutse_Khomh"
+      ]
+    },
+    {
+      "name": "Amal Zouaq",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Natural Language Processing, Semantic Web, Medical NLP, LLMs with nonparametric memories, knowledge graphs",
+      "email": "amal.zouaq@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.labowest.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=lqDGv9YAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Amal_Zouaq1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LAMA-WeST research lab (Director)",
+      "funding": "FRQS (Dual) Chair in AI and Digital Health",
+      "sample_publications": [
+        "GeoCoder: Solving Geometry Problems by Generating Modular Code through Vision-Language Models (2025, NAACL Findings)",
+        "Knowledge Graph Construction from Pre-Trained Language Models (2026, Master's thesis supervised)",
+        "Combining Domain and Alignment Vectors to Achieve Better Knowledge-Safety Trade-offs in LLMs (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Academic Associate Member. IVADO professor.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/zouaq-amal",
+        "https://mila.quebec/en/directory/amal-zouaq"
+      ]
+    },
+    {
+      "name": "Jinghui Cheng",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Human-Computer Interaction (HCI), playful interactions with LLMs (ChatGPT), NLP for software engineering, LLM social bias mitigation",
+      "email": "jinghui.cheng@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hcdlab.polymtl.ca/team/current/jinghui-cheng/",
+      "google_scholar": "https://scholar.google.com/citations?user=ebhZJVEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'If you're interested in joining our lab, please send me an email...'",
+      "lab_or_projects": "Human-Centered Design Lab (Director)",
+      "funding": "Canada Research Chair in UX Design for Data-Driven Systems",
+      "sample_publications": [
+        "Playful Interactions with ChatGPT (2025, CSCW)",
+        "TagDebias: Entity and Concept typing for Social bias Mitigation in Pretrained Language Models (2024)",
+        "The impacts of sentiments and tones in community-generated issue discussions (2021, CHASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on UX/HCI around ML/LLM tooling and bias.",
+      "sources": [
+        "https://hcdlab.polymtl.ca/team/current/jinghui-cheng/",
+        "https://arxiv.org/pdf/2401.08405"
+      ]
+    },
+    {
+      "name": "Heng Li",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Code generation using LLMs, AI/LLM for Software Engineering, Log parsing and log analysis with ML",
+      "email": "heng.li@polymtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.polymtl.ca/expertises/en/li-heng",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software engineering for ML and log analysis",
+      "funding": null,
+      "sample_publications": [
+        "SOEN-101: Code Generation by Emulating Software Process Models Using Large Language Model Agents (2025, ICSE)",
+        "Empirical Characterization of Logging Smells in Machine Learning Code (2026, CoRR)",
+        "Unsupervised, robust, and lightweight detection of data pattern anomalies and outliers (2026, Inf. Softw. Technol.)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Multiple recent LLM/Code Generation papers in top SE venues (ICSE).",
+      "sources": [
+        "https://scholar.google.com/citations?user=gUBD7x0AAAAJ",
+        "https://dblp.org/pid/47/4667"
+      ]
+    },
+    {
+      "name": "Giovanni Beltrame",
+      "department": "Department of Computer and Software Engineering",
+      "research_focus": "Vision-Language Models (VLMs), robotics, embodied AI, quantized multimodal transformers, swarm intelligence",
+      "email": "giovanni.beltrame@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mistlab.ca/people/giovanni-beltrame/",
+      "google_scholar": "https://scholar.google.com/citations?user=TVHJJ9wAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MIST Lab (Making Innovative Space Technology) — Director",
+      "funding": "ESA, CSA, NASA JPL grants (MIST Lab)",
+      "sample_publications": [
+        "BitMar: A Quantized Multimodal Transformer with Episodic Memory for Efficient Edge Deployment (2025)",
+        "BlabberSeg: an optimized Vision-Language Model built on CLIPSeg for on-board, real-time processing of aerial images by UAVs (2024)",
+        "Latent Goal Prediction from Language for Model-Based Planning (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Integrates LLM/VLMs for robotics edge deployment and reasoning.",
+      "sources": [
+        "https://mistlab.ca/people/giovanni-beltrame/",
+        "https://mila.quebec/en/directory/giovanni-beltrame"
+      ]
+    },
+    {
+      "name": "Vahid Partovi Nia",
+      "department": "Department of Mathematics and Industrial Engineering",
+      "research_focus": "LLM quantization, efficient deployment of large language models, dynamic low-rank adaptation, statistical machine learning",
+      "email": "vahid.partovi-nia@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://datawisdom.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=onMDIN4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/178/0912",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Huawei Technologies Noah's Ark Research Lab",
+      "funding": "CERC in Data Science; Huawei Noah's Ark Lab",
+      "sample_publications": [
+        "Qdylora: Quantized dynamic low-rank adaptation for efficient large language model tuning (2024, EMNLP)",
+        "AdpQ: Zero-shot Adaptive Post-training Quantization for LLMs (2024)",
+        "Conformal procedure for CoT reasoning (2026, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor. Eligible due to heavy ML/LLM focus with NLP publications. Principal ML Scientist at Huawei.",
+      "sources": [
+        "https://datawisdom.ca/",
+        "https://cerc-datascience.polymtl.ca/index.html%3Fp=1149.html"
+      ]
+    },
+    {
+      "name": "Ettore Merlo",
+      "department": "Department of Computer and Software Engineering",
+      "research_focus": "Software Engineering, AI evaluation, LLM code generation, failure-aware LLM enhancements, statistic vs semantic log parsing",
+      "email": "ettore.merlo@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/47/4667",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software testing, Software Engineering for ML/AI",
+      "funding": null,
+      "sample_publications": [
+        "Failure-Aware Enhancements for Large Language Model (LLM) Code Generation: An Empirical study on Decision Framework (2026, SANER)",
+        "Plug it and Play on Logs: A configuration-free statistic-based log parser (2026, Empir. Softw. Eng.)",
+        "A language-independent software renovation framework (2005, J. Syst. Softw.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Active works explicitly studying and benchmarking LLM capabilities in Software Engineering.",
+      "sources": [
+        "https://conf.researchr.org/program/saner-2026/program-saner-2026/",
+        "https://dblp.org/pid/47/4667"
+      ]
+    },
+    {
+      "name": "Daniel Aloise",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Data mining, log summarization via LLM judgment, anomaly detection using NLP, mathematical programming",
+      "email": "daniel.aloise@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.gerad.ca/en/people/daniel-aloise/publications",
+      "google_scholar": "https://scholar.google.com/citations?user=loo53dkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data mining and operations research",
+      "funding": null,
+      "sample_publications": [
+        "REFLEX: Reference-Free Evaluation of Log Summarization via Large Language Model Judgment (2025, ICETISI)",
+        "Anomaly detection in microservice environments using distributed tracing data analysis and NLP (2022, Journal of Cloud Computing)",
+        "Clustering Textual Features for Log Summarization in Large Software Systems (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Uses LLM/NLP methods heavily in system log processing.",
+      "sources": [
+        "https://cerc-datascience.polymtl.ca/index.html%3Fp=1151.html",
+        "https://pubmed.ncbi.nlm.nih.gov/35979413/"
+      ]
+    },
+    {
+      "name": "Ranwa Al-Mallah",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Cybersecurity, Multi-agent LLM systems, privacy leakage in AI, AI for cyber-physical systems",
+      "email": "ranwa.al-mallah@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/ranwaalmallah",
+      "google_scholar": "https://scholar.google.com/citations?user=6aIe1BEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/205/2123",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cybersecurity of critical infrastructure",
+      "funding": null,
+      "sample_publications": [
+        "AgentLeak: A Full-Stack Benchmark for Privacy Leakage in Multi-Agent Large Language Model Systems (2026, ArXiv)",
+        "Untargeted poisoning attack detection in federated learning via behavior attestational (2023, IEEE Access)",
+        "Energy-Efficient and Near Real-Time Routing Algorithm for Disaster Monitoring in Wireless Sensor Networks (2026, IEEE Transactions on Green Communications and Networking)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent 2026 work actively evaluating multi-agent LLM privacy.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/al-mallah-ranwa",
+        "https://sites.google.com/view/ranwaalmallah"
+      ]
+    },
+    {
+      "name": "Michel C. Desmarais",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Educational Data Mining, NLP in education, automatic short answer grading using BERT/XLNET, evaluating LLM generated code bugs",
+      "email": "michel.desmarais@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.professeurs.polymtl.ca/michel.desmarais/desmarais_michel_c-fr.html",
+      "google_scholar": "https://scholar.google.com/citations?user=zeUqiMMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-computer interaction and educational data mining",
+      "funding": null,
+      "sample_publications": [
+        "Bugs in Large Language Models Generated Code: An Empirical Study (2024, ArXiv/Empir. Softw. Eng. 2025)",
+        "Using BERT and XLNET for the Automatic Short Answer Grading Task (2020, CSEDU)",
+        "Alloprof: a new French question-answer education dataset and its use in an information retrieval case study (2023)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Integrates LLM models heavily into educational and SE tasks.",
+      "sources": [
+        "https://www.professeurs.polymtl.ca/michel.desmarais/desmarais_michel_c-fr.html",
+        "https://arxiv.org/html/2403.08937v1"
+      ]
+    },
+    {
+      "name": "Martine Bellaïche",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Cybersecurity, blockchain network security, LLM fine-tuning for secure auditing",
+      "email": "martine.bellaiche@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automated Software Auditing for Smart Contracts",
+      "funding": null,
+      "sample_publications": [
+        "Fine-Tuned Large Language Model for Securing Ethereum Smart Contracts with Real-Time VSCode Auditing (2026, Blockchain Research and Applications)",
+        "Sybil attack defense in blockchain-based industrial IoT systems using decentralized federated learning (2026, Internet of Things)",
+        "Think Fast: Real-Time IoT Intrusion Reasoning Using IDS and LLMs at the Edge Gateway (2026, IEEE Internet of Things Journal)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain — actively using fine-tuned LLMs for code auditing.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/bellaiche-martine"
+      ]
+    },
+    {
+      "name": "Michel R. Dagenais",
+      "department": "Department of Computer Engineering and Software Engineering",
+      "research_focus": "Tracing data analysis, anomaly detection, NLP for logs, root cause analysis with LLMs",
+      "email": "michel.dagenais@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Distributed Open Reliable Systems Analysis Laboratory (DORSAL)",
+      "funding": null,
+      "sample_publications": [
+        "InsightAI: Root Cause Analysis in Large Log Files with Private Data Using Large Language Model (2025, CAIN)",
+        "Anomaly detection in microservice environments using distributed tracing data analysis and NLP (2022, Journal of Cloud Computing)",
+        "DepGraph: Localizing Performance Bottlenecks in Multi-Core Applications Using Waiting Dependency Graphs and Software Tracing (2021, ArXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applies NLP and LLMs to system logs.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/dagenais-michel",
+        "https://pubmed.ncbi.nlm.nih.gov/35979413/"
+      ]
+    },
+    {
+      "name": "Pierre-Yves Lajoie",
+      "department": "Department of Computer and Software Engineering",
+      "research_focus": "Spatial AI, Collaborative SLAM (Simultaneous Localization and Mapping), Vision/Multimodal foundation models in robotics",
+      "email": "pierre-yves.lajoie@polymtl.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.polymtl.ca/expertises/lajoie-pierre-yves",
+      "website": "https://lajoiepy.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0nAfYlsAAAAJ",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Pierre-Yves-Lajoie/34980345",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Openings for Fall 2025 and Spring 2026. Funding via NSERC, FRQ, IVADO",
+      "lab_or_projects": "Robotics and AI Lab",
+      "funding": null,
+      "sample_publications": [
+        "Fantastic Features and Where to Find Them: A Probing Method to combine Features from Multiple Foundation Models (2025, NeurIPS)",
+        "3D Foundation Model-Based Loop Closing for Decentralized Collaborative SLAM (2025, RA-L)",
+        "Compact Keyframe-Optimized Multi-Agent Gaussian Splatting SLAM (2026, arXiv)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applies foundation models incidentally to robotics/SLAM.",
+      "sources": [
+        "https://lajoiepy.github.io/",
+        "https://www.semanticscholar.org/author/Pierre-Yves-Lajoie/34980345"
+      ]
+    },
+    {
+      "name": "Martin Trépanier",
+      "department": "Department of Mathematics and Industrial Engineering",
+      "research_focus": "Logistics, transportation engineering, applying NLP for Twitter message classification",
+      "email": "martin.trepanier@polymtl.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.polymtl.ca/lid/equipe",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CIRRELT",
+      "funding": null,
+      "sample_publications": [
+        "Classification automatique de messages Twitter (NLP) (Student supervision project) (2013, CIRRELT)",
+        "Probabilistic model for destination inference and travel pattern mining from smart card data (2020, Transportation)",
+        "Typologies of road segments based on driving speed and road features (2023, Transportmetrica A: Transport Science)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Supervised students using NLP for social media message classification in transport.",
+      "sources": [
+        "https://www.polymtl.ca/expertises/en/trepanier-martin",
+        "https://www.polymtl.ca/lid/equipe"
+      ]
+    }
+  ]
+}

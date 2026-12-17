@@ -1,0 +1,393 @@
+{
+  "university": "University of Auckland",
+  "short_name": "UoA",
+  "country": "New Zealand",
+  "domain": "auckland.ac.nz",
+  "collected": "2026-07-30",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Xinyu Zhang",
+      "department": "School of Computer Science",
+      "research_focus": "Generative AI, Multimodal Large Language Models (MLLMs - AI models that process and integrate multiple data types like text and images), Image/Video generation, Human-centric AI",
+      "email": "xinyu.zhang@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhangxinyu-xyz.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=PSzJxD8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am actively seeking self-motivated and passionate individuals interested in pursuing Ph.D... please email me your CV and academic transcripts",
+      "lab_or_projects": "Multi-Adapter Composition (ACM MM 2026) / MotionEcho",
+      "funding": null,
+      "sample_publications": [
+        "I2V-Adapter: Fast adapting image pre-trained models for video correspondence (2026, Pattern Recognition)",
+        "CAE v2: Context autoencoder with CLIP (Contrastive Language-Image Pretraining - a model linking images and text) latent alignment (2023, Transactions on Machine Learning Research)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds an Adjunct Lecturer position at AIML, University of Adelaide. Email explicitly verified; profile actively warns against scam emails.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/xinyu-zhang",
+        "https://zhangxinyu-xyz.github.io/",
+        "https://researchers.adelaide.edu.au/profile/xinyu.zhang02"
+      ]
+    },
+    {
+      "name": "Miao Qiao",
+      "department": "School of Computer Science",
+      "research_focus": "Large Language Models (LLMs) and auto-programming, Multi-Agent Systems, NLP text alignment, Data contamination detection in LLMs, Graph Data Management",
+      "email": "miao.qiao@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://miaoqiao.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=kD_ami8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — For PhD studies: Please apply to the UOA CS PhD program and list me as a potential advisor.",
+      "lab_or_projects": "MaCTG (Multi-Agent Collaborative Thought Graph) / Science Leader for Catalyst: Strategic New Zealand Singapore Data Science Research Programme (Conversational Q&A for indigenous languages).",
+      "funding": "MBIE Catalyst Strategic Fund: Data Science Research Programme ($3M, 2020-2023+); MBIE Advanced Graph Analytics for Human Brain Connectivity (2020-2024); Royal Society Marsden.",
+      "sample_publications": [
+        "MaCTG: Multi-Agent Collaborative Thought Graph for Auto-Programming (2025, arXiv)",
+        "Near-Duplicate Text Alignment in the Era of Large Language Models (2025, PVLDB)",
+        "An LLM Agentic Approach for Legal-Critical Software: A Case Study for Tax Prep Software (2026, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior Lecturer (equivalent to Associate Professor). Highly active in LLM application and NLP algorithms. Lead investigator on significant MBIE Catalyst NLP funding.",
+      "sources": [
+        "https://miaoqiao.github.io/",
+        "https://arxiv.org/html/2410.19245v2",
+        "https://scholar.google.com/citations?user=kD_ami8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Michael Witbrock",
+      "department": "School of Computer Science",
+      "research_focus": "Strong AI, LLM Reasoning, Natural Language as Knowledge Representation, LLM-based Agents, Natural Language Understanding",
+      "email": "m.witbrock@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://michaelwitbrock.com",
+      "google_scholar": "https://scholar.google.com/citations?user=ruQ7SNYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/w/MichaelJWitbrock",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Strong AI Lab (SAIL) Director; Lead PI on TEC Grant No. 5000675 focusing on LLM logical reasoning and neural-symbolic AI; Partner on MBIE Catalyst project for te reo Māori Conversational Q&A.",
+      "funding": "Tertiary Education Commission Entrepreneurial Universities programme (~$9.6 million); MBIE Catalyst Strategic Fund.",
+      "sample_publications": [
+        "Meta-inverse reinforcement learning for mean field games via probabilistic context variables (2024, AAAI)",
+        "Adversarial Inverse Reinforcement Learning for Mean Field Games (2023, AAMAS - International Conference on Autonomous Agents and Multiagent Systems)",
+        "Eye Gaze and Self-attention: How Humans and Transformers Attend Words in Sentences (2022, CMCL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-Director of NAOInstitute and Director of the Strong AI Lab (SAIL). Director of SAIL managing a $9.6M Tertiary Education Commission grant; co-investigator on a $3M MBIE Catalyst project for indigenous NLP.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/m-witbrock",
+        "https://www.ai.ac.nz/",
+        "https://dblp.org/pid/w/MichaelJWitbrock"
+      ]
+    },
+    {
+      "name": "Hong Jia",
+      "department": "School of Computer Science",
+      "research_focus": "Efficient LLMs, Reasoning and Scaling, Edge and Embodied AI Systems, Multimodal Reasoning LLMs, Medical NLP",
+      "email": "hong.jia@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://h-jia.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Q9ExZbAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for self-motivated PhD students and visiting scholars... Scholarships are available. Please reach out with your CV and research interests.",
+      "lab_or_projects": "WUN Responsible AI for Medical Decisions — Developing multimodal explainable AI prototype",
+      "funding": "WUN Research Team - Responsible AI for Medical Decisions (2026)",
+      "sample_publications": [
+        "RAIL: Rethinking Auditory Intelligence in Large Audio-Language Models with a CHC-Grounded Benchmark (2026, Preprint)",
+        "Menta: A Small Language Model for On-Device Mental Health Prediction (2025, ACM IMWUT / UbiComp - Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies)",
+        "Multi-Task Mental Health Detection with Large Language Models under Class Imbalance (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Honorary Senior Fellow at University of Melbourne. Published 3+ papers in Tier A venues (ACM IMWUT, EMNLP) on multimodal health LLMs and edge AI since 2024.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/hong-jia",
+        "https://h-jia.github.io/",
+        "https://wun.ac.uk/wun/research/view/responsible-ai-for-medical-decisions/"
+      ]
+    },
+    {
+      "name": "Jiamou Liu",
+      "department": "School of Computer Science",
+      "research_focus": "Multi-agent systems, Natural Language Processing, LLM Reasoning, Graph Neural Networks + NLP, Agent-based models",
+      "email": "jiamou.liu@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.liuailab.org/people/",
+      "google_scholar": "https://scholar.google.com/citations?user=a-P6d78AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for capable project/thesis students who are interested in the topics above.",
+      "lab_or_projects": "AMR-based logic-driven data augmentation for robust deductive reasoning (ChatLogic — Converting logic problems into symbolic integration with LLMs).",
+      "funding": null,
+      "sample_publications": [
+        "Boundary Matters: Leveraging Structured Text Plots for Long Text Outline Generation (2025, Findings of EMNLP)",
+        "Abstract Meaning Representation (AMR)-Based Logic-Driven Data Augmentation for Logical Reasoning (2024, ACL)",
+        "FinMR: A Knowledge-Intensive Multimodal Benchmark for Advanced Financial Reasoning (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Head of School (Research). Strong focus on LLMs intersecting with logic and graph structures.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/jiamou-liu",
+        "https://www.liuailab.org/people/",
+        "https://www.cs.auckland.ac.nz/~jliu036/"
+      ]
+    },
+    {
+      "name": "Jingfeng Zhang",
+      "department": "School of Computer Science",
+      "research_focus": "Trustworthy Machine Learning, Safety of Large Models, Adversarial NLP, Vision-Language-Action Models (multimodal AI systems that process visual and textual inputs to generate direct robotic or software actions)",
+      "email": "jingfeng.zhang@auckland.ac.nz",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/html/2407.10162v1",
+      "website": "https://zjfheart.github.io",
+      "google_scholar": "https://scholar.google.lt/citations?user=NS0P1FkAAAAJ&hl=it",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TrustML Young Scientist Seminars",
+      "funding": null,
+      "sample_publications": [
+        "Safety at Scale: A Comprehensive Survey of Large Model Safety (2025, CoRR)",
+        "Model-agnostic Adversarial Attack and Defense for Vision-Language-Action Models (2026, ICLR submitted)",
+        "Concept-Based Dictionary Learning for Inference-Time Safety in Vision-Language-Action Models (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Holds permanent appointment at UoA while also acting as Researcher at RIKEN AIP. High volume of recent (2025-2026) preprint output in LLM/VLM safety and adversarial attacks.",
+      "sources": [
+        "https://openreview.net/profile?id=~Jingfeng_Zhang3",
+        "https://trustmlresearch.github.io/TrustML-team/network-executive-group/index.html",
+        "https://www.ethicalcomputing.auckland.ac.nz/about/"
+      ]
+    },
+    {
+      "name": "Yun Sing Koh",
+      "department": "School of Computer Science",
+      "research_focus": "Continual learning, Transfer learning, Natural Language Interface to Data, Anomaly detection",
+      "email": "y.koh@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/yunsingkoh/home",
+      "google_scholar": "https://scholar.google.com/citations?user=0L38IrAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/23/1879",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — If you are interested in pursing a PhD, MSc or Honours please contact me for further information. Also actively recruiting for an Open-World Continual Learning PhD.",
+      "lab_or_projects": "Centre of Machine Learning for Social Good (ML4SG) — Director",
+      "funding": "MBIE Endeavour Smart Idea grant ('Common Ground: A natural language interface to the data-driven world', 2022-2025); Royal Society Fast-Start Marsden funding (2018)",
+      "sample_publications": [
+        "A Dual Augmentation Framework for Domain Generalization with Covariate and Conditional Distribution Shifts (2024, IJCAI/ICDM)",
+        "The Impact of Workload on Phishing Susceptibility: An Experiment (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Deputy Head of School (Academic). Active in applied NLP and continual learning interfaces.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/y-koh",
+        "https://sites.google.com/view/yunsingkoh/home",
+        "https://dblp.org/pid/23/1879"
+      ]
+    },
+    {
+      "name": "Vithya Yogarajan",
+      "department": "School of Computer Science",
+      "research_focus": "Bias in language models, Low-resource languages, te reo Māori NLP, Clinical NLP, Code-switching detection",
+      "email": "vithya.yogarajan@auckland.ac.nz",
+      "email_status": "double-check",
+      "email_source_url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.1070493/full",
+      "website": "https://www.vithyayogarajan.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=BqdH-isAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Expert panelist on AI and healthcare with the Office of the Prime Minister's Chief Science Advisor",
+      "funding": "University of Auckland Faculty of Science Near Miss Grant ($5,000, Dec 2023)",
+      "sample_publications": [
+        "Language Models for Code-switch Detection of te reo Māori and English (2022, AACL-IJCNLP/NAACL)",
+        "A review of automatic end-to-end de-identification: Is high accuracy the only metric? (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Fellow; vital contributor to New Zealand-specific NLP (te reo Māori and clinical text bias).",
+      "sources": [
+        "https://www.vithyayogarajan.com/",
+        "https://ml.auckland.ac.nz/members/",
+        "https://scholar.google.com/citations?user=BqdH-isAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Joshua Bensemann",
+      "department": "School of Computer Science",
+      "research_focus": "Transformers, Long-term memory capabilities of sequential networks, NLP, Machine Reasoning, LLM evaluation",
+      "email": "josh.bensemann@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Joshua-Bensemann/6835173",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating Global Workspace Markers in Contemporary LLM Systems / Evaluating Transformer abduction reasoning (AbductionRules) via the Strong AI Lab (SAIL).",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Global Workspace Markers in Contemporary LLM Systems (2026, Preprint)",
+        "AbductionRules: Training Transformers to Explain Unexpected Inputs (2022, Findings of ACL)",
+        "Eye Gaze and Self-attention: How Humans and Transformers Attend Words in Sentences (2022, CMCL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Fellow actively working in LLM benchmarking and Transformer architectures.",
+      "sources": [
+        "https://www.naoinstitute.auckland.ac.nz/people/",
+        "https://www.semanticscholar.org/author/Joshua-Bensemann/6835173",
+        "https://www.researchgate.net/profile/Joshua-Bensemann"
+      ]
+    },
+    {
+      "name": "Valerio Terragni",
+      "department": "Department of Electrical, Computer, and Software Engineering",
+      "research_focus": "SE4AI, AI4SE, Automated Input and Oracle Generation, Machine Learning Testing, Metamorphic Testing (a software testing technique that uses relations between multiple inputs and outputs to test systems without a human oracle)",
+      "email": "v.terragni@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://valerio-terragni.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MIA (Metamorphic Interaction Automaton) testing for Facebook WES",
+      "funding": "Facebook Research grant ($100,000 USD, 2021)",
+      "sample_publications": [
+        "Commenting with Copilot: A Taxonomy and Multi-Year Analysis of Student Code-Generation Specifications (2026, Preprint)",
+        "RustBuildEq: A Benchmark for Binary Equivalence under Build Variability (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email successfully de-obfuscated from personal website (v.terragni AT auckland DOT ac DOT nz). Applied domain: LLMs for code and software engineering.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/v-terragni",
+        "https://valerio-terragni.github.io/",
+        "https://softwareinnovation.nz/introducing-dr-valerio-terragni/"
+      ]
+    },
+    {
+      "name": "Seyed Reza Shahamiri",
+      "department": "Department of Electrical, Computer, and Software Engineering",
+      "research_focus": "Dysarthric Speech Recognition (speech recognition tailored for individuals with motor speech disorders affecting articulation), NLP, Deep Learning, AI in Healthcare, Speech and speaker identification",
+      "email": "reza.shahamiri@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=TBKXmF4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Speech Accessibility Project (SAP-1005) dataset evaluation",
+      "funding": null,
+      "sample_publications": [
+        "Low-Burden Data Augmentation for Dysarthric ASR via Zero-Shot Voice Cloning (2026, arXiv)",
+        "Convolution-Augmented Transformers for Enhanced Speaker-Independent Dysarthric Speech Recognition (2025, IEEE Trans. Neural Syst. Rehabil. Eng.)",
+        "Using verb fluency, natural language processing, and machine learning to detect Alzheimer's disease (2021, IEEE EMBC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Listed as Reza Shahamiri. Explicitly notes no supervision availability for PhDs at the moment.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/reza-shahamiri",
+        "https://arxiv.org/abs/2606.19823",
+        "https://www.mdpi.com/2227-9032/14/10/1333"
+      ]
+    },
+    {
+      "name": "Catherine Watson",
+      "department": "Department of Electrical, Computer, and Software Engineering",
+      "research_focus": "Acoustic phonetics, Speech synthesis, te reo Māori Text-to-Speech (TTS), Pronunciation feedback, Vowel Space Visualisation",
+      "email": "c.watson@auckland.ac.nz",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.auckland.ac.nz/c-watson",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=gwabgvAAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pronunciation feedback for te reo Māori / TTS system for te reo Māori.",
+      "funding": null,
+      "sample_publications": [
+        "TTSVowelViz: A Tool for Visualising Text-to-Speech Model Training via Vowel Spaces (2026, LREC)",
+        "Te whakahuatanga i te reo Māori: Kua ahatia e tātou i roto i ngā tau 100 kua hipa nei? (The Pronunciation of Māori: What Have We Done to It in the Last 100 Years?)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly relevant for NZ-specific NLP/Speech technology (te reo Māori TTS). Professor in ECSE. Co-supervisor on te reo Māori Speech Emotion Recognition research.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/c-watson",
+        "https://www.tandfonline.com/doi/abs/10.1080/07268602.2025.2551077",
+        "https://www.researchgate.net/profile/Catherine-Watson"
+      ]
+    },
+    {
+      "name": "Jesin James",
+      "department": "Department of Electrical, Computer, and Software Engineering",
+      "research_focus": "Speech Signal Processing, te reo Māori Text-To-Speech (TTS), Speech Emotion Recognition (Māori Emotional Speech Corpus), Engineering Education",
+      "email": "jesin.james@auckland.ac.nz",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://profiles.auckland.ac.nz/jesin-james",
+      "google_scholar": "https://scholar.google.com/citations?user=XiDLb_sAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI-based Māori Pronunciation Coach / Te reo Māori Text-To-Speech system and Māori Emotional Speech Corpus.",
+      "funding": "UoA FRDF new staff grant (2020); Centre for Automation and Robotic Engineering Science Seed grant (2017).",
+      "sample_publications": [
+        "Exploring Prosodic Features Modelling for Secondary Emotions Needed for Empathetic Speech Synthesis (2023, Healthcare)",
+        "An open source emotional speech corpus for human robot interaction applications (2018, Interspeech)",
+        "Developing Resources for Te Reo Māori Text To Speech Synthesis System (2020, LNCS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Senior Lecturer. Lead on te reo Māori emotion-based speech tech and pronunciation coach, emphasizing low-resource language processing.",
+      "sources": [
+        "https://profiles.auckland.ac.nz/jesin-james",
+        "https://scholar.google.com/citations?user=XiDLb_sAAAAJ&hl=en",
+        "https://datasociety.net/research-library/reframing-our-relationship-to-technology-developing-emotion-based-speech-technology-for-the-maori-language-from-our-series-democratizing-ai-for-the-global-majority/"
+      ]
+    },
+    {
+      "name": "Jim Warren",
+      "department": "School of Computer Science",
+      "research_focus": "Health Informatics, AI agents as mental health tools, Explainability of algorithms based on large data sets",
+      "email": "jim@cs.auckland.ac.nz",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.auckland.ac.nz/jwar107",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WUN Responsible AI for Medical Decisions — Developing multimodal explainable AI prototype",
+      "funding": "WUN Research Team - Responsible AI for Medical Decisions (2026)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Profile specifies interest in AI agents for mental health and explainability. Co-investigator on recent WUN LLM-focused health grant alongside Hong Jia.",
+      "sources": [
+        "https://www.ethicalcomputing.auckland.ac.nz/about/",
+        "https://www.naoinstitute.auckland.ac.nz/people/",
+        "https://wun.ac.uk/wun/research/view/responsible-ai-for-medical-decisions/"
+      ]
+    }
+  ]
+}

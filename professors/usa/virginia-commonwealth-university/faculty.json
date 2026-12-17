@@ -1,0 +1,316 @@
+{
+  "university": "Virginia Commonwealth University",
+  "short_name": "VCU",
+  "country": "United States",
+  "domain": "vcu.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Nan Xi",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Learning, Video-Language Reasoning, Chain-of-Look Visual Reasoning, Medical AI",
+      "email": "xin@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://southnx.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=QLh4qlYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Assistant Professor joined Jan 2026, likely actively building lab and recruiting for next cycle",
+      "lab_or_projects": "Chain-of-Look (CoL) visual reasoning for triplet recognition in surgical videos; Tree-of-Looks context reasoning",
+      "funding": "SONY research award program (2024)",
+      "sample_publications": [
+        "SurgAtlas: A Large-Scale Surgical Video-Language Dataset with 2,391 Hours of Open and Minimally Invasive Surgery (2026, ArXiv)",
+        "STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks (2026, ArXiv)",
+        "Empowering Video Understanding and Reasoning With Vision-Language Learning (2025, PhD Thesis)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Matches 3 distinct target areas: Vision-Language Models, Multimodal Learning, and Medical AI. Recently joined VCU as Assistant Professor in 2026.",
+      "sources": [
+        "https://southnx.github.io/",
+        "https://egr.vcu.edu/departments/computer-science/people/faculty/",
+        "https://cse.buffalo.edu/~jsyuan/"
+      ]
+    },
+    {
+      "name": "Bridget T. McInnes",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Clinical NLP, BioNLP, Biomedical Text Processing, Semantic Similarity, Literature-Based Discovery",
+      "email": "btmcinnes@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp.cs.vcu.edu/btmcinnes.html",
+      "google_scholar": "https://scholar.google.com/citations?user=dWRneN0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently supervises multiple PhD and Master students in the VCU NLP Lab",
+      "lab_or_projects": "Director of the VCU NLP Lab; TopEx (Topic Exploration) NLP application",
+      "funding": null,
+      "sample_publications": [
+        "CACER: Clinical Concept Annotations for Cancer Events and Relations (2024, Preprint)",
+        "BioBERT-based Deep Learning and Merged ChemProt-DrugProt for Enhanced Biomedical Relation Extraction (2024, Preprint)",
+        "MT-Clinical BERT: Scaling Clinical Information Extraction with Multitask Learning (2021, JAMIA)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Leads the main NLP group at VCU (VCU NLP Lab).",
+      "sources": [
+        "https://nlp.cs.vcu.edu/people.html",
+        "https://egr.vcu.edu/departments/computer-science/people/faculty/"
+      ]
+    },
+    {
+      "name": "Kostadin Damevski",
+      "department": "Department of Computer Science",
+      "research_focus": "Code Generation & Software Engineering AI, Conversational Analysis in SE, LLMs for code, Agentic AI, GitHub Toxicity",
+      "email": "kdamevski@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://damevski.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=3f847ugAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively lists supervising new PhD students starting in 2025",
+      "lab_or_projects": "Software Improvement (SWIM) Lab — Security of Agentic AI in Software Engineering, Changeset-Centric Software Analytics",
+      "funding": "NSF SHF: Small: Collaborative Research: Automatically Enhancing Quality of Social Communication Channels (Recent past)",
+      "sample_publications": [
+        "Towards Personalizing Secure Programming Education with LLM-Injected Vulnerabilities (2026, ACM)",
+        "Toxicity Ahead: Forecasting Conversational Derailment on GitHub (2025, ArXiv)",
+        "Uncovering the Causes of Emotions in Software Developer Communication Using Zero-shot LLMs (2024, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Note: Former VCU faculty and frequent collaborator David Shepherd recently departed VCU. However, Damevski's capacity as Director of the SWIM lab and his recent independent grants indicate this departure does not negatively impact his individual lab's funding or advisory capacity.",
+      "sources": [
+        "https://damevski.github.io/",
+        "https://egr.vcu.edu/departments/computer-science/people/faculty/",
+        "https://arxiv.org/abs/2512.15031"
+      ]
+    },
+    {
+      "name": "Kemal Akkaya",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-Driven Data Labeling, Cybersecurity, Trustworthy AI, Generative AI for Interactive Honeypots",
+      "email": "akkayak@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://adwise.lab.vcu.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=xk_2w7cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Highly active with new 2026 NSF funding for LLM/Cybersecurity",
+      "lab_or_projects": "Director of Advanced Wireless and Security Lab (ADWISE); LLMDaL: LLM-Driven Data Labeling for Training Machine Learning Models",
+      "funding": "NSF Cybersecurity Innovation for Cyberinfrastructure (CICI) - $600,000 grant for LLMDaL project (Started 2026)",
+      "sample_publications": [
+        "LLM-Pot: A High-Interaction Honeypot System Driven by Large Language Model (2025, Unverified)",
+        "LLM Honeypot: Leveraging Large Language Models as Advanced Interactive Honeypot Systems (2024, IEEE)",
+        "LLMHoney: A Real-Time SSH Honeypot with Large Language Model-Driven Dynamic Response Generation (2025, ArXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://adwise.lab.vcu.edu/contact-us/",
+        "https://egr.vcu.edu/directory/faculty/",
+        "https://s3.web-assets.chtc.io/presentations/cici-week-one/cici-new-awards-overview.pdf"
+      ]
+    },
+    {
+      "name": "Preetam Ghosh",
+      "department": "Department of Computer Science",
+      "research_focus": "BioNLP, Drug-Target Binding Prediction using LLMs (ProtBERT, Mol2Vec), Multimodal LLM Agents for Medical Diagnosis",
+      "email": "pghosh@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=S30uT7YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Biological Networks Lab (Director); High Performance Research Computing Core (Faculty Director)",
+      "funding": "NIH 5R21MH128562-02 (Recent funding source supporting AI research)",
+      "sample_publications": [
+        "A survey on deep learning for drug-target binding prediction: models, benchmarks, evaluation, and case studies (2025, IEEE TCBB)",
+        "GramSeq-DTA: A Grammar-Based Drug-Target Affinity Prediction Approach Fusing Gene Expression Information (2025, Biomolecules)",
+        "Automated Analysis of Radiation Oncology Incident Reports Using Large Language Models (2024, Unverified)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://egr.vcu.edu/directory/preetam.ghosh/",
+        "https://research.vcu.edu/resources/cores/hprc/facilities/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12451107/"
+      ]
+    },
+    {
+      "name": "Tamer Nadeem",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI for Robust Communication, LLM-guided Reinforcement Learning, LLM-Orchestrated IoT Networks, AI-Based Network Deception",
+      "email": "tnadeem@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=0ltdcO4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervises PhD students; active recent NSF funding",
+      "lab_or_projects": "Mobile Systems and Intelligent Communication (MuSIC) Lab (Director)",
+      "funding": "NSF Office of Advanced Cyberinfrastructure - $600,000 for MedKnights IoMT (Internet of Medical Things) project",
+      "sample_publications": [
+        "Beyond Terrestrial: LLM-Orchestrated DtS-IoT Networks for Ubiquitous Edge Intelligence (2025, ACM MobiCom)",
+        "LLM-Guided Reinforcement Learning for Service Orchestration Under Demand Shifts (2025, IEEE SM)",
+        "Attention Driven Reinforcement Learning to Optimize Packet Retransmission in Semantic Communication (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://egr.vcu.edu/directory/tamer.nadeem/",
+        "https://www.researchgate.net/profile/Tamer-Nadeem",
+        "https://globecom2025.ieee-globecom.org/program/technical-program-day-2"
+      ]
+    },
+    {
+      "name": "Milos Manic",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI for Adversary Emulation, LLMs for Cybersecurity and Secure Software, Generative AI for Human-System Interaction",
+      "email": "mmanic@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervises multiple doctoral candidates in AI and automation",
+      "lab_or_projects": "Director of VCU Cybersecurity Center; Projects on LLMs for cyber exercise scenario generation",
+      "funding": "Commonwealth Cyber Initiative (CCI) grants for AI-driven cybersecurity in critical infrastructure",
+      "sample_publications": [
+        "Addressing Hallucinations in Generative AI Agents using Observability and Dual Memory Knowledge Graphs (2026, Knowledge-Based Systems)",
+        "Generative AI Agents for Bedside Sleep Apnea Detection and Sleep Coaching (2025, MAKE)",
+        "Bastion: Scalable Assurance for Critical Infrastructure through Generative Hardening and Robust Detection (2026, Grant Abstract)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Profile Google Scholar missing but has an extensive publication record with 299 publications and 7,514 citations verified via ResearchGate.",
+      "sources": [
+        "https://egr.vcu.edu/departments/computer-science/people/faculty/",
+        "https://cyberinitiative.org/research/funded-projects/2026/critical-infrastructure.html",
+        "https://www.researchgate.net/profile/Milos-Manic-2"
+      ]
+    },
+    {
+      "name": "Yanxiao Zhao",
+      "department": "Department of Computer Science / Electrical and Computer Engineering",
+      "research_focus": "On-device LLM Agents, Continual Learning, Edge Computing, Memory Governance, Large Language Model Inference Optimization",
+      "email": "yzhao7@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory (2026, ArXiv)",
+        "Defense Against Adversarial Attacks for Channel Estimation Models in RIS (Reconfigurable Intelligent Surfaces)-assisted Communication (2025, Globecom)",
+        "A comparison of deep learning algorithms on image data for detecting floodwater on roadways (2022, Computer Science and Information Systems)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Department inferred from co-authors and papers; recently moved to or affiliated with VCU.",
+      "sources": [
+        "https://arxiv.org/pdf/2606.25115",
+        "https://globecom2025.ieee-globecom.org/program/technical-program-day-2"
+      ]
+    },
+    {
+      "name": "Tomasz Arodz",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM foundational models, LLM-integrated pipelines for systematic literature reviews, ML in Bioinformatics",
+      "email": "tarodz@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=UXlsAbwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "An LLM-integrated pipeline to automatically classify literature (2026, CAPWIC Presentation)",
+        "Artificial intelligence in haematologic diagnostics: Current applications and future perspectives (2025)",
+        "A third qualifying publication in this specific target area does not exist in the verified record."
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Primarily bioinformatics ML but recently applying LLMs for systematic review pipelines.",
+      "sources": [
+        "https://egr.vcu.edu/directory/faculty/",
+        "https://capwic.org/2026/CAPWIC%202026%20Technical%20Program.pdf"
+      ]
+    },
+    {
+      "name": "Luke Gusukuma",
+      "department": "Department of Computer Science",
+      "research_focus": "LLMs for CS Education, LLM-based personalized autograders, Human-AI Feedback in Pedagogy",
+      "email": "gusukumals@vcu.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://egr.vcu.edu/directory/luke.gusukuma/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pedal (Pedagogical Libraries)",
+      "funding": null,
+      "sample_publications": [
+        "FlexiGrader: an LLM-based personalized autograder to enable flexible and open-ended creative exploration in CS1 (Introductory Computer Science) (2024, SIGCSE)",
+        "Autograding Python Code with the Pedal Framework: Feedback Beyond Unit Tests (2024, SIGCSE)",
+        "LLM Interactions and User Behaviors for Code LLM Evaluation in the Wild (2026, ACL Demo Preprint)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Teaching Associate Professor / CS Education focus.",
+      "sources": [
+        "https://expertfile.com/experts/luke.gusukuma/luke-gusukuma--ph.d",
+        "https://sigcse2024.sigcse.org/people-index",
+        "https://egr.vcu.edu/departments/computer-science/people/faculty/"
+      ]
+    },
+    {
+      "name": "Victoria Yoon",
+      "department": "Department of Information Systems",
+      "research_focus": "NLP/Text Analytics, LLM-powered multiagent systems for order sets, Generative AI for Business, Human-AI Synergy",
+      "email": "vyyoon@vcu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=jmDjwL4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Director, Human-AI ColLab",
+      "funding": null,
+      "sample_publications": [
+        "Optimizing Order Sets With a Large Language Model–Powered Multiagent System (2025, Unverified)",
+        "Same Same but Different: Evaluating Hate Speech Detoxification through an LLM-based Agentic Framework (2025, PACIS - Pacific Asia Conference on Information Systems)",
+        "Who Nudges the Nudger? Conceptualizing an LLM-Based Reciprocal Nudging System (LRNS) (2025, PACIS - Pacific Asia Conference on Information Systems)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — Primary appointment is in the School of Business, but Information Systems is specifically listed as an eligible department in the prompt rules. Flagged for manual check.",
+      "sources": [
+        "https://directory.business.vcu.edu/profile.php?urn=vyyoon",
+        "https://scholar.google.com/citations?user=jmDjwL4AAAAJ&hl=en",
+        "https://hicss.hawaii.edu/tracks-and-minitracks/collaboration-systems-and-technologies/"
+      ]
+    }
+  ]
+}

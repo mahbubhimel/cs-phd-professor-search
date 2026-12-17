@@ -1,0 +1,322 @@
+{
+  "university": "University of Colorado, Boulder",
+  "short_name": "CU Boulder",
+  "country": "United States",
+  "domain": "colorado.edu",
+  "us_news_cs_rank": 39,
+  "collected": "2026-06-28",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Jason S. Lucas",
+      "department": "Department of Information Science",
+      "research_focus": "Multilingual NLP, Low-Resource AI, Trustworthy AI, AI Safety & Robustness, Information Integrity",
+      "email": "jsl5710@psu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://www.jasonslucas.com",
+      "google_scholar": "https://scholar.google.com/citations?user=XU1WN6YAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting students for Fall 2026 and Spring 2027",
+      "lab_or_projects": "Secure and Ethical AI Lab (SEAL) - Investigating how foundation models generate, propagate, and detect harmful content",
+      "funding": "NSF NRT LinDiv Fellow",
+      "sample_publications": [
+        "Benchmark of Expert-edited Machine-generated Outputs (Beemo) (2025, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joining CU Boulder as Tenure-Track Assistant Professor in August 2026. Official CU email not yet provisioned (PSU email jsl5710@psu.edu currently active). | email added manually; verify (off-domain)",
+      "sources": [
+        "https://www.jasonslucas.com/",
+        "https://lindiv.la.psu.edu/people/jason-s-lucas/"
+      ]
+    },
+    {
+      "name": "Katharina von der Wense (formerly Katharina Kann)",
+      "department": "Computer Science",
+      "research_focus": "Multilingual NLP, transfer learning, computational morphology, LLM bias, low-resource languages",
+      "email": "Katharina.kann@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nala-cub.github.io/team/",
+      "google_scholar": "https://scholar.google.com/citations?user=3XF5bqEAAAAJ&hl=de",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/359/0314",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NALA Lab - Natural Language Processing and Machine Learning",
+      "funding": null,
+      "sample_publications": [
+        "From If-Statements to ML Pipelines: Revisiting Bias in Code-Generation (2026, ACL)",
+        "Improving Low-Resource Morphological Inflection via Self-Supervised Objectives (2025, ACL)",
+        "From Priest to Doctor: Domain Adaptation for Low-Resource Neural Machine Translation (2025, COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also holds a position at JGU Mainz. On Leave Fall 2025. Published under Katharina Kann previously.",
+      "sources": [
+        "https://www.colorado.edu/cs/katharina-von-der-wense",
+        "https://nala-cub.github.io/team/"
+      ]
+    },
+    {
+      "name": "Maria Antoniak",
+      "department": "Computer Science; Information Science",
+      "research_focus": "Natural language processing (NLP), cultural analytics, healthcare NLP",
+      "email": "maria.antoniak@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://maria-antoniak.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=lNaynLcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively mentoring and listing primary PhD advisees for recent cycles",
+      "lab_or_projects": null,
+      "funding": "Young Investigator @ Allen Institute for AI (AI2)",
+      "sample_publications": [
+        "NLP for Maternal Healthcare: Perspectives and Guiding Principles in the Age of LLMs (2024, FAccT)",
+        "Sensemaking About Contraceptive Methods Across Online Platforms (2024, ICWSM)",
+        "Trust No Bot: Personal Disclosures in Human-LLM Conversations (2024, COLM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Fall 2025 as Assistant Professor. Joint appointment across CS and InfoSci.",
+      "sources": [
+        "https://www.colorado.edu/cs/people-list",
+        "https://maria-antoniak.github.io/"
+      ]
+    },
+    {
+      "name": "Maria L. Pacheco (Maria Pacheco Gonzalez)",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Machine Learning, Computational Social Science, Neuro-symbolic representations",
+      "email": "Maria.Pacheco@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=uKhleBwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "BLAST Lab - Integrating language capabilities of LLMs with external structured knowledge resources",
+      "funding": "Microsoft Research Dissertation Grant (2021)",
+      "sample_publications": [
+        "Neuro-symbolic methods to model natural language discourse scenarios (2021, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Fall 2023. Leads BLAST Lab.",
+      "sources": [
+        "https://www.colorado.edu/cs/maria-l-pacheco",
+        "https://ns4nlp-coling.github.io/"
+      ]
+    },
+    {
+      "name": "Mark Zhao",
+      "department": "Computer Science",
+      "research_focus": "Computer Systems for Machine Learning, scalability and efficiency of end-to-end ML/LLM training pipelines",
+      "email": "myzhao@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://home.cs.colorado.edu/~myzhao/",
+      "google_scholar": "https://scholar.google.com/citations?user=qd1QxzcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I have multiple PhD openings in my group.'",
+      "lab_or_projects": "Boulder AI and Systems Infrastructure Lab (BASIL)",
+      "funding": null,
+      "sample_publications": [
+        "FusionFlow: Accelerating Data Preprocessing for Machine Learning with CPU-GPU Co-Design (2024, PVLDB)",
+        "Understanding Data Storage and Ingestion for Large-Scale Deep Recommendation Model Training: Industrial Product (2022, ISCA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Systems-focused researcher deeply involved in large-scale ML/LLM deployment architectures.",
+      "sources": [
+        "https://www.colorado.edu/cs/mark-zhao-0",
+        "https://home.cs.colorado.edu/~myzhao/"
+      ]
+    },
+    {
+      "name": "Danna Gurari",
+      "department": "Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models (VLMs), Image Captioning, Accessibility, Visual Grounding",
+      "email": "danna.gurari@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dannagurari.colorado.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=Vt63_-kAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Image and Video Computing group, VizWiz Grand Challenge",
+      "funding": "NSF, Chan Zuckerberg Initiative, Microsoft, Adobe, Amazon",
+      "sample_publications": [
+        "Accounting for Focus Ambiguity in Visual Questions (2024, CVPR)",
+        "Parameter-Efficient Fine-Tuning for Vision-Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong multimodal/VLM researcher.",
+      "sources": [
+        "https://dannagurari.colorado.edu/",
+        "https://www.colorado.edu/cs/danna-gurari"
+      ]
+    },
+    {
+      "name": "Christoffer Heckman",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models, Robotics, Autonomy, Perception, Foundation Models",
+      "email": "christoffer.heckman@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arpg.colorado.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Autonomous Robotics and Perception Group (ARPG) - Vision-Language Understanding & Navigation",
+      "funding": "Army Research Laboratory (ARL) - Vision-language models for contextual awareness",
+      "sample_publications": [
+        "Spatial-LLaVA: Enhancing LLMs with Spatial Referring Expressions (2025, arXiv)",
+        "SceneSense: Diffusion Models for 3D Occupancy Synthesis (2024, IROS)",
+        "CogExplore: Contextual Exploration with Language-Encoded Environment Representations (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on applying Foundation Models and LLMs/VLMs for robotic spatial context.",
+      "sources": [
+        "https://arpg.colorado.edu/",
+        "https://www.colorado.edu/cs/christoffer-heckman"
+      ]
+    },
+    {
+      "name": "Bradley Hayes",
+      "department": "Computer Science",
+      "research_focus": "Human-Robot Interaction, Explainable AI, Foundation models for robotics, NLP integration",
+      "email": "bradley.hayes@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ailab.colorado.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Collaborative AI and Robotics (CAIRO) Lab",
+      "funding": null,
+      "sample_publications": [
+        "SceneSense: Diffusion Models for 3D Occupancy Synthesis (2024, IROS)",
+        "Breaking the Tie: Evaluating human preferences in Reinforcement Learning (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily at the intersection of AI agents, foundation models, and embodied AI/robotics. Flagged as single-source verification (only lab page explicitly confirmed in recent scrape).",
+      "sources": [
+        "https://ailab.colorado.edu/"
+      ]
+    },
+    {
+      "name": "Esther Rolf",
+      "department": "Computer Science",
+      "research_focus": "Geospatial AI, Earth Embeddings, Vision-Language (SatCLIP), Environmental Monitoring",
+      "email": "esther.rolf@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.estherrolf.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Earth Embeddings (SatCLIP), ESIIL",
+      "funding": "AI/ML lead for Environmental Data Science Innovation and Impact Lab (ESIIL) (NSF data synthesis center)",
+      "sample_publications": [
+        "SatCLIP: implicit neural representations of EO data (2025, ICLR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on multimodal environmental models and implicit neural representations.",
+      "sources": [
+        "https://www.estherrolf.com/",
+        "https://www.colorado.edu/cs/esther-rolf-0"
+      ]
+    },
+    {
+      "name": "Theodora Chaspari",
+      "department": "Computer Science",
+      "research_focus": "Affective Computing, Mental Health NLP/ML, Speech Processing, AI Bias, Human-Centered ML",
+      "email": "Theodora.Chaspari@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=po1Qa-MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI bias in mental health speech screening",
+      "funding": "NSF CAREER Award (2021), NIH, NASA, IARPA",
+      "sample_publications": [
+        "AI mental health screening bias study (2024, Frontiers in Digital Health)",
+        "Acoustic-prosodic, turn-taking, and language cues in child-psychologist interactions for varying social demand"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Addresses bias in conversational and speech AI applied to clinical diagnostics.",
+      "sources": [
+        "https://www.colorado.edu/cs/theodora-chaspari",
+        "https://scholar.google.com/citations?user=po1Qa-MAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "James H. Martin",
+      "department": "Computer Science; Institute of Cognitive Science",
+      "research_focus": "Natural Language Processing, Computational Semantics, Conversational AI for Education",
+      "email": "james.martin@colorado.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.colorado.edu/cs/james-martin",
+      "website": "https://home.cs.colorado.edu/~martin/_site/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZVxO6IIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iSAT - Analyzing and improving instructional discourse in K-12 STEM classrooms using NLP",
+      "funding": "NSF AI Institute for Student-AI Teaming (iSAT), NIH",
+      "sample_publications": [
+        "Speech and Language Processing (Textbook, 3rd Ed)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior/seminal figure in NLP (co-author of standard textbook). Very active in applied educational NLP. Official email address explicitly omitted from public directory; relies on contact forms.",
+      "sources": [
+        "https://www.colorado.edu/engineering/cu-boulder-researchers-advance-artificial-intelligence",
+        "https://home.cs.colorado.edu/~martin/_site/"
+      ]
+    },
+    {
+      "name": "Martha Palmer",
+      "department": "Linguistics; Computer Science",
+      "research_focus": "Natural Language Processing, Information Extraction, Meaning Representations (AMR, UMR)",
+      "email": "martha.palmer@colorado.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.colorado.edu/faculty/palmer-martha/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/p/MarthaStonePalmer",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "Co-PI of NSF AI Institute for Student-AI Teaming (iSAT)",
+      "funding": "DARPA, NSF, NIH (co-PI of iSAT)",
+      "sample_publications": [
+        "My Big, Fat 50-Year Journey (2024, Computational Linguistics)",
+        "From learning optimization to learner flourishing: Reimagining AI in Education at the Institute for Student-AI Teaming (iSAT) (2024, AI Magazine)",
+        "Comparing UMR and cross-lingual adaptations of AMR (2023, DMR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Retired/Part-time Research Professor. Profile explicitly states 'NO LONGER TAKING NEW STUDENTS'.",
+      "sources": [
+        "https://www.colorado.edu/faculty/palmer-martha/",
+        "https://dblp.org/pid/p/MarthaStonePalmer"
+      ]
+    }
+  ]
+}

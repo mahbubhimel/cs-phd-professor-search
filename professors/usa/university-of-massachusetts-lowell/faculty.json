@@ -1,0 +1,387 @@
+{
+  "university": "University of Massachusetts, Lowell",
+  "short_name": "UMass Lowell",
+  "country": "United States",
+  "domain": "uml.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Hong Yu",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Biomedical and Clinical NLP, Electronic Health Records (EHR) Analysis, Clinical Information Extraction, Healthcare AI, LLMs",
+      "email": "Hong_Yu@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bio-nlp.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=TyXe64wAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively publishing with and supervising multiple PhD students in the BioNLP Lab working on LLMs, RAG, and Clinical NLP.",
+      "lab_or_projects": "UMass BioNLP Lab (Director); Center of Biomedical and Health Research in Data Sciences (CHORDS) (Director)",
+      "funding": "$6 million National Institutes of Health (NIH) grant for Alzheimer's detection via EHR analysis; $4 million National Institute on Aging (NIA) grant for social determinants of health and Alzheimer's; $1 million+ VA Health Services Research and Development grant for opioid overdose prevention tech; plus 12 federal grants total including Veterans Affairs.",
+      "sample_publications": [
+        "Generating Medical Assessments Using a Neural Network Model: Algorithm Development and Validation (2020, JMIR)",
+        "Fine-Tuning Bidirectional Encoder Representations From Transformers (BERT)–Based Models on Large-Scale Electronic Health Record Notes: An Empirical Study (2019, JMIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/yu-hong.aspx",
+        "https://bio-nlp.github.io/pages/people.html",
+        "https://www.uml.edu/research/chords/faculty/yu-hong.aspx"
+      ]
+    },
+    {
+      "name": "Anna Rumshisky",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Natural Language Processing, Large Language Models, Efficient Training, Mechanistic Interpretability, Clinical AI, Text-based Temporal Reasoning",
+      "email": "Anna_Rumshisky@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://text-machine.cs.uml.edu/",
+      "google_scholar": "https://scholar.google.com/citations?user=_Q1uzVYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — lab website explicitly states 'Text Machine Lab is Hiring! 2 PhD Positions in Artificial Intelligence / Machine Learning / Deep Learning Applications.'",
+      "lab_or_projects": "Text Machine Lab for Natural Language Processing (Director); Center for AI Computing Research (AICORE) (Director)",
+      "funding": "NSF CAREER Award; Amazon Artificial General Intelligence (AGI) Foundations",
+      "sample_publications": [
+        "GhostWriter: Using a Long Short-Term Memory (LSTM) for Automatic Rap Lyric Generation (2018, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/profile/Anna_Rumshisky",
+        "http://text-machine.cs.uml.edu/lab/hiring.html",
+        "https://www.uml.edu/research/aicore/people/"
+      ]
+    },
+    {
+      "name": "Hadi Amiri",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Natural Language Processing, Machine Learning, Health Informatics",
+      "email": "Hadi_Amiri@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uml.edu/~hadi/",
+      "google_scholar": "https://scholar.google.com/citations?user=-KzL1Y0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Language Understanding (CLU) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Neural Self-Training through Spaced Repetition (2019, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/amiri-hadi.aspx",
+        "https://cs.uml.edu/~hadi/cstalks.html"
+      ]
+    },
+    {
+      "name": "Yimin (Ian) Chen",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Security and Privacy in Machine Learning, Jailbreak and Prompt Injection Attacks on LLMs, Privacy of LLM Agents",
+      "email": "ian_chen@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ianchen88.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=T6qIjCYAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/38/1020-4",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website notes 'Looking for a US-based summer intern working on LLM privacy, e.g., how to protect agent memory.'",
+      "lab_or_projects": "Jailbreak and prompt injection attacks on LLMs; Detecting poisoning attacks on ML models",
+      "funding": null,
+      "sample_publications": [
+        "ToxicTextCLIP: Text-Based Poisoning and Backdoor Attacks on CLIP Pre-training (2025, NeurIPS)",
+        "EchoLLM: LLM-Augmented Acoustic Eavesdropping Attack on Bone Conduction Headphones with mmWave Radar (2025, USENIX Security)",
+        "BoBa attack (2025, ECAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://ianchen88.github.io/",
+        "https://www.uml.edu/sciences/computer-science/people/chen-yimin-ian.aspx"
+      ]
+    },
+    {
+      "name": "Tingjian Ge",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Graph Machine Learning, Retrieval-based LLMs, Continual Learning, Data Management Systems",
+      "email": "tingjian_ge@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Databases and Data Mining Group",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/ge-tingjian.aspx",
+        "https://www.uml.edu/research/aicore/people/"
+      ]
+    },
+    {
+      "name": "Jie Wang",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Text Mining, Document Engineering, AI-Oracle Machines, Retrieval-Augmented Generation (RAG) Systems, LLM / Large Vision Model (LVM) Integration",
+      "email": "Jie_Wang@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.uml.edu/~wang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Text Mining and Document Engineering Group",
+      "funding": null,
+      "sample_publications": [
+        "AI-Oracle Machines for Intelligent Computing (2024, AI Matters)",
+        "Intrinsic evaluations of RAG systems for deep-logic questions (2024, KDIR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.uml.edu/~wang/",
+        "https://sigai.acm.org/static/aimatters/10-3/AIMatters-10-3-03-Wang.pdf"
+      ]
+    },
+    {
+      "name": "Xinwen Fu",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Computer Security and Privacy, LLM Security, LLM Identity Confusion",
+      "email": "xinwen_fu@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Security and Privacy Group",
+      "funding": null,
+      "sample_publications": [
+        "I'm Spartacus, No, I'm Spartacus: Measuring and Understanding LLM Identity Confusion (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/faculty.aspx",
+        "https://arxiv.org/html/2411.10683v1"
+      ]
+    },
+    {
+      "name": "Ming Shao",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Computer Vision, Generative AI, Transfer Learning, Few-shot Learning",
+      "email": "Ming_Shao@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.uml.edu/ming_shao/",
+      "google_scholar": "https://scholar.google.com/citations?user=FLGpkU4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website states 'I am always looking for self-motivated graduate students and visiting students/scholars.'",
+      "lab_or_projects": "Center for AI Computing Research (AICORE) (Associate Director)",
+      "funding": "NSF CAREER Award (2022)",
+      "sample_publications": [
+        "Robust Defense Strategies for Multimodal Contrastive Learning: Efficient Fine-tuning Against Backdoor Attacks (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://faculty.uml.edu/ming_shao/",
+        "https://www.uml.edu/sciences/computer-science/people/shao-ming.aspx"
+      ]
+    },
+    {
+      "name": "Yu Cao",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Multimodal Deep Learning, Medical Imaging, Digital Health, Vision-Language Models in Healthcare",
+      "email": "yu_cao@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.uml.edu/profile/yu_cao",
+      "google_scholar": "https://scholar.google.com/citations?user=97RDUygAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UMass Center for Digital Health (CDH) (Director)",
+      "funding": "$1 million National Science Foundation (NSF) grant for secure cyberinfrastructure for translational research (co-PI); nearly $2.5 million NSF grant (Project 1952147) for community-engaged drinking water testing using smart electrochemical sensors (co-PI); total supported by dozens of grants totaling $10 million.",
+      "sample_publications": [
+        "GUI-Spotlight: image-grounded reasoning by iteratively invoking specialized tools (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/profile/yu_cao",
+        "https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List"
+      ]
+    },
+    {
+      "name": "Mohammad Arif Ul Alam",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Mobile Computing, Healthcare Analytics, NLP for Mental Health, Multi-Agent LLM Systems",
+      "email": "MohammadArifUl_Alam@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://faculty.uml.edu/~alam/",
+      "google_scholar": "https://scholar.google.com/citations?user=rbtfGEIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising multiple PhD students focused on LLMs and Multi-Agent Systems in the BioNLP group.",
+      "lab_or_projects": "Cognitive Ubiquitous Computing and System (CUBICS) Lab",
+      "funding": "NSF Smart and Connected Community Track 1 ($2.5M)",
+      "sample_publications": [
+        "LAXARY: A Trustworthy Explainable Twitter Analysis Model for Post-Traumatic Stress Disorder Assessment (2020, IEEE SmartComp)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/profile/mohammadariful_alam",
+        "https://bio-nlp.github.io/pages/people.html"
+      ]
+    },
+    {
+      "name": "Sashank Narain",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Security and Privacy, LLM Privacy Disclosures, Threat Detection using LLMs, Educational LLM Systems",
+      "email": "Sashank_Narain@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.uml.edu/sashank-narain/",
+      "google_scholar": "https://scholar.google.com/citations?user=Wq9DQuoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iSAFER research center",
+      "funding": "NSF grant ($400,000) for large language model tool for CS education",
+      "sample_publications": [
+        "Privacy-Aware Detection for Large Language Models Using a Hybrid Bidirectional Long Short-Term Memory (BiLSTM) - Hidden Markov Model (HMM) Approach (2025, IEEE Access)",
+        "Towards transparent intrusion detection: A coherence-based framework in explainable AI integrating large language models (2024, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/profile/sashank_narain",
+        "https://www.researchgate.net/publication/393593387_Privacy-Aware_Detection_for_Large_Language_Models_Using_a_Hybrid_BiLSTM-HMM_Approach"
+      ]
+    },
+    {
+      "name": "Reza Azadeh (Reza Ahmadzadeh)",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Reinforcement Learning, Human-Robot Interaction, LLMs for Robot Explanations",
+      "email": "Reza_Azadeh@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Persistent Autonomy and Robot Learning (PeARL) Lab (Director)",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "A Generalizable Architecture for Explaining Robot Failures Using Behavior Trees and Large Language Models (2024, HRI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Name variation: Reza Ahmadzadeh",
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/azadeh-reza.aspx",
+        "https://www.uml.edu/research/nerve/publications.aspx"
+      ]
+    },
+    {
+      "name": "Weisong Liu",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Biomedical NLP, Information Extraction, Prompt-tuning for Opioid Aberrant Behavior Detection",
+      "email": "weisong_liu@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/65/2478",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CHORDS (Assistant Director)",
+      "funding": null,
+      "sample_publications": [
+        "ODD: A Benchmark Dataset for the NLP-based Opioid Related Aberrant Behavior Detection (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Listed as Research Assistant Professor",
+      "sources": [
+        "https://www.uml.edu/news/stories/2023/chords-jama-publication.aspx",
+        "https://www.researchgate.net/publication/372162874_ODD_A_Benchmark_Dataset_for_the_NLP-based_Opioid_Related_Aberrant_Behavior_Detection"
+      ]
+    },
+    {
+      "name": "Samantha Reig",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Human-Computer Interaction, Human-Robot Interaction, Conversational Agents, Personalized AI Agents",
+      "email": "Sam_Reig@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://samreig.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website explicitly welcomes collaboration proposals intersecting with people, technology, and interpersonal outcomes.",
+      "lab_or_projects": "People, Intelligence, Environments, Robots, and Social outcomes (PIERS) Lab",
+      "funding": "Co-Investigator on NSF grant for CS education using large language models",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": null,
+      "sources": [
+        "https://samreig.com/",
+        "https://www.uml.edu/news/stories/2026/cyberscience-miner-school.aspx"
+      ]
+    },
+    {
+      "name": "Ruizhe Ma",
+      "department": "Miner School of Computer & Information Sciences",
+      "research_focus": "Data Mining, Machine Learning, Temporal Knowledge Graphs, Multimodal ML",
+      "email": "Ruizhe_Ma@uml.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.uml.edu/~rma1/index.html",
+      "google_scholar": "https://scholar.google.com/citations?user=LOsL_7gAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — website actively recruits graduate students with interests in data mining and machine learning.",
+      "lab_or_projects": "Center for AI Computing Research (AICORE)",
+      "funding": "DoD/DARPA grant for AI in human decision-making",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": null,
+      "sources": [
+        "https://www.uml.edu/sciences/computer-science/people/ma-ruizhe.aspx",
+        "https://www.cs.uml.edu/~rma1/index.html"
+      ]
+    }
+  ]
+}

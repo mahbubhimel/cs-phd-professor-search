@@ -1,0 +1,16 @@
+{
+  "name": "New Zealand",
+  "institutes": {
+    "auckland.ac.nz": "NAOInstitute (Institute for Natural, Artificial and Organisational Intelligence) and its Strong AI Lab (SAIL) — see www.ai.ac.nz",
+    "vuw.ac.nz": "Te Whiri Kawe / Centre for Data Science and Artificial Intelligence (CDSAI) — enumerate all five research groups, including the Evolutionary Computation Research Group (ECRG); see www.wgtn.ac.nz/cdsai"
+  },
+  "institute_hint": "\"{university} AI research centre\" OR \"{short} NLP group\" (search for it; also check whether the university hosts/co-hosts a Centre of Research Excellence (CoRE))",
+  "affiliate_domains": {
+    "vuw.ac.nz": [
+      "wgtn.ac.nz"
+    ],
+    "wgtn.ac.nz": [
+      "vuw.ac.nz"
+    ]
+  }
+}

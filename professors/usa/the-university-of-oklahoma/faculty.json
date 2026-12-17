@@ -1,0 +1,300 @@
+{
+  "university": "The University of Oklahoma",
+  "short_name": "OU",
+  "country": "United States",
+  "domain": "ou.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-29",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Jie Cao",
+      "department": "School of Computer Science",
+      "research_focus": "Natural Language Processing, LLMs, Dialogue and Discourse, Multimodal Models, AI for Science",
+      "email": "jie.cao@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mlciv.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Jie_Cao3",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "No active openings found",
+      "lab_or_projects": "OUNLP lab - LLM/MLLM Alignment and Agents on Domain Specific World Model",
+      "funding": "NSF ART: InTRO Scoping Translational Research (2026)",
+      "sample_publications": [
+        "MatterChat: A Multi-Modal LLM for Material Science (2026, Nature Machine Intelligence)",
+        "Rethinking On-policy Optimization for Query Augmentation (2026, TMLR (Transactions on Machine Learning Research))",
+        "Do LLMs Encode Frame Semantics? Evidence from Frame Identification (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly states not recruiting new Ph.D. students for Fall 2026.",
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/cao.html",
+        "https://mlciv.com/"
+      ]
+    },
+    {
+      "name": "Ze Shi Li",
+      "department": "School of Computer Science",
+      "research_focus": "AI for Software Engineering, LLMs, Requirements Engineering, Human-Centered AI",
+      "email": "zeshili@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zeshili.github.io",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "William Kerber's Software Studio - leveraging LLMs to automate software engineering activities",
+      "funding": null,
+      "sample_publications": [
+        "Objectifying the Subjective: Cognitive Biases in Topic Interpretations (2025, TACL (Transactions of the Association for Computational Linguistics))",
+        "Understanding User Feedback in Software Ecosystems: A Study on Challenges and Mitigation Strategies (2023, ICSOB (International Conference on Software Business))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/ze-shi-li.html",
+        "https://softwarestudio.cs.ou.edu/about-us"
+      ]
+    },
+    {
+      "name": "Jiqun Liu",
+      "department": "School of Library and Information Studies; Joint appointment: Department of Psychology",
+      "research_focus": "Information Retrieval, LLMs, Generative AI, Human-AI Interaction, Machine Psychology",
+      "email": "jiqunliu@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jiqunl.github.io/me/",
+      "google_scholar": "https://scholar.google.com/citations?user=SSkPeogAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — States 'If you are interested, please email me at (jiqunliu AT ou.edu) with your CV and a brief description of your previous research experiences & current research interests'",
+      "lab_or_projects": "Human-Computer Interaction and Recommendation (HCIR) Lab - ECHO platform",
+      "funding": "IMLS National Leadership Grant - Integrating Generative AI into children's maker-based learning",
+      "sample_publications": [
+        "Improving conversational recommendation systems via bias analysis and language-model-enhanced data augmentation (2023, EMNLP)",
+        "A reference-dependent model for Web search evaluation (2023, ACM Web Conference)",
+        "ECHO: Evaluation of Chat, Human behavior, and Outcomes (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Flag: Moving to University of Wisconsin-Milwaukee in Fall 2026; Joint appointment with Psychology.",
+      "sources": [
+        "https://jiqunl.github.io/me/",
+        "http://www.ou.edu/disc/news-events/newsroom-events/2026/ou-researchers-launch-echo--a-low-code-platform-for-human-center.html"
+      ]
+    },
+    {
+      "name": "Anindya Maiti",
+      "department": "School of Computer Science",
+      "research_focus": "Privacy and Security, LLM Code Generation Hallucinations, Web3",
+      "email": "am@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://maiti.info/anindya",
+      "google_scholar": "https://scholar.google.com/citations?user=V7IvQGQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/98/8971",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "SecretLab - Research in privacy, security, and applied AI/ML",
+      "funding": "NSF CCRI award - ScooterLab",
+      "sample_publications": [
+        "We have a package for you! A comprehensive analysis of package hallucinations by code generating LLMs (2025, USENIX (Advanced Computing Systems Association))",
+        "NinjaDoH: A Censorship-Resistant Moving Target DoH Server (2026, NDSS (Network and Distributed System Security Symposium))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/anindya-maiti.html",
+        "https://www.usenix.org/publications/loginonline/we-have-package-you-comprehensive-analysis-package-hallucinations-code"
+      ]
+    },
+    {
+      "name": "Ali Reza Pedram",
+      "department": "School of Computer Science",
+      "research_focus": "Generative AI and Diffusion Models, Robotics, Reinforcement Learning",
+      "email": "apedram@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://alirezapedram.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=OIFfnsEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "DISC Seed Funding - Task-Aware Compression for Communication-Efficient Multi-Robot Mapping",
+      "sample_publications": [
+        "Go With the Flow: Fast Diffusion for Gaussian Mixture Models (2025, NeurIPS)",
+        "Communication-Aware Map Compression for Online Path-Planning: A Rate-Distortion Approach (2025, ICRA (International Conference on Robotics and Automation))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/ali-reza-pedram.html",
+        "https://alirezapedram.github.io/"
+      ]
+    },
+    {
+      "name": "Manika Lamba",
+      "department": "School of Library and Information Studies",
+      "research_focus": "Large Language Models, Natural Language Processing, Text Mining, Computational Social Science",
+      "email": "manika@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://manika-lamba.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=sfRS9iwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OpenCoder: An AI-Assisted Open Tool for Qualitative Research",
+      "funding": "OU OVRP Junior Faculty Fellowship ($7,000); NSF I-Corps",
+      "sample_publications": [
+        "Text Mining for Information Professionals: An Uncharted Territory (2022, Springer)",
+        "Thanking the World: Exploring gender-based differences in acknowledgment patterns (2023, ASIS&T)",
+        "Gender in the Journals: A Dataset of Gender and Politics Research (2022, PS: Political Science & Politics)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/cas/slis/people/manika-lamba.html",
+        "https://manika-lamba.github.io/"
+      ]
+    },
+    {
+      "name": "Chongle Pan",
+      "department": "School of Computer Science; Joint appointment: Department of Microbiology and Plant Biology",
+      "research_focus": "Biomedical NLP, LLMs for Healthcare, Bioinformatics, Explainable ML",
+      "email": "cpan@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.thepanlab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Chongle_Pan1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PanLab - Utilizing ML and NLP for Health applications",
+      "funding": "NIH $11.5M Phase I COBRE for Oklahoma Center of ImmunoEngineering (Co-PI); NIH grant R01AT011618; NSF CAREER Award ($500k, collaborating); NSF grant 1515843; DOE Genome Sciences Program FWP SCW1677; OCAST Oklahoma Health Research Award ($135k)",
+      "sample_publications": [
+        "LLM-Empowered Patient-Provider Communication: A Data-Centric Survey From a Clinical Perspective (2025, IJCNLP-AACL)",
+        "Converting UML diagrams into executable code using Large Multimodal Language Models (2025, arXiv)",
+        "Towards AI-Driven Healthcare: Systematic Optimization, Linguistic Analysis, and Clinicians' Evaluation of Large Language Models for Smoking Cessation Interventions (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/chongle-pan.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11192205/"
+      ]
+    },
+    {
+      "name": "Ziming Liu",
+      "department": "School of Computer Science",
+      "research_focus": "Multimodal AI for Healthcare, NLP for Cognitive Disorders, LLMs for Clinical Data",
+      "email": "ziming.liu-1@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://superspark1.github.io/zliu56.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/11/2023-1.html",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for highly motivated PhD students with background in CS/BME interested in AI and healthcare.",
+      "lab_or_projects": "AI-Enabled Time-Series Modeling of Daily Functional Organization to Support Early ADRD Care",
+      "funding": "DISC Seed Funding ($25,000)",
+      "sample_publications": [
+        "Detecting Alzheimer's Disease Using Natural Language Processing of Referential Communication Task Transcripts (2022, Journal of Alzheimer's Disease)",
+        "Explainable AI and Transformer Models: Unraveling the Nutritional Influences on Alzheimer's Disease Mortality (2024, CHASE (Conference on Connected Health: Applications, Systems and Engineering Technologies))",
+        "Generating Natural Language Responses in Robot-Mediated Referential Communication Tasks to Simulate Theory of Mind (2022, ICSR)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/ziming-liu.html",
+        "https://superspark1.github.io/zliu56.github.io/"
+      ]
+    },
+    {
+      "name": "Shangqing Zhao",
+      "department": "School of Computer Science",
+      "research_focus": "LLM in Mobile Systems and Security, Mobile and Network Security",
+      "email": "shangqing@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.ou.edu/~shangqing/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Wireless AI and Security - Integrating machine learning into network security",
+      "funding": "NSF collaborative project with USF for AI in wireless network security",
+      "sample_publications": [
+        "Detecting Adversarial Spectrum Attacks via Distance to Decision Boundary Statistics (2024, INFOCOM)",
+        "Interactive Learning for Identifying Relevant Tweets to Support Real-time Situational Awareness (2020, IEEE TVCG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/shangqing-zhao.html",
+        "https://cs.ou.edu/~shangqing/"
+      ]
+    },
+    {
+      "name": "Sina Khanmohammadi",
+      "department": "School of Computer Science",
+      "research_focus": "Neural Data Science, Spatial-Temporal Causal LLMs, Signal Processing",
+      "email": "sinakhan@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.3sigmalab.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "3SigmaLab - Modeling Human Errors in Child Maltreatment Information Systems via Biometric Measures and Deep Learning",
+      "funding": "DISC Seed Funding",
+      "sample_publications": [
+        "A multi-level input layer DMP Neural Network (2016, Procedia Computer Science)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Mentioned in context of Spatial-Temporal Causal Large Language Model (STC-LLM) for flight delays.",
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/sina-khanmohammadi.html",
+        "https://www.researchgate.net/publication/309586171_A_New_Multilevel_Input_Layer_Artificial_Neural_Network_for_Predicting_Flight_Delays_at_JFK_Airport"
+      ]
+    },
+    {
+      "name": "Amy McGovern",
+      "department": "School of Computer Science; Joint appointment: School of Meteorology",
+      "research_focus": "AI/ML for Meteorology, Trustworthy AI, NLP Feature Extraction for Meteorology",
+      "email": "amcgovern@ou.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://mcgovern-fagg.org/amy",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI2ES Institute",
+      "funding": "NSF AI Institute for Research on Trustworthy AI in Weather, Climate, and Coastal Oceanography ($20M)",
+      "sample_publications": [
+        "A Machine Learning Tutorial for Operational Meteorology, Part I: Traditional Machine Learning (2026, Preprint)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Work is in meteorology where NLP/LLM use is incidental; Joint appointment.",
+      "sources": [
+        "http://www.ou.edu/coe/cs/people/faculty/amy-mcgovern.html",
+        "https://en.wikipedia.org/wiki/Amy_McGovern"
+      ]
+    }
+  ]
+}

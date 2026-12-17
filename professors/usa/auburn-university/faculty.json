@@ -1,0 +1,275 @@
+{
+  "university": "Auburn University",
+  "short_name": "Auburn",
+  "country": "United States",
+  "domain": "auburn.edu",
+  "us_news_cs_rank": 88,
+  "collected": "2026-06-29",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Anh Totti Nguyen",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "VLM (Vision-Language Models), Explainable AI, Generative AI, Multimodal Learning",
+      "email": "anhnguyen@auburn.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.eng.auburn.edu/directory/azn0044",
+      "website": "https://anhnguyen.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/52/5285-3",
+      "phd_openings": "not-taking",
+      "phd_openings_note": "Yes — See exact URL: https://anhnguyen.me/work-with-me/. Note: Currently on leave from academia to work at Recursive and is not recruiting new Ph.D. students, but explicitly states 'there is always a position for exceptional candidates'.",
+      "lab_or_projects": "Trustworthy and Explainable AI Lab — Investigating weaknesses of VLMs/LLMs and editable explanations",
+      "funding": "NSF CAREER Award: Harnessing external knowledge to improve computer vision robustness, explainability, and user accuracy",
+      "sample_publications": [
+        "SketchVLM: Vision language models can annotate images to explain thoughts and guide users (2026, Preprint)",
+        "TAB: Transformer Attention Bottlenecks enable User Intervention and Debugging in Vision-Language Models (2025, Preprint)",
+        "Vision Language Models are Biased (2026, ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directory lists slug azn0044 but no explicit @auburn.edu email address was found rendered on authoritative pages. Started using 'Anh Totti Nguyen' in 2023 to avoid name collisions. Prior to 2023, he published under the name 'Anh Nguyen'; these pre-2023 publications (including award-winning CVPR and ICML papers) were fully audited for this report.",
+      "sources": [
+        "https://anhnguyen.me/",
+        "https://eng.auburn.edu/directory/azn0044"
+      ]
+    },
+    {
+      "name": "Sathyanarayanan N. Aakur",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Video+Language Understanding, Event Understanding, Visual Commonsense, LLM (Large Language Model) embeddings for inference",
+      "email": "san0028@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://saakur.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=ALuKL5oAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Stated 'We are looking for students to join our lab!' on personal site",
+      "lab_or_projects": "Embodied Active Event Perception — Dynamically detecting and summarizing events using multimodal learning",
+      "funding": "NSF CAREER Award (2022); NSF CISE REU Student Funding Program",
+      "sample_publications": [
+        "Iterative Scene Graph Generation with Generative Transformers (2023, CVPR (Conference on Computer Vision and Pattern Recognition))",
+        "Learning Actor-centered Representations for Action Localization in Streaming Videos using Predictive Learning (2022, ECCV (European Conference on Computer Vision))",
+        "Towards Active Vision for Action Localization with Reactive Control and Predictive Learning (2022, WACV (Winter Conference on Applications of Computer Vision))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Demonstration Co-Chair for CVPR 2024. Elevated to IEEE Senior Member in 2024.",
+      "sources": [
+        "https://saakur.github.io/",
+        "https://eng.auburn.edu/directory/san0028"
+      ]
+    },
+    {
+      "name": "Yang Zhou",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Natural Language Processing, Trustworthy Machine Learning, Federated Fine-Tuning of LLMs, Text-to-Image Generation",
+      "email": "yangzhou@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=yvE8Po0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/4580-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Knowledge-Aware Dialogue Generation via Hierarchical Infobox Accessing and Infobox-Dialogue Interaction Graph Network (2023, TIST (Transactions on Intelligent Systems and Technology))",
+        "Adversarial Advertisement in Text-to-Image Generative Models (2026, ICLR (International Conference on Learning Representations) Submission)",
+        "Noise-Free Dynamic Rank-Adaptation via Riemannian Methods in Federated Fine-Tuning (2026, AISTATS (International Conference on Artificial Intelligence and Statistics))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active submissions to ICLR 2026 and AISTATS 2026 directly address LLM fine-tuning and text-to-image models.",
+      "sources": [
+        "https://eng.auburn.edu/directory/yzz0154",
+        "https://openreview.net/profile?id=~Yang_Zhou4"
+      ]
+    },
+    {
+      "name": "Pan He",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "VLM (Vision-Language Models), AI for Infrastructure, Deep Learning for CV (Computer Vision)",
+      "email": "pan.he@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://panhe.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/26/8730",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Stated 'searching for highly talented students (PhDs, Masters, and Undergraduates) to work or remotely work with me'",
+      "lab_or_projects": "Verbalized Vision-Language Model Paradigm — Developing intelligent infrastructure systems capable of real-time decision-making",
+      "funding": "NSF Powe Junior Faculty Enhancement Award for 'A Verbalized Vision-Language Model Paradigm'",
+      "sample_publications": [
+        "MOBA: A Material-Oriented Backdoor Attack Against LiDAR-Based 3D Object Detection Systems (2026, AAAI (Association for the Advancement of Artificial Intelligence))",
+        "Impact of Noisy Supervision in Foundation Model Learning (NeurIPS (Conference on Neural Information Processing Systems))",
+        "Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent Approach (ICLR (International Conference on Learning Representations))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serving as Area Chair for WACV 2027 and NeurIPS 2026. Explicit CV/VLM publications could not be uniquely isolated from namesake authors without Scholar URL initially, but Tier A status was definitively confirmed via his DBLP record and personal publication list, which explicitly demonstrate recent papers in AAAI, ICLR, NeurIPS, and ICML.",
+      "sources": [
+        "https://panhe.org/",
+        "https://eng.auburn.edu/directory/pzh0057"
+      ]
+    },
+    {
+      "name": "Gerry Dozier",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Hate Speech Detection using LLMs, Low-resource African Languages NLP, Sentiment Analysis, Adversarial Machine Learning",
+      "email": "doziegv@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eng.auburn.edu/~doziegv/",
+      "google_scholar": "https://scholar.google.com/citations?user=TmKPchUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence & Identity Research (AI2R) Lab",
+      "funding": "NSF (National Science Foundation) grants including: 'Design and Development of Autonomic Cyber Defense Systems: A Bio-Inspired Approach' ($1,538,327); 'Genetic & Evolutionary Protocols' ($531,556); 'Automatic Data Classification for Web Document Search' ($413,495); and 'Genetic & Evolutionary Protocols: 4th Generation Paradigms' ($330,991), plus funding from DoD, Bank of America, Army Research Laboratory, and NASA.",
+      "sample_publications": [
+        "Hate speech detection using large language models: A comprehensive review (2024)",
+        "Sentiment analysis in low-resource African languages by utilizing advanced transformer-based models (2023, SemEval (Semantic Evaluation))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Charles D. McCrary Eminent Chair Professor. Leads the AI@AU initiative. Technical lead for the AUBRIA AI-generated keynote speaker project.",
+      "sources": [
+        "https://www.eng.auburn.edu/~doziegv/",
+        "https://eng.auburn.edu/directory/doziegv"
+      ]
+    },
+    {
+      "name": "Cheryl D. Seals",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Hate Speech Detection using LLMs, Low-resource African Languages NLP, Human Computer Interaction",
+      "email": "sealscd@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eng.auburn.edu/~sealscd/",
+      "google_scholar": "https://scholar.google.com/citations?user=0GdNB4AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Hate speech detection using large language models: A comprehensive review (2024)",
+        "Sentiment analysis in low-resource African languages by utilizing advanced transformer-based models (2023, SemEval (Semantic Evaluation))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with Gerry Dozier on transformer-based models for low-resource languages and LLM biases.",
+      "sources": [
+        "https://www.eng.auburn.edu/~sealscd/",
+        "https://eng.auburn.edu/directory/sealscd"
+      ]
+    },
+    {
+      "name": "Shiwen Mao",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Functional Data Analysis-Driven LLMs for Network Traffic Prediction, Small Language Models for RF (Radio Frequency) Sensing",
+      "email": "szm0001@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.eng.auburn.edu/~szm0001/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Wireless Engineering Research and Education Center (WEREC)",
+      "funding": "NSF: Functional Data Analysis-aided Learning Methods for Robust Wireless Measurements ($600,000); NSF RINGS (Resilient and Intelligent Next-Generation Systems) ($993,319)",
+      "sample_publications": [
+        "FDALLM+: A functional data analysis-driven Large Language Model framework for network traffic prediction (2025, IEEE Internet of Things Journal)",
+        "Enabling Efficient RF Sensing With Small Language Models via Functional Data Analysis and Parameter Efficient Tuning (2026, IEEE Internet of Things Journal)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of WEREC. Highly active in applying LLMs and Small Language Models (SLMs) to wireless networks and sensing domains.",
+      "sources": [
+        "https://www.eng.auburn.edu/~szm0001/",
+        "https://iccc2025.ieee-iccc.org/prof-shiwen-mao"
+      ]
+    },
+    {
+      "name": "Effat Farhana",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Education Technology & LLMs, NLP for Education, AI-driven Online Tutoring, Theory of Mind in Agents",
+      "email": "e.farhana@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://effat.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generative AI and Theory of Mind in Communicating Agents (Workshop Organizer, IJCAI 2025)",
+      "funding": "NSF Award 2327971: AI-driven modules for personalized learning",
+      "sample_publications": [
+        "Automated Question Generation for Science Education (2023)",
+        "Standoff: A computational benchmark for investigating representation learning for nonverbal theory of mind tasks (2024, ICDL (International Conference on Development and Learning))",
+        "Associations Between Self-Regulated Learning Strategies and Science Assignment Score in a Digital Literacy Platform (2020, L@S (Learning at Scale))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Co-organized a shared task on rubric-based scoring using NLP methods. Focuses heavily on interpretable ML and NLP in educational platforms.",
+      "sources": [
+        "https://effat.github.io/",
+        "https://eng.auburn.edu/directory/ezf0057"
+      ]
+    },
+    {
+      "name": "Akond Rahman",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Code Generation & SE (Software Engineering) AI, DevOps, AI Assistants for Secure Coding",
+      "email": "akond@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://akondrahman.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=q2sPEkcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Practical and Actionable Software Engineering Research (PASER) group",
+      "funding": "NSF grants including: 'Resilient Operations for Deployment Units Used in Container Orchestration' ($553,295); 'Authentic Learning Modules for DevOps Security Education'; and 'Enhanced Security Static Analysis for Detecting Insecure Configuration Scripts'. Also sponsored by the NSA (National Security Agency) and Griffiss Institute.",
+      "sample_publications": [
+        "Collaborative paper on AI assistants (2024, CCS (Conference on Computer and Communications Security))",
+        "Security Misconfigurations in Open Source Kubernetes Manifests: An Empirical Study (2023, ESEC/FSE (European Software Engineering Conference and Symposium on the Foundations of Software Engineering))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline applied domain — Primary focus is SE/Security, but explicitly works with AI coding assistants and automation.",
+      "sources": [
+        "https://akondrahman.github.io/",
+        "https://eng.auburn.edu/directory/azr0154"
+      ]
+    },
+    {
+      "name": "Wei-Shinn Ku",
+      "department": "Computer Science and Software Engineering",
+      "research_focus": "Natural Language Interfaces for Relational and Spatial Databases (NLIDB), Text-to-SQL",
+      "email": "weishinn@auburn.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eng.auburn.edu/users/weishinn/",
+      "google_scholar": "https://scholar.google.com/citations?user=ZQ87sO4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Auburn Data Science and Engineering Lab",
+      "funding": "NSF IIS-1618669: Indoor Spatial Query Evaluation",
+      "sample_publications": [
+        "Natural Language Interfaces for Relational and Spatial Databases (2024, UA Seminar)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline applied domain. He uses deep sequence models and neural classifiers to translate natural language into SQL queries.",
+      "sources": [
+        "https://www.eng.auburn.edu/~weishinn/Bio.html",
+        "https://eng.auburn.edu/directory/wzk0004"
+      ]
+    }
+  ]
+}

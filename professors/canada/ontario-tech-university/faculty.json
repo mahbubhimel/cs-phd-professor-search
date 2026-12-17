@@ -1,0 +1,359 @@
+{
+  "university": "Ontario Tech University",
+  "short_name": "Ontario Tech",
+  "country": "Canada",
+  "domain": "ontariotechu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Annie En-Shiun Lee",
+      "department": "Computer Science (Joint: University of Toronto)",
+      "research_focus": "Natural Language Processing (NLP), Multilingual AI, Low-Resource Languages, LLM benchmarking",
+      "email": "annie.lee@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.toronto.edu/~ealee/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for Lee Language Lab, fully-funded positions in NLP/LLMs.",
+      "lab_or_projects": "Lee Language Lab (L³) — Focused on language diversity, multilinguality, and multicultural bias in LLMs.",
+      "funding": "NSERC Discovery Grant: A Novel Paradigm for Advancing Low-Resource Languages – Uncovering Factors and Expanding Large Language Models ($155,000, 2024); Lacuna Funding (2024)",
+      "sample_publications": [
+        "IrokoBench: A new benchmark for African languages in the age of large language models (2025, NAACL)",
+        "ProxyLM: A lightweight performance proxy that predicts LM accuracy using ~30x less compute (2025, NAACL Findings)",
+        "Pre-Trained Multilingual Sequence-to-Sequence Models: A Hope for Low-Resource Language Translation? (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active core NLP researcher. Demo Co-Chair for NAACL 2024. Status-only Assistant Professor at U of T. Actively affiliated with the Vector Institute (Canada's national AI institute under the CIFAR strategy).",
+      "sources": [
+        "https://science.ontariotechu.ca/computer-science/people/undergraduate-faculty/annie-lee.php",
+        "https://www.cs.toronto.edu/~ealee/"
+      ]
+    },
+    {
+      "name": "Heidar (Kourosh) Davoudi",
+      "department": "Computer Science",
+      "research_focus": "Deep Learning, NLP, RAG (Retrieval-Augmented Generation), Knowledge Graphs, Vision-Language Models",
+      "email": "heidar.davoudi@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://dmalab.science.uoit.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile explicitly states: 'Currently, I am looking for highly motivated and hard-working graduate students (PhD, MSc)... in the areas of Natural Language Processing and Machine Learning.'",
+      "lab_or_projects": "Data Mining/Applied ML Lab — RAG systems and Vision-Language models in automotive domains.",
+      "funding": null,
+      "sample_publications": [
+        "Generating Spatial Knowledge Graphs from Automotive Diagrams for Question Answering (2025, EMNLP)",
+        "GEAR: A Scalable and Interpretable Evaluation Framework for RAG-Based Car Assistant Systems (2025, EMNLP)",
+        "Generating Vehicular Icon Descriptions and Indications Using Large Vision-Language Models (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (heidar.davoudi at ontariotechu dot ca). Very active in recent Tier A NLP venues (EMNLP).",
+      "sources": [
+        "https://science.ontariotechu.ca/computer-science/people/undergraduate-faculty/kourosh-davoudi.php",
+        "https://dmalab.science.uoit.ca/"
+      ]
+    },
+    {
+      "name": "Masoud Makrehchi",
+      "department": "Electrical, Computer and Software Engineering",
+      "research_focus": "NLP, Large Language Models, Generative AI, Text and Data Mining, Moral AI (designing moral AI agents by embedding normative behavior, robust guardrails, mechanisms for moral generalization, and governance of emergent multi-agent dynamics)",
+      "email": "masoud.makrehchi@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/makrehchi/",
+      "google_scholar": "https://scholar.google.com/citations?user=StSRgHYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mindful Artificial Intelligence Research Institute (MAIRI) — Leadership team member.",
+      "funding": null,
+      "sample_publications": [
+        "The Impact of Role Design in In-Context Learning for Large Language Models (2025, arXiv)",
+        "Enhancing Text Classification through LLM-Driven Active Learning and Human Annotation (2024, LAW-XVIII (The 18th Linguistic Annotation Workshop))",
+        "From Semi-structured PDFs to Semantic Search: A Hybrid NLP-LLM Framework for Multilingual Resumes (2026, Springer)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "A founding leader in the university's Mindful Artificial Intelligence Research Institute (MAIRI).",
+      "sources": [
+        "https://engineering.ontariotechu.ca/people/ecse/masoud.makrehchi.php",
+        "https://sites.google.com/site/makrehchi/"
+      ]
+    },
+    {
+      "name": "Kundi Yao",
+      "department": "Electrical, Computer and Software Engineering",
+      "research_focus": "AI for Software Engineering (AI4SE), AIOps (Artificial Intelligence for IT Operations), Log Management, LLM-based Code Generation",
+      "email": "kundi.yao@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kdyao.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=rio9UwMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile states: 'I am looking for self-motivated Master students to work with me.'",
+      "lab_or_projects": "Software log management and analytics leveraging Large Language Models.",
+      "funding": "Research Collaborator with Wind River (2024.04 - 2025.03) focusing on LLMs and Requirement Engineering; Research Collaborator with Blackberry Ltd (2023.01 - 2023.08) focusing on LLMs, RAG-based Code Generation, and PII Detection; and Blackberry Ltd (2020.05 - 2020.08) on NLP and Log Analysis.",
+      "sample_publications": [
+        "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs (2024, FSE)",
+        "LPB-Gen: Systematic Large Log-Parsing Benchmarks Generation (2024, TOSEM)",
+        "Do Privacy Policies Match with the Logs? An Empirical Study of Privacy Disclosure in Android Application Logs (2026, EASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active intersecting Software Engineering and LLMs.",
+      "sources": [
+        "https://kdyao.github.io/",
+        "https://2026.aiwareconf.org/profile/kundiyao"
+      ]
+    },
+    {
+      "name": "Akramul Azim",
+      "department": "Electrical, Computer and Software Engineering",
+      "research_focus": "Applied Machine Learning, LLM-based Smart Policing, Software Vulnerability Detection via LLMs, SOC (Security Operations Center) Operations with RAG",
+      "email": "akramul.azim@ontariotechu.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://engineering.ontariotechu.ca/people/ecse/akramul.azim.php",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=rcOhpJ0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/02/8669",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automated SOC Operations using End-to-End LLM Frameworks and RAG.",
+      "funding": null,
+      "sample_publications": [
+        "Toward Autonomous SOC Operations: End-to-End LLM Framework for Threat Detection, Query Generation, and Resolution (2026, arXiv)",
+        "A framework for LLM-assisted smart policing system (2024, IEEE Access)",
+        "Securing LLM-Generated Embedded Firmware through AI (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent strong pivot into cybersecurity NLP pipelines using LLMs and RAG. Email was not explicitly listed on authoritative pages.",
+      "sources": [
+        "https://engineering.ontariotechu.ca/people/ecse/akramul.azim.php",
+        "https://arxiv.org/abs/2604.27321",
+        "https://www.researchgate.net/profile/Akramul-Azim-2"
+      ]
+    },
+    {
+      "name": "Christopher Collins",
+      "department": "Computer Science",
+      "research_focus": "Linguistic Information Visualization, Text Analytics, NLP, HCI (Human-Computer Interaction), detecting emotion in text",
+      "email": "christopher.collins@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://vialab.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=yHRw4eMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/75/9076-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Visualization for Information Analysis Lab (vialab) — Visual analytics applied to LLM interaction.",
+      "funding": "Over $3 million in research funding as sole PI, including a $300,000 NSERC Discovery Grant (2015) for processing and presenting large volumes of text-based data, and the Ontario Research Fund.",
+      "sample_publications": [
+        "GazeQ-GPT: leveraging a gaze-driven interest model and a Large Language Model (LLM) to generate tailored comprehension questions (2025, Graphics Interface)",
+        "On the Semantic Patterns of Passwords and their Security Impact (2021)",
+        "Design by Immersion: A Transdisciplinary Approach to Problem-Driven Visualizations (2020, IEEE Transactions on Visualization and Computer Graphics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Former Canada Research Chair in Linguistic Information Visualization (2013-2023). Currently a Research Science Manager at Meta Reality Labs alongside his Ontario Tech professorship.",
+      "sources": [
+        "https://science.ontariotechu.ca/computer-science/people/undergraduate-faculty/christopher-collins.php",
+        "https://vialab.ca/"
+      ]
+    },
+    {
+      "name": "Ken Q. Pu",
+      "department": "Computer Science",
+      "research_focus": "Database Systems, LLM Orchestration, Agentic Workflows, LLM-based Query Generation",
+      "email": "ken.pu@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kenpu.ca/",
+      "google_scholar": "https://scholar.google.it/citations?user=2e4fvkwAAAAJ&hl=th",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Advanced Document Understanding — LLM orchestration and agentic workflows to support AI-driven document processing.",
+      "funding": null,
+      "sample_publications": [
+        "Comparing large language models for generating complex queries (2025, J. Comput. Commun.)",
+        "Transforming Text-to-SQL Datasets into Closed-Domain NER (Named Entity Recognition) Benchmark (2024)",
+        "Large Language User Interfaces: Voice Interactive User Interfaces powered by LLMs (2024, Intelligent Systems Conference)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research highly active at the intersection of data-driven workflows and LLMs.",
+      "sources": [
+        "https://kenpu.ca/",
+        "https://arxiv.org/html/2402.07938v2"
+      ]
+    },
+    {
+      "name": "Miguel Vargas Martin",
+      "department": "Computer Science (Faculty of Business and Information Technology)",
+      "research_focus": "Cybersecurity, Text Segmentation, NLP, LLMs for Cryptographic Misuse Detection",
+      "email": "miguel.martin@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://miguelvmartin.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/db/conf/nldb/nldb2024-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP-LLM hybrid frameworks for text search and security.",
+      "funding": "NSERC Discovery Development Grant: Enhancing Authentication and Preventing Misuse of Cryptographic Libraries ($40,000, 2024-2026); NSERC Discovery Grant ($140,000, 2018-2024)",
+      "sample_publications": [
+        "From Semi-structured PDFs to Semantic Search: A Hybrid NLP-LLM Framework for Multilingual Resumes (2026, Springer)",
+        "Coherence Graphs: Bridging the... A Multilingual NLP Framework (2024, NLDB (International Conference on Natural Language and Information Systems))",
+        "Privacy-preserving speech recognition (2022, Encyclopedia of machine learning and data science)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Appears in both CS and Business/IT faculty directories. Profile mentions 'On Leave' but maintains active recent LLM/NLP publications.",
+      "sources": [
+        "https://businessandit.ontariotechu.ca/people/faculty/networking-and-it-security/miguel-vargas-martin-phd-peng.php",
+        "https://businessandit.ontariotechu.ca/martin/miguelvmartin-cv-sep2024.pdf"
+      ]
+    },
+    {
+      "name": "Peter Lewis",
+      "department": "Faculty of Business and Information Technology (Information Systems)",
+      "research_focus": "Trustworthy AI, LLM Confidence and Uncertainty, Socially Intelligent Systems, AI Ethics",
+      "email": "peter.lewis@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.petelewis.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy AI Lab / Director of Mindful Artificial Intelligence Research Institute (MAIRI)",
+      "funding": "Canada Research Chair in Trustworthy Artificial Intelligence",
+      "sample_publications": [
+        "Can we trust generative AI to know and tell us when it doesn't know the answer? (2025, News/Article)",
+        "Self-Aware Computing Systems (2016, Springer)",
+        "Explaining evolutionary agent-based models via principled simplification (2021, Artificial Life)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Canada Research Chair. His work actively evaluates LLM behavior (confidence/uncertainty output). Serves as Director for MAIRI.",
+      "sources": [
+        "https://ontariotechu.ca/experts/fbit/peter-lewis.php",
+        "https://www.digitallife.org/profile/peter-lewis/"
+      ]
+    },
+    {
+      "name": "Ali Neshati",
+      "department": "Computer Science",
+      "research_focus": "Human-Computer Interaction (HCI), Wearable Computing, Large Language User Interfaces",
+      "email": "ali.neshati@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://uxid.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=XxA76vEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently accepting applications for graduate positions starting in Fall 2026. Focus includes AI-driven systems adapted to users.",
+      "lab_or_projects": "HCI Lab / Wearable Computing — Developing Voice Interactive UIs powered by LLMs.",
+      "funding": null,
+      "sample_publications": [
+        "Large Language User Interfaces: Voice Interactive User Interfaces powered by LLMs (2024, Intelligent Systems Conference)",
+        "EdgeSelect: Smartwatch Data Interaction with Minimal Screen Occlusion (2022, ICMI)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Email de-obfuscated from profile (ali dot neshati at ontariotechu dot ca). Borderline — applied domain: primary focus is HCI, but recently integrating LLMs as interface engines.",
+      "sources": [
+        "https://uxid.ca/",
+        "https://www.applykite.com/professors/ali-neshati-9jbl35w5fg"
+      ]
+    },
+    {
+      "name": "Mariana Shimabukuro",
+      "department": "Computer Science",
+      "research_focus": "HCI, Interactive Visualization, User-centred Applications leveraging AI/LLMs/NLP, Educational Technology",
+      "email": "Mariana.Shimabukuro@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.shimabukuro.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=FSSbcSgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "vialab (Visualization for Information Analysis)",
+      "funding": null,
+      "sample_publications": [
+        "GazeQ-GPT: leveraging a gaze-driven interest model and a Large Language Model (LLM) to generate tailored comprehension questions (2025, Graphics Interface)",
+        "LingoComics: Co-Authoring Comic Style AI-Empowered Stories for Language Learning Immersion with Story Designer (2024, UIST)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Associate Teaching Professor, but actively publishes at Tier A venues (UIST) on applied LLM generation for language learning.",
+      "sources": [
+        "https://science.ontariotechu.ca/computer-science/people/undergraduate-faculty/mariana-shimabukuro.php",
+        "https://www.shimabukuro.ca/"
+      ]
+    },
+    {
+      "name": "Steven Livingstone",
+      "department": "Computer Science",
+      "research_focus": "Affective Data Science, Multimodal Emotion Recognition, Facial and Vocal Expressions",
+      "email": "steven.livingstone@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://affectivedatascience.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently accepting students at the undergraduate (honours) and graduate levels (MA/PhD).",
+      "lab_or_projects": "Affective Data Science Lab (ADSL) — Created the widely-used RAVDESS dataset.",
+      "funding": null,
+      "sample_publications": [
+        "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions in North American English (2018, PLOS ONE)",
+        "Head Movements Encode Emotions During Speech and Song (2019, Frontiers in Psychology)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research is deeply tied to multimodal emotion recognition, producing foundational datasets often utilized by multimodal/speech LLMs.",
+      "sources": [
+        "https://science.ontariotechu.ca/computer-science/people/undergraduate-faculty/steven-livingstone.php",
+        "https://loop.frontiersin.org/people/91364/bio"
+      ]
+    },
+    {
+      "name": "Sanaa Alwidian",
+      "department": "Electrical, Computer and Software Engineering",
+      "research_focus": "Software Engineering, Goal-oriented Requirements Engineering, Natural Language Processing",
+      "email": "sanaa.alwidian@ontariotechu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/sanaalwidian",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Affiliate of IoT Research Lab — Mentoring thesis on 'Combining software engineering with AI, NLP, and machine learning to build intelligent frameworks'.",
+      "funding": null,
+      "sample_publications": [
+        "Understanding the Role of Human-Related Factors in Security Requirements Elicitation (2023, REFSQ)",
+        "Text Data Mining: A proposed framework and Future perspectives (2015, IJBIS)",
+        "Union Models for Model Families: Efficient Reasoning over Space and Time (2021, Journal of Object Technology)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Lists NLP as a primary research interest and has graduate students applying NLP to software engineering frameworks, though recent primary publications are mostly in requirement engineering.",
+      "sources": [
+        "https://engineering.ontariotechu.ca/people/ecse/sanaa-alwidian.php",
+        "https://iotresearchlab.ca/people"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "university": "Brandeis University",
+  "short_name": "Brandeis",
+  "country": "United States",
+  "domain": "brandeis.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-28",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "James Pustejovsky",
+      "department": "Department of Computer Science (Joint: Linguistics)",
+      "research_focus": "Computational linguistics, lexical semantics (1. Definition: the branch of linguistics that studies word meaning, examining how individual words contribute to sentence meaning and relate to one another. 2. Analogy: like understanding that the ingredients in a recipe not only have individual flavors but change how they taste depending on what else they are mixed with. 3. Relevance: forms the foundational basis for NLP models to computationally represent and process natural language meanings, handling ambiguity and context-dependence for AI systems), temporal and spatial reasoning, TimeML, ISO-Space, machine learning and language annotation, multimodal dialogue, embodied AI",
+      "email": "jamesp@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pusto.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=56UT_6IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting CS PhD students",
+      "lab_or_projects": "Brandeis Lab for Linguistics and Computation (BLLC) - Projects include VoxWorld (embodied agents), CLAMS (NLP pipelines), UMR (Uniform Meaning Representation - a graph-based meaning representation formalism designed to annotate semantic content of text), and TRACE (Tracking Real-Time Multimodal Common Ground in Situated Collaborative Dialogues - a system for tracking live common ground in multi-party discourse)",
+      "funding": "Andrew W. Mellon Foundation - LAPPS Grid Project ($390,000); NSF National AI Institute for Student-AI Teaming (NSF iSAT) - $20M grant renewed in 2026",
+      "sample_publications": [
+        "Annotation of Trauma-related Linguistic Features in Psychiatric Electronic Health Records for Machine Learning Applications (2023, npj Digital Medicine)",
+        "TimeML: Robust specification of event and temporal expressions in text (2003, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "TJX Feldberg Professor of Computer Science. Highly cited pioneer in lexical semantics and temporal annotation.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://pusto.com/",
+        "https://www.brandeis.edu/linguistics/research.html"
+      ]
+    },
+    {
+      "name": "Constantine Lignos",
+      "department": "Department of Computer Science",
+      "research_focus": "NLP for low-resource scenarios, multilingual LLMs, language acquisition and change, text generation, human-robot interaction",
+      "email": "lignos@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=hDOLookAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — supervises CS PhD students (e.g., Jonne Saleva) and actively involved in the CS PhD program",
+      "lab_or_projects": "Broadening Linguistic Technologies Lab",
+      "funding": null,
+      "sample_publications": [
+        "Beyond statistical significance: Quantifying uncertainty and statistical variability in multilingual and multitask NLP evaluation (2025, IJCNLP)",
+        "A few thousand translations go a long way! leveraging pre-trained models for African news translation (2022, NAACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Jointly affiliated with the Computational Linguistics program.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://www.brandeis.edu/gsas/news/news-stories/constantine-lignos.html",
+        "https://scholar.google.com/citations?user=hDOLookAAAAJ&hl=en",
+        "https://lignos.org/"
+      ]
+    },
+    {
+      "name": "Nianwen Xue",
+      "department": "Department of Computer Science (Joint: Linguistics)",
+      "research_focus": "Computational linguistics, syntactic and semantic parsing, discourse analysis, machine translation, linguistic corpora (Chinese Treebank, OntoNotes)",
+      "email": "xuen@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.brandeis.edu/~xuen/",
+      "google_scholar": "https://scholar.google.com/citations?user=KlVbOkMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently supervising PhD students (e.g., Haibo Sun in RL/semantic parsing)",
+      "lab_or_projects": "Chinese Language Processing Group",
+      "funding": "NSF Grant: 'Building a Broad Infrastructure for Uniform Meaning Representations' ($999,689); DARPA grants including DEFT, LORELEI, AIDA, and Chinese-to-English machine translation; IARPA MATERIAL grant (co-PI)",
+      "sample_publications": [
+        "Developing Guidelines and Ensuring Consistency for Chinese Text Annotation (2000, LREC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also known as Nianwen Bert Xue.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://www.cs.brandeis.edu/~xuen/",
+        "https://www.brandeis.edu/computer-science/computational-linguistics/research.html"
+      ]
+    },
+    {
+      "name": "Hongfu Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine learning, visual learning, generative AI, diffusion models, fair clustering, multi-view clustering",
+      "email": "hongfuliu@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hongfuliu.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=fJpF7rcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Hongfu_Liu2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly hiring Ph.D. students for machine learning, data mining, and computer vision on his website",
+      "lab_or_projects": null,
+      "funding": "Google Cloud TPU credits ($15k) for Computer Vision; Cloudexe GPU Catalyst Fellowship (H100/H200 GPU hours)",
+      "sample_publications": [
+        "ADSS: Boosting Text-to-Image Diffusion Models via Attention-Driven Seed Selection (2025/2026, ICLR submission)",
+        "Deep Fair Clustering for Visual Learning (2020, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on GenAI and foundational ML; manages high-performance GPU resources for the department, including approximately 2,500 H100 GPU hours or 2,000 H200 GPU hours via the Cloudexe GPU Catalyst Fellowship, alongside $15,000 in Google TPU Cloud credits.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://hongfuliu.com/",
+        "https://www.brandeis.edu/computer-science/events/news.html"
+      ]
+    },
+    {
+      "name": "Dylan Cashman",
+      "department": "Department of Computer Science",
+      "research_focus": "Visual analytics for machine learning, explainable AI, LLM agents, dimensionality reduction, HCI (Human-Computer Interaction - the study of design and use of computer technology focused on interfaces between people and computers), InfoVis (Information Visualization - the interactive visual representation of abstract data to amplify human cognition)",
+      "email": "dylancashman@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dylancashman.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=OJt8vkcAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting PhD students for Fall 2025/2026 (topics: Visual Analytics, Reproducibility, Systems, Explainability)",
+      "lab_or_projects": "Tactile Graphics for Blind and Low Vision People; Automated Generation of Context-aware data using Data Flow Graphs",
+      "funding": null,
+      "sample_publications": [
+        "Probing the Capacity of Language Model Agents to Operationalize Disparate Experiential Context Despite Distraction (2024, EMNLP Findings)",
+        "A Critical Analysis of the Usage of Dimensionality Reduction in Four Domains (2025, IEEE TVCG)",
+        "Cava: A visual analytics system for exploratory columnar data augmentation using knowledge graphs (2020, IEEE TVCG)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works actively at the intersection of HCI, InfoVis, and LLMs.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://dylancashman.github.io/",
+        "https://vis-phd-positions.netlify.app/2024"
+      ]
+    },
+    {
+      "name": "Olga Papaemmanouil",
+      "department": "Department of Computer Science",
+      "research_focus": "AI-assisted query optimization, LLM-augmented data systems, learned query optimizers",
+      "email": "opapaemm@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.brandeis.edu/~olga/",
+      "google_scholar": "https://scholar.google.com/citations?user=JaAonb0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/175/1473",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recently supervised PhD students in AI-for-DB systems",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ScaleLLM: A technique for scalable LLM-augmented data systems (2025, SIGMOD - Special Interest Group on Management of Data, a top-tier database systems conference)",
+        "Neo: A Learned Query Optimizer (2019, VLDB - Very Large Data Bases, a premier database management conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applied domain. While primarily a database systems researcher, recent 2025 SIGMOD work extensively utilizes LLMs for augmented data systems.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://dblp.org/pid/175/1473",
+        "https://rmarcus.info/blog/pubs/",
+        "https://www.cs.brandeis.edu/~olga/"
+      ]
+    },
+    {
+      "name": "Elijah Rivera",
+      "department": "Department of Computer Science",
+      "research_focus": "AI-centric software engineering, code generation, specification understanding, formal verification",
+      "email": "elijahrivera@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "All Scripture is Useful for Teaching: CS Education (2026, SIGCSE TS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joined faculty in 2025. Listed research involves automations across software development and AI-centric software engineering courses.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://www.brandeis.edu/stories/2025/september/new-faculty.html",
+        "https://scholarworks.brandeis.edu/esploro/profile/elijah_rivera"
+      ]
+    },
+    {
+      "name": "Marc Verhagen",
+      "department": "Department of Computer Science",
+      "research_focus": "Clinical NLP, corpus annotation, temporal relation identification, information extraction",
+      "email": "marc@cs.brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=n0mUGagAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NIH grant R21MH125076-01 (specific dollar amount unavailable in provided data, but actively funds the Trauma Enriched Psychiatric Corpus project)",
+      "sample_publications": [
+        "Annotation of Trauma-related Linguistic Features in Psychiatric Electronic Health Records for Machine Learning Applications (2023, npj Digital Medicine)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior Research Scientist and Lecturer. May not primarily advise PhD students as sole chair, but highly active in clinical NLP, evidenced by his co-authorship of a 2025 paper detailing the Trauma Enriched Psychiatric Corpus (TEPC) and developing baseline ML models for relation extraction with high Inter-Annotator Agreement.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://scholar.google.com/citations?user=n0mUGagAAAAJ&hl=en",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081360/"
+      ]
+    },
+    {
+      "name": "Subhadeep Sarkar",
+      "department": "Department of Computer Science",
+      "research_focus": "Data systems internals, log-structured merge trees (1. Definition: a data structure that organizes data into multiple increasing levels to transform random disk writes into sequential writes. 2. Analogy: like sorting mail first into a small desk tray, and once full, transferring it into progressively larger, organized filing cabinets to keep receiving mail quickly without stopping. 3. Relevance: Accelerates read/write operations for massive data volumes in LLM-augmented databases and AI benchmarking), LLM-augmented database benchmarking",
+      "email": "subhadeep@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://subhadeep.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=lKxl5G4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively supervising PhD students (e.g., Shubham Kaushik)",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "TexBench: A Unified Benchmarking Suite for Shifting Workloads (2026, VLDB)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is storage systems, but 2026 VLDB demo includes 'LLM core' for natural language to key-value workload translation.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://shubhamkaushik.com/",
+        "https://github.com/subhadeepsarkar",
+        "https://subhadeep.net/"
+      ]
+    },
+    {
+      "name": "Sophia Malamud",
+      "department": "Department of Computer Science (Joint: Linguistics)",
+      "research_focus": "Semantics, pragmatics, corpus linguistics, speech acts, game and decision theory",
+      "email": "smalamud@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=JZoHN2UAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Three ways to avoid commitments: Declarative force modifiers in the conversational scoreboard (2015, Journal of Semantics)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Role is highly theoretical with limited recent mainstream CS NLP/LLM publication.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://www.brandeis.edu/linguistics/faculty.html",
+        "https://scholar.google.com/citations?user=JZoHN2UAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Lotus Goldberg",
+      "department": "Department of Computer Science (Joint: Linguistics)",
+      "research_focus": "Theoretical generative syntax, syntax-semantics interface, linguistic corpus development, morphology",
+      "email": "lmgold@brandeis.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/a/brandeis.edu/lotusgoldberg/",
+      "google_scholar": "https://scholar.google.com/citations?user=bx2LquQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Syntax Research Lab",
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Work is predominantly theoretical linguistics (syntax) rather than applied AI/NLP, despite CS department affiliation.",
+      "sources": [
+        "https://www.brandeis.edu/computer-science/people/index.html",
+        "https://www.brandeis.edu/linguistics/faculty.html"
+      ]
+    }
+  ]
+}

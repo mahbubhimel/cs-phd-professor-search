@@ -1,0 +1,267 @@
+{
+  "university": "CUNY Graduate School and University Center",
+  "short_name": "CUNY GC",
+  "country": "United States",
+  "domain": "gc.cuny.edu",
+  "us_news_cs_rank": 120,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Saptarashmi Bandyopadhyay",
+      "department": "Computer Science",
+      "research_focus": "AI Agents, Multi-Agent AI (Multi-Agent Reinforcement Learning (MARL)), Natural Language Processing and Large Language Models, Multimodal Vision Language AI",
+      "email": "sbandyopadhyay@gc.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/saptarashmi/about",
+      "google_scholar": "https://scholar.google.com/citations?user=UqTGV4gAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/190/1780",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly hope to 'inspire students... to pursue a career in research on AI Agents'; employing 9 students as academic coordinator",
+      "lab_or_projects": "Proactive AI Agents for Assisting Users in Augmented Reality Environments; Neurosymbolic Explainable AI Agents",
+      "funding": "NSF and NYSERDA (AI for Good); DoD project on Explainable AI Agents",
+      "sample_publications": [
+        "YETI (YET to Intervene) Proactive Interventions by Multimodal AI Agents in Augmented Reality Tasks (2025, CoRR)",
+        "Multimodal Agentic Model Predictive Control (2025, AAMAS)",
+        "JaxMARL: Multi-Agent RL Environments and Algorithms in JAX (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined CCNY/GC in August 2025; exceptionally strong LLM/Agent focus.",
+      "sources": [
+        "https://www.gc.cuny.edu/people/saptarashmi-bandyopadhyay",
+        "https://crest.cuny.edu/dr-saptarashmi-bandyopadhyay-joins-the-city-college-as-assistant-professor-of-computer-science-and-crest-faculty-affiliate/"
+      ]
+    },
+    {
+      "name": "Jun Li",
+      "department": "Computer Science",
+      "research_focus": "Large Language Models: evaluation, reasoning, and applications in education; Semantic information theory and LLM-based text compression",
+      "email": "jun.li@qc.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.junli.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Website has a 'Perspective Student' / 'Opening' section for undergraduate/master students",
+      "lab_or_projects": "LLMs for Learning: Evaluation and Education; Socrates platform",
+      "funding": "National Science Foundation, Google, AWS, and CUNY",
+      "sample_publications": [
+        "Learning by Teaching: Engaging Students as Instructors of Large Language Models in Computer Science Education (2025, COLM)",
+        "Text-Preserving Lossy Text Compression: A Study of Strategic Deletion and LLM Reconstruction (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP/LLM researcher.",
+      "sources": [
+        "https://www.junli.io/",
+        "https://arxiv.org/html/2508.05979v1"
+      ]
+    },
+    {
+      "name": "Hao Tang",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models (VLMs), Spatial Reasoning in VLMs, LLM Reasoning across parallel samples",
+      "email": "htang@bmcc.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://htang.commons.gc.cuny.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Interpretable Interventions for VLM Spatial Awareness; AI-Powered Travel Assistant for BLV Users",
+      "funding": "Google Cybersecurity Grant (2025); PSC-CUNY award",
+      "sample_publications": [
+        "Beyond Semantics: Rediscovering Spatial Awareness in Vision-Language Models (2025, arXiv)",
+        "Learning to Reason Across Parallel Samples for LLM Reasoning (2025, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Distinguish from Hao Tang at Peking University; this is the CUNY faculty member at BMCC/GC working heavily on VLMs.",
+      "sources": [
+        "https://arxiv.org/html/2503.17349v1",
+        "https://htang.commons.gc.cuny.edu/publications/"
+      ]
+    },
+    {
+      "name": "Ping Ji",
+      "department": "Mathematics and Computer Science; Data Science",
+      "research_focus": "Large Language Models for Cybersecurity Protection, Automating Network-Based Censorship Reporting using LLMs, Context-Aware Language Learning for mental health",
+      "email": "pji@gc.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Automating Network-Based Censorship Reporting Using Large Language Models; CYBERPUNK: CYBERsecurity Protection Using large language model",
+      "funding": "Google Cybersecurity Grant (2025)",
+      "sample_publications": [
+        "Context-Aware Language Learning (CALL) methodology utilizing smartphones' large and noisy text for mental health signal sensing (2025, International Conference on Computing, Networking and Communications (ICNC))"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "PI on two major LLM-centric Google cybersecurity grants in 2025. If direct contact is unsuccessful, prospective students can reach the Hunter College CS department at csinfo@hunter.cuny.edu or the Graduate Center PhD program at compsci@gc.cuny.edu.",
+      "sources": [
+        "https://www.gc.cuny.edu/news/announcing-cuny-winners-2025-google-cybersecurity-grants",
+        "http://www.conf-icnc.org/2025/invited.htm"
+      ]
+    },
+    {
+      "name": "Mohammad Hossein Manshaei",
+      "department": "Computer Science",
+      "research_focus": "Generative AI for wireless systems and security, LLMs for instruction following, Multimodal ID",
+      "email": "mm16333@hunter.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.manshaei.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Game Theory and AI in security; Generative AI for network security",
+      "funding": "Google Cybersecurity Grant (2025)",
+      "sample_publications": [
+        "Empowering Persian LLMs for Instruction Following: A Novel Dataset and Training Approach (2025, Workshop on Language Models for Low-Resource Languages (LoResLM))",
+        "MAGE-ID: A Multimodal Generative Framework for Intrusion Detection Systems (2026, IEEE International Conference on Computing, Networking and Communications (ICNC))"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Also lists mohammad.manshaei@hunter.cuny.edu on personal site; directory lists mm16333.",
+      "sources": [
+        "https://www.manshaei.org/",
+        "https://www.hunter.cuny.edu/directory/contact/7599/"
+      ]
+    },
+    {
+      "name": "Jie Wei",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models (VLMs) for 3D point cloud and vehicle classification, Humanitarian Assistance and Disaster Response (HADR) image data generation via VLMs",
+      "email": "jwei@ccny.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Generating damaged imagery data utilizing prompt engineering, chain-of-thoughts, in-context learning in VLMs",
+      "funding": "Air Force Research Lab (AFRL)",
+      "sample_publications": [
+        "Investigating Vision-Language Model for Point Cloud-based Vehicle Classification (2025, arXiv)",
+        "Few-Shot Learning for Truck Classification from Light Detection and Ranging (LiDAR) Sensor using Vision-language Models (2026, GSOE Expo)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Works heavily on VLM intersections with LiDAR/Point Clouds (Emerging Intersections).",
+      "sources": [
+        "https://arxiv.org/html/2504.08154v1",
+        "https://arxiv.org/pdf/2508.01380"
+      ]
+    },
+    {
+      "name": "Fatma Najar",
+      "department": "Mathematics and Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models for fraud detection, text clustering, misinformation/fake news detection",
+      "email": "fnajar@jjay.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intersection of AI and criminal justice; using LLMs to identify fraud and scam patterns",
+      "funding": "PSC-CUNY grant",
+      "sample_publications": [
+        "SmoothDectector: A Smoothed Dirichlet Multimodal Framework for Fake News Detection (2025, IEEE Access)",
+        "Arabic fake news dataset development: humans and AI-generated contributions (2025, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied NLP/LLM domain focusing on social cybersecurity and misinformation.",
+      "sources": [
+        "https://www.gc.cuny.edu/people/fatma-najar",
+        "https://johnjayimpact.org/articles/combating-computer-crime-using-ai-in-criminal-justice-and-beyond/"
+      ]
+    },
+    {
+      "name": "Yingli Tian",
+      "department": "Electrical Engineering; Computer Science (Joint)",
+      "research_focus": "Multimodal learning, AI-driven American Sign Language (ASL) learning tools, Vision-Language models for assistive technologies",
+      "email": "ytian@ccny.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ccvcl.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=WVB8NYcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CcvcL team; AI-Powered Technologies in Communication for American Sign Language (ASL) utilizing multimodal data (facial, hand gestures, body poses)",
+      "funding": "Google Cybersecurity Grant (2025); NSF EFRI-M3C",
+      "sample_publications": [
+        "Evolving Multimodal Models for Physical Dynamics: A Multi-objective Neuroevolution Approach (2026, IEEE Trans. Evolutionary Computation)",
+        "Multi-Modal Multi-Channel American Sign Language (ASL) Recognition (2024, International Journal of Artificial Intelligence and Robotics Research (IJAIRR))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong multimodal/AI researcher; primary EE but joint CS Graduate Center faculty.",
+      "sources": [
+        "https://www.ccny.cuny.edu/calendar/breaking-barriers-ai-powered-technologies-communication-asl-and-navigation-visually",
+        "https://arxiv.org/pdf/2110.11601"
+      ]
+    },
+    {
+      "name": "Michael Mandel",
+      "department": "Computer Science",
+      "research_focus": "Multimodal Large Language Models (MLLMs), mechanisitic interpretability of audio-text reasoning, NLP, speech recognition",
+      "email": "mim@sci.brooklyn.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://mr-pc.org/",
+      "google_scholar": "https://www.researchgate.net/profile/Michael-Mandel",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating Multimodal Large Language Models (MLLMs) using mechanistic interpretability for audio-text reasoning (supervising PhD thesis)",
+      "funding": null,
+      "sample_publications": [
+        "Audio Sparse-Transformer for Speech Classification (2025, Conference Paper)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Advising graduate research specifically interrogating MLLMs and audio-text cross-modal integration. Direct email is mim@sci.brooklyn.cuny.edu; for PhD program admissions fallback, contact compsci@gc.cuny.edu.",
+      "sources": [
+        "https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=7529&context=gc_etds",
+        "http://mr-pc.org/t/ling83800/"
+      ]
+    },
+    {
+      "name": "Arthur Paul Pedersen",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Inference, Artificial Intelligence, Cognitive Science, Human-machine interaction",
+      "email": "appedersen@gc.cuny.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arthurpaulpedersen.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intel Investigations Lab (i2Lab) Co-Director",
+      "funding": "US Intelligence Community Center for Academic Excellence (iccae)",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline/Foundational — Works on logic and natural language inference, but explicit modern LLM/NLP publication volume isn't heavily present in available search data.",
+      "sources": [
+        "https://www.gc.cuny.edu/people/arthur-paul-pedersen",
+        "https://crest.cuny.edu/meet-dr-arthur-paul-pedersen/"
+      ]
+    }
+  ]
+}

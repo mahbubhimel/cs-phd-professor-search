@@ -1,0 +1,557 @@
+{
+  "university": "Princeton University",
+  "short_name": "Princeton",
+  "country": "United States",
+  "domain": "princeton.edu",
+  "us_news_cs_rank": 7,
+  "collected": "2026-06-28",
+  "professor_count": 21,
+  "professors": [
+    {
+      "name": "Danqi Chen",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models (LLMs), Pre-training, Post-training",
+      "email": "danqic@cs.princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.princeton.edu/~danqic/",
+      "google_scholar": "https://scholar.google.com/citations?user=sVR8ktkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Language and Intelligence (Associate Director)",
+      "funding": "NSF CAREER Award (2023)",
+      "sample_publications": [
+        "Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision (2026, ICML)",
+        "Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning (2023, Blog/Preprint)",
+        "Training Language Models in Academia: Challenge or Calling? (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-leads Princeton NLP Group.",
+      "sources": [
+        "https://www.cs.princeton.edu/~danqic/",
+        "https://scholar.google.com/citations?user=sVR8ktkAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Karthik Narasimhan",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, LLM Agents, Reinforcement Learning, Autonomous Agents",
+      "email": "karthikn@cs.princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://karthikncode.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=euc0GX4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Language and Intelligence (Associate Director)",
+      "funding": "NSF CAREER Award (2023); Schmidt Sciences Grant",
+      "sample_publications": [
+        "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (2023, ICLR)",
+        "Personalizing ChatGPT can make it more offensive, researchers find (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-creator of ReAct and SWE-agent.",
+      "sources": [
+        "https://www.cs.princeton.edu/people/profile/karthikn",
+        "https://karthikncode.github.io/"
+      ]
+    },
+    {
+      "name": "Sanjeev Arora",
+      "department": "Department of Computer Science",
+      "research_focus": "Theoretical Machine Learning, Deep Learning Theory, Natural Language Processing, Large AI Models",
+      "email": "arora@cs.princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://researchcomputing.princeton.edu/about/people-directory/sanjeev-arora",
+      "google_scholar": "https://scholar.google.com/citations?user=RUP4S68AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Language and Intelligence (Director)",
+      "funding": "Simons Investigator Award",
+      "sample_publications": [
+        "Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision (2026, ICML)",
+        "A Latent Variable Model Approach to PMI-based Word Embeddings (2016, TACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leading theoretical research on LLMs and fundamental AI models.",
+      "sources": [
+        "https://engineering.princeton.edu/faculty/sanjeev-arora",
+        "https://pli.princeton.edu/"
+      ]
+    },
+    {
+      "name": "Tri Dao",
+      "department": "Department of Computer Science",
+      "research_focus": "Hardware-aware algorithms, Sequence models, Efficient LLM training and inference (FlashAttention, Mamba)",
+      "email": "td8762@cs.princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.princeton.edu/people/profile/td8762",
+      "website": "https://tridao.me/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Dao AI Lab; Together AI (Chief Scientist)",
+      "funding": "Schmidt Sciences AI2050 Fellowship (2025); Google Research Scholar (2025)",
+      "sample_publications": [
+        "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality (2024, ICML)",
+        "Mamba: Linear-Time Sequence Modeling with Selective State Spaces (2024, ICLR)",
+        "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness (2022, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined faculty in 2024. Email de-obfuscated from profile as tri@tridao.me, official Princeton email unverified.",
+      "sources": [
+        "https://tridao.me/",
+        "https://www.cs.princeton.edu/people/profile/td8762"
+      ]
+    },
+    {
+      "name": "Zhuang Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal AI, Vision-Language Models, Deep Learning",
+      "email": "zhuangl@cs.princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.princeton.edu/people/profile/zhuangl",
+      "website": "https://liuzhuang13.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for motivated students. Please apply to Princeton's CS PhD program and mention my name.",
+      "lab_or_projects": "Building multimodal AI models that reason over long and multimodal contexts",
+      "funding": null,
+      "sample_publications": [
+        "AutoCode: LLMs as Problem Setters for Competitive Programming (2026, ICLR)",
+        "UEval: A Real-World Benchmark for Unified Multimodal Generation (2026, ICLR)",
+        "Generative Modeling of Weights: Generalization or Memorization? (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined faculty July 1, 2025.",
+      "sources": [
+        "https://liuzhuang13.github.io/",
+        "https://www.cs.princeton.edu/people/profile/zhuangl"
+      ]
+    },
+    {
+      "name": "Jia Deng",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models, Nonlocal Visual Reasoning",
+      "email": "jiadeng@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.princeton.edu/~jiadeng/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Vision & Learning Lab",
+      "funding": "NSF CAREER Award (2020); ONR Young Investigator Award (2020)",
+      "sample_publications": [
+        "VLMs have Tunnel Vision: Evaluating Nonlocal Visual Reasoning in Leading VLMs (2025, NeurIPS)",
+        "What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching? (2026, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.princeton.edu/~jiadeng/",
+        "https://arxiv.org/html/2507.13361v2"
+      ]
+    },
+    {
+      "name": "Olga Russakovsky",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Vision-Language Models, AI Fairness",
+      "email": "olgarus@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.cs.princeton.edu/~olgarus/",
+      "website": "https://www.cs.princeton.edu/~olgarus/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Visual AI Lab; AI4ALL",
+      "funding": "PECASE Award (2025)",
+      "sample_publications": [
+        "The Impact of Coreset Selection on Spurious Correlations and Group Robustness (2025, NeurIPS)",
+        "Vision-Language Dataset Distillation (2024, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.princeton.edu/~olgarus/",
+        "https://princetonvisualai.github.io/multimodal_dataset_distillation/"
+      ]
+    },
+    {
+      "name": "Mengdi Wang",
+      "department": "Department of Electrical and Computer Engineering; Joint appointment in Department of Computer Science",
+      "research_focus": "Machine Learning, Reinforcement Learning, Diffusion Language Models, LLMs for Biology",
+      "email": "mengdiw@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mwang-delta.vercel.app/contact",
+      "google_scholar": "https://scholar.google.com/citations?user=33yNvIgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton AI Lab",
+      "funding": "NSF CAREER Award",
+      "sample_publications": [
+        "TraceRL: Towards Unified RL for Diffusion Language Models (2025, arXiv)",
+        "Jailbreaks as Inference-Time Alignment: A Framework for Understanding Safety Failures in LLMs (2026, EACL)",
+        "A 5' UTR Language Model for Decoding Untranslated Regions of mRNA and Function Predictions (2024, Nat Mach Intell)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://ece.princeton.edu/people/mengdi-wang",
+        "https://pubmed.ncbi.nlm.nih.gov/38855263/"
+      ]
+    },
+    {
+      "name": "Adji Bousso Dieng",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI, AI for Science, Deep Probabilistic Graphical Modeling",
+      "email": "adji@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://adjiboussodieng.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vertaix Lab",
+      "funding": "NSF CAREER Award (2026); AI2050 Early Career Fellow ($300K, 2022)",
+      "sample_publications": [
+        "The Vendi Score: A Diversity Evaluation Metric for Machine Learning (2023, TMLR)",
+        "Topic Modeling in Embedding Spaces (2020, TACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cbe.princeton.edu/people/adji-bousso-dieng",
+        "https://en.wikipedia.org/wiki/Adji_Bousso_Dieng"
+      ]
+    },
+    {
+      "name": "Brenden Lake",
+      "department": "Department of Computer Science; Joint appointment in Department of Psychology",
+      "research_focus": "Computational Cognitive Science, Few-shot Learning, Grounded Language Acquisition",
+      "email": "brenden@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lake-lab.github.io/people/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Cognitive Science Lab",
+      "funding": null,
+      "sample_publications": [
+        "Grounded language acquisition through the eyes and ears of a single child (2024, Science)",
+        "Human-like systematic generalization through a meta-learning neural network (2023, Nature)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Princeton faculty in 2025 from NYU. Joint appointment.",
+      "sources": [
+        "https://lake-lab.github.io/people/",
+        "https://psychology.princeton.edu/people/brenden-lake"
+      ]
+    },
+    {
+      "name": "Tom Griffiths",
+      "department": "Department of Psychology; Joint appointment in Department of Computer Science",
+      "research_focus": "Computational Cognitive Science, Machine Learning, Human vs. AI learning, Decision Making",
+      "email": "tomg@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cocosci.princeton.edu/tom/index.php",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Cognitive Science Lab; Princeton Laboratory for Artificial Intelligence (Inaugural Director)",
+      "funding": null,
+      "sample_publications": [
+        "A foundation model to predict and capture human cognition (2025, Nature)",
+        "Capturing the complexity of human strategic decision-making with machine learning (2025, Nature Human Behaviour)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "https://psych.princeton.edu/people/tom-griffiths",
+        "https://cocosci.princeton.edu/tom/index.php"
+      ]
+    },
+    {
+      "name": "Arvind Narayanan",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Safety, LLM Evaluation, LLM Agents, Tech Policy",
+      "email": "arvindn@cs.princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arvindn.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Information Technology Policy (Director)",
+      "funding": null,
+      "sample_publications": [
+        "AI Agents That Matter (2025, TMLR)",
+        "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark (2025, TMLR)",
+        "Evaluating LLMs is a minefield (2023, AI Snake Oil / PLI Talk)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://citp.princeton.edu/people/arvind-narayanan",
+        "https://www.normaltech.ai/p/evaluating-llms-is-a-minefield"
+      ]
+    },
+    {
+      "name": "Lydia T. Liu",
+      "department": "Department of Computer Science",
+      "research_focus": "AI Ethics, Human-AI Collaboration, LLMs in Education",
+      "email": "ltliu@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lydiatliu.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HAIKU Lab",
+      "funding": "Spencer Foundation award",
+      "sample_publications": [
+        "Discretion in the Loop: Human Expertise in Algorithm-Assisted College Advising (2025, EAAMO)",
+        "Rethinking Math Benchmarks for LLMs using IRT (2025, AAAI)",
+        "Automated Assessment of Students' Code Comprehension using LLM (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lydiatliu.com/",
+        "https://collaborate.princeton.edu/en/publications/rethinking-math-benchmarks-for-llms-using-irt/"
+      ]
+    },
+    {
+      "name": "Victoria Dean",
+      "department": "Department of Computer Science",
+      "research_focus": "Robotics, Machine Learning, LLMs for Education",
+      "email": "vdean@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vdean.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am always looking for students, especially those from underrepresented groups, to collaborate with. If you're interested, please email me!",
+      "lab_or_projects": "LLM for instructor feedback; AI and Society projects",
+      "funding": null,
+      "sample_publications": [
+        "Train Offline, Test Online: A Real Robot Learning Benchmark (2023, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Teaching Professor / Lecturer. Joined faculty July 1, 2025.",
+      "sources": [
+        "https://vdean.github.io/",
+        "https://www.cs.princeton.edu/news/victoria-dean-joins-department-teaching-faculty-bringing-expertise-machine-learning-and"
+      ]
+    },
+    {
+      "name": "Suma Bhat",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Human-AI interaction, LLMs in Education",
+      "email": "sb2592@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://ece.princeton.edu/people/suma-bhat",
+      "website": "https://florabhat.github.io/sumabhat.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Logion Project",
+      "funding": null,
+      "sample_publications": [
+        "An LLM-Based Framework for Simulating, Classifying, and Correcting Students' Programming Knowledge (2025, SIGCSE)",
+        "Enhancing Language Models with Idiomatic Reasoning (2024, COLM)",
+        "CLASP: Cross-modal Alignment Using Pre-trained Unimodal Models (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Scholar.",
+      "sources": [
+        "https://florabhat.github.io/sumabhat.github.io/",
+        "https://classics.princeton.edu/people/suma-p-bhat"
+      ]
+    },
+    {
+      "name": "Sarah-Jane Leslie",
+      "department": "Department of Philosophy; Joint appointment in Center for Statistics and Machine Learning",
+      "research_focus": "Computational Modeling, LLMs and Generic Language",
+      "email": "sjleslie@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://philosophy.princeton.edu/people/sarah-jane-leslie",
+      "website": "https://sarahjaneleslie.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural and Artificial Minds initiative (co-director)",
+      "funding": null,
+      "sample_publications": [
+        "Exceptions, Instantiations, and Overgeneralization: Insights into How Language Models Process Generics (Computational Linguistics)",
+        "Beyond Denouncing Hate: Strategies for Countering Implied Biases and Stereotypes in Language (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment. AI Lab Affiliated Faculty.",
+      "sources": [
+        "https://sarahjaneleslie.org/"
+      ]
+    },
+    {
+      "name": "Christiane Fellbaum",
+      "department": "Department of Computer Science; Joint appointment in Program in Linguistics",
+      "research_focus": "Natural Language Processing, Computational Linguistics, WordNet",
+      "email": "fellbaum@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://linguistics.princeton.edu/people/christiane-fellbaum",
+      "website": "https://linguistics.princeton.edu/people/christiane-fellbaum",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WordNet project (Director)",
+      "funding": null,
+      "sample_publications": [
+        "What to Make of make? Sense Distinctions for Light Verbs (2023, GWC)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://www.cs.princeton.edu/people/profile/fellbaum",
+        "https://linguistics.princeton.edu/people/christiane-fellbaum"
+      ]
+    },
+    {
+      "name": "Ryan Adams",
+      "department": "Department of Computer Science",
+      "research_focus": "Machine Learning, Generative Models, Topic Models",
+      "email": "rpa@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://researchcomputing.princeton.edu/about/people-directory/ryan-adams",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "A language-based approach to measuring scholarly impact (2010, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually.",
+      "sources": [
+        "https://lips.cs.princeton.edu/pdfs/seff2021thesis.pdf",
+        "https://www.peergraph.ai/domain/generative-ai"
+      ]
+    },
+    {
+      "name": "Uri Hasson",
+      "department": "Department of Psychology; Neuroscience Institute",
+      "research_focus": "Natural Language Processing, Brain-to-Brain Communication, Deep Language Models, Cognitive Modeling",
+      "email": "hasson@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hassonlab.princeton.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Hasson Lab",
+      "funding": null,
+      "sample_publications": [
+        "Identifying and interpreting non-aligned human conceptual representations using language modeling (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. PLI Executive Committee.",
+      "sources": [
+        "https://psychology.princeton.edu/people/uri-hasson",
+        "https://hassonlab.princeton.edu/people/uri-hasson"
+      ]
+    },
+    {
+      "name": "Kenneth Norman",
+      "department": "Department of Psychology; Neuroscience Institute",
+      "research_focus": "Computational Modeling of Learning and Memory, Brain-Computer Interfaces, Machine Learning for fMRI/EEG",
+      "email": "knorman@princeton.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://compmem.princeton.edu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Princeton Computational Memory Lab",
+      "funding": "National Institutes of Health (NIH), National Science Foundation (NSF)",
+      "sample_publications": [
+        "Listening for recollection: a multi-voxel pattern analysis of recognition memory retrieval strategies (2007, Frontiers in Neuroscience)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. PLI Executive Committee.",
+      "sources": [
+        "https://psychology.princeton.edu/people/kenneth-norman",
+        "https://www.psychonomic.org/norman"
+      ]
+    },
+    {
+      "name": "Brandon Stewart",
+      "department": "Department of Sociology; Joint appointments in Politics, Population Research",
+      "research_focus": "Automated Text Analysis, NLP for Social Sciences, Machine Learning, Propaganda Analysis",
+      "email": "bms4@princeton.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://sociology.princeton.edu/people/brandon-stewart",
+      "website": "https://bstewart.scholar.princeton.edu/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Science",
+      "funding": null,
+      "sample_publications": [
+        "Text as Data: A New Framework for Machine Learning and the Social Sciences (2022, Princeton University Press)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. PLI Affiliated Faculty.",
+      "sources": [
+        "https://sociology.princeton.edu/people/brandon-stewart",
+        "https://bstewart.scholar.princeton.edu/"
+      ]
+    }
+  ]
+}

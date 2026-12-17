@@ -1,0 +1,584 @@
+{
+  "university": "University of Technology Sydney",
+  "short_name": "UTS",
+  "country": "Australia",
+  "domain": "uts.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 22,
+  "professors": [
+    {
+      "name": "Ling Chen",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "NLP, Large Language Models (LLM), Agentic Reasoning, AI Safety, Hallucination Detection",
+      "email": "ling.chen@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://utsnlp.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — UTS NLP Group is seeking passionate new PhD students to join the team",
+      "lab_or_projects": "Cross-Lab LLM Research Group (Group Co-ordinator)",
+      "funding": null,
+      "sample_publications": [
+        "Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces (2026, ACL)",
+        "Monte Carlo Planning with Large Language Models for Text-based Game Agents (2025, ICLR)",
+        "Adaptive retrieval-augmented generation (2024, Unverified Venue)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads the UTS NLP Group and Cross-Lab LLM Research Group.",
+      "sources": [
+        "https://profiles.uts.edu.au/Ling.Chen",
+        "https://utsnlp.github.io/"
+      ]
+    },
+    {
+      "name": "Massimo Piccardi",
+      "department": "School of Electrical and Data Engineering (SEDE)",
+      "research_focus": "Natural Language Processing (NLP), Text Summarization, Cross-Lingual Transfer, VLM",
+      "email": "Massimo.Piccardi@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/mpiccardi",
+      "google_scholar": "https://scholar.google.com/citations?user=9OvNWLUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Natural Language Processing, Understanding and Generation Lab (nlPUG) (Lab Leader)",
+      "funding": "Australian Research Council (ARC) Discovery Projects and ARC Linkage Project",
+      "sample_publications": [
+        "Attribute-Controlled Translation with Preference Optimization (2026, EACL)",
+        "SumTra: A Differentiable Pipeline for Few-Shot Cross-Lingual Summarization (2024, NAACL)",
+        "A Multi-Document Coverage Reward for RELAXed Multi-Document Summarization (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serves as Acting Head for the School of Electrical and Data Engineering; leader for Big Data Analytics program.",
+      "sources": [
+        "https://profiles.uts.edu.au/Massimo.Piccardi",
+        "https://www.uts.edu.au/research/centres/global-big-data-technologies-centre/our-research/big-data-analytics/natural-language-processing-understanding-and-generation-lab-nlpug"
+      ]
+    },
+    {
+      "name": "Guodong Long",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "Natural Language Processing, Federated Learning, Foundation Models, LLM",
+      "email": "Guodong.Long@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://guodonglong.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Guodong_Long2",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking talented and self-supervised PhD candidates for foundation models/federated learning",
+      "lab_or_projects": "Foundation Model and Federated Learning Group (Lead)",
+      "funding": "Multiple industry grants and ARC grants",
+      "sample_publications": [
+        "Federated Vision-Language-Recommendation with Personalized Fusion (2026, AAAI)",
+        "LEGO-FL: Learning Heterogeneous Federated Models as a LEGO Assembly Games (2026, ICML)",
+        "Multifaceted User Modeling in Recommendation: A Federated Foundation Models Approach (2026, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in federated learning intersections with vision-language and foundation models.",
+      "sources": [
+        "https://profiles.uts.edu.au/Guodong.Long",
+        "https://guodonglong.github.io/"
+      ]
+    },
+    {
+      "name": "Wei Liu",
+      "department": "School of Computer Science",
+      "research_focus": "Generative AI, LLM Robustness, Model Hallucination, Adversarial Attacks on NLP",
+      "email": "Wei.Liu@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wei-research.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Future Intelligence Research Lab (Director)",
+      "funding": "ARC Discovery Projects (DP), government competitive grants, and industry research projects",
+      "sample_publications": [
+        "SecReEvalBench: A Real-World Scenario-Based Security Resilience Benchmark for Large Language Model (2026, Neural Networks)",
+        "QA-Attack: A novel word-level adversarial strategy that fools QA models (2025, Neural Networks)",
+        "Enhancing the Transferability of Jailbreak Attacks on Large Language Models via Exploiting Reparameterization Invariance (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extensive recent publications on LLM security, robustness, and adversarial attacks.",
+      "sources": [
+        "https://profiles.uts.edu.au/Wei.Liu",
+        "https://wei-research.github.io/"
+      ]
+    },
+    {
+      "name": "Marian-Andrei Rizoiu",
+      "department": "Data Science Institute / School of Computer Science",
+      "research_focus": "NLP, Mis/Disinformation Detection, Psycholinguistics, Online Influence Operations",
+      "email": "Marian-Andrei.Rizoiu@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.rizoiu.eu/",
+      "google_scholar": "https://scholar.google.com/citations?user=J9sjxXYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Behavioral Data Science Lab (Director)",
+      "funding": "Defence's Advanced Strategic Capabilities Accelerator (ASCA) - $8.56M; Meta Research; Defence Science and Technology Group (DSTG); Department of Home Affairs",
+      "sample_publications": [
+        "Riding information crises: the performance of far-right Twitter users in Australia during the 2019-2020 bushfires and the COVID-19 pandemic (2023, Information, Communication & Society)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Defence Innovation Network. Highly active in NLP applications for disinformation. Note: ASCA stands for Advanced Strategic Capabilities Accelerator, and DSTG stands for Defence Science and Technology Group.",
+      "sources": [
+        "https://profiles.uts.edu.au/Marian-Andrei.Rizoiu",
+        "https://www.rizoiu.eu/"
+      ]
+    },
+    {
+      "name": "Ying Zhang",
+      "department": "School of Software / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "LLMs for Text-Attributed Graphs, Joinable Table Discovery with LLMs, Self-Evolving LLM Agents",
+      "email": "ying.zhang@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/13/6769-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cross-Lab LLM Research Group",
+      "funding": null,
+      "sample_publications": [
+        "On LLM-Enhanced Mixed-Type Data Imputation with High-Order Message Passing (2025, VLDB)",
+        "Self-Evolving Agents via Online Experience Graph (2026, Preprint)",
+        "Large Language Models Meet Text-Attributed Graphs: A Survey of Integration Frameworks and Applications (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Member of the AAII Cross-Lab LLM Research Group.",
+      "sources": [
+        "https://dblp.org/pid/13/6769-1",
+        "https://arxiv.org/html/2605.17721v1"
+      ]
+    },
+    {
+      "name": "Min Xu",
+      "department": "School of Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Recommendation, VLM for Video Analysis",
+      "email": "min.xu@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Enhancing Multimodal Recommendations with Vision-Language Models and Information-Aware Fusion (2025, arXiv)",
+        "Rugby Scene Classification Enhanced by Vision Language Model (2024, CVPRW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.researchgate.net/profile/Min-Xu-77",
+        "https://arxiv.org/html/2511.02113v1"
+      ]
+    },
+    {
+      "name": "Guandong Xu",
+      "department": "School of Computer Science / Advanced Analytics Institute",
+      "research_focus": "NLP, Recommender Systems, Text Mining, Source Code LLMs",
+      "email": "Guandong.Xu@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/guandong-xu",
+      "google_scholar": "https://scholar.google.com/citations?user=kcrdCq4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/59/2340",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data Science and Machine Intelligence Lab (Head)",
+      "funding": "ARC Discovery and Linkage Projects, CRC Programs",
+      "sample_publications": [
+        "What Do They Capture? - A Structural Analysis of Pre-Trained Language Models for Source Code (2022, ESEC/FSE)",
+        "NaturalCC: An Open-Source Toolkit for Code Intelligence (2022, ICSE)",
+        "Deep learning for misinformation detection on online social networks: a survey and new perspectives (2020, ACM TKDD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also listed as visiting professor/adjunct fellow, check primary affiliation manually if necessary.",
+      "sources": [
+        "https://profiles.uts.edu.au/Guandong.Xu",
+        "https://sites.google.com/view/guandong-xu"
+      ]
+    },
+    {
+      "name": "Jie Lu",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "Fuzzy Machine Learning, Concept Drift, LLM-Driven Healthcare Recommender Systems, LLM-powered Research Assistants",
+      "email": "Jie.Lu@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/39/2936-1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Australian Artificial Intelligence Institute (AAII) (Co-Director)",
+      "funding": "Australian Laureate Fellowship",
+      "sample_publications": [
+        "Genomics-Enhanced Cancer Risk Prediction for Personalized LLM-Driven Healthcare Recommender Systems (2025, ACM TOIS)",
+        "Learning from All: Concept Alignment for Autonomous Distillation from Multiple Drifting MLLMs (2025, Preprint)",
+        "Adapting Multi-modal Large Language Model to Concept Drift in the Long-tailed Open World (2024, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Distinguished Professor and Co-Director of AAII. Active in merging LLMs/VLM with concept drift and health recommendations.",
+      "sources": [
+        "https://dblp.org/pid/39/2936-1",
+        "https://openreview.net/profile?id=~Jie_Lu11"
+      ]
+    },
+    {
+      "name": "Xiaojun Chang",
+      "department": "Australian Artificial Intelligence Institute (AAII) / School of Computer Science",
+      "research_focus": "VLM, Multimodal Foundation Models, Embodied AI, Video Analysis",
+      "email": "Xiaojun.Chang@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.xiaojun.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=8suupocAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Xiaojun_Chang1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Recognition, Learning and Reasoning Lab (ReLER) (Director)",
+      "funding": "ARC Discovery Early Career Researcher Award (DECRA)",
+      "sample_publications": [
+        "Efficient Training for Human Video Generation with Entropy-Guided Prioritized Progressive Learning (2026, ICLR)",
+        "1-Bit Quantization Meets Structured Pruning: Towards Extreme Compression of Large Language Models (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Flag: Stated as Chair Prof at USTC in some sources but OpenReview/UTS profiles say Full Professor at UTS. Retained per 'wide net' rule.",
+      "sources": [
+        "https://profiles.uts.edu.au/XiaoJun.Chang",
+        "https://www.xiaojun.ai/"
+      ]
+    },
+    {
+      "name": "Shoujin Wang",
+      "department": "Data Science Institute / School of Computer Science",
+      "research_focus": "LLM-based Recommender Systems, Misinformation Mitigation, AI for Time Series",
+      "email": "Shoujin.Wang@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shoujinwang1.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Shoujin_Wang1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'always seeking highly self-motivated students for PhD' stated on personal site",
+      "lab_or_projects": null,
+      "funding": "Industry partnerships (Agriweb, EY, Google)",
+      "sample_publications": [
+        "Revealing Multimodal Causality with Large Language Models (2025, AAAI)",
+        "Large Language Models are Few-shot Multivariate Time Series Classifiers (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.uts.edu.au/Shoujin.Wang",
+        "https://shoujinwang1.github.io/"
+      ]
+    },
+    {
+      "name": "Daoyi Dong",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "LLM, Quantum Machine Learning, Reinforcement Learning",
+      "email": "Daoyi.Dong@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=ACw1Y4oAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Daoyi_Dong1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Submit your application by the application deadlines to be considered for the UTS competitive scholarship scheme'",
+      "lab_or_projects": null,
+      "funding": "ARC Future Fellowships (FT220100656)",
+      "sample_publications": [
+        "Conditional Diffusion Model for Multi-Agent Dynamic Task Decomposition (2026, Preprint)",
+        "QiNN-QJ: A Quantum-inspired Neural Network with Quantum Jump for Multimodal Sentiment Analysis (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile specifically lists LLM expertise (2022-2026).",
+      "sources": [
+        "https://profiles.uts.edu.au/Daoyi.Dong",
+        "https://openreview.net/profile?id=~Daoyi_Dong1"
+      ]
+    },
+    {
+      "name": "Xianzhi Wang",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "Time Series Analysis, Recommender Systems, LLMs in Data Fusion",
+      "email": "XIANZHI.WANG@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Xej6piMAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Xianzhi_Wang1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Discovery Early Career Researcher Award (DECRA)",
+      "sample_publications": [
+        "Large Language Models are Few-shot Multivariate Time Series Classifiers (2025, Preprint)",
+        "Deep multimodal learning for time series analysis in social computing: a survey (2025, Neural Networks)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.uts.edu.au/XIANZHI.WANG",
+        "https://openreview.net/profile?id=~Xianzhi_Wang1"
+      ]
+    },
+    {
+      "name": "Yulei Sui",
+      "department": "School of Computer Science",
+      "research_focus": "Code LLMs, Software Engineering AI, Bug Prediction, Security",
+      "email": "Yulei.Sui@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuleisui.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=wGHqq1cAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Yulei_Sui1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Discovery Project, ARC Future Fellowship, and UNSW-UTS TDS (Threat Detection System / Top Data Scientist) Grant",
+      "sample_publications": [
+        "CGP-Tuning: Structure-Aware Soft Prompt Tuning for Code Vulnerability Detection (2025, IEEE TSE)",
+        "Tracing Errors, Constructing Fixes: Repository-Level Memory Error Repair via Typestate-Guided Context Retrieval (2025, Preprint)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment or recent affiliation change warning: Noted as UNSW in some 2025/2026 data, but ARC grants and DSMI lab page lists him as Associate Professor at UTS. Retained per 'wide net' rule.",
+      "sources": [
+        "https://dsmi.tech/member/",
+        "https://yuleisui.github.io/"
+      ]
+    },
+    {
+      "name": "Ali Braytee",
+      "department": "School of Computer Science",
+      "research_focus": "Medical Visual Question Answering (VQA), AI Chatbots, RAG, Generative AI, Multimodality",
+      "email": "ali.braytee@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=MCREtD8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Identifying cancer risk groups by multi-omics (2024, Bioinformatics)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Senior Lecturer leading applied generative AI projects.",
+      "sources": [
+        "https://profiles.uts.edu.au/Ali.Braytee",
+        "https://www.digisaslab.org/people/"
+      ]
+    },
+    {
+      "name": "Xueping Peng",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "Traditional Chinese Medicine LLM, Prompt-Learning, Medical AI",
+      "email": "Xueping.Peng@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://github.com/xueping",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cross-Lab LLM Research Group",
+      "funding": "ARC Linkage Project with Department of Health (DoH)",
+      "sample_publications": [
+        "BianCang: A Traditional Chinese Medicine Large Language Model (2025, IEEE JBHI)",
+        "Automated ICD Coding via Contrastive Learning With Back-Reference and Synonym Knowledge for Smart Self-Diagnosis Applications (2024, IEEE TCE)",
+        "An Open-Source Framework for Prompt-Learning (Unverified Year, Unverified Venue)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Lecturer at AAII. Active in medical LLM applications.",
+      "sources": [
+        "https://orcid.org/0000-0002-8901-1472",
+        "https://github.com/xueping"
+      ]
+    },
+    {
+      "name": "Lin Tian",
+      "department": "Data Science Institute",
+      "research_focus": "Misinformation Detection, LLM Cascades, NLP, Rumour Detection",
+      "email": "Lin.Tian-3@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://lintian.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=G2LnPnUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Efficient Multilingual Sexism Detection via Large Language Model Cascades (2024, EACL)",
+        "Efficient Text-based Propaganda Detection via Language Model Cascades (2024, NAACL)",
+        "MetaTroll: Few-shot Detection of State-Sponsored Trolls with Transformer Adapters (2023, WWW)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Postdoctoral Research Fellow with significant recent tier A NLP/LLM outputs.",
+      "sources": [
+        "https://profiles.uts.edu.au/Lin.Tian-3",
+        "https://lintian.io/"
+      ]
+    },
+    {
+      "name": "Zijing Shi",
+      "department": "Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "LLM Agents, Value Alignment, Text-based Games, AI Safety",
+      "email": "Zijing.Shi@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://winni18.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UTS NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces (2026, ACL)",
+        "Monte Carlo Planning with Large Language Models for Text-based Game Agents (2025, ICLR)",
+        "Large Language Models are Neurosymbolic Reasoners (2024, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Postdoctoral Research Associate. Included for robust publication record in Core A*/A venues in target LLM/Agent topics.",
+      "sources": [
+        "https://profiles.uts.edu.au/Zijing.Shi-1",
+        "https://winni18.github.io/"
+      ]
+    },
+    {
+      "name": "Catarina Pinto Moreira",
+      "department": "Data Science Institute",
+      "research_focus": "Explainable AI, Multimodal Deep Learning, Human-centered AI",
+      "email": "Catarina.PintoMoreira@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "XAMI research initiative (eXplainable Analytics for Machine Intelligence) (Co-Founder)",
+      "funding": "ARC, Wikimedia Foundation",
+      "sample_publications": [
+        "HybridEditDif: Text and exemplar guided image editing with diffusion models (2024, WACV)",
+        "TagGAN: A generative model for data tagging (2024, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies generative models and multimodal networks.",
+      "sources": [
+        "https://profiles.uts.edu.au/Catarina.PintoMoreira",
+        "https://orcid.org/0000-0002-8826-5163"
+      ]
+    },
+    {
+      "name": "Farookh Hussain",
+      "department": "School of Computer Science / Australian Artificial Intelligence Institute (AAII)",
+      "research_focus": "Explainable AI over biomedical Knowledge Graphs (KGs), AI Chatbots, Business Intelligence",
+      "email": "Farookh.Hussain@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Entrepreneurs' Programme federal grant (with Vudoo)",
+      "sample_publications": [
+        "Explainable AI for Knowledge Graph-Based Drug Repurposing: Methods, Challenges, and Interpretability Frameworks (2026, IEEE ICEBE)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy focus on software engineering, biomedical Knowledge Graph (KG) AI, and chatbot data pipelines.",
+      "sources": [
+        "https://profiles.uts.edu.au/Farookh.Hussain",
+        "https://www.researchgate.net/profile/Farookh_Hussain/6"
+      ]
+    },
+    {
+      "name": "Amara Atif",
+      "department": "School of Computer Science",
+      "research_focus": "Educational Technology & LLMs, Gen-AI tools perceptions, Learning Analytics",
+      "email": "Amara.Atif@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=svrwqjYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Navigating AI literacy: STEM students' perceptions of Generative AI (2025, AAEE)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Focus is primarily on Gen-AI ethics and perceptions in educational technology.",
+      "sources": [
+        "https://profiles.uts.edu.au/Amara.Atif",
+        "https://search.informit.org/doi/10.3316/informit.T2026031700006690486494096"
+      ]
+    },
+    {
+      "name": "Mukesh Prasad",
+      "department": "School of Computer Science",
+      "research_focus": "NLP, Machine Learning, Big Data",
+      "email": "Mukesh.Prasad@uts.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Verify manually. NLP listed as a core interest on profile, but no highly specific recent NLP papers confirmed.",
+      "sources": [
+        "https://profiles.uts.edu.au/Mukesh.Prasad"
+      ]
+    }
+  ]
+}

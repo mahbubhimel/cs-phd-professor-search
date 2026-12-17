@@ -1,0 +1,328 @@
+{
+  "university": "Queen's University",
+  "short_name": "Queen's",
+  "country": "Canada",
+  "domain": "queensu.ca",
+  "collected": "2026-07-02",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Xiaodan Zhu",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLM), Generative AI, LLM Agents",
+      "email": "xiaodan.zhu@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=a6MYnuUAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/93/310",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting for multiple fully funded PhD positions in LLMs/NLP/ML for Sept 2025 or Jan 2026",
+      "lab_or_projects": "Text Analytics and Machine Learning Group (TAML); CareAI project (Lead)",
+      "funding": "NSERC (Natural Sciences and Engineering Research Council) DAS (Discovery Accelerator Supplements), New Frontier Research Funds, JP Morgan 2023 Faculty Research Award",
+      "sample_publications": [
+        "LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models (2025, ACL Findings)",
+        "Preemptive Detection and Correction of Misaligned Actions in LLM Agents (2024, ACL)",
+        "Entropy-Gated Branching for Efficient Test-Time Reasoning (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at Vector Institute for AI.",
+      "sources": [
+        "https://arxiv.org/html/2504.18839v2",
+        "https://underline.io/speakers/43401-xiaodan-zhu",
+        "https://www.scribd.com/document/884212573/Recruiting-En"
+      ]
+    },
+    {
+      "name": "Christian Muise",
+      "department": "School of Computing",
+      "research_focus": "Automated Planning, Large Language Models (LLMs), Neuro-symbolic AI, LLM Agents",
+      "email": "christian.muise@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mulab.ai/",
+      "google_scholar": "https://scholar.google.com/citations?user=HUzuGj8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab actively hosts M&M Spring Symposium and currently supervises at least 5 explicitly named graduate students (e.g., Victoria Armstrong, Ramtin Mojtahedi)",
+      "lab_or_projects": "MuLab (Director); L2P: A Python Toolkit for Automated PDDL Model Generation with Large Language Models",
+      "funding": null,
+      "sample_publications": [
+        "LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models (2025, ACL Findings)",
+        "Planning with mental models - Balancing explanations and explicability (2024, Artificial Intelligence)",
+        "TattleTale: Storytelling with Planning and Large Language Models (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Faculty Affiliate at Vector Institute for AI.",
+      "sources": [
+        "https://vectorinstitute.ai/team/christian-muise/",
+        "https://www.cs.queensu.ca/people/Christian/Muise",
+        "https://arxiv.org/html/2503.18971v1"
+      ]
+    },
+    {
+      "name": "Ali Etemad",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Learning, Medical VLMs, Spurious Bias Mitigation",
+      "email": "ali.etemad@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "OpenMedReason multimodal medical reasoning resource",
+      "funding": "NSERC; Geotab Inc.",
+      "sample_publications": [
+        "OpenMedReason: A Large-Scale Multimodal Medical Reasoning Dataset (2026, arXiv)",
+        "PRISM: Reducing Spurious Implicit Biases in Vision-Language Models with LLM-Guided (2025, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with Vector Institute.",
+      "sources": [
+        "https://arxiv.org/html/2606.12169v1",
+        "https://www.openaccess.thecvf.com/content/ICCV2025/papers/Molahasani_PRISM_Reducing_Spurious_Implicit_Biases_in_Vision-Language_Models_with_LLM-Guided_ICCV_2025_paper.pdf"
+      ]
+    },
+    {
+      "name": "Yuan Tian",
+      "department": "School of Computing",
+      "research_focus": "Code Generation & Software Engineering AI, Text-to-SQL (Structured Query Language) Agents, Domain Adaptation, LLMs for Code Transformation",
+      "email": "ytian@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sophiaytian.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=wX4le_QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab page lists fast-track PhD students actively supervised in the current cycle",
+      "lab_or_projects": "RISE (Reliable and Intelligent Software Engineering) Research Lab",
+      "funding": "NSERC Alliance-Mitacs (Pragmatic Automated Code Transformation Leveraging Large Language Models)",
+      "sample_publications": [
+        "PV-SQL: Synergizing Database Probing and Rule-based Verification for Text-to-SQL Agents (2026, ACL)",
+        "ALL-FEM: Agentic Large Language Models Fine-tuned for Finite Element Methods (2026, CMAME Journal)",
+        "InterTrans: Leveraging Transitive Intermediate Translations to Enhance LLM-based Code Translation (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.queensu.ca/people/Yuan/Tian",
+        "https://yuantian.ca/"
+      ]
+    },
+    {
+      "name": "Ahmed E. Hassan",
+      "department": "School of Computing",
+      "research_focus": "Software Engineering (SE) AI, Multi-hunk Patches, AI-Assisted Coding, CodeLLM Eviction, LLM-Powered Agents",
+      "email": "ahmed@cs.queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.queensu.ca/~ahmed/home/",
+      "google_scholar": "https://scholar.google.com/citations?user=wX4le_QAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/h/AhmedEHassan",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Birch (Benchmarking framework for multi-hunk bugs and LLMs)",
+      "funding": null,
+      "sample_publications": [
+        "Characterizing Multi-Hunk Patches: Divergence, Proximity, and LLM Repair Challenges (2025, ASE)",
+        "Context-Aware CodeLLM Eviction for AI-assisted Coding (2025, ASE)",
+        "Watson: A Cognitive Observability Framework for the Reasoning of LLM-Powered Agents (2025, ASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited software engineering researcher; increasingly publishing on LLM-assisted SE tasks.",
+      "sources": [
+        "https://arxiv.org/html/2506.04418v1",
+        "https://conf.researchr.org/profile/ase-2025/ahmedehassan"
+      ]
+    },
+    {
+      "name": "Bram Adams",
+      "department": "School of Computing",
+      "research_focus": "Software Engineering for AI, Promptware, History-Augmented LLMs for Bug Fixing, Open-Source Machine Learning (ML) Models",
+      "email": "bram.adams@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mcislab.github.io/bram.html",
+      "google_scholar": "https://scholar.google.com/citations?user=XS9QH_UAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/98/6356",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab Join page explicitly invites PhD applicants and outlines email steps",
+      "lab_or_projects": "MCIS Lab (Maintenance, Construction and Intelligence of Software)",
+      "funding": null,
+      "sample_publications": [
+        "On the synchronization between Hugging Face pre-trained language models and their upstream GitHub repository (2026, Empir. Softw. Eng.)",
+        "Impact of LLM-based Review Assistant in Practice: A Mixed Open-/Closed-source Case Study (2026, TSE)",
+        "HAFix: History-Augmented Large Language Models for Bug Fixing (2026, FSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.queensu.ca/people/Bram/Adams",
+        "https://mcislab.github.io/join.html"
+      ]
+    },
+    {
+      "name": "Parvin Mousavi",
+      "department": "School of Computing; Joint appointment with Pathology and Molecular Medicine",
+      "research_focus": "Medical Image Computing, Vision-Language Models in Medicine, Concept Bottleneck Models",
+      "email": "pmousavi@cs.queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=v3_yocgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Medical Informatics Laboratory",
+      "funding": "Canada CIFAR AI Chair; Canada Research Chair in Medical Informatics",
+      "sample_publications": [
+        "Concept Bottleneck Models... leveraging a large vision-language model (LVLM) to generate structured reports (2026, arXiv)",
+        "Three-dimensional ultrasound (US) offers many clinical advantages over conventional 2D imaging... (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Canada CIFAR AI Chair at Vector Institute.",
+      "sources": [
+        "https://www.cs.queensu.ca/people/Parvin/Mousavi",
+        "https://pathology.queensu.ca/faculty-staff/parvin-mousavi"
+      ]
+    },
+    {
+      "name": "Amber Simpson",
+      "department": "School of Computing; Joint appointment with Department of Biomedical and Molecular Sciences",
+      "research_focus": "Medical & Clinical Natural Language Processing (NLP), Biomedical LLMs, Cancer Metastasis Prediction via Radiology Report Extraction",
+      "email": "amber.simpson@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NLP modeling for cancer diagnosis and metastasis prediction",
+      "funding": "NIH/NCI Support Grant; Canada Research Chair in Biomedical Computing and Informatics",
+      "sample_publications": [
+        "Patterns of Metastatic Disease in Patients with Cancer Derived from Natural Language Processing of Structured Computed Tomography (CT) Radiology Reports (2021, Radiology)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Biomedical and Molecular Sciences. Note: Profile on UAlberta suggests recent or upcoming affiliation transitions, but remains active on Queen's DBMS pages.",
+      "sources": [
+        "https://dbms.queensu.ca/faculty/amber-simpson",
+        "https://apps.ualberta.ca/directory/person/asimpso4"
+      ]
+    },
+    {
+      "name": "Farhana Zulkernine",
+      "department": "School of Computing",
+      "research_focus": "Medical & Clinical NLP, Conversational Artificial Intelligence (AI) for Digital Health, Large Language Models for Summarization",
+      "email": "farhana.zulkernine@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bamlab.ca/",
+      "google_scholar": "https://scholar.google.com/citations?user=owW_y3oAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — BAM Lab contact page states 'We have open positions' for PhD in Voice data analytics and cognitive computing",
+      "lab_or_projects": "Big-Data Analytics and Management (BAM) Lab; Co-creating Intelligent Neurotechnologies for Healthy Aging (CINTHeA)",
+      "funding": "NSERC",
+      "sample_publications": [
+        "Leveraging Large Language Models for Patient Engagement: The Power of Conversational AI in Digital Health (2024, arXiv)",
+        "Comparative Analysis of Open-Source Language Models in Summarizing Medical Text Data (2024, arXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.queensu.ca/people/Farhana/Zulkernine",
+        "https://bamlab.ca/contact",
+        "https://research.cs.queensu.ca/home/farhana/docs/documentation/CCV_2024_NSERC_FZ.pdf"
+      ]
+    },
+    {
+      "name": "Yuanzhu Chen",
+      "department": "School of Computing",
+      "research_focus": "Applied NLP, Sentiment Analysis on News Headlines, Statistical Language Models",
+      "email": "yuanzhu.chen@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://research.cs.queensu.ca/~yzchen/",
+      "google_scholar": "https://scholar.google.com/citations?user=N1cMtxwAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/96/2347",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Wireless Networking and Mobile Computing Laboratory (WineMocol)",
+      "funding": null,
+      "sample_publications": [
+        "Leveraging Natural Language Processing and Large Language Models for Analyzing AI News Headlines (2024, Preprints)",
+        "Personalized Text Snippet Extraction Using Statistical Language Models (2010, Pattern Recognition)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is networks and mobile computing, but recently co-authored applied NLP research utilizing LLMs.",
+      "sources": [
+        "https://www.cs.queensu.ca/people/Yuanzhu/Chen",
+        "https://queensu-ca-public.courseleaf.com/arts-science/schools-departments-programs/computing/computing.pdf"
+      ]
+    },
+    {
+      "name": "Ting Hu",
+      "department": "School of Computing",
+      "research_focus": "BioNLP (Biomedical Natural Language Processing), Text Generation, Natural Language Generation via Generative Adversarial Networks (GANs), LLM Quantization",
+      "email": "ting.hu@queensu.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Pre-trained models, data augmentation, and ensemble learning for biomedical information extraction and document classification (2022, Database)",
+        "Best Student Forcing: A Simple Training Mechanism in Adversarial Language Generation (2020, LREC)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Primary focus is evolutionary computation and biomedical computing, but has multiple NLP publications.",
+      "sources": [
+        "https://ingenuitylabs.queensu.ca/people/people-directory-affiliation-categories/faculty-member",
+        "https://academic.oup.com/database/article-abstract/doi/10.1093/database/baac066/6664140"
+      ]
+    },
+    {
+      "name": "Sara Nabil",
+      "department": "School of Computing",
+      "research_focus": "Human-Computer Interaction (HCI) with Large Language Models, Interactive Art, Wearables",
+      "email": "sn77@queensu.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://www.queensu.ca/culturalstudies/people/nabil-sara",
+      "website": null,
+      "google_scholar": "https://scholar.google.com.tw/citations?user=IuhCpkIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "iStudio Research Lab",
+      "funding": null,
+      "sample_publications": [
+        "ISOTTA - A Slow Exploration of Power Relations in Writing with Language Models (2023, CHItaly)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Work involves applying LLMs in HCI and digital art contexts. Official email not found directly on authoritative profiles during this search.",
+      "sources": [
+        "https://smith.queensu.ca/grad_studies/mdpm/program-details/faculty.php",
+        "https://michelecremaschi.it/en/elementor-976"
+      ]
+    }
+  ]
+}

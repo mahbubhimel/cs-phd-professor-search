@@ -1,0 +1,372 @@
+{
+  "university": "Oregon State University",
+  "short_name": "OSU",
+  "country": "United States",
+  "domain": "oregonstate.edu",
+  "us_news_cs_rank": 64,
+  "collected": "2026-06-27",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Huazheng Wang",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "LLM agents, Information Retrieval, Multi-Agent LLM defense, Reinforcement learning from Human Feedback (RLHF)",
+      "email": "huazheng.wang@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://huazhengwang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=w3PrbKwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Huazheng-Wang/3249827",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for one self-motivated PhD student starting Fall 2026",
+      "lab_or_projects": "Trustworthy AI, RL, and Information Retrieval Group",
+      "funding": "NSF (Award IIS-2403401 on Neural Bandits, 2024)",
+      "sample_publications": [
+        "Position: Digital Agents Require Unified Agent-Native Environments (2026, ICML)",
+        "AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks (2025, EMNLP)",
+        "LLM-RankFusion: Mitigating Intrinsic Inconsistency in LLM-based Ranking (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in 2025/2026 with multiple Tier A publications on LLM agent defense and evaluation.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/huazheng-wang",
+        "https://huazhengwang.github.io/"
+      ]
+    },
+    {
+      "name": "Sanghyun Hong",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Security and privacy of AI systems, LLM Jailbreaks, Prompt Injection, Personally Identifiable Information (PII) extraction from LLMs",
+      "email": "sanghyun.hong@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sanghyun-hong.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Sanghyun_Hong1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — contact sanghyun.hong@oregonstate.edu to learn more",
+      "lab_or_projects": "TRUE AI Lab - Trustworthy and Responsible AI",
+      "funding": "NSF, Samsung 2023 GRO Award, DARPA Riser",
+      "sample_publications": [
+        "AgentBreaker: A Framework for Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents (2026, ISSTA)",
+        "Private Investigator: Extracting Personally Identifiable Information from Large Language Models Using Optimized Prompts (2025, USENIX Security)",
+        "Data Therapist: Eliciting Domain Knowledge from Subject Matter Experts Using Large Language Models (2024, VIS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Scholar link omitted but easily verified via OpenReview and lab page. Driving major recent research in LLM safety and security.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/sanghyun-hong",
+        "https://sanghyun-hong.com/"
+      ]
+    },
+    {
+      "name": "Lizhong Chen",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Efficient AI architecture, LLM performance optimization, Simultaneous Translation with LLMs, Transformer architectures",
+      "email": "chenliz@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~chenliz/",
+      "google_scholar": "https://scholar.google.com/citations?user=-JoUWNEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "System Technology and Application Research (STAR) Lab",
+      "funding": "NSF CAREER Award (2018), NSF CRII (2016)",
+      "sample_publications": [
+        "FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer (2026, AAAI)",
+        "Simultaneous Masking, Not Prompting Optimization: A Paradigm Shift in Fine-tuning LLMs for Simultaneous Translation (2024, EMNLP)",
+        "Simul-LLM: A Framework for Exploring High-Quality Simultaneous Translation with Large Language Models (2024, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP and LLM architecture researcher. High volume of recent top-tier papers.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/lizhong-chen",
+        "https://web.engr.oregonstate.edu/~chenliz/publications.html"
+      ]
+    },
+    {
+      "name": "Stefan Lee",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Vision-Language Models (VLM), Multimodal Learning, Embodied AI, Language Grounding",
+      "email": "leestef@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~leestef/",
+      "google_scholar": "https://scholar.google.com/citations?user=8j3t5HsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Embodied AI and Multimodal Vision-and-Language / DRAIL Lab",
+      "funding": "NSF Award 2321851, DARPA contract HR0011-24-9-0423",
+      "sample_publications": [
+        "Humanoid Hanoi: A Long-Horizon Box Rearrangement Benchmark (2026, arXiv)",
+        "Point Cloud Models Improve Visual Robustness in Robotic Learners (2024, ICRA)",
+        "ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks (2019, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Pioneered ViLBERT. Highly cited in Visual Question Answering (VQA) and vision-language integration.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/stefan-lee",
+        "https://web.engr.oregonstate.edu/~leestef/"
+      ]
+    },
+    {
+      "name": "Liang Huang",
+      "department": "School of Electrical Engineering and Computer Science; Biochemistry/Biophysics (joint by courtesy)",
+      "research_focus": "Natural Language Processing (translation, parsing), Computational Biology (RNA folding, mRNA design using NLP algorithms)",
+      "email": "liang.huang@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~huanlian/",
+      "google_scholar": "https://scholar.google.com/citations?user=AdFeG5cAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Linguistics and CompBio Group",
+      "funding": "Major interdisciplinary RNA research funding (NSF/NIH co-PI, 2024)",
+      "sample_publications": [
+        "Sampling-based Continuous Optimization with Coupled Variables for RNA Design (2026, Nature Communications)",
+        "Improving Simultaneous Translation by Incorporating Pseudo-References with Fewer Reorderings (2021, EMNLP)",
+        "Fused Acoustic and Text Encoding for Multimodal Bilingual Pretraining and Speech Translation (2021, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Leverages NLP/CL theory directly for biological sequence/language generation (e.g. LinearDesign).",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/liang-huang",
+        "https://web.engr.oregonstate.edu/~huanlian/"
+      ]
+    },
+    {
+      "name": "Houssam Abbas",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "AI Ethics, Cyber-Physical Systems, LLM Defense against Jailbreaks, Defending LLMs with Residual Stream Activation Analysis",
+      "email": "houssam.abbas@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.houssamabbas.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=rBoCJHwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Houssam-Abbas/47154869",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — PhD position (funded) in CS, AI, ECE or Robotics",
+      "lab_or_projects": "xLAB: Safe Autonomous Systems Lab",
+      "funding": "NSF CAREER (2022), FAA ASSURE, Toyota Research Institute",
+      "sample_publications": [
+        "Defending Large Language Models Against Attacks With Residual Stream Activation Analysis (2024, arXiv)",
+        "Algorithmic Ethics: Formalization and Verification of Autonomous Vehicle Obligations (2021, ACM TCPS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Recent strong pivot into LLM security and formal verification of AI ethics. Leverages his background in formal methods for verification of cyber-physical systems (like autonomous vehicles) to mathematically model ethical constraints and analyze residual stream activations to detect adversarial LLM jailbreak prompts.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/houssam-abbas",
+        "http://www.houssamabbas.com/"
+      ]
+    },
+    {
+      "name": "Prasad Tadepalli",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Natural Language Understanding, LLMs for PDDL (Planning Domain Definition Language), Reinforcement Learning, Explainable AI",
+      "email": "tadepall@eecs.oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~tadepall/",
+      "google_scholar": "https://scholar.google.com/citations?user=CXAN0i0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Machine Common Sense (DARPA)",
+      "funding": "ARO: NeuroSymbolic Hierarchical Reinforcement Learning",
+      "sample_publications": [
+        "GammaZero: Learning to Guide Planning in Partially Observable Environments (2026)",
+        "Mitigating Hallucination in LLM-Based Task Design with Submodular Optimization (2025)",
+        "Interpreting Recurrent and Attention-Based Neural Models: a Case Study on Natural Language Inference (2018, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-authored 2026 work integrating LLMs with classical planners.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/prasad-tadepalli",
+        "https://web.engr.oregonstate.edu/~tadepall/"
+      ]
+    },
+    {
+      "name": "Xiaoli Fern",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Explainability in Machine Learning, Deep Language Models for Microbiomes (adapting NLP techniques for microbial sequences)",
+      "email": "xfern@eecs.oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~xfern/",
+      "google_scholar": "https://scholar.google.com/citations?user=rnDD_oEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for Fall 2026/2027 (listed in AI/ML PhD directory)",
+      "lab_or_projects": "Microbial Language Modeling",
+      "funding": "NSF Award FW-HTF (FAIN 1840088)",
+      "sample_publications": [
+        "Learning a deep language model for microbiomes: The power of large scale unlabeled microbiome data (2025, PLOS Computational Biology)",
+        "Interpreting Recurrent and Attention-Based Neural Models: a Case Study on Natural Language Inference (2018, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies core NLP architecture/language modeling directly to sequence data.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/xiaoli-fern",
+        "https://web.engr.oregonstate.edu/~xfern/"
+      ]
+    },
+    {
+      "name": "Fuxin Li",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Computer Vision, Explainable Deep Learning, Analyzing Vision-Language Models (VLMs)",
+      "email": "fuxin.li@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~lif/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting students (Machine Intelligence)",
+      "lab_or_projects": "Deep Machine Vision (DMV) / DRAIL Lab",
+      "funding": "NSF CAREER (2018), Amazon Research Award (2019), DARPA HR0011-24-9-0423",
+      "sample_publications": [
+        "Humanoid Hanoi: A Long-Horizon Box Rearrangement Benchmark (2026, arXiv)",
+        "Point Cloud Models Improve Visual Robustness in Robotic Learners (2024, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar URL missing in context but confirmed active via ResearchGate and official profile. Works on VLM explainability.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/fuxin-li",
+        "https://web.engr.oregonstate.edu/~lif/"
+      ]
+    },
+    {
+      "name": "Wenqian Dong",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "High-Performance Computing (HPC), System-level optimization for large-scale ML/AI models (e.g., building machine-learning surrogates to speed up HPC applications for power grid simulations, fluid dynamics, and climate modeling, reducing runtimes from months to hours), AI for Science",
+      "email": "wenqian.dong@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://wdong5.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — open for graduates/senior undergrads",
+      "lab_or_projects": "Parallel Intelligent Computing (PiComp) Lab",
+      "funding": "IEEE Computer Society TCHPC Early Career Award (2023)",
+      "sample_publications": [],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on the systems and HPC level of scaling and optimizing large machine learning models.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/wenqian-dong",
+        "https://wdong5.github.io/"
+      ]
+    },
+    {
+      "name": "Alan Fern",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Explainable AI, Reinforcement Learning, Integrating symbolic AI and deep representation learning, LLM native architectures",
+      "email": "alan.fern@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~afern/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Alan-Fern/145841336",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Dynamic Robotics Laboratory (DRL) / AgAID AI Institute",
+      "funding": "DARPA MCS, USDA-NIFA (AgAID AI Institute)",
+      "sample_publications": [
+        "Humanoid Hanoi: A Long-Horizon Box Rearrangement Benchmark (2026, arXiv)",
+        "Beyond Value: CheckList for Testing Inferences in Planning-Based RL (2022, ICAPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies NLP techniques (like CheckList) to evaluate RL; active in Explainable AI.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/alan-fern",
+        "https://web.engr.oregonstate.edu/~afern/"
+      ]
+    },
+    {
+      "name": "Weng-Keen Wong",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Anomaly Detection, Self-supervised representation learning, applying NLP contrastive learning concepts to Radio Frequency (RF) fingerprinting",
+      "email": "wong@eecs.oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://web.engr.oregonstate.edu/~wongwe/",
+      "google_scholar": "https://scholar.google.com/citations?user=qgx43AEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Pervasive Personalized Intelligence Center",
+      "funding": "NSF (Pervasive Personalized Intelligence Center)",
+      "sample_publications": [
+        "Unsupervised Contrastive Learning for Robust RF Device Fingerprinting Under Time-Domain Shift (2024, arXiv)",
+        "Understanding Truncated Positional Encodings for Graph Neural Networks (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Integrates language modeling concepts and GNNs for varied data structures.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/weng-keen-wong",
+        "https://web.engr.oregonstate.edu/~wongwe/"
+      ]
+    },
+    {
+      "name": "Stephen Ramsey",
+      "department": "School of Electrical Engineering and Computer Science; Department of Biomedical Sciences (joint)",
+      "research_focus": "Bioinformatics, Medical NLP, AI chatbots for rare diseases, Knowledge Graphs",
+      "email": "ramseyst@oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Ramsey Laboratory: Computational Systems Biology",
+      "funding": "NIH K25, NSF CAREER Award",
+      "sample_publications": [],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Joint appointment. Leads efforts in developing AI chatbots for medical diagnostics.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/stephen-ramsey"
+      ]
+    },
+    {
+      "name": "Arash Termehchy",
+      "department": "School of Electrical Engineering and Computer Science",
+      "research_focus": "Data-centric systems, schema matching via LLMs on incomplete/heterogeneous databases, robust ML on structured data (e.g., modeling real-world conflicts of interest to prevent biased ML outputs from manipulating users)",
+      "email": "termehca@eecs.oregonstate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=CxLtRRgAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/t/ArashTermehchy",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Analyzing the Shifts in Users Data Focus in Exploratory Visual Analysis (2025, IUI)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Incorporates LLMs for tasks like automated schema matching.",
+      "sources": [
+        "https://engineering.oregonstate.edu/people/arash-termehchy"
+      ]
+    }
+  ]
+}

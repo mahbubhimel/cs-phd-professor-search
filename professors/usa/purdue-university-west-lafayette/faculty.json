@@ -1,0 +1,424 @@
+{
+  "university": "Purdue University, West Lafayette",
+  "short_name": "Purdue",
+  "country": "United States",
+  "domain": "purdue.edu",
+  "us_news_cs_rank": 19,
+  "collected": "2026-06-29",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Dan Goldwasser",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, neuro-symbolic representations, grounding political discourse, machine learning",
+      "email": "dgoldwas@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/homes/dgoldwas/",
+      "google_scholar": "https://scholar.google.com/citations?user=u8358QgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Purdue NLP Group — Connecting natural language and machine learning with real world scenarios to advance natural language understanding",
+      "funding": "NSF CAREER award, DARPA, Google",
+      "sample_publications": [
+        "Understanding Politics via Contextualized Discourse Processing (2022, EMNLP)",
+        "Identifying Morality Frames in Political Tweets using Relational Learning (2021, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of the Purdue NLP Group.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/dgoldwas.html",
+        "https://purduenlp.github.io/people/"
+      ]
+    },
+    {
+      "name": "Abulhair Saparov",
+      "department": "Computer Science",
+      "research_focus": "Natural Language Processing, Large Language Models reasoning capacity and limitations, natural language understanding, neurosymbolic methods",
+      "email": "asaparov@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://asaparov.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=TVNS71sAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reasoning Capabilities and Limitations of Large-scale Natural Language Understanding Models",
+      "funding": null,
+      "sample_publications": [
+        "Do Language Models Exhibit the Same Cognitive Biases in Problem Solving as Human Learners? (2024, ACL/EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM reasoning research.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/asaparov.html",
+        "https://www.cerias.purdue.edu/site/people/faculty/view/4211"
+      ]
+    },
+    {
+      "name": "Lin Tan",
+      "department": "Computer Science",
+      "research_focus": "Software-AI synergy, LLMs for Code (LLM4Code), software text analytics, autoformalization",
+      "email": "lintan@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/homes/lintan/",
+      "google_scholar": "https://scholar.google.com/citations?user=C6yankcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "USEagent/USEbench - Unified Software Engineering Agent as AI Software Engineer",
+      "funding": "NSF, J.P. Morgan AI Faculty Research Award, Meta/Facebook Research Awards",
+      "sample_publications": [
+        "Can Language Models Replace Programmers for Coding? RepoCod Says 'Not Yet' (2025, ACL)",
+        "CoRe: Benchmarking LLMs' Code Reasoning Capabilities through Static Analysis Tasks (2025, NeurIPS)",
+        "SELP: Generating Safe and Efficient Task Plans for Robot Agents with Large Language Models (2025, ICRA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Fellow, highly active in LLM applications for software engineering.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/lintan.html",
+        "https://www.cs.purdue.edu/homes/lintan/bio.html"
+      ]
+    },
+    {
+      "name": "Ruqi Zhang",
+      "department": "Computer Science",
+      "research_focus": "Vision-Language Models, safety of VLMs at inference time, self-correcting reasoning in VLMs, probabilistic methods",
+      "email": "ruqiz@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ruqizhang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=4ojpmc8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "ETA: Evaluating Then Aligning Safety of Vision Language Models at Inference Time (2025, ICLR)",
+        "Sherlock: Self-Correcting Reasoning in Vision-Language Models (2025, NeurIPS)",
+        "Learning Self-Correction in Vision-Language Models via Rollout Augmentation (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong recent focus on VLM safety and reasoning.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/ruqiz.html",
+        "https://openreview.net/profile?id=~Ruqi_Zhang1"
+      ]
+    },
+    {
+      "name": "Chunwei Liu",
+      "department": "Computer Science",
+      "research_focus": "Compound AI systems, Data Management for AI, agentic pipelines, LLM training and inference",
+      "email": "chunwei@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/homes/chunwei/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Please apply directly to the Purdue CS Graduate Program and name me as a potential advisor",
+      "lab_or_projects": "Data Systems for AI — Optimizing data systems for both conventional data analytics and emerging AI-powered agentic pipelines",
+      "funding": null,
+      "sample_publications": [
+        "PalimpChat: Declarative and Interactive AI Analytics (2025, SIGMOD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Teaches CS 59200-DMA: Data Management for AI, covering LLM training and inference from a database systems perspective.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/chunwei.html",
+        "https://www.cs.purdue.edu/homes/chunwei/class/cs592dma/"
+      ]
+    },
+    {
+      "name": "Joseph Campbell",
+      "department": "Computer Science",
+      "research_focus": "Collaborative AI, Multi-Agent Collaboration via LLMs, explainable machine learning, reinforcement learning with language models",
+      "email": "jc@cs.purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/people/faculty/joecamp.html",
+      "google_scholar": "https://scholar.google.com/citations?user=U1gkUkcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Collaborative AI for Machines and People (CAMP) Lab",
+      "funding": null,
+      "sample_publications": [
+        "Navigating Noisy Feedback: Enhancing Reinforcement Learning with Error-Prone Language Models (2024, EMNLP)",
+        "Theory of Mind for Multi-Agent Collaboration via Large Language Models (2023, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works at the direct intersection of LLMs, robotics, and multi-agent systems.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/jc.html",
+        "https://www.cs.purdue.edu/research/ai-machine-learning.html"
+      ]
+    },
+    {
+      "name": "Tianyi Zhang",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering AI, Human-AI Interaction, Large Language Models, code generation",
+      "email": "tianyi@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://tianyi-zhang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=zGo44SQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-Centered Software Systems Lab",
+      "funding": "Ross-Lynn Research Scholar Fund (Purdue University, 2022)",
+      "sample_publications": [
+        "Visualizing Examples of Deep Neural Networks at Scale (2021, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Explicitly notes 'My research today involves a lot of use of Large Language Models (LLMs)' on personal webpage.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/tianyi.html",
+        "https://www.cerias.purdue.edu/site/people/faculty/view/3592"
+      ]
+    },
+    {
+      "name": "Jason Wu",
+      "department": "Computer Science",
+      "research_focus": "HCI, UI semantics, language models for interfaces, UI modeling",
+      "email": "jasonwu@cs.purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jasonwunix.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=aKqh7zIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking to work with highly motivated students (Spring 2026 post)",
+      "lab_or_projects": "CIDER Lab — Never-ending Learning of User Interfaces",
+      "funding": "NSF Graduate Research Fellowship (during PhD)",
+      "sample_publications": [
+        "WebUI: A dataset that links web semantics with UI structure for better understanding models (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Purdue CS in Spring 2026. Focuses on multimodal understanding for user interfaces.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/jasonwu.html",
+        "https://jasonwunix.com/"
+      ]
+    },
+    {
+      "name": "Xiaoqian (Joy) Wang",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Trustworthy Machine Learning, explainability, algorithmic fairness, debiasing Multimodal Language Models",
+      "email": "joywang@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.purdue.edu/~joywang/",
+      "google_scholar": "https://scholar.google.com/citations?user=I3tc214AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — always looking for highly self-motivated Ph.D. students to work on emerging challenges",
+      "lab_or_projects": "Trustworthy machine learning models for explainability, fairness, and robustness",
+      "funding": "NSF CAREER award (2022)",
+      "sample_publications": [
+        "Adaptive Logit Adjustment for Debiasing Multimodal Language Models (2025)",
+        "SUV: Scalable Large Language Model Copyright Compliance with Regularized Selective Unlearning (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Actively publishing on multimodal language models and LLM copyright compliance.",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=242144",
+        "https://openreview.net/profile?id=~Xiaoqian_Wang1"
+      ]
+    },
+    {
+      "name": "Christopher G. Brinton",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Federated learning, edge learning, LLMs for reasoning and contextual integrity",
+      "email": "cgb@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=218378",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligence and Optimization for Networks (ION) lab",
+      "funding": "ONR Young Investigator Program Award",
+      "sample_publications": [
+        "Contextual Integrity in LLMs via Reasoning and Reinforcement Learning (2025, NeurIPS)",
+        "Enabling Differentially Private Federated Learning for Speech Recognition (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recent strong intersection of federated learning and large language models.",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=218378",
+        "https://openreview.net/profile?id=~Christopher_Brinton1"
+      ]
+    },
+    {
+      "name": "David I. Inouye",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Explainable AI, Distribution Shift, Trustworthy ML, Vision-Language Models (CLIP)",
+      "email": "dinouye@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.davidinouye.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=SVMQ_g4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Trustworthy machine learning methods that are robust to imperfect distributional and computational assumptions",
+      "funding": "NSF, ARL, ONR",
+      "sample_publications": [
+        "Your VAR Model is Secretly an Efficient and Explainable Generative Classifier (2026, ICLR)",
+        "Think Twice: Test-Time Reasoning for Robust CLIP Zero-Shot Classification (2025, ICCV)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Research applies fundamental ML/distribution shift concepts to VLMs/LLMs.",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=162624",
+        "https://jmlr.org/tmlr/reviewers.html"
+      ]
+    },
+    {
+      "name": "Jing Gao",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Data mining, Natural Language Processing, Knowledge Graphs",
+      "email": "jinggao@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.purdue.edu/~jinggao/",
+      "google_scholar": "https://scholar.google.com/citations?user=Ftj1h4cAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for motivated Ph.D. students (Prospective PhD Student Fall 2025/2026)",
+      "lab_or_projects": "Discovery of trustworthy information from heterogeneous, noisy, complex and distributed data",
+      "funding": null,
+      "sample_publications": [
+        "SUV: Scalable Large Language Model Copyright Compliance with Regularized Selective Unlearning (2025, ICLR)",
+        "Unlocking Efficient, Scalable, and Continual Knowledge Editing with Basis-Level Representation Fine-Tuning (2025, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently publishing heavily in LLM editing and unlearning (ICLR 2025/2026).",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptPeopleListing?group_id=2571&resource_id=246669",
+        "https://www.cerias.purdue.edu/site/people/faculty/view/3344"
+      ]
+    },
+    {
+      "name": "Bedrich Benes",
+      "department": "Computer Science",
+      "research_focus": "Computer graphics, geometric modeling, semantic voxel diffusion, deep learning-based 3D vision",
+      "email": "bbenes@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/people/faculty/bbenes.html",
+      "google_scholar": "https://scholar.google.com/citations?user=2VvQrz0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "HPCG Lab and Purdue CUDA Teaching Center",
+      "funding": "NSF, NASA, Adobe Research, Intel, Siemens, Samsung, DOE",
+      "sample_publications": [
+        "SVDTree: Semantic Voxel Diffusion for Single Image Tree Reconstruction (2024, CVPR)",
+        "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Work is highly focused on 3D computer graphics but has recently integrated diffusion models and deep learning 3D vision.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/bbenes.html",
+        "https://cs.purdue.edu/homes/bbenes/references/"
+      ]
+    },
+    {
+      "name": "Avinash C. Kak",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Computer vision, robotics, Generative Adversarial Networks, image synthesis, semantic-based software search",
+      "email": "kak@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=3025",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Purdue Robot Vision Lab",
+      "funding": null,
+      "sample_publications": [
+        "Incorporating Season and Solar Specificity Into Renderings Made by a NeRF Architecture Using Satellite Images (2024, IEEE TPAMI)",
+        "Uncertainty, Edge, and Reverse-Attention Guided Generative Adversarial Network for Automatic Building Detection (2022, IEEE JSTARS)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies generative models and NLP concepts (word embeddings) to computer vision and remote sensing.",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=3025",
+        "https://en.wikipedia.org/wiki/Avinash_Kak"
+      ]
+    },
+    {
+      "name": "Daniel G. Aliaga",
+      "department": "Computer Science",
+      "research_focus": "Urban visual computing, procedural modeling, visualization, computer vision",
+      "email": "aliaga@cs.purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.purdue.edu/homes/aliaga/",
+      "google_scholar": "https://scholar.google.com/citations?user=Bj5YOnYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Graphics and Visualization Laboratory (CGVLAB)",
+      "funding": "NSF, IARPA, USDA, MTC, Google, Microsoft, Adobe",
+      "sample_publications": [
+        "Interactive Inverse Spatio-Temporal Crowd Motion Design (2020, I3D)",
+        "Urban walkability design using virtual population simulation (2019, Computer Graphics Forum)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Heavy emphasis on procedural graphics and urban AI; LLM/NLP connection is peripheral.",
+      "sources": [
+        "https://www.cs.purdue.edu/people/faculty/aliaga.html",
+        "https://www.cs.purdue.edu/homes/aliaga/"
+      ]
+    },
+    {
+      "name": "Jeffrey M. Siskind",
+      "department": "Electrical and Computer Engineering",
+      "research_focus": "Artificial intelligence, computer vision, and natural language processing",
+      "email": "qobi@purdue.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=3112",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "What does CPS have to do with deep learning? (2017)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Most recent accessible deep learning/NLP activities trace back to 2017/2018.",
+      "sources": [
+        "https://engineering.purdue.edu/ECE/People/ptProfile?resource_id=3112",
+        "https://prl.khoury.northeastern.edu/seminars.html"
+      ]
+    }
+  ]
+}

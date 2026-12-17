@@ -1,0 +1,353 @@
+{
+  "university": "University of Oulu",
+  "short_name": "UOulu",
+  "country": "Finland",
+  "domain": "oulu.fi",
+  "collected": "2026-07-03",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Guoying Zhao",
+      "department": "Center for Machine Vision and Signal Analysis (CMVS), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Multimodal Large Language Models (MLLMs), VLM (Vision-Language Model), emotion AI, facial expression analysis, affective computing",
+      "email": "guoying.zhao@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gyzhao-nm.github.io/Guoying/",
+      "google_scholar": "https://scholar.google.com/citations?user=hzywrFMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EmotionAI project — understanding genuine and fake expressions across cultures",
+      "funding": "Academy Professor (Academy Finland), ELLIS Institute Finland PI (Principal Investigator)",
+      "sample_publications": [
+        "AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models (2025, ICML)",
+        "MER 2025: When Affective Computing Meets Large Language Models (2025, ACM Multimedia/IJCAI Challenge)",
+        "Dynamic Collaboration of Multi-Language Models based on Minimal Complete Semantic Units (2025, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited core faculty. Co-organizer of the MER (Multimodal Emotion Recognition) challenges using LLMs.",
+      "sources": [
+        "https://www.oulu.fi/en/researchers/guoying-zhao",
+        "https://gyzhao-nm.github.io/Guoying/",
+        "https://scholar.google.com/citations?user=hzywrFMAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Haoyu Chen",
+      "department": "Center for Machine Vision and Signal Analysis (CMVS), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Emotion AI, Multimodal Large Language Models, 3D generation, human behavior understanding, video generation",
+      "email": "chen.haoyu@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mikecheninoulu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=QgbraMIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Haoyu_Chen3",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — constantly recruiting RA (Research Assistant) and self-funded PhD students (e.g., CSC (China Scholarship Council) fundings) on a rolling, year-round basis working on Sentient AI and 3D motion generation",
+      "lab_or_projects": "Sentient AI — interpreting and responding to subtle human signals with LLMs",
+      "funding": "Academy Research Fellow project, Infotech project",
+      "sample_publications": [
+        "AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models (2025, ICML)",
+        "MemoBench: Benchmarking World Modeling in Dynamically Changing Environments (2026, ECCV)",
+        "Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model (2025, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Tenure-track Assistant Professor. Leads research integrating LLMs with micro-gesture interpretation.",
+      "sources": [
+        "https://www.oulu.fi/en/researchers/haoyu-chen",
+        "https://mikecheninoulu.github.io/"
+      ]
+    },
+    {
+      "name": "Burak Turhan",
+      "department": "M3S Research Unit (Empirical Software Engineering), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Software engineering AI, LLMs for code, unit test generation, assert statement prediction, AI/ML bias",
+      "email": "burak.turhan@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.oulu.fi/en/projects/managed-ai-powered-software-innovations",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/62/1974",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LLM testbed as a sovereign European experimentation platform",
+      "funding": "Managed AI-powered software innovations (Project Principal Investigator)",
+      "sample_publications": [
+        "Chat-like Asserts Prediction with the Support of Large Language Model (2024, arXiv/CoRR)",
+        "What Do AI/ML Practitioners Think About AI/ML Bias? (2025, IEEE Software)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also affiliated with Monash University. Highly active in applying LLMs to automated software testing (CLAP tool). Specifically, his research utilizes state-of-the-art prompt design techniques like one-shot learning and Chain-of-Thought (CoT) to interact with ChatGPT and Python interpreters for generating meaningful assert statements in Python projects.",
+      "sources": [
+        "https://dblp.org/pid/62/1974",
+        "https://arxiv.org/pdf/2407.21429"
+      ]
+    },
+    {
+      "name": "Arif Ali Khan",
+      "department": "M3S Research Unit (Empirical Software Engineering), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Code generation & SE AI, LLMs in software design, Quantum Software Engineering NLP mining",
+      "email": "arif.khan@oulu.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.oulu.fi/en/researchers/arif-ali-khan",
+      "website": "https://www.oulu.fi/en/researchers/arif-ali-khan",
+      "google_scholar": "https://scholar.google.com/citations?user=NTvvh_IAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://conf.researchr.org/profile/arifalikhan3",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Using LLMs in Software Design: An Empirical Study of GitHub and A Practitioner Survey (2026, ACM Trans. Softw. Eng. Methodol.)",
+        "A First Look at AI Trends in Value-Aligned Software Engineering Publications: Human-LLM Insights (2025, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Verified official email not explicitly exposed on crawled pages despite confirmed status in Scholar. Prospective students should contact the M3S Research Unit admissions or general ITEE faculty administration for application inquiries. His recent work empirically analyzes developer interactions with ChatGPT to evaluate the benefits and challenges of using LLMs for specific software design and architecture tasks (e.g., RESTful API design).",
+      "sources": [
+        "https://scholar.google.com/citations?user=NTvvh_IAAAAJ&hl=en",
+        "https://arxiv.org/pdf/2605.01392"
+      ]
+    },
+    {
+      "name": "Simo Hosio",
+      "department": "Center for Ubiquitous Computing, Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Digital health, human-computer interaction (HCI), crowdsourcing, conversational agents, LLM personality assessment",
+      "email": "simo.hosio@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://simohosio.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=Qzl_9xYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Crowd Computing Research Group — Digital health & Meta-HCI (Human-Computer Interaction)",
+      "funding": "Academy Research Fellow (2022-2027), Research Council of Finland Award 2023",
+      "sample_publications": [
+        "Language Model Linguistic Personality Assessment (2025, Computational Linguistics)",
+        "Exploring the Impact of Explainability in Large Language Model (LLM) Applications on User Experience (2026, CHI EA)",
+        "Using LLMs for self-care: User and counsellor perspectives (2025, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Applies LLMs natively in HCI, health interventions, and linguistic personality analysis.",
+      "sources": [
+        "https://www.oulu.fi/en/researchers/simo-hosio",
+        "https://simohosio.com/"
+      ]
+    },
+    {
+      "name": "Mourad Oussalah",
+      "department": "Center for Machine Vision and Signal Analysis (CMVS), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Natural language processing, text mining, social media analytics, LLM applications for healthcare and disinformation",
+      "email": "mourad.oussalah@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ubicomp.oulu.fi/staff-members/mourad-oussalah",
+      "google_scholar": "https://scholar.google.com/citations?user=X3E7Aj0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Social Mining Research Group",
+      "funding": "EU Horizon Europe (YoungRes, Prince, Cutler), CBC Karelia",
+      "sample_publications": [
+        "Structured LLM-Generated Clinical Discharge Summaries for Nordic Healthcare Digitalization and Wireless Health Integration (2026)",
+        "A framework for evaluating factual consistency in automated text summarization with large language models and prompting strategies (2026)",
+        "A systematic review of hate speech automatic detection using natural language processing (2023, Neurocomputing)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Full Professor. Extensively applies NLP and LLMs across medical NLP and disaster/hate speech detection.",
+      "sources": [
+        "https://orcid.org/0000-0002-4422-8723",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9034264/"
+      ]
+    },
+    {
+      "name": "Xiaobai Li",
+      "department": "Center for Machine Vision and Signal Analysis (CMVS), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Micro-expression analysis, Multimodal Large Language Models (MLLMs), VQA (Visual Question Answering), remote physiological signals",
+      "email": "Xiaobai.Li@oulu.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.oulu.fi/en/researchers/xiaobai-li",
+      "website": "https://xiaobaili-uhai.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Xiaobai-Li/1502872895",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CAVA project (data collection for remote HRV analysis from facial videos)",
+      "funding": "Research Council of Finland (Co-PI, 452 000 euros)",
+      "sample_publications": [
+        "Emotion-Qwen-VL: A Fully Fine-Tuned Multimodal Large Language Model for Micro-Expression Visual Question Answering (2025, ArXiv)",
+        "iMiGUE: An identity-free video dataset for micro-gesture understanding and emotion analysis (2021, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: ZJU100 Professor at Zhejiang University and Adjunct Professor at Oulu. Active Co-PI at Oulu researching MLLMs. As no official email is listed, prospective students should contact the CMVS administrative coordinator or ITEE admissions for outreach.",
+      "sources": [
+        "https://xiaobaili-uhai.github.io/",
+        "https://www.oulu.fi/en/researchers/xiaobai-li"
+      ]
+    },
+    {
+      "name": "Miguel Bordallo López",
+      "department": "Center for Machine Vision and Signal Analysis (CMVS), Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Multimodal sensing, edge AI, Large Language Models in 6G architecture, visual health",
+      "email": "miguel.bordallo@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/miguelbordallo",
+      "google_scholar": "https://scholar.google.fi/citations?user=7_t4zCIAAAAJ&hl=fi",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Miguel_Bordallo_Lopez1",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting 2 Postdoctoral Researchers in Multimodal Sensing (deadline November 9, 2025)",
+      "lab_or_projects": "Multimodal Sensing Lab",
+      "funding": "Business Finland (WISeC), Interreg Aurora program (Resilient Edge), 6G Flagship SRA3 Lead",
+      "sample_publications": [
+        "Large Language Models in the 6G-Enabled Computing Continuum: a White Paper (2025, 6G Research Visions)",
+        "A Cyberpunk 2077 perspective on the prediction and understanding of future technology (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint affiliation with VTT Technical Research Centre. Co-editor of the major 6G+LLM White Paper.",
+      "sources": [
+        "https://www.oulu.fi/en/researchers/miguel-bordallo-lopez",
+        "https://sites.google.com/view/miguelbordallo"
+      ]
+    },
+    {
+      "name": "Shuai Li",
+      "department": "Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "NLP/LLMs in cybersecurity, Vision-Language-Action (VLA) models, edge AI, LLM reasoning in IoT (Internet of Things)",
+      "email": "shuai.li@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/57/2281-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Internet of AI Things (IoAT) — deploying quantized LLMs on edge platforms",
+      "funding": null,
+      "sample_publications": [
+        "Adaptive Threat-Aware Adversarial Tuning (ATAAT) Framework (2026)",
+        "BeetleBrush: A bio-inspired and LLM-RAG-augmented framework for trajectory planning in robotic drawing tasks (2026, Expert Syst. Appl.)",
+        "The Potential Use of ChatGPT for Debugging and Bug Fixing (2023, EAI Endorsed Trans.)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Unit/role unverified — check manually. Affiliation verified via recent papers but exact Oulu rank/department not found in directories.",
+      "sources": [
+        "https://arxiv.org/html/2605.08612v1",
+        "https://dblp.org/pid/57/2281-2"
+      ]
+    },
+    {
+      "name": "Steven Coats",
+      "department": "Faculty of Humanities (English Philology)",
+      "research_focus": "Computational linguistics, NLP for dialectology, topic modeling, ASR (Automatic Speech Recognition) corpora",
+      "email": "steven.coats@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cc.oulu.fi/~scoats/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Steven-Coats-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Corpus of North American Spoken English (CoNASE)",
+      "funding": null,
+      "sample_publications": [
+        "Naturalistic double modals in North America (2022, American Speech)",
+        "Noisy Data: Using Automatic Speech Recognition Transcripts for Linguistic Research (2021)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in Humanities, but retained because research explicitly involves NLP and computational linguistics on large speech corpora.",
+      "sources": [
+        "https://cc.oulu.fi/~scoats/DHN_Oct20.slides.html",
+        "https://www.researchgate.net/profile/Steven-Coats-2"
+      ]
+    },
+    {
+      "name": "Harri Oinas-Kukkonen",
+      "department": "Oulu Advanced Research on Service and Information Systems, Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Persuasive systems, behavior change, LLM-based mental health interventions, digital interventions",
+      "email": "harri.oinas-kukkonen@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.oulu.fi/en/researchers/harri-oinas-kukkonen",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://sciprofiles.com/profile/1660185",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Oulu Advanced Research on Service and Information Systems",
+      "funding": null,
+      "sample_publications": [
+        "Systematic review of large language model (LLM)-based mental health interventions (2024)",
+        "Designing Behavior Change Support Systems for Recovery from Addiction (2024)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Uses LLMs natively in evaluating persuasive health interventions.",
+      "sources": [
+        "https://www.oulu.fi/en/researchers/harri-oinas-kukkonen",
+        "https://www.researchgate.net/profile/Harri-Oinas-Kukkonen"
+      ]
+    },
+    {
+      "name": "Jukka Riekki",
+      "department": "Center for Ubiquitous Computing, Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "Edge computing, distributed AI, 6G, integration of LLMs in communication networks",
+      "email": "jukka.riekki@oulu.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ubicomp.oulu.fi/staff-members/jukka-riekki",
+      "google_scholar": "https://scholar.google.fi/citations?user=8aM6EeEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Future Computing Group",
+      "funding": "6G Flagship, SuperIoT Digital Innovation Hub",
+      "sample_publications": [
+        "Large Models Empowered End-to-End AI for Split Learning in Native AI Future Networks (2026)",
+        "Research and Education Towards Smart and Sustainable World (2021, IEEE Access)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Dean of ITEE. Network infrastructure focus, but explicitly researches the distribution and orchestration of LLMs on the edge.",
+      "sources": [
+        "https://ubicomp.oulu.fi/staff-members/jukka-riekki",
+        "https://scholar.google.fi/citations?user=8aM6EeEAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Pantea Keikhosrokiani",
+      "department": "Faculty of Information Technology and Electrical Engineering",
+      "research_focus": "LLM-driven feedback systems for programming tasks, medical informatics, higher education AI",
+      "email": "pantea.keikhosrokiani@oulu.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12648124/",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.researchgate.net/profile/Pantea_Keikhosrokiani2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Intelligent, large language model (LLM)–driven feedback system designed to assess and enhance students' programming tasks (2026)",
+        "Concise Review on AI in Higher Education: Applications and Considerations for a Successful Integration (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Unit/role unverified — check manually. Docent/Researcher heavily utilizing LLMs in applied educational domains. Prospective students should route inquiries through the general ITEE faculty administration as a direct email was not found.",
+      "sources": [
+        "https://www.researchgate.net/profile/Pantea_Keikhosrokiani2"
+      ]
+    }
+  ]
+}

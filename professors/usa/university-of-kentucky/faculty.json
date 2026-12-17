@@ -1,0 +1,349 @@
+{
+  "university": "University of Kentucky",
+  "short_name": "UK",
+  "country": "United States",
+  "domain": "uky.edu",
+  "us_news_cs_rank": 103,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "A.B. Siddique",
+      "department": "Computer Science",
+      "research_focus": "Natural language processing, conversational AI, zero-shot learning, open-domain natural language interfaces, LLM interpretability",
+      "email": "siddique@cs.uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.uky.edu/~siddique/",
+      "google_scholar": "https://scholar.google.com/citations?user=m4Ol3Q8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — I am looking for PhD and MS students (requires a BS/MS in Computer Science or related field, minimum 3.5 GPA, proficiency in Python, and strong foundational mathematics in linear algebra and calculus) to join my research group",
+      "lab_or_projects": null,
+      "funding": "NSF III: Small: Toward User-Centric Task-Oriented Dialog Systems via Zero-shot Adaptation and Personalization; Schmidt Sciences HAVI",
+      "sample_publications": [
+        "Evaluating Sparse Autoencoders for Monosemantic Representation (2026, EACL)",
+        "Toward Open-domain Slot Filling via Self-supervised Co-training (2023, WWW)",
+        "Generalized zero-shot intent detection via commonsense knowledge (2021, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engr.uky.edu/people/ab-siddique",
+        "https://cs.uky.edu/~siddique/"
+      ]
+    },
+    {
+      "name": "Peizhong Ju",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, LLM interpretability, transformer theory, optimization",
+      "email": "peizhong.ju@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://functionadvanced.github.io/PeizhongJu/",
+      "google_scholar": "https://scholar.google.com/citations?user=VDzpfOYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Sparse Autoencoders for Monosemantic Representation (2026, EACL)",
+        "Interpreting the internal mechanisms of large language model (LLM) (2026, TMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engr.uky.edu/people/peizhong-ju",
+        "https://functionadvanced.github.io/PeizhongJu/"
+      ]
+    },
+    {
+      "name": "Boyuan Zhang",
+      "department": "Computer Science",
+      "research_focus": "High-Performance Computing, LLM inference optimization, KV Cache Compression, AI-based compression",
+      "email": "bozhan@iu.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://boyuanzhang62.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Seeking fully funded PhD students for Fall 2026/Spring 2027. Requires BS/MS in related field, programming proficiency (C++/Python), and strong capacity for independent research. Package covers tuition, competitive stipend, health insurance, and travel.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Near-Zero Cost KV Cache Compression for Large Language Model Inference (2026, IPDPS)",
+        "Accelerating AI Compression through Lightweight Lossless Encoding and Pipelined Workflows (2026, IPDPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming faculty joining Fall 2026.",
+      "sources": [
+        "https://boyuanzhang62.github.io/",
+        "https://www.1point3acres.com/bbs/thread-1172262-1-1.html"
+      ]
+    },
+    {
+      "name": "Ruiquan Huang",
+      "department": "Computer Science",
+      "research_focus": "Machine learning, reinforcement learning, transformer training dynamics, trustworthiness of ML/AI systems",
+      "email": "RuiquanHuang@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ruiquan5514.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for PhD students; requires demonstrated competency in advanced calculus, linear algebra, and probability theory, with a minimum 3.5 GPA.",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "How Transformers Learn Regular Language Recognition: A Theoretical Study on Training Dynamics and Implicit Bias (2025, ICML)",
+        "Non-asymptotic Convergence of Training Transformers for Next-token Prediction (2024, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engr.uky.edu/people/ruiquan-huang",
+        "https://ruiquan5514.github.io/"
+      ]
+    },
+    {
+      "name": "Abdullah-Al-Zubaer Imran",
+      "department": "Computer Science",
+      "research_focus": "Medical image analysis, computer vision, generative AI, multimodal fusion, climate change AI",
+      "email": "aimran@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aaz-imran.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — requires a minimum 3.2 GPA, background in Python/PyTorch, and core CS prerequisites. Working in multimodal vision, generative AI, and biomedical data science.",
+      "lab_or_projects": "Imran Lab — Artificial intelligence and computer vision with applications in medicine and climate change",
+      "funding": "NSF and Kentucky Economic Development Cabinet ($24M CLIMBS project)",
+      "sample_publications": [
+        "Federated Reprogramming Knowledge Distillation for Medical Image Classification (2026, MICCAI)",
+        "GenAI4Health @NeurIPS 2025 (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engr.uky.edu/people/abdullah-al-zubaer-imran",
+        "https://aaz-imran.github.io/"
+      ]
+    },
+    {
+      "name": "Stephen G. Ware",
+      "department": "Computer Science",
+      "research_focus": "Narrative intelligence, automated planning, language models for narrative reasoning, interactive digital storytelling",
+      "email": "sgware@cs.uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://stephengware.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes open positions and research assistantships on lab website.",
+      "lab_or_projects": "Narrative Intelligence Lab — Investigating how computers can use narrative to interact more naturally with people using AI and language models",
+      "funding": "NSF CAREER Award — Structured High-Agency Interactive Narratives for Virtual Environments ($530,000)",
+      "sample_publications": [
+        "Inferring Domain Models to Help Analysts with Belief and Intention Recognition (2023, LAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://cs.uky.edu/~sgware/",
+        "http://stephengware.com/cv.pdf"
+      ]
+    },
+    {
+      "name": "Brent Harrison",
+      "department": "Computer Science",
+      "research_focus": "Reinforcement learning, explainable AI, integrating large language models with RL, computational storytelling",
+      "email": "brent.harrison@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://corgilabai.com/",
+      "google_scholar": "https://scholar.google.fr/citations?user=JUAIpDcAAAAJ&hl=th",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CORGI Lab — Computational Research in Games and Intelligence",
+      "funding": null,
+      "sample_publications": [
+        "Guiding Reinforcement Learning Using Uncertainty-Aware Large Language Models (2025, TPS-ISA)",
+        "Using Stories to Teach Human Values to Artificial Agents (2019)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://engr.uky.edu/people/brent-harrison",
+        "https://corgilabai.com/"
+      ]
+    },
+    {
+      "name": "Ramakanth Kavuluru",
+      "department": "Internal Medicine; Joint Appointment: Computer Science",
+      "research_focus": "Biomedical informatics, natural language processing, LLMs for relation extraction, clinical text mining",
+      "email": "ramakanth.kavuluru@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://protocols.netlab.uky.edu/~rvkavu2/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students already admitted to UK programs in CS, EE, or data science can contact for research",
+      "lab_or_projects": null,
+      "funding": "NIH R01LM013240",
+      "sample_publications": [
+        "Do LLMs Surpass Encoders for Biomedical NER? (2025, ICHI)",
+        "A Benchmark for End-to-End Zero-Shot Biomedical Relation Extraction with LLMs (2024)",
+        "Identifying Opioid Use Disorder from Longitudinal Healthcare Data using a Multi-stream Transformer (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://engr.uky.edu/people/ramakanth-kavuluru",
+        "https://protocols.netlab.uky.edu/~rvkavu2/"
+      ]
+    },
+    {
+      "name": "Jin Chen",
+      "department": "Internal Medicine; Joint Appointment: Computer Science",
+      "research_focus": "Biomedical informatics, NLP for clinical notes (VTExt), protein language models, deep learning",
+      "email": "chen.jin@uky.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.ccts.uky.edu/about-ccts/staff-directory/jin-chen-phd",
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=DoBBtIkAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/03/5287",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF, NIH, DOE, MSU, UKY",
+      "sample_publications": [
+        "Large protein language models (PLMs) have presented excellent potential to reshape protein research (2025, Advanced Science)",
+        "Development of an NLP-based data extraction tool (VTExt) from clinical notes (2025, JMIR Medical Informatics)",
+        "Systematic Review and Meta-Analysis of Machine Learning Models for Acute Kidney Injury Risk Classification (2025, JASN)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment",
+      "sources": [
+        "https://dt4hs.org/about-dt4hs/",
+        "https://sciprofiles.com/profile/2293821"
+      ]
+    },
+    {
+      "name": "Eric Durbin",
+      "department": "Biomedical Informatics",
+      "research_focus": "Cancer surveillance, clinical NLP, extracting mutational test results from pathology reports, domain adaptation",
+      "email": "ericd@kcr.uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ukhealthcare.uky.edu/researchers/9497",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Kentucky Cancer Registry (KCR) NLP integration",
+      "funding": "NIH UG3/UH3 Natural Language Processing Platform for Cancer Surveillance; NCI Informatics Tools for Cancer Research (ITCR)",
+      "sample_publications": [
+        "An in-domain supervised pipeline designed to counter the out-of-distribution performance drop... across cancer registries (2026, arXiv)",
+        "Cross-registry neural domain adaptation to extract mutational test results from pathology reports (2019, J Biomed Inform)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Primary appointment in an eligible research institute (Institute for Biomedical Informatics). Applied domain.",
+      "sources": [
+        "https://medicine.uky.edu/users/ebdu225",
+        "https://ukhealthcare.uky.edu/researchers/9497"
+      ]
+    },
+    {
+      "name": "Daniel Harris",
+      "department": "Pharmacy Practice and Science; Joint Appointment: Internal Medicine (Institute for Biomedical Informatics)",
+      "research_focus": "Clinical NLP, geospatial analysis, opioid overdose surveillance using NLP, social determinants of health",
+      "email": "daniel.harris@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pharmacy.uky.edu/people/daniel-harris",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "HEALing Communities Study (NIDA/NIH)",
+      "sample_publications": [
+        "Addressing diagnostic code variability in intimate partner violence surveillance through natural language processing (2026)",
+        "Evaluation and enhancement of suspected opioid overdose definitions in emergency medical services data using machine learning with natural language processing (2026, PLoS ONE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain; cross-appointment in Biomedical Informatics.",
+      "sources": [
+        "https://pharmacy.uky.edu/people/daniel-harris",
+        "https://scholars.uky.edu/en/persons/daniel-harris/"
+      ]
+    },
+    {
+      "name": "V. K. Cody Bumgardner",
+      "department": "Pathology & Laboratory Medicine; Joint Appointment: Computer Science",
+      "research_focus": "Applied AI in healthcare, large language models (LLM) training and evaluation, edge computing, pathology informatics",
+      "email": "cody@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://codybum.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=-CkpZKIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Center for Applied Artificial Intelligence (CAAI)",
+      "funding": null,
+      "sample_publications": [
+        "Applying Machine Learning Models Derived From Administrative Claims Data to Predict Medication Nonadherence (2023)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment.",
+      "sources": [
+        "http://codybum.com/",
+        "https://engr.uky.edu/people/cody-bumgardner"
+      ]
+    },
+    {
+      "name": "Sujin Kim",
+      "department": "Information Science",
+      "research_focus": "Clinical natural language processing, consumer health informatics, personal health information management",
+      "email": "SujinKim@uky.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=p_4EZ8wAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Identifying an Autoinflammatory Syndrome Cohort Using Natural Language Processing with Electronic Medical Record Data (2025)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Department verification via Health Communication Research Collaborative.",
+      "sources": [
+        "https://comm.uky.edu/hcrc/about-us/people/kim",
+        "https://scholar.google.com/citations?user=p_4EZ8wAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

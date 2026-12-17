@@ -1,0 +1,221 @@
+{
+  "university": "Acadia University",
+  "short_name": "Acadia",
+  "country": "Canada",
+  "domain": "acadiau.ca",
+  "collected": "2026-07-03",
+  "professor_count": 8,
+  "professors": [
+    {
+      "name": "Amir Eaman",
+      "department": "Computer Science",
+      "research_focus": "Open-Domain Question Answering, Reinforcement Learning, AI-Enhanced Computer Security, Software Testing and Verification",
+      "email": "amir.eaman@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aeaman.bitbucket.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=4GTciD8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cybersecurity and Digital Resilience Lab (CDR Lab) - Advancing research in cybersecurity and digital resilience",
+      "funding": null,
+      "sample_publications": [
+        "Multi-Domain Question Answering System with Reinforcement Learning Based Retriever Selection (2026, Procedia Computer Science)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Research involves applying reinforcement learning (RL) to open-domain QA.",
+      "sources": [
+        "https://cs.acadiau.ca/aeaman.html",
+        "https://aeaman.bitbucket.io/",
+        "https://scholar.google.com/citations?user=4GTciD8AAAAJ"
+      ]
+    },
+    {
+      "name": "Elhadi Shakshuki",
+      "department": "Computer Science",
+      "research_focus": "Sentiment Analysis of Tweets, Social Media Data Mining, Question Answering Systems",
+      "email": "elhadi.shakshuki@acadiau.ca",
+      "email_status": "double-check",
+      "email_source_url": "https://cs.acadiau.ca/eshakshuki.html",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CIDS Group - Founder of cooperative distributed systems group applied to ubiquitous computing",
+      "funding": null,
+      "sample_publications": [
+        "Multi-Domain Question Answering System with Reinforcement Learning Based Retriever Selection (2026, Procedia Computer Science)",
+        "Domain-Specific Sentiment Analysis of Tweets Using Machine Learning Methods (2024, ARTIIS/CCIS)",
+        "Approximating Viewership of Streaming T.V Programs Using Social Media Sentiment Analysis (2022, Procedia Computer Science)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Graduate Chair of Computer Science. Official email obfuscated or missing from directory pages.",
+      "sources": [
+        "https://cs.acadiau.ca/faculty-staff.html",
+        "https://www.researchgate.net/profile/Elhadi-Shakshuki"
+      ]
+    },
+    {
+      "name": "Esteve Hassan",
+      "department": "Computer Science & Engineering",
+      "research_focus": "AI and Internet of Things (IoT), Autonomous AI Agents for Natural Language Requests, Generative AI for Multilingual Audio/Text Descriptions",
+      "email": "esteve.hassan@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aarh.acadiau.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Funded MSc/graduate research positions available in AI-enabled diagnostics and AIoT Hub. Prospective applicants should contact him prior to the ~December 2026/January 2027 deadlines for Fall 2027 entry. Typical funding aligns with NSERC/Mitacs stipends (e.g., supported by his $82,600 NSERC and $539,000 international grants).",
+      "lab_or_projects": "Acadia AIoT Research Hub (AARH) - Director; DAHLIA Intelligence AI Assistant Project; Smart Exhibits Museum App",
+      "funding": "Mitacs Accelerate Entrepreneur - DAHLIA Intelligence Inc. autonomous AI agents; NSERC-supported international research collaboration; Invest Nova Scotia voucher program",
+      "sample_publications": [
+        "Multi-Domain Question Answering System with Reinforcement Learning Based Retriever Selection (2026, Procedia Computer Science)",
+        "Smart Exhibits: AI Integration in Modern Museums (2025, ANT)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment with Ivan Curry School of Engineering. Former Canada Industry Research Chair. Strong applied LLM agent research.",
+      "sources": [
+        "https://aida.acadiau.ca/our-team/researchers.html",
+        "https://cs.acadiau.ca/news-item/announcing-the-acadia-aiot-research-hub-aarh-lab-at-the-jodrey-school-of-computer-science.html",
+        "https://cs.acadiau.ca/files/sites/cs/resources/files/Acadia_MSc_GI_Biomedical_AI_Recruitment.pdf"
+      ]
+    },
+    {
+      "name": "Daniel Lametti",
+      "department": "Psychology",
+      "research_focus": "Psycholinguistics, Language-based Human-AI Interactions, LLM Mimicry, Cognitive Psychology of Language",
+      "email": "daniel.lametti@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.lamettilab.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes on lab site: 'We welcome inquiries from interested honours students and postdoctoral fellows.'",
+      "lab_or_projects": "Lametti Lab - Investigating human-AI interaction and language processing; OneReach.ai Academic Fellowship",
+      "funding": "CFI (Canada Foundation for Innovation) John R. Evans Leaders Fund (JELF) for Centre for Neuroscience and Cognitive Health",
+      "sample_publications": [
+        "Affiliation in Human-AI Interactions Based on Shared Psychological Traits (2026, Communications Psychology)",
+        "Language Enables the Acquisition of Distinct Sensorimotor Memories for Speech (2025, Cognition)",
+        "Immediate Cross-Language Transfer of Novel Articulatory Plans for Speech in Bilinguals (2024, JEP: General)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Dept unverified — check manually. Primary department is Psychology, but actively publishes heavily on LLMs (GPT-4) in human-AI interaction. This is driven by the cognitive science overlap with neural networks, where language processing models provide mechanisms to study human perception, speech neurobiology, and social cognition in human-AI interactions. Retained due to interdisciplinary computational NLP overlap.",
+      "sources": [
+        "https://psychology.acadiau.ca/daniel-lametti.html",
+        "https://www.lamettilab.com/people/"
+      ]
+    },
+    {
+      "name": "Sazia Mahfuz",
+      "department": "Computer Science",
+      "research_focus": "NLP and Text Mining for Medical Data, Lifelong Machine Learning, Streaming Internet of Things (IoT) Data",
+      "email": "sazia.mahfuz@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.acadiau.ca/SaziaMahfuz.html",
+      "google_scholar": "https://scholar.google.com/citations?user=bMxa1RAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Un-named Graduate Research Group - Supervising graduate research: Medical text data analytics using NLP and text mining techniques",
+      "funding": null,
+      "sample_publications": [
+        "Transformer-Based Human Activity Recognition Using Sensor Data (2026, Procedia Computer Science)",
+        "Generating Accurate Virtual Examples for Lifelong Machine Learning (2019, Canadian AI)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Borderline — applied domain. Relevant NLP work is primarily through graduate student supervision in text mining and a 2019 NLP generation publication rather than recent LLM-era papers.",
+      "sources": [
+        "https://cs.acadiau.ca/SaziaMahfuz.html",
+        "https://scholar.google.com/citations?user=bMxa1RAAAAAJ"
+      ]
+    },
+    {
+      "name": "Lydia Bouzar-Benlabiod",
+      "department": "Computer Science",
+      "research_focus": "Privacy Preserving Machine Learning (e.g., utilizing homomorphic encryption to secure sensitive medical image and text data for dementia detection without exposing patient records to external servers), Explainable AI, Sequence-to-Sequence (Seq2Seq) NLP models for Anomaly Detection",
+      "email": "Lydia.bouzar-benlabiod@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/esi.dz/lydiabouzar-benlabiod",
+      "google_scholar": "https://scholar.google.com/citations?user=Hzi3uLEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/134/2923",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently mentoring Mitacs Globalink interns in the CILS lab",
+      "lab_or_projects": "CILS Research Lab (Co-leader) - Computational Intelligence and Learning Systems",
+      "funding": "Acadia Senate Grant: Homomorphic Encryption for Privacy Preserving Deep Learning for Image and Text Data for Dementia Detection ($10,000)",
+      "sample_publications": [
+        "Privacy Preserving Machine Learning: Securing Sensitive Data in AI (2026, SMU AI Summit)",
+        "Knowledge Amplification Using Randomization in Case-Based Reasoning (2018, IEEE IRI)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Program Chair for Canadian AI 2026 conference. Applies NLP Sequence-to-Sequence (Seq2Seq) and Recurrent Neural Network (RNN) techniques to cybersecurity.",
+      "sources": [
+        "https://cs.acadiau.ca/Lydia-BOUZAR-BENLABIOD.html",
+        "https://scholar.google.com/citations?user=Hzi3uLEAAAAJ",
+        "https://dblp.org/pid/134/2923"
+      ]
+    },
+    {
+      "name": "Greg Lee",
+      "department": "Computer Science",
+      "research_focus": "Automated Storytelling, Information Retrieval, Machine Learning for Charitable Giving",
+      "email": "glee@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.acadiau.ca/glee.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Fundmetric Industry Project - Lead Data Scientist applied predictive analytics",
+      "funding": "Mitacs - Predictive analytics for charitable giving",
+      "sample_publications": [
+        "Sports Commentary Recommendation System (SCoReS): Machine Learning for Automated Narrative (2012, AIIDE)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Industry focus is quantified by his role as Lead Data Scientist at Fundmetric and Mitacs-funded predictive analytics projects. Automated storytelling (NLG) publications predate 2018.",
+      "sources": [
+        "https://cs.acadiau.ca/glee.html",
+        "https://aida.acadiau.ca/our-team/researchers.html"
+      ]
+    },
+    {
+      "name": "Haiyi Zhang",
+      "department": "Computer Science",
+      "research_focus": "Text Mining, Latent Dirichlet Allocation (LDA) Topic Modeling, Machine Learning",
+      "email": "haiyi.zhang@acadiau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.acadiau.ca/hzhang.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Not found - No active lab or specific named group found",
+      "funding": null,
+      "sample_publications": [
+        "Radiography image classification using deep convolutional neural networks (2024, J. Comput. Commun)",
+        "A Text Mining Research Based on LDA Topic Modelling (2015, ICIS)"
+      ],
+      "venue_tier": null,
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Text mining NLP work is from 2015; recent output focuses on image classification.",
+      "sources": [
+        "https://cs.acadiau.ca/hzhang.html",
+        "https://aida.acadiau.ca/researchers.html"
+      ]
+    }
+  ]
+}

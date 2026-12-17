@@ -1,0 +1,517 @@
+{
+  "university": "University of Queensland",
+  "short_name": "UQ",
+  "country": "Australia",
+  "domain": "uq.edu.au",
+  "collected": "2026-07-21",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Guido Zuccon",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Information Retrieval, Health Search, Large Language Models (LLMs), Generative IR",
+      "email": "g.zuccon@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ielab.io/people/guido-zuccon.html",
+      "google_scholar": "https://scholar.google.com/citations?user=aEVHhC8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/22/6562",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Available for supervision (via UQ Experts profile). Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Information Engineering Lab (IELab) — Safe and Reliable Generative IR",
+      "funding": "ARC Discovery Project: AI-driven Effective Query Formulation for Better Systematic Reviews",
+      "sample_publications": [
+        "Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning (2026, arXiv)",
+        "Can It Reach the Generator? Investigating the Survival of Prompt-Injection Attacks in Realistic RAG Settings (2026, arXiv)",
+        "R2LLMs: retrieval and ranking with LLMs (2025, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "AI Director for the Queensland Digital Health Centre (QDHeC).",
+      "sources": [
+        "https://about.uq.edu.au/experts/22857",
+        "https://ielab.io/people/guido-zuccon.html",
+        "https://dblp.org/pid/22/6562"
+      ]
+    },
+    {
+      "name": "Bevan Koopman",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Health Search, Medical NLP, Large Language Models, Conversational Search",
+      "email": "b.koopman@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bevankoopman.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=twCn-tYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Available for supervision (via UQ Experts). Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": null,
+      "sample_publications": [
+        "Rapid, Agile Development and Evaluation of Retrieval Augmented Generation Systems Without Labels (2026, Lecture Notes in Computer Science)",
+        "Dr chatgpt, tell me what i want to hear: How prompt knowledge impacts health answer correctness (2024, EMNLP)",
+        "AgAsk: an agent to help answer farmer's questions from scientific documents (2024, IJDL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment: Associate Professor at UQ and Senior Research Scientist at CSIRO.",
+      "sources": [
+        "https://about.uq.edu.au/experts/28587",
+        "https://bevankoopman.github.io/",
+        "https://ielab.io/people/bevan-koopman.html"
+      ]
+    },
+    {
+      "name": "Hongzhi Yin",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Recommendation Systems, Structured Foundation Models, LLM and ChatBI (Chat-based Business Intelligence), Graph Learning",
+      "email": "h.yin1@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/hongzhi-yin/home",
+      "google_scholar": "https://scholar.google.com/citations?user=JJsBmhYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Directs lab of 20+ researchers and actively publishing with students in 2026. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Responsible Big Data Intelligence Lab (RBDI) — Director",
+      "funding": "ARC Future Fellowships",
+      "sample_publications": [
+        "Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems (2026, SIGIR)",
+        "ProMax: Exploring the Potential of LLM-derived Profiles with Distribution Shaping for Recommender Systems (2026, SIGIR)",
+        "Harnessing Large Language Models for Group POI Recommendations (2025, CIKM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://about.uq.edu.au/experts/10854",
+        "https://sites.google.com/view/hongzhi-yin/home",
+        "https://eecs.uq.edu.au/profile/2696/hongzhi-yin"
+      ]
+    },
+    {
+      "name": "Shane Culpepper",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Efficient Retrieval Systems, Natural Language Processing, Machine Learning Algorithms at Scale",
+      "email": "s.culpepper@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://enterpriseai.org.au/person/professor-shane-culpepper/",
+      "google_scholar": "https://scholar.google.com/citations?user=OFlBSEEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Director of Higher Degree Research for EECS. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Director of AI Research and Strategic Partnerships for UQ's AI Research Network",
+      "funding": "ARC Discovery Projects (2024-2027)",
+      "sample_publications": [
+        "Entropy-based query performance prediction for neural information retrieval systems (2023, ECIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://about.uq.edu.au/experts/41331",
+        "https://enterpriseai.org.au/person/professor-shane-culpepper/"
+      ]
+    },
+    {
+      "name": "Joel Mackenzie",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Information Retrieval, Human-centered verification of language model outputs, Legal NLP, Indexing and Retrieval",
+      "email": "joel.mackenzie@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jmmackenzie.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=3jQ1Zh4AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively inviting PhD applicants via personal website. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": "ARC Discovery Early Career Researcher Award (2026-2029); Google Asia Pacific Pte Ltd (2024-2026)",
+      "sample_publications": [
+        "Natural Language Processing for the Legal Domain: A Survey of Tasks, Datasets, Models, and Challenges (2026, ACM Computing Surveys)",
+        "Accelerating learned sparse indexes via term impact decomposition (2023, IIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://about.uq.edu.au/experts/33810",
+        "https://jmmackenzie.io/",
+        "https://ielab.io/people/joel-mackenzie.html"
+      ]
+    },
+    {
+      "name": "Sen Wang",
+      "department": "School of Information Technology and Electrical Engineering (EECS)",
+      "research_focus": "Vision-and-Language Navigation, Visual Data Compression, Deep Learning, Multimodal",
+      "email": "sen.wang@uq.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://eecs.uq.edu.au/profile/2540/sen-wang",
+      "website": "https://about.uq.edu.au/experts/9445",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Listed as Principal Advisor for multiple PhD completions scheduled in 2025/2026. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": null,
+      "funding": "ARC Discovery Projects (2024 - 2027)",
+      "sample_publications": [
+        "Distributed Zero-Shot Learning for Visual Recognition (2025, CoRR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email could not be extracted from the provided UQ Experts profile.",
+      "sources": [
+        "https://about.uq.edu.au/experts/9445",
+        "https://dblp.org/pid/182/2414"
+      ]
+    },
+    {
+      "name": "Hassan Khosravi",
+      "department": "School of Electrical Engineering and Computer Science (EECS) / CIRES (ARC Training Centre for Information Resilience)",
+      "research_focus": "Human-Centred AI, Learning Analytics, EdTech + LLMs, AI Learning Companions",
+      "email": "h.khosravi@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cires.org.au/awards/hassan-khosravi-and-ripple-finalists-for-queensland-ai-research-project-of-the-year/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "RiPPLE: Harnessing student wisdom to improve learning",
+      "funding": "ARC Training Centre for Information Resilience (CIRES)",
+      "sample_publications": [
+        "Large language models (LLMs) are rapidly transforming knowledge work... (2026, arXiv)",
+        "Generative AI and Learning Analytics: Pushing Boundaries, Preserving Principles (2025)",
+        "Empowering Education with LLMs - The Next-Gen Interface and Content Generation (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary appointment is Data Science and Learning Analytics; heavily involved with CIRES and AI in Education.",
+      "sources": [
+        "https://arxiv.org/html/2605.04816v2",
+        "https://www.researchgate.net/publication/390253436_Generative_AI_and_Learning_Analytics_Pushing_Boundaries_Preserving_Principles"
+      ]
+    },
+    {
+      "name": "Xue Li",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Reliable LLMs, Big Data, Knowledge Graphs, Domain Adaptation for AI",
+      "email": "xueli@eecs.uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://about.uq.edu.au/experts/973",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/l/XueLi",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "ARC Linkage Project",
+      "sample_publications": [
+        "LEXA: Legal case retrieval via graph contrastive learning with contextualised LLM embeddings (2026, WWW)",
+        "Document-level Relation Extraction from Large-scale and Noisy Data (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Listed as 'Not available for supervision'.",
+      "sources": [
+        "https://about.uq.edu.au/experts/973",
+        "https://dblp.org/pid/l/XueLi",
+        "https://ai.uq.edu.au/profile/308/xue-li"
+      ]
+    },
+    {
+      "name": "Hang Li",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Information Retrieval, Large Language Models (LLMs), NLP, Pseudo Relevance Feedback",
+      "email": "hang.li@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ielab.io/people/hang-li.html",
+      "google_scholar": "https://scholar.google.com/citations?user=LS67b08AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Available for supervision. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Information Engineering Lab (IELab) — Scalable Generative IR",
+      "funding": "Grains Research and Development Corporation (AgAsk project)",
+      "sample_publications": [
+        "Whole-Pool Setwise Reranking with Long-Context Language Models (2026, arXiv)",
+        "Advanced query representation and feedback methods for neural information retrieval (2026)",
+        "LLM-VPRF: Large Language Model Based Vector Pseudo Relevance Feedback (VPRF) (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Postdoctoral Research Fellow.",
+      "sources": [
+        "https://ielab.io/people/hang-li.html",
+        "https://about.uq.edu.au/experts/51052"
+      ]
+    },
+    {
+      "name": "Shuai Wang",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Retrieval-Augmented Generation (RAG), Domain-Specific Search, Automating Medical Systematic Reviews using LLMs",
+      "email": "shuai.wang2@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ielab.io/people/shuai-wang.html",
+      "google_scholar": "https://scholar.google.com.sg/citations?user=JDKYomkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": null,
+      "sample_publications": [
+        "AutoBool: Reinforcement-Learned LLM for Effective Automatic Systematic Reviews Boolean Query Generation (2026)",
+        "Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning (2026)",
+        "An investigation of prompt variations for zero-shot llm-based rankers (2025, ECIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Research Fellow at ielab.",
+      "sources": [
+        "https://ielab.io/people/shuai-wang.html",
+        "https://eecs.uq.edu.au/profile/5452/shuai-wang"
+      ]
+    },
+    {
+      "name": "Teerapong Leelanupab",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Information Retrieval, Neural Ranking, Large Language Models for Systematic Reviews",
+      "email": "t.leelanupab@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ielab.io/people/teerapong-leelanupab.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Currently co-supervising PhD students in IELab. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": null,
+      "sample_publications": [
+        "Whole-Pool Setwise Reranking with Long-Context Language Models (2026)",
+        "Where Relevance Emerges: A Layer-Wise Study of Internal Attention for Zero-Shot Re-Ranking (2026)",
+        "DenseReviewer: A Screening Prioritisation Tool for Systematic Review based on Dense Retrieval (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Senior Research Fellow.",
+      "sources": [
+        "https://ielab.io/people/teerapong-leelanupab.html",
+        "https://alphaxiv.org/abs/2504.04193v1",
+        "https://github.com/chutingyu"
+      ]
+    },
+    {
+      "name": "Shengyao Zhuang",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Large Language Model-based Neural Rankers, Information Retrieval, NLP",
+      "email": "s.zhuang@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://arvinzhuang.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=-7sbXNIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": null,
+      "sample_publications": [
+        "LACONIC: Dense-Level Effectiveness for Scalable Sparse Retrieval via a Two-Phase Training Curriculum (2026, arXiv)",
+        "R2LLMs: retrieval and ranking with LLMs (2025, SIGIR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Lecturer at UQ and Applied Scientist at Amazon. Might have limited PhD supervision capacity.",
+      "sources": [
+        "https://eecs.uq.edu.au/profile/1550/shengyao-zhuang",
+        "https://arvinzhuang.github.io/"
+      ]
+    },
+    {
+      "name": "Ahmed Mourad",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Conversational Search, Pseudo Relevance Feedback, NLP for Information Retrieval",
+      "email": "a.mourad@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ielab.io/people/ahmed-mourad.html",
+      "google_scholar": "https://scholar.google.com/citations?user=pcibYXwAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Information Engineering Lab (IELab)",
+      "funding": null,
+      "sample_publications": [
+        "AgAsk: an agent to help answer farmer's questions from scientific documents (2024, IJDL)",
+        "TPRF: A Transformer-based Pseudo-Relevance Feedback Model for Efficient and Effective Retrieval (2024, arXiv)",
+        "Pseudo Relevance Feedback with Deep Language Models and Dense Retrievers: Successes and Pitfalls (2023, TOIS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Status unverified - Check if still at UQ. Google Scholar co-authors list him at Magpie AI, but recent 2024 publications list UQ affiliation.",
+      "sources": [
+        "https://ielab.io/people/ahmed-mourad.html",
+        "https://arxiv.org/pdf/2401.13509"
+      ]
+    },
+    {
+      "name": "Janet Wiles",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Language Technologies, Human-Centred AI, Social Robotics, Multimodal Interactions",
+      "email": "j.wiles@uq.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://eecs.uq.edu.au/profile/2444/janet-wiles",
+      "website": "https://about.uq.edu.au/experts/13",
+      "google_scholar": "https://scholar.google.com/citations?user=9z0LeRYAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Human-centred AI; The Underground Brain Project",
+      "funding": "ARC Centre of Excellence for the Dynamics of Language",
+      "sample_publications": [
+        "Building Speech Recognition Systems for Language Documentation: The CoEDL (Centre of Excellence for the Dynamics of Language) Endangered Language Pipeline and Inference System (2021)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied Domain. Focuses heavily on dementia support and robotics.",
+      "sources": [
+        "https://about.uq.edu.au/experts/13",
+        "https://ai.uq.edu.au/profile/287/janet-wiles"
+      ]
+    },
+    {
+      "name": "Dan Dongseong Kim",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Cyber Security, Evolving Attacks and Defense Automation using AI/LLM, Document-Guided Fuzzing via LLMs",
+      "email": "dan.kim@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://about.uq.edu.au/experts/23703",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Principal Advisor for PhDs recently completed in 2024. Targeting the August–October 2026 main scholarship round for Semester 1 2027 entry.",
+      "lab_or_projects": "UQ Cyber Research Centre",
+      "funding": null,
+      "sample_publications": [
+        "VistaFuzz: Document-Guided Fuzzing of OpenCV Library via Large Language Models (2025)",
+        "Advancing Human-Machine Teaming: Concepts, Challenges, and Applications (2025)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: Cyber security intersects with LLMs (e.g., VistaFuzz).",
+      "sources": [
+        "https://about.uq.edu.au/experts/23703",
+        "https://eecs.uq.edu.au/profile/1343/dan-kim",
+        "https://arxiv.org/html/2507.14558v1"
+      ]
+    },
+    {
+      "name": "Marcus Gallagher",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Artificial Intelligence, Optimization, LLM-based Root Cause Analysis for Robotics",
+      "email": "marcusg@eecs.uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://marcusgal.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence Group",
+      "funding": "Defence Science and Technology Group grant",
+      "sample_publications": [
+        "Deploying learned control policies on humanoid robots... LLM-based reasoning (2026, arXiv)",
+        "LLM-POET: Evolving Complex Environments using Large Language Models (2024, GECCO)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: Robotics, Evolutionary Computation, and AI benchmarking.",
+      "sources": [
+        "https://about.uq.edu.au/experts/469",
+        "https://marcusgal.github.io/",
+        "https://arxiv.org/html/2602.01515v1"
+      ]
+    },
+    {
+      "name": "Morteza Namvar",
+      "department": "UQ Business School; Centre for Enterprise AI (Faculty of EAIT)",
+      "research_focus": "Natural Language Processing (NLP), Large Language Models (LLMs) in Business Contexts, Text Feature Engineering",
+      "email": "m.namvar@business.uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://about.uq.edu.au/experts/23713",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Centre for Enterprise AI",
+      "funding": "UQKx&T grant",
+      "sample_publications": [
+        "From Large Scale Text to Model Development: A Novel Approach to Algorithm Integration in Information Systems Research (2026, Information & Management)",
+        "Organizing vision of LLMs in healthcare: multi-stakeholder perspectives (2024, ICIS)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment: Primarily Business School but formally affiliated with Centre for Enterprise AI. UQ Experts indicates 'Not available for supervision'.",
+      "sources": [
+        "https://about.uq.edu.au/experts/23713",
+        "https://scholar.google.com/citations?user=jmDjwL4AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Paul Henman",
+      "department": "Faculty of Humanities, Arts and Social Sciences; UQ Cyber Research Centre (EAIT)",
+      "research_focus": "Automated Decision Making, LLM/AI Safety, Fairness, Ethics, Digital Welfare State",
+      "email": "p.henman@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://about.uq.edu.au/experts/708",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ARC Centre of Excellence (ADM+S)",
+      "funding": "ARC Centre of Excellence for Automated Decision Making and Society (ADM+S)",
+      "sample_publications": [
+        "Robodebt cultures and useful idiots: Why Robodebt was not a techno... Artificial Intelligence (2024)",
+        "Building a Trauma-Informed Algorithmic Assessment Toolkit (2024)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Joint appointment: Professor of Digital Sociology (HASS) but Affiliate of UQ Cyber Research Centre and ADM+S. Included due to AI safety/fairness relevance.",
+      "sources": [
+        "https://about.uq.edu.au/experts/708",
+        "https://ai.uq.edu.au/profile/254/paul-henman"
+      ]
+    },
+    {
+      "name": "Chelsea Dobbins",
+      "department": "School of Electrical Engineering and Computer Science (EECS)",
+      "research_focus": "Pervasive Computing, Affective Computing, Natural Language Query Interfaces",
+      "email": "c.m.dobbins@uq.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://eecs.uq.edu.au/profile/1364/chelsea-dobbins",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Understanding the perceived value of wearables in cystic fibrosis care (2024)",
+        "A Natural Language Query Interface for Searching Personal Information on Smartwatches (2016)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Core NLP work (Natural Language Query Interface) is older; current work is mostly embedded sensing.",
+      "sources": [
+        "https://eecs.uq.edu.au/profile/1364/chelsea-dobbins",
+        "https://ai.uq.edu.au/profile/434/chelsea-dobbins"
+      ]
+    }
+  ]
+}

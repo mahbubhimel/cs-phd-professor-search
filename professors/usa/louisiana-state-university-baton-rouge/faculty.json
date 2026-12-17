@@ -1,0 +1,364 @@
+{
+  "university": "Louisiana State University, Baton Rouge",
+  "short_name": "LSU",
+  "country": "United States",
+  "domain": "lsu.edu",
+  "us_news_cs_rank": 110,
+  "collected": "2026-06-29",
+  "professor_count": 13,
+  "professors": [
+    {
+      "name": "Sayak Saha Roy",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Cybersecurity, Social Engineering, LLM-generated Phishing, Natural Language Processing",
+      "email": "ssahar3@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sayaksaharoy.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=WwR6ZPQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting students for SSR Lab",
+      "lab_or_projects": "SSR Lab (Scalable Security Research Lab) - Real-time systems for detecting cyber threats; ScamLLM framework",
+      "funding": "Comcast Innovation Grant awards (2022, 2024) for 'Using Social Media as a Novel Source for Identifying Active Phishing Threats' (Precise monetary amounts are unavailable in the provided sources); National Science Foundation (NSF) Grant No. 2239646 and 2309318 for phishing and cybercriminal activity research (Precise monetary amounts are unavailable)",
+      "sample_publications": [
+        "PhishLang: A Real-Time, Fully Client-Side Phishing Detection Framework Using MobileBERT (2026, The Network and Distributed System Security Symposium (NDSS))",
+        "DarkGram: A Large-Scale Analysis of Cybercriminal Activity Channels on Telegram (2025, USENIX Security Symposium)",
+        "From Chatbots to Phishbots?: Phishing Scam Generation in Commercial Large Language Models (2024, IEEE Symposium on Security and Privacy (S&P))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/saha-roy.php",
+        "https://sayaksaharoy.com/",
+        "https://scholar.google.com/citations?user=WwR6ZPQAAAAJ"
+      ]
+    },
+    {
+      "name": "Dong Lao",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Computer Vision, Multi-modal Perception, Vision-Language Models (VLM), Monocular Depth Estimation",
+      "email": "dlao1@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://donglao.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=dvQXYW0AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/180/5522",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — welcomes inquiries from prospective students",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Resolving scale ambiguities in monocular depth estimators through language descriptions (2024, Conference on Neural Information Processing Systems (NeurIPS))",
+        "WorDepth: Variational language prior for monocular depth estimation (2024, Conference on Computer Vision and Pattern Recognition (CVPR))",
+        "Sub-token ViT embedding via stochastic resonance transformers (2024, International Conference on Machine Learning (ICML))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/lao.php",
+        "https://donglao.github.io/"
+      ]
+    },
+    {
+      "name": "Keith G. Mills",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Efficient AI, Neural Architecture Search, Diffusion Models, LLM Development and Scaling",
+      "email": "keith.mills@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://kgmills.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=C_85NNwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ATHENA Lab (Artificial intelligence Techniques for Hardware-aware Efficient Neural network Automation)",
+      "funding": null,
+      "sample_publications": [
+        "Test-Time Scaling (TTS) methods for enhancing Large Language Model (LLM) (2026, Preprint)",
+        "Qua2SeDiMo: Quantifiable Quantization Sensitivity of Diffusion Models (2025, Association for the Advancement of Artificial Intelligence (AAAI) Conference)",
+        "GOAt: Explaining Graph Neural Networks via Graph Output Attribution (2024, International Conference on Learning Representations (ICLR))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/mills.php",
+        "https://kgmills.github.io/"
+      ]
+    },
+    {
+      "name": "Jian Zhang",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Machine Learning, LLM-powered Recommendation Systems, Cross-Modal Retrieval, Natural Language Processing",
+      "email": "jz@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://csc.lsu.edu/~zhang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/314-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Deep neural network for detection of Android malware",
+      "funding": "Office of Naval Research (ONR) (Intelligent Data Management for Distributed Naval Platforms, Total Amount: $5,041,697, Share: $756,254.55); National Science Foundation (NSF) RIII Track 1: Louisiana Materials Design Alliance (LAMDA) for machine learning-guided materials design for additive manufacturing (Total Amount: $10,109,552, Share: $707,668.64)",
+      "sample_publications": [
+        "OmniSim: A LLM-Powered Open-Source Simulator for Generating Personalized and Adaptive Conversational Recommendation Dialogues (2026, User Modeling, Adaptation and Personalization (UMAP))",
+        "LLM-Driven Completeness and Consistency Evaluation for Cultural Heritage Data Augmentation in Cross-Modal Retrieval (2025, Empirical Methods in Natural Language Processing (EMNLP))",
+        "Deep neural network for detection of Android malware (2019, IEEE Access)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/zhang.php",
+        "https://csc.lsu.edu/~zhang/",
+        "https://dblp.org/pid/07/314-2"
+      ]
+    },
+    {
+      "name": "Mingxuan Sun",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Time Series Forecasting with LLMs, Text Alignment, Machine Learning, Data Mining",
+      "email": "msun11@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://csc.lsu.edu/~msun/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for motivated graduate students and visiting scholars",
+      "lab_or_projects": "Machine Learning and Intelligent System Research Lab",
+      "funding": "National Science Foundation (NSF) CAREER ($422,815) - Privacy-aware Predictive Modeling of Dynamic Human Events",
+      "sample_publications": [
+        "Path to Intelligence: Measuring Similarity between Human Brain and Large Language Model Beyond Language Task (2025, arXiv)",
+        "Enhancing Time Series Forecasting via Multi-Level Text Alignment with Large Language Models (2025, Database Systems for Advanced Applications (DASFAA))",
+        "DualGFL: federated learning with a dual-level coalition-auction game (2025, Association for the Advancement of Artificial Intelligence (AAAI) Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/sun.php",
+        "https://csc.lsu.edu/~msun/"
+      ]
+    },
+    {
+      "name": "Anas Mahmoud",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Software Engineering, NLP for Requirements Engineering, LLMs for App Reviews and Code Summarization",
+      "email": "amahmo4@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://nashmahmoud.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Software Engineering and Evolution Lab (SEEL)",
+      "funding": "National Science Foundation (NSF) Scholarship for Service (SFS): 'SFS: Cyber Corps Scholarships for Service at Louisiana State University' ($3,358,221.00 for 2019-2023; new proposal funded for $2.6m in 2025 as co-PI); National Security Agency (NSA) NCAE-C Grants: 'NCAE-C-001-2023 Cybersecurity Education, LSU Cybersecurity Clinic' ($1.5M, 2023, Co-PI)",
+      "sample_publications": [
+        "Automatic Summarization of Mobile App Reviews using Chain of Density Prompting (2025, Automated Software Engineering (ASE))",
+        "Large Action Models for Programmatic Orchestration (2025, Business & Information Systems Engineering (BISE))",
+        "No Country for Indie Developers: A Study of Google Play's Closed Testing Requirements (2025, ACM Transactions on Software Engineering and Methodology (TOSEM))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Commonly known as Nash Mahmoud",
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/mahmoud.php",
+        "http://nashmahmoud.com/"
+      ]
+    },
+    {
+      "name": "Umar Farooq",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Software Engineering, Program Analysis, AI4SE/SE4AI, LLMs for Constraint Analysis and Code Generation",
+      "email": "ufarooq@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.csc.lsu.edu/~ufarooq/",
+      "google_scholar": "https://scholar.google.com/citations?user=QsWn-r8AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/68/1727-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AI for Software Engineering (AI4SE/SE4AI) research initiative",
+      "funding": "National Science Foundation (NSF) CAREER Award ($506,020) for quantum security risk; National Science Foundation (NSF) Secure and Trustworthy Cyberspace (SaTC) CORE ($300,000) for privacy-aware recommender systems",
+      "sample_publications": [
+        "RECON: An LLM-Enhanced Backward Constraint Analysis Framework (2026, arXiv)",
+        "Livedroid: Identifying and preserving mobile app state in volatile runtime environments (2020, Object-Oriented Programming, Systems, Languages & Applications (OOPSLA))",
+        "App-Aware Response Synthesis for User Reviews (2020, BigData)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/farooq.php",
+        "https://www.csc.lsu.edu/~ufarooq/"
+      ]
+    },
+    {
+      "name": "Ruyi Ding",
+      "department": "Division of Electrical and Computer Engineering",
+      "research_focus": "AI Security, Hardware Security, Safety and Resilience of Mixture-of-Experts (MoE) LLMs",
+      "email": "ruyiding@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rollinding.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=lRVUgSAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for Fall 2026 / Spring 2027 in AI/hardware security",
+      "lab_or_projects": "Secure, Resilient, Sustainable System Research Lab",
+      "funding": null,
+      "sample_publications": [
+        "RouteScan: ... MoE LLMs (2026, arXiv)",
+        "Probe-Me-Not — protecting pre-trained encoders from malicious probing (2025, The Network and Distributed System Security Symposium (NDSS))",
+        "GraphCroc — cross-correlation autoencoder for graph structural reconstruction (2024, Conference on Neural Information Processing Systems (NeurIPS))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/ece/people/faculty/ding.php",
+        "https://rollinding.github.io/"
+      ]
+    },
+    {
+      "name": "Mahmood Jasim",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Human-Computer Interaction, Information Visualization, NLP, Multi-agent Chatbots for Public Elicitation",
+      "email": "mjasim@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://csc.lsu.edu/~mjasim/",
+      "google_scholar": "https://scholar.google.pt/citations?user=M9M5SdwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computer Human Interaction and Visualization Experience (CHIVE) Lab",
+      "funding": null,
+      "sample_publications": [
+        "CommunityBots: creating and evaluating A multi-agent chatbot platform for public input elicitation (2023, Computer-Supported Cooperative Work and Social Computing (CSCW))",
+        "Editable User Profiles for Controllable Text Recommendations (2023, Special Interest Group on Information Retrieval (SIGIR))",
+        "Supporting serendipitous discovery and balanced analysis of online product reviews with interaction-driven metrics and bias-mitigating suggestions (2022, Conference on Human Factors in Computing Systems (CHI))"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/jasim.php",
+        "https://csc.lsu.edu/~mjasim/"
+      ]
+    },
+    {
+      "name": "Xugui Zhou",
+      "department": "Division of Electrical and Computer Engineering; Division of Computer Science and Engineering",
+      "research_focus": "LLM Serving, Capability Distillation for LLMs, Cyber-Physical Systems Security",
+      "email": "xuguizhou@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://xugui-zhou.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=AbTwiasAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — openings for highly motivated Ph.D. students",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SOMA: Efficient Multi-turn LLM Serving via Small Language Model (2026, arXiv)",
+        "ReAD: Reinforcement-Guided Capability Distillation for Large Language Models (2026, arXiv)",
+        "Hybrid knowledge and data driven synthesis of runtime monitors for cyber-physical systems (2023, IEEE TDSC)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Joint appointment in ECE and CSE.",
+      "sources": [
+        "https://www.lsu.edu/eng/ece/people/faculty/zhouxu.php",
+        "https://xugui-zhou.github.io/"
+      ]
+    },
+    {
+      "name": "Aisha Ali-Gombe",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Cybersecurity, Malware Analysis, Privacy, LLM Semantic Analysis for Android Malware",
+      "email": "aaligombe@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.pt/citations?user=Qmc4CvYAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "MalParse (malware-detecting LLM)",
+      "funding": null,
+      "sample_publications": [
+        "RECON: An LLM-Enhanced Backward Constraint Analysis Framework (2026, arXiv)",
+        "Exploring Large Language Models for Semantic Analysis and Categorization of Android Malware (2024, Annual Computer Security Applications Conference (ACSAC) Workshops)",
+        "Enhancing privacy policy comprehension through privacify: A user-centric approach using advanced language models (2024, Computers & Security)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/ali-gombe.php",
+        "https://www.lsu.edu/cybersecurity/people/faculty.php"
+      ]
+    },
+    {
+      "name": "Jianhua Chen",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Clinical NLP, Machine Learning, Mental Health Diagnosis using LLMs, Ontology Learning",
+      "email": "cschen@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.csc.lsu.edu/~jianhua/jianhua.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "LingxiDiagBench (LLM mental health benchmark)",
+      "funding": "National Science Foundation (NSF) Grant #IIS-0326387: 'profiling of terrorists and malicious cyber transactions for counter terrorism and crimes' (Active: August 2003 - July 2008) (Precise monetary amount is unavailable in the provided sources); Air Force Office of Scientific Research (AFOSR) grant: FA9550-05-1-0454 (Precise monetary amount is unavailable)",
+      "sample_publications": [
+        "LingxiDiagBench: a large-scale multi-agent benchmark that evaluates LLMs on both static diagnostic inference and dynamic multi-turn psychiatric consultation (2026, arXiv)",
+        "Identifying psychiatric manifestations in outpatients with depression and anxiety: a large language model-based approach (2025, npj Mental Health Research)",
+        "Properties of a new adaptive sampling method with applications to scalable learning (2015, Web Intelligence)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/chen_j.php",
+        "https://www.csc.lsu.edu/~jianhua/jianhua.html"
+      ]
+    },
+    {
+      "name": "James Ghawaly Jr.",
+      "department": "Division of Computer Science and Engineering",
+      "research_focus": "Artificial Intelligence, Neuromorphic Computing, Applied LLMs (MikeGPT), Nuclear Nonproliferation Detection",
+      "email": "jghawaly@lsu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jamesghawaly.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=ooLCED8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intersectional AI and Security Lab (AISx); MikeGPT (Lead Designer)",
+      "funding": "Department of Energy (DOE) ($678,000 for radiation arrays), Department of Energy (DOE) ($750,000 for AI models to protect against nuclear threats)",
+      "sample_publications": [
+        "Exploring Large Language Models for Semantic Analysis and Categorization of Android Malware (2024, Annual Computer Security Applications Conference (ACSAC) Workshops)",
+        "Performance Optimization Study of the Neuromorphic Radiation Anomaly Detector (2023, International Conference on Neuromorphic Systems (ICONS))",
+        "Characterization of the autoencoder radiation anomaly detection (ARAD) model (2022, Engineering Applications of Artificial Intelligence)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Applied domain. He is the lead developer of LSU's internal MikeGPT LLM and teaches an honors course on LLM deployment.",
+      "sources": [
+        "https://www.lsu.edu/eng/cse/people/faculty/ghawaly.php",
+        "https://jamesghawaly.org/"
+      ]
+    }
+  ]
+}

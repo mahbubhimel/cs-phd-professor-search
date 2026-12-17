@@ -1,0 +1,520 @@
+{
+  "university": "McGill University",
+  "short_name": "McGill",
+  "country": "Canada",
+  "domain": "mcgill.ca",
+  "collected": "2026-07-02",
+  "professor_count": 19,
+  "professors": [
+    {
+      "name": "Jackie Chi Kit Cheung",
+      "department": "School of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), automatic summarization, Natural Language Generation (NLG), commonsense reasoning, evaluation of NLP systems",
+      "email": "jackie.cheung@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.mcgill.ca/~jcheung/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students and postdocs are directed to check his page for details on openings.",
+      "lab_or_projects": "Reasoning and Learning Lab / McGill NLP — Developing beneficial NLP systems for text summarization, NLG, and evaluation",
+      "funding": "Canada CIFAR AI Chair; NSERC",
+      "sample_publications": [
+        "COSMIC: A Benchmark for Evaluating Scientific Question Answering and Truthfulness in Low-Resource African Languages (2024, ACL)",
+        "Societal Alignment Frameworks Can Improve LLM Alignment (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Academic Member; Co-director of Reasoning and Learning Lab.",
+      "sources": [
+        "https://www.cs.mcgill.ca/~jcheung/",
+        "https://mila.quebec/en/directory/jackie-cheung",
+        "https://mcgill-nlp.github.io/people/"
+      ]
+    },
+    {
+      "name": "David Ifeoluwa Adelani",
+      "department": "School of Computer Science",
+      "research_focus": "Multilingual NLP, low-resource and underrepresented languages, speech processing, Vision-Language Models (VLM), AI safety",
+      "email": "david.adelani@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dadelani.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=W9sTkS0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Recruiting PostDoc for VLMs and multilingual NLP for Fall 2026/early 2027; MSc/PhD students apply through Mila.",
+      "lab_or_projects": "Fighting Inequities Initiative / McGill NLP — Multilingual NLP and Speech for underrepresented languages",
+      "funding": "Canada CIFAR AI Chair; Schmidt Sciences AI2050 Early Career Fellow",
+      "sample_publications": [
+        "AfriQA: Cross-lingual Open-Retrieval Question Answering for African Languages (2024)",
+        "McGill NLP Group Submission to the MRL 2024 Shared Task: Ensembling Enhances Effectiveness of Multilingual Small LMs (2024, MRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Academic Member; Member of ACL Ethics Committee.",
+      "sources": [
+        "https://dadelani.github.io/",
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://mila.quebec/en/directory/david-ifeoluwa-adelani"
+      ]
+    },
+    {
+      "name": "Siva Reddy",
+      "department": "School of Computer Science; Department of Linguistics",
+      "research_focus": "Natural Language Processing (NLP), representation learning, language agents for complex tasks, Large Language Model (LLM) alignment and safety, multimodal language understanding",
+      "email": "siva@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sivareddy.in/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "McGill NLP Group — Co-leading research on building intelligent language agents and safe conversational systems",
+      "funding": "Canada CIFAR AI Chair; Alfred P. Sloan Research Fellowship",
+      "sample_publications": [
+        "Data science opportunities for large language models in neuroscience and biomedicine (2024, Neuron)",
+        "Understanding by Understanding Not: Modeling Negation in Language Models (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS and Linguistics; Canada CIFAR AI Chair; Mila Core Academic Member; Research Scientist at ServiceNow.",
+      "sources": [
+        "https://sivareddy.in/",
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://mila.quebec/en/directory/siva-reddy"
+      ]
+    },
+    {
+      "name": "Timothy O'Donnell",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational models of language learning and processing, mathematical linguistics, probabilistic inference, psycholinguistics",
+      "email": "timothy.odonnell@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://mcqll.org/people/odonnell.timothy/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Montréal Computational & Quantitative Linguistics Lab (MCQLL) — Structured probabilistic models of phonology, morphology, and syntax",
+      "funding": "Canada CIFAR AI Chair; NSERC",
+      "sample_publications": [
+        "The plausibility of sampling as an algorithmic theory of sentence processing (2023, Open Mind)",
+        "Synthesizing theories of human language with Bayesian program induction (2022, Nature Communications)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Eligible computational linguistics focus; Joint-affiliated with CS/Mila; Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.mcgill.ca/linguistics/timothy-odonnell",
+        "https://mila.quebec/en/directory/timothy-odonnell",
+        "https://mcqll.org/"
+      ]
+    },
+    {
+      "name": "Jin L.C. Guo",
+      "department": "School of Computer Science",
+      "research_focus": "Artificial Intelligence for Software Engineering (AI4SE), Code Generation, Large Language Model (LLM) prompt engineering, domain-specific knowledge extraction, documentation generation",
+      "email": "jguo@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.mcgill.ca/~jguo/teaching.html",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/73/4155-4",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "McGill Software Technology Lab — Assessing capabilities of ML-based documentation generation tools and LLM prompt engineering for SE",
+      "funding": "Alfred P. Sloan Foundation",
+      "sample_publications": [
+        "TraceLLM: leveraging large language models with prompt engineering for enhanced requirements traceability (2026, REQUIR ENG)",
+        "Semantically Enhanced Software Traceability Using Deep Learning Techniques (2018, ICSE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Associate Member; heavily active in generative SE (AI4SE) and LLMs for Code.",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://www.mcgill.ca/research/channels/news/mcgill-professor-jin-guo-awarded-research-grant-alfred-p-sloan-foundation-332306",
+        "https://dblp.org/pid/73/4155-4"
+      ]
+    },
+    {
+      "name": "Golnoosh Farnadi",
+      "department": "School of Computer Science",
+      "research_focus": "Algorithmic fairness, Large Language Model (LLM) hallucination detox, socioeconomic bias in LLMs, prompt multiplicity, cross-cultural multilingual LLMs",
+      "email": "farnadig@mila.quebec",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://gfarnadi.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EQUAL Lab (EQuity & EQuality Using AI and Learning algorithms) — Mitigating bias and hallucinations in LLMs (e.g., mitigating errors in medical text generation and preventing factual fabrication in legal summaries)",
+      "funding": "Canada CIFAR AI Chair; Google award for inclusion research",
+      "sample_publications": [
+        "Hallucination Detox: Sensitivity Dropout (SenD) for Large Language Model Training (2026)",
+        "Socioeconomic Bias in LLMs (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Academic Member; Co-director of McCAIS; Visiting Faculty Researcher at Google.",
+      "sources": [
+        "https://mila.quebec/en/directory/golnoosh-farnadi",
+        "https://gfarnadi.github.io/",
+        "https://www.mcgill.ca/cdsi/initiatives/mccais/people"
+      ]
+    },
+    {
+      "name": "Xue Liu",
+      "department": "School of Computer Science",
+      "research_focus": "Large Language Model (LLM) applications in telecommunications, Retrieval-Augmented Generation (RAG) for telecom knowledge graphs, LLM agent learning, foundation models",
+      "email": "xueliu@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Cyber-Physical Intelligence Lab — Retrieval-Augmented Generation (RAG) enhanced LLMs for telecom optimization",
+      "funding": "Samsung AI (industrial partnership)",
+      "sample_publications": [
+        "Enhancing Large Language Models (LLMs) for Telecom Using Dynamic Knowledge Graphs and Explainable Retrieval-Augmented Generation (2026)",
+        "Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization (2026, ACL)",
+        "Collaborative Performance Prediction of Large Language Models (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Mila Associate Member; Vice President of R&D at Samsung AI Center Montréal.",
+      "sources": [
+        "https://arxiv.org/html/2602.17529v1",
+        "https://orcid.org/0000-0001-5252-3442",
+        "https://openreview.net/profile?id=~Xue_Liu1"
+      ]
+    },
+    {
+      "name": "Siamak Ravanbakhsh",
+      "department": "School of Computer Science",
+      "research_focus": "Multi-agent Large Language Model (LLM) systems, Causal AI Scientist agent, representation learning, symmetry and geometric deep learning",
+      "email": "siamak@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://siamak.page/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Causal AI Scientist platform — Leveraging Large Language Models (LLMs) for autonomous scientific investigations",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "GAM: Hierarchical Graph Memory for LLM-based Agents (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Academic Member.",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://mila.quebec/en/directory/siamak-ravanbakhsh",
+        "https://cifar.ca/cifarnews/2025/10/02/advancing-ai-research-in-canada-meet-the-newest-canada-cifar-ai-chairs/"
+      ]
+    },
+    {
+      "name": "David Meger",
+      "department": "School of Computer Science",
+      "research_focus": "Vision-Language-Action (VLA) models, Tactile Modality Fusion, Large Language Models (LLMs) for navigation, reinforcement learning, robotics",
+      "email": "dmeger@cim.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.mcgill.ca/cim/research/publications/meger-david",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Mobile Robotics Lab (CIM) — Generalizable autonomy, VLA models, and LLM-guided trajectory planning utilizing Tactile Modality Fusion (e.g., enabling physical robots to seamlessly navigate rubble during search-and-rescue using language instructions and touch feedback)",
+      "funding": "NSERC Canadian Robotics Network (NCRN)",
+      "sample_publications": [
+        "Tactile Modality Fusion for Vision-Language-Action Models (2026)",
+        "Constrained Robotic Navigation on Preferred Terrains Using Large Language Models and Speech Instruction (2023, ISER)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong intersection of Robotics and Vision-Language.",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://www.researchgate.net/profile/David-Meger",
+        "https://www.mcgill.ca/cogsci/research/cognitive-science-research-supervisors"
+      ]
+    },
+    {
+      "name": "Tal Arbel",
+      "department": "Department of Electrical & Computer Engineering; School of Computer Science",
+      "research_focus": "Vision-Language Models (VLM), generative diffusion models, agentic AI for medical imaging, multimodal foundation models",
+      "email": "tal.arbel@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cim.mcgill.ca/~arbel/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Probabilistic Vision Group (PVG) and Medical Imaging Lab — Agentic AI and fine-tuned Vision-Language Model (VLM) foundation models for personalized medicine",
+      "funding": "Canada CIFAR AI Chair; NSERC; FRQNT; Google Research",
+      "sample_publications": [
+        "Leveraging Vision-Language Foundation Models to Reveal Hidden Image-Attribute Relationships in Medical Imaging (2025, CVPRW)",
+        "Language-Guided Trajectory Traversal in Disentangled Stable Diffusion Latent Space for Factorized Medical Image Generation (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Member; Joint CS/ECE appointment.",
+      "sources": [
+        "https://cim.mcgill.ca/~arbel/",
+        "https://mila.quebec/en/directory/tal-arbel",
+        "https://amarkr1.github.io/vlm4hiar/"
+      ]
+    },
+    {
+      "name": "Joelle Pineau",
+      "department": "School of Computer Science",
+      "research_focus": "Reinforcement Learning, Natural Language Processing (NLP), Dialog systems, conversational agents, partially observable domains",
+      "email": "jpineau@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rl.cs.mcgill.ca/people/joelle-pineau/",
+      "google_scholar": "https://scholar.google.com/citations?user=CEt6_mMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reasoning and Learning Lab — Developing NLP and conversational agent evaluation and learning strategies",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Training End-to-End Dialogue Systems with the Ubuntu Dialogue Corpus (2015, SIGDIAL)",
+        "How not to evaluate your dialogue system: An empirical study of unsupervised evaluation metrics for dialogue response generation (2016, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; VP of AI Research at Meta (FAIR); Mila Core Academic Member. Legacy/borderline recent primary author LLM, but massively active in Dialogue/RL intersections.",
+      "sources": [
+        "https://rl.cs.mcgill.ca/people/joelle-pineau/",
+        "https://mila.quebec/en/directory/joelle-pineau",
+        "https://ai.meta.com/people/1914216782353556/joelle-pineau/"
+      ]
+    },
+    {
+      "name": "Dzmitry Bahdanau",
+      "department": "School of Computer Science",
+      "research_focus": "Natural Language Processing (NLP), language user interfaces, semantic parsing, systematic generalization, hybrid neural-symbolic systems",
+      "email": null,
+      "email_status": "withheld",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ServiceNow Research — Advancing language user interfaces and systematic generalization in dialog models",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Understanding by Understanding Not: Modeling Negation in Language Models (2021)",
+        "Jointly Learning Truth-Conditional Denotations and Groundings using Parallel Attention (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor; Canada CIFAR AI Chair; Mila Member; Research Scientist at ServiceNow. Official email listed on McGill CS faculty directory is [personal email removed].",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://cifar.ca/bios/dzmitry-bahdanau/",
+        "https://mila.quebec/en/directory/dzmitry-bahdanau"
+      ]
+    },
+    {
+      "name": "Reihaneh Rabbany",
+      "department": "School of Computer Science",
+      "research_focus": "Network Science, Natural Language Processing (NLP), text classification with Large Language Models (LLMs), structural social role mining, misinformation mitigation",
+      "email": "rrabba@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=Foh_c-QAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Complex Data Lab — NLP and graph mining for misinformation and network dynamics",
+      "funding": "Canada CIFAR AI Chair; NSERC",
+      "sample_publications": [
+        "Combining confidence elicitation and sample-based methods for uncertainty quantification in misinformation mitigation (2024, UncertaiNLP)",
+        "Open, closed, or small language models for text classification?"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Core Academic Member.",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/faculty/",
+        "https://mila.quebec/en/directory/reihaneh-rabbany",
+        "https://scholar.google.com/citations?user=Foh_c-QAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Doina Precup",
+      "department": "School of Computer Science",
+      "research_focus": "Reinforcement Learning, Reinforcement Learning from Human Feedback (RLHF) for LLMs, causal exploration by LLM agents, causal augmentations",
+      "email": "doina.precup@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://rl.cs.mcgill.ca/people/doina-precup/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Reasoning and Learning Lab — Reinforcement Learning from Human Feedback (RLHF) and LLM planning using causal augmentations (e.g., using counterfactual data generation to ensure AI agents make safe recommendations in healthcare diagnostics)",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "CROME: Causal Augmentations for Large Language Models (2025, ICML Workshop)",
+        "Blicket Test for LLM Agents: Exploring Causal Relationships (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Member; Head of Google DeepMind Montreal.",
+      "sources": [
+        "https://rl.cs.mcgill.ca/people/doina-precup/",
+        "https://mila.quebec/en/directory/doina-precup",
+        "https://rsc-src.ca/sites/default/files/Booklet%20FoS-Feb%2013_1.pdf"
+      ]
+    },
+    {
+      "name": "Yue Li",
+      "department": "School of Computer Science",
+      "research_focus": "Clinical Large Language Models (LLMs), Medical NLP, Hierarchical Autoregressive Language Models (HALO) for synthetic Electronic Health Records (EHRs), public health NLP",
+      "email": "yueli@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/61/500",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "EpiTopics / Generative modeling in healthcare — Generating realistic and privacy-preserving clinical records via LLMs using HALO (e.g., generating privacy-preserving synthetic patient data to train diagnostic models without violating healthcare privacy laws)",
+      "funding": null,
+      "sample_publications": [
+        "Hierarchical Autoregressive Language mOdel (HALO) for synthetic EHRs (2026)",
+        "Inferring global-scale temporal latent topics from news reports to predict public health interventions for COVID-19 (2022)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Mila Associate Academic Member. Heavy focus on Biomedical Informatics & LLMs.",
+      "sources": [
+        "https://mila.quebec/en/directory/yue-li",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805211/",
+        "https://www.researchgate.net/figure/The-proposed-HALO-model-The-architecture-of-HALO-utilizing-an-autoregressive_fig1_373552948"
+      ]
+    },
+    {
+      "name": "Blake Richards",
+      "department": "Faculty of Medicine and Health Sciences; School of Computer Science",
+      "research_focus": "Representation geometry of Large Language Models (LLMs), NeuroAI, deep learning, learning and memory",
+      "email": "blake.richards@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=1CPY1LsAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "NeuroAI research — Analyzing distributional memorization and generalization in Large Language Models (LLMs)",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Tracing the Representation Geometry of Language Models from Pretraining to Post-training (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Member; Joint appointment in Neuroscience and CS.",
+      "sources": [
+        "https://arxiv.org/html/2509.23024v1",
+        "https://www.mcgill.ca/newsroom/blake-richards",
+        "https://scholar.google.com/citations?user=1CPY1LsAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Danilo Bzdok",
+      "department": "Department of Biomedical Engineering; School of Computer Science",
+      "research_focus": "Transformer hallucinations, Large Language Model (LLM) applications in neuroscience and biomedicine, population diversity in LLMs",
+      "email": "danilo.bzdok@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bzdok.lab.mcgill.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bzdok Lab — Systems neuroscience using machine learning and investigating origins of hallucinations in LLMs",
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "From noise to narrative: Tracing the origins of hallucinations in transformers (2025, NeurIPS)",
+        "Data science opportunities for large language models in neuroscience and biomedicine (2024, Neuron)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Canada CIFAR AI Chair; Mila Member; Joint appointment.",
+      "sources": [
+        "https://bzdok.lab.mcgill.ca/",
+        "https://www.mcgill.ca/neuro/danilo-bzdok-md-phd",
+        "https://cifar.ca/bios/danilo-bzdok/"
+      ]
+    },
+    {
+      "name": "Derek Ruths",
+      "department": "School of Computer Science",
+      "research_focus": "Natural Language Processing (NLP) for narrative extraction, stance detection using Large Language Models (LLMs), network dynamics, computational social science",
+      "email": "derek.ruths@mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=WZWeI0MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Network Dynamics Lab — Utilizing open-source LLMs (like Qwen) for stance detection and extracting storylines from literature",
+      "funding": null,
+      "sample_publications": [
+        "CLAUSE-ATLAS: A Corpus of Narrative Information to Scale up Computational Literary Analysis (2024)",
+        "Classifying political orientation on Twitter: It's not easy! (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain (Computational Social Science / Literature NLP).",
+      "sources": [
+        "https://www.mcgill.ca/newsroom/derek-ruths",
+        "https://scholar.google.com/citations?user=WZWeI0MAAAAJ&hl=en",
+        "https://www.researchgate.net/scientific-contributions/Derek-Ruths-39986563"
+      ]
+    },
+    {
+      "name": "William L. Hamilton",
+      "department": "School of Computer Science",
+      "research_focus": "Graph Representation Learning, Graph Neural Networks (GNN), Natural Language Processing (NLP), Computational Social Science",
+      "email": "wlh@cs.mcgill.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=T5tm9eQAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Canada CIFAR AI Chair",
+      "sample_publications": [
+        "Representation Learning Methods for Computational Social Science (2018)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. GNN focus with intersections in NLP. Listed as current faculty on cs.mcgill.ca. Canada CIFAR AI Chair.",
+      "sources": [
+        "https://www.cs.mcgill.ca/people/",
+        "https://scholar.google.com/citations?user=T5tm9eQAAAAJ&hl=en"
+      ]
+    }
+  ]
+}

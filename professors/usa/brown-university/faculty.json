@@ -1,0 +1,482 @@
+{
+  "university": "Brown University",
+  "short_name": "Brown",
+  "country": "United States",
+  "domain": "brown.edu",
+  "us_news_cs_rank": 27,
+  "collected": "2026-06-27",
+  "professor_count": 18,
+  "professors": [
+    {
+      "name": "Ellie Pavlick",
+      "department": "Department of Computer Science / Department of Linguistics",
+      "research_focus": "Natural Language Processing, Large Language Models, Grounded Language, Semantics",
+      "email": "epavlick@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/faculty/epavlick/",
+      "google_scholar": "https://scholar.google.com/citations?user=Pd8-ju0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Language Understanding and Representation Lab / NSF ARIA",
+      "funding": "NSF (National Science Foundation) — ARIA (AI Research Institute on Interaction for AI Assistants) ($20M)",
+      "sample_publications": [
+        "Lang2LTL-2 (Linear Temporal Logic): Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models (2025, ICRA - International Conference on Robotics and Automation)",
+        "BERT Rediscovers the Classical NLP Pipeline (2019, ACL - Association for Computational Linguistics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Linguistics. Email de-obfuscated from profile (epavlick@@@cs.brown.edu). Director of the NSF ARIA Institute.",
+      "sources": [
+        "https://cs.brown.edu/people/faculty/epavlick/",
+        "https://research.google/people/106265/"
+      ]
+    },
+    {
+      "name": "Stephen Bach",
+      "department": "Department of Computer Science",
+      "research_focus": "Weak Supervision, Zero-shot/Few-shot ML, Large Language Models for Planning, Instruction Tuning",
+      "email": "sbach@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/sbach/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Info. for prospective Ph.D. students here.",
+      "lab_or_projects": "BATS (Bach's Awesome Team of Students) Research Group",
+      "funding": null,
+      "sample_publications": [
+        "Rigorously Benchmarking LLMs for Translating Text to Structured Planning Languages (2025, Planetarium Benchmark)",
+        "Preference Tuning For Toxicity Mitigation Generalizes Across Languages (2024, NLP/Pre-print)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core contributor to Snorkel and the T0 family of LLMs. Works extensively on Weak Supervision (using noisy, limited, or imprecise sources to provide training signals) and Instruction Tuning (fine-tuning models on datasets described via natural language instructions).",
+      "sources": [
+        "https://cs.brown.edu/people/sbach/",
+        "https://snorkel.ai/author/stephen-bach/"
+      ]
+    },
+    {
+      "name": "Chen Sun",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, Video-Text Retrieval, LLM Reasoning, Multimodal Representation Learning",
+      "email": "chen_sun4@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chensun.me/",
+      "google_scholar": "https://scholar.google.hn/citations?user=vQa7heEAAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=~Chen_Sun5",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "PALM Research Lab — Computer vision, machine learning, and AI",
+      "funding": "NSF CAREER (Faculty Early Career Development Program) Award",
+      "sample_publications": [
+        "Fourier Head: Helping Large Language Models Learn Complex Probability Distributions (2025, ICLR - International Conference on Learning Representations)",
+        "EPO: Hierarchical LLM Agents with Environment Preference Optimization (2024, EMNLP - Empirical Methods in Natural Language Processing)",
+        "How Can Objects Help Video-Language Understanding? (2024, Pre-print)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Also a staff research scientist at Google DeepMind.",
+      "sources": [
+        "https://chensun.me/",
+        "https://vivo.brown.edu/display/csun45"
+      ]
+    },
+    {
+      "name": "Harini Suresh",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Safety, Fairness, Participatory AI, Representational Harms in Text Generation",
+      "email": "harini_suresh@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://harinisuresh.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=X2FD1j8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Data in Society Collective (DISCO Lab)",
+      "funding": "Counterdata Network project",
+      "sample_publications": [
+        "Representational Harms in LLM-Generated Narratives Against Global Majority Nationalities (2026, Pre-print)",
+        "How LLM counselors violate ethical standards in mental health practice: A practitioner-informed framework (2025, AIES)",
+        "Chatbot Evaluation Is Sometimes... (2025, CHI - Conference on Human Factors in Computing Systems)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Affiliated with the Center for Technological Responsibility (CNTR). Focuses on Participatory AI (involving stakeholders, especially marginalized groups, in the design and evaluation of AI systems). Works on representational harms in text generation (e.g., such as an LLM consistently portraying specific demographics in stereotypical roles).",
+      "sources": [
+        "https://harinisuresh.com/",
+        "https://vivo.brown.edu/display/hsuresh3"
+      ]
+    },
+    {
+      "name": "Serena Booth",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-AI Interaction, LLM Reward Design, RLHF (Reinforcement Learning from Human Feedback), AI Policy",
+      "email": "serena_booth@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://slbooth.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=sf3ROEUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "NSF GRFP (Graduate Research Fellowship Program) / CIFAR Azrieli Global Scholar",
+      "sample_publications": [
+        "Towards Improving Reward Design in RL: A Reward Alignment Metric for RL Practitioners (2025, RLC)",
+        "The perils of trial-and-error reward design: Misdesign through overfitting and invalid task specifications (2023, AAAI - Association for the Advancement of Artificial Intelligence)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (serena_booth@@@brown.edu). Joined Brown CS faculty in 2025 after a AAAS AI Policy Fellowship in the U.S. Senate.",
+      "sources": [
+        "https://slbooth.com/",
+        "https://cs.brown.edu/people/faculty/sbooth3/"
+      ]
+    },
+    {
+      "name": "George Konidaris",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Agents, Hierarchical Reinforcement Learning, Robotics, Environment Preference Optimization",
+      "email": "gdk@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/gdk/",
+      "google_scholar": "https://www.researchgate.net/profile/George-Konidaris",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/56/6762",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Robot Lab",
+      "funding": "Realtime Robotics / Lelapa AI",
+      "sample_publications": [
+        "EPO: Hierarchical LLM Agents with Environment Preference Optimization (2024, EMNLP)",
+        "Lang2LTL-2: Grounding Spatio-temporal Navigation Commands Using Large Language and Vision Models (2024, IROS)",
+        "Informing Reinforcement Learning Agents by Grounding Natural Language to Markov Decision Processes (2024, RLC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Extensive integration of LLMs with planning and reinforcement learning. Works on Environment Preference Optimization (optimizing an agent's actions based on learned human preferences within a specific environment).",
+      "sources": [
+        "https://cs.brown.edu/people/gdk/",
+        "https://cs.brown.edu/people/gdk/cv.pdf"
+      ]
+    },
+    {
+      "name": "Srinath Sridhar",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, 3D Scene Generation with LLMs, Unified Motion Understanding",
+      "email": "srinath_sridhar@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://srinathsridhar.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=qIvZT74AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/78/1463-2",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "LLaMo: Scaling Pretrained Language Models for Unified Motion Understanding and Generation (2024, Pre-print)",
+        "AnyHome: Open-Vocabulary Generation of Structured and Textured 3D Homes (2024, ECCV - European Conference on Computer Vision)",
+        "CLIP-Sculptor: Zero-Shot Generation of High-Fidelity and Diverse Shapes from Natural Language (2023, CVPR - Computer Vision and Pattern Recognition)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on LLaMo and AnyHome frameworks utilizing LLMs for 3D and motion generation.",
+      "sources": [
+        "https://srinathsridhar.com/",
+        "https://dblp.org/pid/78/1463-2"
+      ]
+    },
+    {
+      "name": "Daniel Ritchie",
+      "department": "Department of Computer Science",
+      "research_focus": "Graphics, LLMs for CAD Program Synthesis, Text-to-3D Generation",
+      "email": "daniel_ritchie@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dritchie.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=0RiypNsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Please apply directly to the CS department's PhD program and mention his name. Actively seeking graduate students.",
+      "lab_or_projects": "Brown Visual Computing Group",
+      "funding": "DARPA (Defense Advanced Research Projects Agency), NSF CAREER, gifts from Adobe, Autodesk, Roblox, Pixar",
+      "sample_publications": [
+        "PLLM: Pseudo-Labeling Large Language Models for CAD Program Synthesis (2026, CVPR Workshop)",
+        "SpatialGrammar: A Domain-Specific Language for LLM-Based 3D Indoor Scene Generation (2025)",
+        "Open-universe indoor scene generation using LLM program synthesis and uncurated object databases (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Directly employs LLMs for 3D procedural generation.",
+      "sources": [
+        "https://dritchie.github.io/",
+        "https://scholar.google.com/citations?user=0RiypNsAAAAJ"
+      ]
+    },
+    {
+      "name": "Ugur Cetintemel",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM-Augmented Pipeline Processing, Prompt Management, Database Systems + LLMs",
+      "email": "ugur_cetintemel@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Systems and Data Group",
+      "funding": null,
+      "sample_publications": [
+        "Making Prompts First-Class Citizens for Adaptive LLM Pipelines (2026, CIDR - Conference on Innovative Data Systems Research)",
+        "Semantic Integrity Constraints: Declarative Guardrails for AI-Augmented Data Processing Systems (2025, VLDB - Very Large Data Bases)",
+        "Continuous Prompts: LLM-Augmented Pipeline Processing over Unstructured Streams (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Leads projects like SPEAR and Credo for optimizing LLM orchestration in data systems.",
+      "sources": [
+        "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+        "https://cs.brown.edu/people/acrotty/pubs/p26-cetintemel.pdf"
+      ]
+    },
+    {
+      "name": "Stefanie Tellex",
+      "department": "Department of Computer Science",
+      "research_focus": "Robotics, Natural Language Understanding, Grounding Spatiotemporal Commands",
+      "email": "stefie10@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/stellex/",
+      "google_scholar": "https://scholar.google.com/citations?user=Pd8-ju0AAAAJ",
+      "dblp_or_semantic_scholar": "https://openreview.net/profile?id=%7EStefanie_Tellex1",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Humans To Robots Lab",
+      "funding": null,
+      "sample_publications": [
+        "Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models (2025, ICRA)",
+        "Understanding Natural Language Commands for Robotic Navigation and Mobile Manipulation (2011, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (stefie10 at cs dot brown dot edu). Currently on leave serving as a Technical Advisor to the Robotics and AI Institute, but appointment remains active.",
+      "sources": [
+        "https://cs.brown.edu/people/stellex/",
+        "https://whattotelltherobot.com/about"
+      ]
+    },
+    {
+      "name": "Michael L. Littman",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM Collaboration, Multi-Agent Reinforcement Learning, AI Policy",
+      "email": "mlittman@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.littmania.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Humanity Centered Robotics Initiative",
+      "funding": "NSF",
+      "sample_publications": [
+        "LLM Collaboration with Multi-Agent Reinforcement Learning (2025, Pre-print)",
+        "Gathering Strength, Gathering Storms: The One Hundred Year Study on Artificial Intelligence (2021, AI100)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Associate Provost for Artificial Intelligence at Brown.",
+      "sources": [
+        "https://www.littmania.com/",
+        "https://arxiv.org/html/2508.04652v2"
+      ]
+    },
+    {
+      "name": "Amy Greenwald",
+      "department": "Department of Computer Science",
+      "research_focus": "Game-Theoretic LLMs, Code World Models, Multi-Agent Systems",
+      "email": "amy@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/faculty/asg/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence Group",
+      "funding": null,
+      "sample_publications": [
+        "Automatically Generating Code World Models from Natural Language (2026, Pre-print)",
+        "Strategic Engineering Workshop on LLMs and Game Theory (2026, AAMAS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works on game-specific executable environments generated from NLP descriptions via LLMs. Focuses on Game-Theoretic LLMs (e.g., using LLMs to simulate negotiation tactics or strategic decision-making in competitive environments).",
+      "sources": [
+        "https://arxiv.org/pdf/2605.24375",
+        "https://sites.google.com/view/se-aamas2026"
+      ]
+    },
+    {
+      "name": "Ritambhara Singh",
+      "department": "Department of Computer Science / Data Science",
+      "research_focus": "BioNLP (Biomedical Natural Language Processing), Biomedical LLMs, Generative AI for Medical Diagnostics",
+      "email": "ritambhara_singh@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ccmb.brown.edu/people/ritambhara-singh",
+      "google_scholar": "https://scholar.google.com/citations?user=V6lRMxoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Singh Lab / Center for Computational Molecular Biology",
+      "funding": "NSF CAREER Award (2025) / NHGRI (National Human Genome Research Institute) Genomic Innovator Award",
+      "sample_publications": [
+        "Learning to make rare and complex diagnoses with generative AI assistance: qualitative study of popular large language models (2024, JMIR - Journal of Medical Internet Research)",
+        "Retrieval-Augmented Zero-Shot Text Classification (2024, KDD - Knowledge Discovery and Data Mining)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Data Science and Center for Computational Molecular Biology.",
+      "sources": [
+        "https://ccmb.brown.edu/people/ritambhara-singh",
+        "https://events.tuni.fi/cgf-lsf2025/speakers/"
+      ]
+    },
+    {
+      "name": "Roman Feiman",
+      "department": "Department of Cognitive, Linguistic, and Psychological Sciences / Department of Linguistics",
+      "research_focus": "Computational Linguistics, Language Models, Formal Languages, Psycholinguistics",
+      "email": "roman_feiman@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.brown.edu/bltlab",
+      "google_scholar": "https://scholar.google.com/citations?user=89UDmOgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Brown BLT Lab",
+      "funding": "NSF CAREER Award #2442374 / DARPA Young Faculty Award",
+      "sample_publications": [
+        "AND does not mean OR: Using formal languages to study language models' representations (2021, ACL)",
+        "Transferring representations of logical connectives (2021, NALOMA)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CS-facing cognitive science work involving language models and semantic reasoning.",
+      "sources": [
+        "https://vivo.brown.edu/docs/r/rfeiman_cv.pdf?dt=063312248",
+        "https://copsy.brown.edu/people/faculty"
+      ]
+    },
+    {
+      "name": "Diana Freed",
+      "department": "Department of Computer Science / Data Science",
+      "research_focus": "Human-LLM Collaboration, Generative AI for Education, AI Governance",
+      "email": "diana_freed@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://dsi.brown.edu/about/people",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Sociotechnical Systems and Wellbeing Research Lab",
+      "funding": "CRA (Computing Research Association) Trustworthy AI Research Fellowship",
+      "sample_publications": [
+        "Co-Data: Cultivating Effective Human-LLM Collaboration for Collaborative Data Processing (2026, CHI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses heavily on societal consequences and interactive evaluation of GenAI/LLM systems.",
+      "sources": [
+        "https://cra.org/crn/wp-content/uploads/sites/7/2025/11/November-CRN-2025.pdf",
+        "https://chi2026.acm.org/workshops/accepted/"
+      ]
+    },
+    {
+      "name": "Kathi Fisler",
+      "department": "Department of Computer Science",
+      "research_focus": "CS Education, LLM Code Generation, Program Synthesis",
+      "email": "kfisler@cs.brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.brown.edu/people/faculty/kfisler/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Software developers have long emphasized the need for clear textual descriptions of programs... (2025, SPLASH-E - Systems, Programming, Languages, and Applications: Software for Humanity - Education)",
+        "Iterative Student Program Planning using LLMs (2024, SIGCSE - Special Interest Group on Computer Science Education)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Evaluates LLMs for generating verified code in computing education.",
+      "sources": [
+        "https://par.nsf.gov/servlets/purl/10547186",
+        "https://cs.brown.edu/research/plt/dl/splash-e-2025/full-doc.pdf"
+      ]
+    },
+    {
+      "name": "Mehdi Saligane",
+      "department": "Department of Electrical and Computer Engineering",
+      "research_focus": "Custom Architectures for Lightweight Language Model Accelerators, Edge AI",
+      "email": "mehdi_saligane@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://engineering.brown.edu/people/mehdi-saligane",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "TheSSML / OpenROAD / OpenFASOC Projects",
+      "funding": "Google Cloud Research Innovators Award / Google Research Faculty Award",
+      "sample_publications": [
+        "VectraFlow: Integrating Vectors into Stream Processing (2025, CIDR)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Hardware systems design, but explicitly cited as developing LLM accelerators.",
+      "sources": [
+        "https://engineering.brown.edu/people/mehdi-saligane",
+        "https://www.ssc.p.isct.ac.jp/en/news/2025-12-16-05-48-51/"
+      ]
+    },
+    {
+      "name": "Uriel Cohen Priva",
+      "department": "Department of Linguistics",
+      "research_focus": "Computational Linguistics, Natural Language Processing",
+      "email": "uriel_cohen_priva@brown.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://linguistics.brown.edu/people",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "The Organization of Lexicons: a Cross-Linguistic Analysis of Monosyllabic Words (2018, Society for Computation in Linguistics)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Primary appointment in an eligible department (computational linguistics). Borderline — verify manually due to lack of recent explicit LLM-era publications.",
+      "sources": [
+        "https://linguistics.brown.edu/people",
+        "https://openpublishing.library.umass.edu/scil/article/id/1096/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "university": "Boise State University",
+  "short_name": "Boise State",
+  "country": "United States",
+  "domain": "boisestate.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-28",
+  "professor_count": 10,
+  "professors": [
+    {
+      "name": "Casey Kennington",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Dialogue Systems, Human-Robot Interaction, Semantics, Multimodal Language Models",
+      "email": "caseykennington@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.caseyreddkennington.com",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Leads SLIM lab and recently named inaugural NSF AI Education Fellow",
+      "lab_or_projects": "Speech, Language, & Interactive Machines (SLIM) research group — computational models of spoken dialogue on embodied platforms",
+      "funding": "National Science Foundation (NSF) CAREER award (2022)",
+      "sample_publications": [
+        "Spoken Language Interaction with Robots: Recommendations for Future Research (2022, Computer Speech & Language, 193 citations)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Endowed Professor of Computer Science; pioneered BSU's BS in AI Science. Tier A ranking is justified by 1,654+ total citations and highly cited foundational robotics/NLP publications.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/casey-kennington/",
+        "https://www.academicjobs.com/professor-ratings/casey-kennington",
+        "https://www.caseyreddkennington.com"
+      ]
+    },
+    {
+      "name": "Xinyi Zhou",
+      "department": "Department of Computer Science",
+      "research_focus": "Trustworthy Generative AI, Human-Centered LLMs, Multimodal AI, Misinformation Correction via LLMs",
+      "email": "XinyiZhou@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.xinyizhou.xyz/",
+      "google_scholar": "https://scholar.google.com/citations?user=9U_Ge4MAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Directs MIND Lab; explicitly addresses prospective student emails on her personal site",
+      "lab_or_projects": "Machine Intelligence and Data (MIND) Lab — AI systems for real-world impact and human-AI co-thriving",
+      "funding": "Boise State and UW (Paul G. Allen School, Population Health Initiative, Center for an Informed Public)",
+      "sample_publications": [
+        "Can Large Language Models Assess the Social Impact of Conspiracy Theories? (2026, AAAI ICWSM)",
+        "Correcting misinformation on social media with a large language model (2024, arXiv, 16 citations)",
+        "Multimodal Large Language Models as Synthetic Participants in Video-Based Studies: An Evaluation (2026, ICWSM Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (starts Fall 2025); recognized as MIT EECS Rising Star. Tier A ranking is justified by 6,000+ total citations and publications in elite ML/Web venues.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/xinyizhou/",
+        "https://www.xinyizhou.xyz/",
+        "https://experts.boisestate.edu/en/persons/xinyi-zhou/"
+      ]
+    },
+    {
+      "name": "Yu Zhang",
+      "department": "Department of Computer Science",
+      "research_focus": "Vision-Language Models, 3D Computer Vision, Embodied Agents, Efficient/Lightweight Fine-tuning (LoRA - Low-Rank Adaptation)",
+      "email": "YZhang@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yuzhang03.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=9OegmjMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — explicitly states 'open to research collaborations... feel free to drop me an email'",
+      "lab_or_projects": "Next-generatIon Computer vision and Embodied intelligence (NICE) Lab — efficient adaptation techniques such as LoRA and lightweight fine-tuning",
+      "funding": "2026 Idaho NASA EPSCoR Faculty Fellow",
+      "sample_publications": [
+        "Position paper on Space in Vision, Language, and Embodied AI (2025, NeurIPS Workshop)",
+        "Alzheimer's disease classification using 2d convolutional neural networks (2021, ISBI, 61 citations)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Incoming Assistant Professor (starts July 2025); strong industry background as Machine Learning Engineer at Bastian Solutions, a Toyota Automated Logistics company. Tier A ranking is justified by 751 total citations and strong recent venue acceptance.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/yu-zhang/",
+        "https://yuzhang03.github.io/"
+      ]
+    },
+    {
+      "name": "Jun Zhuang",
+      "department": "Department of Computer Science",
+      "research_focus": "Blockchain for LLM Security, Graph Neural Networks + NLP, Data-centric Graph Structure Learning for Text Classification",
+      "email": "junzhuang@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://junzhuang.xyz/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting highly self-motivated Ph.D. students for TRAIL via email application",
+      "lab_or_projects": "Trustworthy and Robust AI Lab (TRAIL)",
+      "funding": "NSF Blockchain REU (BREU) Site (Co-PI / Faculty Mentor)",
+      "sample_publications": [
+        "Blockchain for large language model security and safety: A holistic survey (2024, SIGKDD Explorations)",
+        "Understanding Survey Paper Taxonomy about Large Language Models via Graph Representation Learning (2024, ACL SDP workshop)",
+        "Robust Data-centric Graph Structure Learning for Text Classification (2024, WWW DCAI workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Google Scholar search returned blocks, verified via personal site. Tier A ranking is justified by 280 total citations and publications in SIGKDD and ACL workshops.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/jun-zhuang/",
+        "http://junzhuang.xyz/"
+      ]
+    },
+    {
+      "name": "Francesca Spezzano",
+      "department": "Department of Computer Science",
+      "research_focus": "Social Media Mining, Fake News Detection, Misinformation Mitigation, Natural Language Analysis for Information Credibility",
+      "email": "francescaspezzano@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/francescaspezzano/home",
+      "google_scholar": "https://scholar.google.com/citations?user=u_5TCGoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Undergraduate Data-Driven Security Research (REU - Research Experiences for Undergraduates Site mentor) — detecting bad actors and misinformation",
+      "funding": "NSF CAREER Award (2020) for Misinformation Mitigation; NSA, ARO",
+      "sample_publications": [
+        "Generating Realistic Adversarial User Comment Attacks to Evaluate the Robustness of Fake News Detectors (2026, IEEE Transactions on Computational Social Systems)",
+        "Joint Credibility Estimation of News, User, and Publisher via Role-relational Graph Convolutional Networks (2023, ACM Transactions on the Web)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Heavy focus on applied ML/NLP for analyzing social media and fake news. Tier A ranking justified by prestigious NSF CAREER Award (2020) and top-tier ACM/IEEE journal publications.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/francesca-spezzano/",
+        "https://sites.google.com/view/francescaspezzano/home"
+      ]
+    },
+    {
+      "name": "Edoardo Serra",
+      "department": "Department of Computer Science; Pacific Northwest National Laboratory (Joint)",
+      "research_focus": "LLMs, RAG (Retrieval-Augmented Generation) Systems, Generative AI Robustness, Graph Representation Learning, Applied AI for Cybersecurity",
+      "email": "edoardoserra@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/serraedoardo/edoardo-serra-home-page",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Consulting and research focusing on Generative AI, Large Language Models, and RAG Systems for cybersecurity and decision-making",
+      "funding": "NSF (REU Site co-PI), Idaho Stem Action Center, NSA (co-PI)",
+      "sample_publications": [
+        "Temporal sir-gn: Efficient and effective structural representation learning for temporal graphs (2023, VLDB Endowment)",
+        "Joint Credibility Estimation of News, User, and Publisher via Role-relational Graph Convolutional Networks (2023, ACM Transactions on the Web)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment with PNNL. Co-Director of Computing Ph.D. Program. Borderline — applied domain.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/edoardo-serra/",
+        "https://sites.google.com/site/serraedoardo/"
+      ]
+    },
+    {
+      "name": "Hoda Mehrpouyan",
+      "department": "Department of Computer Science",
+      "research_focus": "CPS (Cyber-Physical Systems) Security, NLP for Privacy Risks, Requirement Analysis",
+      "email": "hodamehrpouyan@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=c4xMhHEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — states 'She has open Master/PhD positions available in her lab. If interested, please email her with your application package.'",
+      "lab_or_projects": "Privacy-preserving techniques lab utilizing ML and NLP to identify privacy risks and prevent unintentional disclosures",
+      "funding": "NSF CAREER Award (2019) from SaTC program; NSF CRII (2016)",
+      "sample_publications": [
+        "Complex Engineered Systems Design Verification Based on Assume-Guarantee Reasoning (2014, Journal of the International Council on Systems Engineering)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain. Featured by NSF in 2024 for integrating NLP/ML for privacy risk analysis in CPS. Tier B ranking based on robust NSF grant history (CAREER, CRII).",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/hoda-mehrpouyan/",
+        "https://www.boisestate.edu/news/2024/10/24/mehrpouyan-featured-in-national-science-foundation-newsletter/"
+      ]
+    },
+    {
+      "name": "Bogdan Dit",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering AI, Source Code Topic Modeling (LDA - Latent Dirichlet Allocation), Traceability Link Recovery via NLP",
+      "email": "bogdandit@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=txY2NHUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "TopicXP: Exploring Topics in Source Code using Latent Dirichlet Allocation (2010, ICSM)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Clinical faculty appointment. Research heavily utilizes NLP for software engineering, but most active publications are from the early 2010s.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/",
+        "https://www.cs.wm.edu/semeru/TopicXP/"
+      ]
+    },
+    {
+      "name": "Amit Jain",
+      "department": "Department of Computer Science",
+      "research_focus": "Election Cybersecurity, Approximate String Matching, Text Retrieval",
+      "email": "ajain@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Detecting Anomalies in Voter Registration Data (2025, Election Law Journal)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Department Chair. Recent work applies NLP concepts (approximate string matching for text retrieval) to voter registration datasets.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/",
+        "https://www.researchgate.net/publication/391485314_Detecting_Anomalies_in_Voter_Registration_Data_2024_ESRA_Issue"
+      ]
+    },
+    {
+      "name": "Elena Sherman",
+      "department": "Department of Computer Science",
+      "research_focus": "Software Engineering, Source Code Textual Content Analysis using NLP",
+      "email": "elenasherman@boisestate.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Deciding Type-Based Partial-Order Constraints for Path-Sensitive Analysis (2015, ACM TOSEM)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Legacy/borderline — verify manually. Involved in ML/NLP for Automating Software Testing workshops, but primary focus is formal methods/SE. Limited recent publications found.",
+      "sources": [
+        "https://www.boisestate.edu/coen-cs/people/faculty/",
+        "https://2022.esec-fse.org/people-index"
+      ]
+    }
+  ]
+}

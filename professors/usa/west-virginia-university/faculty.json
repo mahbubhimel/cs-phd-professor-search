@@ -1,0 +1,141 @@
+{
+  "university": "West Virginia University",
+  "short_name": "WVU",
+  "country": "United States",
+  "domain": "wvu.edu",
+  "us_news_cs_rank": 148,
+  "collected": "2026-06-29",
+  "professor_count": 5,
+  "professors": [
+    {
+      "name": "Anthony Sicilia",
+      "department": "Lane Department of Computer Science and Electrical Engineering",
+      "research_focus": "Natural Language Processing, Human-AI Collaboration, Large Language Models, Conversational AI",
+      "email": "anthony.sicilia@mail.wvu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://anthonysicilia.tech",
+      "google_scholar": "https://scholar.google.com/citations?user=76xxiaMAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": "Amazon Alexa Prize TaskBot Challenge II",
+      "sample_publications": [
+        "An Active Learning Framework for Inclusive Generation by Large Language Models (LLMs) (2025, International Conference on Computational Linguistics - COLING)",
+        "SignAlignLM: Integrating Multimodal Sign Language Processing into Large Language Models (LLMs) (2025, Association for Computational Linguistics - ACL Findings)",
+        "Contextual Automatic Speech Recognition (ASR) Error Handling with Large Language Model (LLM) Augmentation for Goal-Oriented Conversational AI (2025, International Conference on Computational Linguistics - COLING)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined WVU as Assistant Professor in 2025.",
+      "sources": [
+        "https://directory.statler.wvu.edu/faculty-staff-directory/anthony-sicilia",
+        "https://anthonysicilia.tech/"
+      ]
+    },
+    {
+      "name": "Prashnna Gyawali",
+      "department": "Lane Department of Computer Science and Electrical Engineering",
+      "research_focus": "Generative AI, Multimodal AI, Trustworthy ML for Healthcare",
+      "email": "prashnna.gyawali@mail.wvu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://pkgyawali.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively seeking motivated PhD students and research collaborators",
+      "lab_or_projects": "Machine Intelligence Lab (MIL@WVU) — building reliable and trustworthy AI systems",
+      "funding": null,
+      "sample_publications": [
+        "GOTabPFN: From Feature Ordering to Compact Tokenization for Tabular Foundation Models on High-Dimensional Data (2026, International Conference on Machine Learning - ICML)",
+        "FedVG: Gradient-Guided Aggregation for Enhanced Federated Learning (2026, IEEE/CVF Conference on Computer Vision and Pattern Recognition - CVPR Findings)",
+        "BSTabDiff: Block-Subunit Diffusion Priors for High-Dimensional Tabular Data Generation (2026, International Conference on Learning Representations - ICLR Deep Learning for Tabular Data - DeLTa Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://directory.statler.wvu.edu/faculty-staff-directory/prashnna-gyawali",
+        "https://pkgyawali.com/"
+      ]
+    },
+    {
+      "name": "Donald A. Adjeroh",
+      "department": "Lane Department of Computer Science and Electrical Engineering",
+      "research_focus": "Deep learning for tabular data, Generative AI, Large Language Models in healthcare",
+      "email": "Donald.Adjeroh@mail.wvu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://community.wvu.edu/~daadjeroh/projects/aihec/",
+      "google_scholar": "https://scholar.google.com/citations?user=WfzNXGIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "WVU AI+Health Engineering Center (Founding Director)",
+      "funding": "National Science Foundation (NSF) ($3M NSF Research Traineeship - NRT grant: Bridges in Digital Health); National Science Foundation (NSF) 2223793 Emerging Frontiers in Research and Innovation - Brain-Inspired Dynamics and Control (EFRI BRAID)",
+      "sample_publications": [
+        "GOTabPFN: From Feature Ordering to Compact Tokenization for Tabular Foundation Models on High-Dimensional Data (2026, International Conference on Machine Learning - ICML)",
+        "DynaTab: Dynamic Feature Ordering as Neural Rewiring for High-Dimensional Tabular Data (2026, Association for the Advancement of Artificial Intelligence - AAAI)",
+        "ChatGPT in the Age of Generative AI and Large Language Models (LLMs): A Concise Survey (2023, Pre-print/Survey)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Serves as Associate Chair for Computer Science and Graduate Coordinator.",
+      "sources": [
+        "https://online.wvu.edu/staff-directory/donald-adjeroh",
+        "https://openreview.net/profile?id=~Donald_Adjeroh1"
+      ]
+    },
+    {
+      "name": "Vito D'Orazio",
+      "department": "Department of Data Science; Joint appointment in Political Science",
+      "research_focus": "NLP for content analysis, LLMs for conflict forecasting, Militarized disputes",
+      "email": "vito.dorazio@mail.wvu.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=0W2nS7MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Militarized Interstate Dispute project; UTD Event Data project",
+      "funding": "National Science Foundation (NSF) ($555,647 grant)",
+      "sample_publications": [
+        "ConfliBERT: A Pre-trained Language Model for Political Conflict and Violence (2022, North American Chapter of the Association for Computational Linguistics - NAACL)",
+        "Extractive Question Answering for Spanish and Arabic Political Text (2024, International Conference on Social Computing, Behavioral-Cultural Modeling, and Prediction and Behavior Representation in Modeling and Simulation - SBP-BRiMS)",
+        "CoMe-KE: A New Transformers Based Approach for Knowledge Extraction on Conflict and Mediation Domain (2021, Institute of Electrical and Electronics Engineers International Conference on Big Data - IEEE BigData)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Data Science and Political Science. CS-facing Data Science appointment satisfies eligibility.",
+      "sources": [
+        "https://mathanddata.wvu.edu/directory/faculty/vito-d-orazio",
+        "https://politicalscience.wvu.edu/people/directory/vito-d-orazio"
+      ]
+    },
+    {
+      "name": "Onat Gungor",
+      "department": "Lane Department of Computer Science and Electrical Engineering",
+      "research_focus": "Trustworthy AI for Cyber-Physical Systems (CPS), adversarial machine learning, robustness, safe AI systems, foundation models for robotic and embodied AI",
+      "email": "ogungor@ucsd.edu",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting US-based applicants for Fall 2026/2027",
+      "lab_or_projects": "Trustworthy AI for Cyber-Physical Systems Lab",
+      "funding": "Fully funded PhD position including tuition fees and living expenses",
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joining WVU Lane Dept. of Computer Science and Electrical Engineering as a tenure-track Assistant Professor.",
+      "sources": [
+        "https://www.applykite.com/positions/phd-opportunity-in-trustworthy-ai-for-cyber-physical-systems-at-west-virginia-university-fk8ob2obpy"
+      ]
+    }
+  ]
+}

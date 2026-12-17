@@ -1,0 +1,392 @@
+{
+  "university": "University of Sydney",
+  "short_name": "USYD",
+  "country": "Australia",
+  "domain": "sydney.edu.au",
+  "collected": "2026-07-20",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Jonathan K. Kummerfeld",
+      "department": "School of Computer Science",
+      "research_focus": "NLP, human-AI collaboration, dialog systems, LLMs",
+      "email": "jonathan.kummerfeld@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jkk.name/",
+      "google_scholar": "https://scholar.google.com/citations?user=OsoNG9AAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting for next cycle, read applications in late October",
+      "lab_or_projects": "AI agents that communicate; conversational systems",
+      "funding": "ARC DECRA (Australian Research Council Discovery Early Career Researcher Award) fellow (2023-2025), DARPA-funded projects",
+      "sample_publications": [
+        "Learning From Personal Longitudinal Dialog Data (2021, OpenReview/ACL)",
+        "Compositional Demographic Word Embeddings (2020, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.sydney.edu.au/jonathan.kummerfeld",
+        "https://jkk.name/students/recruiting-phd/"
+      ]
+    },
+    {
+      "name": "Josiah Poon",
+      "department": "School of Computer Science",
+      "research_focus": "NLP, machine learning, conversational AI, multimodal document analysis, bias in LLMs",
+      "email": "josiah.poon@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://www.semanticscholar.org/author/Josiah-Poon/2344245045",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Bias in language models; multimodal document analysis",
+      "funding": "Analytical and Clinical Cooperative Laboratory for Integrative Medicine with CUHK",
+      "sample_publications": [
+        "3MVRD: Multimodal Multi-task Multi-teacher Visually-Rich Form Document Understanding (2024, ACL Findings)",
+        "SCO-VIST: Social Interaction Commonsense Knowledge-based Visual Storytelling (2024, EACL)",
+        "Do Text-to-Vis Benchmarks Test Real Use of Visualisations? (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.sydney.edu.au/josiah.poon",
+        "https://aclanthology.org/people/josiah-poon/"
+      ]
+    },
+    {
+      "name": "Katy Ilonka Gero",
+      "department": "School of Computer Science",
+      "research_focus": "HCI (Human-Computer Interaction), creativity, writing technologies, ethics of AI, LLMs for creative writing",
+      "email": "katy.gero@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.katygero.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am recruiting PhD students!' noted on personal site (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "Community language models for and by writers",
+      "funding": "NSF Graduate Research Fellowship, Amazon Research Award (past)",
+      "sample_publications": [
+        "Supporting Sensemaking of Large Language Model Outputs at Scale (2025, CHI (Conference on Human Factors in Computing Systems))",
+        "Social Dynamics of AI Support in Creative Writing (2024, CHI)",
+        "From Planning to Revision: How AI Writing Support at Different Stages Alters Ownership (2026, ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Profile missing from official USYD directory search, but verified via personal site and publications listing USYD affiliation.",
+      "sources": [
+        "https://www.katygero.com/",
+        "https://lil.law.harvard.edu/our-work/creative-writing-llms/"
+      ]
+    },
+    {
+      "name": "Andi Han",
+      "department": "School of Mathematics and Statistics",
+      "research_focus": "Large generative models, diffusion models, LLMs, parameter-efficient pretraining",
+      "email": "andi.han@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://andihan3.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=AKHQHs0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'I am looking for motivated students and interns.' (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "Deep Generative Model in Machine Learning workshop (ICLR (International Conference on Learning Representations) 2026)",
+      "funding": null,
+      "sample_publications": [
+        "Learning Manifold and Itô Dynamics with Branched Neural Rough Differential Equations (2026, ICML (International Conference on Machine Learning))",
+        "Memory-Efficient LLM Pretraining via Minimalist Optimizer Design (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Eligible under Data Science/Math rule due to strong CS/ML publications (ICML, ICLR, NeurIPS).",
+      "sources": [
+        "https://andihan3.github.io/",
+        "https://profiles.sydney.edu.au/andi.han"
+      ]
+    },
+    {
+      "name": "Chang Xu",
+      "department": "Faculty of Engineering",
+      "research_focus": "Machine learning, computer vision, vision foundation models, multimodal learning",
+      "email": "c.xu@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.au/citations?user=r8qN968AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively recruiting with scholarships (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": null,
+      "funding": "ARC Principal Research Fellow",
+      "sample_publications": [
+        "Federated generative prompt learning with vision foundation models (2026, npj Digital Medicine)",
+        "MMFormer: Multi-Modality semi-Supervised vision transformer (2026, Neural Networks)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Department broadly listed as Faculty of Engineering; CS-adjacent.",
+      "sources": [
+        "https://profiles.sydney.edu.au/c.xu"
+      ]
+    },
+    {
+      "name": "Jinman Kim",
+      "department": "School of Computer Science",
+      "research_focus": "Medical image analysis, multi-modal learning, vision-language representations, LLMs for clinical data",
+      "email": "jinman.kim@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://bdavsydney.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/43/2801",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — supervises research-based degrees in AI for clinical coding and medical imaging (General status, not explicitly tied to the August-October 2026 cycle)",
+      "lab_or_projects": "Biomedical Data Analysis and Visualisation (BDAV) Lab; Aligning Large Language Model Reasoning with Clinical Practice",
+      "funding": "ARC mid-career industry fellow",
+      "sample_publications": [
+        "A novel language model for predicting serious adverse event results in clinical trials (2025, arXiv)",
+        "BioALBERT: A Simple and Effective Pre-trained Language Model for Biomedical Named Entity Recognition (2021, IJCNN)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.sydney.edu.au/jinman.kim",
+        "https://bdavsydney.github.io/"
+      ]
+    },
+    {
+      "name": "Luping Zhou",
+      "department": "School of Electrical and Computer Engineering",
+      "research_focus": "Medical image analysis, vision-language models for biomedical applications, automated medical report generation",
+      "email": "luping.zhou@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/lupingzhou",
+      "google_scholar": "https://scholar.google.com/citations?user=SgofT2MAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Digital Health Imaging (DHI) research theme",
+      "funding": "ARC DP, ARC DECRA, Microsoft AI for Accessibility",
+      "sample_publications": [
+        "GPT4Video (ACM MM 2024 Best Paper Nominee)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://profiles.sydney.edu.au/luping.zhou",
+        "https://sites.google.com/view/lupingzhou"
+      ]
+    },
+    {
+      "name": "Weidong Cai",
+      "department": "Faculty of Engineering",
+      "research_focus": "Medical image analysis, computer vision, multimodal learning",
+      "email": "tom.cai@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Confirmed only via profile snippet, publications unverified.",
+      "sources": [
+        "https://profiles.sydney.edu.au/tom.cai"
+      ]
+    },
+    {
+      "name": "Soyeon Caren Han",
+      "department": "School of Computer Science",
+      "research_focus": "NLP, visual-linguistic multi-modal learning, abusive language detection, LLMs",
+      "email": "Caren.Han@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://drcarenhan.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=VH2jVOgAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/24/10567",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AD-NLP (Australia Deep Learning NLP Group)",
+      "funding": "Google Research Award (2024)",
+      "sample_publications": [
+        "EvoTool: Self-Evolving Tool-Use Policy Optimization in LLM Agents (2026, ACL)",
+        "When Perspective Becomes Control: Verifying Role-Conditioned Image Generation (2026)",
+        "Toward Understanding Misalignment in LLM Agents: A Survey (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint/Adjunct appointment — primary appointment appears to be at UniMelb/UWA, but holds honorary Senior Lecturer status and co-leads USYD NLP Group.",
+      "sources": [
+        "https://drcarenhan.github.io/",
+        "https://usydnlpgroup.wordpress.com/"
+      ]
+    },
+    {
+      "name": "Huaming Chen",
+      "department": "School of Electrical and Computer Engineering",
+      "research_focus": "Trustworthy machine learning, software engineering AI, LLMs for code and requirements",
+      "email": "huaming.chen@sydney.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.sydney.edu.au/huaming.chen",
+      "website": "https://huaming-chen.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Look before you leap: An exploratory study of uncertainty measurement for large language models (2024, ICSE)",
+        "Large Language Models Based Fuzzing Techniques: A Survey (2024, arXiv)",
+        "Are LLMs Reliable Code Reviewers? Systematic Overcorrection in Requirement Conformance Judgement (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official USYD email not found on profile. Confirmed via personal site.",
+      "sources": [
+        "https://profiles.sydney.edu.au/huaming.chen",
+        "https://huaming-chen.com/"
+      ]
+    },
+    {
+      "name": "Kalina Yacef",
+      "department": "School of Computer Science",
+      "research_focus": "AI in education, NLP, learning analytics, Explainable AI and LLMs for self-regulated learning",
+      "email": "kalina.yacef@sydney.edu.au",
+      "email_status": "double-check",
+      "email_source_url": "https://profiles.sydney.edu.au/kalina.yacef",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'Research supervision' listed on profile (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "Computer Human Adapted Interaction Research Group",
+      "funding": null,
+      "sample_publications": [
+        "AI Expert Twin: Capturing Expert Cognition for Human-Centred, Practice-Based Learning (2026, arXiv)",
+        "Foundations for Human-AI teaming for self-regulated learning with explainable AI (2023, Computers in Human Behavior)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Official email not found in snippets.",
+      "sources": [
+        "https://profiles.sydney.edu.au/kalina.yacef",
+        "https://arxiv.org/html/2605.01401v1"
+      ]
+    },
+    {
+      "name": "Sarvnaz Karimi",
+      "department": "CSIRO Data61 (University Affiliate)",
+      "research_focus": "NLP, Information Retrieval, Medical NLP, Adverse Drug Event Extraction",
+      "email": "sarvnaz.karimi@csiro.au",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": "https://people.csiro.au/-/media/People-Finder/K/S/Sarvnaz-Karimi",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — currently co-supervises USYD PhD students (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "Language Technology Team at CSIRO Data61",
+      "funding": "Data61",
+      "sample_publications": [
+        "MultiADE: A multi-domain benchmark for adverse drug event extraction (2024, JBI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "CSIRO Data61 researcher who supervises PhD students at USYD. Included per prompt instructions on eligible institutes.",
+      "sources": [
+        "https://people.csiro.au/-/media/People-Finder/K/S/Sarvnaz-Karimi",
+        "https://pubmed.ncbi.nlm.nih.gov/39536999/"
+      ]
+    },
+    {
+      "name": "Imdad Ullah",
+      "department": "School of Computer Science",
+      "research_focus": "Privacy-enhancing technologies, large language models (LLMs), blockchain",
+      "email": "imdad.ullah@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com.au/citations?user=C8p0E9QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Included based on explicit profile mention of LLM research interest.",
+      "sources": [
+        "https://profiles.sydney.edu.au/imdad.ullah"
+      ]
+    },
+    {
+      "name": "Mehala Balamurali",
+      "department": "Australian Centre for Field Robotics (ACFR)",
+      "research_focus": "Machine learning, mathematical modelling, Generative AI and LLMs for mining automation",
+      "email": "mehala.balamurali@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=WMfxHbMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — RTCMA PhD Top-Up Scholarship seeking students with AI/LLM experience (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "RTCMA fully autonomous mine project",
+      "funding": "RTCMA (Rio Tinto Centre for Mine Automation)",
+      "sample_publications": [
+        "A Bayesian method for estimating uncertainty in excavated material (2021, International Journal of Mining, Reclamation and Environment)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Core publications are in mining/robotics, but actively recruiting for LLM/GenAI projects.",
+      "sources": [
+        "https://profiles.sydney.edu.au/mehala.balamurali",
+        "https://scholar.google.com/citations?user=WMfxHbMAAAAJ"
+      ]
+    },
+    {
+      "name": "Shahadat Uddin",
+      "department": "School of Electrical and Computer Engineering, School of Project Management",
+      "research_focus": "Complex networks, health informatics, machine learning fairness, predictive modelling",
+      "email": "shahadat.uddin@sydney.edu.au",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=xB_RiTIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'To apply, please email shahadat.uddin@sydney.edu.au' (General status, not explicitly verified for the August-October 2026 cycle)",
+      "lab_or_projects": "Fair Machine Learning in Predictive Modelling; Centre for Complex Systems",
+      "funding": "NHMRC (National Health and Medical Research Council) Ideas Grant",
+      "sample_publications": [
+        "Fairness-Preserving Implementation of Machine Learning Models (2025, Research Square)",
+        "Integrating machine learning and network analytics to model project cost, time and quality performance (2023, Production Planning & Control)"
+      ],
+      "venue_tier": "B",
+      "activity": "earlier work",
+      "notes": "Joint appointment. Borderline relevance to core NLP/LLM, but surfaced in searches and focuses on ML fairness.",
+      "sources": [
+        "https://profiles.sydney.edu.au/shahadat.uddin",
+        "https://www.researchgate.net/profile/Shahadat-Uddin"
+      ]
+    }
+  ]
+}

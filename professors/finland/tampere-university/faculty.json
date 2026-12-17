@@ -1,0 +1,406 @@
+{
+  "university": "Tampere University",
+  "short_name": "TAU",
+  "country": "Finland",
+  "domain": "tuni.fi",
+  "collected": "2026-07-03",
+  "professor_count": 15,
+  "professors": [
+    {
+      "name": "Pekka Abrahamsson",
+      "department": "Computing Sciences / Software Engineering",
+      "research_focus": "Generative AI, Empirical Software Engineering, LLM agents, Prompt Engineering",
+      "email": "pekka.abrahamsson@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://abrahamsson.in/",
+      "google_scholar": "https://scholar.google.com/citations?user=A-CX3y4AAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/71/5809",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Group is actively expanding and integrating researchers via the 'adopt a researcher' model; currently hosts 50+ researchers.",
+      "lab_or_projects": "GPT-Lab — Research hub focused on software engineering and GenAI, utilizing multi-agent LLM systems and RAG.",
+      "funding": "Business Finland projects (AMaLIA 2023-2025; DAZE 2023-2026; MIXED-FLEET 2024-2026; MAISA 2024; ANSE [€2.5M total]; AI Champion [€20M total consortium]); Academy of Finland (Elected member)",
+      "sample_publications": [
+        "The Ethical Requirements Stack: Operationalizing Adaptive Ethical Requirements with Human-AI Collaboration and GPT-Based LLMs (2026, ICSOB)",
+        "A Context-Aware Multi-agent Approach to Enhancing User Story Management in Agile Software Development (2026, REFSQ)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in LLM integration for Software Engineering; named AI Researcher of the Year 2025 by AI Finland due to his work translating AI into practical business solutions, the rapid expansion of GPT-Lab to 50+ researchers, his 'adopt a researcher' model, and leading the world's first AI-native software engineering method (ANSE).",
+      "sources": [
+        "https://www.tuni.fi/en/people/pekka-abrahamsson",
+        "https://abrahamsson.in/",
+        "https://dblp.org/pid/71/5809"
+      ]
+    },
+    {
+      "name": "Okko Räsänen",
+      "department": "Computing Sciences / Signal Processing",
+      "research_focus": "Language acquisition, speech processing, spoken language models, cognitive modeling, natural language generation",
+      "email": "okko.rasanen@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://users.spa.aalto.fi/orasanen/publications.html",
+      "google_scholar": "https://scholar.google.com/citations?user=iMVBRk0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting for doctoral researchers in human/machine language processing (as seen on ISCApad; historical deadline noted as November 15, 2019, at 23.59 GMT+3; and subsequent internship openings).",
+      "lab_or_projects": "Speech and Cognition Research Group — Focuses on speech technologies and early language development using computational models.",
+      "funding": "Research Council of Finland (Academy Research Fellow); Kone Foundation (L-SCALE project)",
+      "sample_publications": [
+        "A pipeline for stochastic and controlled generation of realistic language input for simulating infant language acquisition (2025, Behav Res Methods)",
+        "BabySLM: language-acquisition-friendly benchmark of self-supervised spoken language models (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Strong focus on cognitive science and computational linguistics/speech.",
+      "sources": [
+        "https://www.tuni.fi/en/people/okko-rasanen",
+        "https://scholar.google.com/citations?user=iMVBRk0AAAAJ"
+      ]
+    },
+    {
+      "name": "Annamaria Mesaros",
+      "department": "Computing Sciences",
+      "research_focus": "Machine Listening, audio captioning, language-based audio retrieval, acoustic scene classification",
+      "email": "annamaria.mesaros@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.tuni.fi/annamaria.mesaros/",
+      "google_scholar": "https://scholar.google.com/citations?user=tOvdEZIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Lab page explicitly states 'I am recruiting one postdoc and two PhD researchers'.",
+      "lab_or_projects": "Machine Listening Group — Research on automated audio captioning and language-based audio retrieval.",
+      "funding": "Academy of Finland (Research Fellow - Teaching Machines to Listen); Jane and Aatos Erkko Foundation",
+      "sample_publications": [
+        "A decade of DCASE: Achievements, practices, evaluations and future challenges (2025, ICASSP)",
+        "Online incremental learning for audio classification using a pretrained audio model (2025, arXiv)",
+        "Diversity and Bias in Audio Captioning Datasets (2021, DCASE Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Crucial figure in the DCASE community bridging audio analysis and natural language processing (audio captioning).",
+      "sources": [
+        "https://www.tuni.fi/en/people/annamaria-mesaros",
+        "https://homepages.tuni.fi/annamaria.mesaros/"
+      ]
+    },
+    {
+      "name": "Tuomas Virtanen",
+      "department": "Computing Sciences / Signal Processing",
+      "research_focus": "Machine listening, audio captioning, sound source separation, computational soundscape analysis",
+      "email": "tuomas.virtanen@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.tuni.fi/tuomas.virtanen/",
+      "google_scholar": "https://scholar.google.com/citations?user=hRjwVoMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Audio Research Group — Focuses on content analysis of audio, including zero-shot learning and audio captioning.",
+      "funding": "ERC Starting Grant (legacy); Academy of Finland",
+      "sample_publications": [
+        "A decade of DCASE: Achievements, practices, evaluations and future challenges (2025, ICASSP)",
+        "Audio-Visual Scene Classification: Analysis of DCASE 2021 Challenge Submissions (2021, DCASE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Heavily involved in multimodal tasks combining audio and NLP via audio captioning.",
+      "sources": [
+        "https://www.tuni.fi/fi/ihmiset/tuomas-virtanen",
+        "https://homepages.tuni.fi/tuomas.virtanen/"
+      ]
+    },
+    {
+      "name": "Joni-Kristian Kämäräinen",
+      "department": "Computing Sciences / Signal Processing",
+      "research_focus": "Robot vision, Multimodal object tracking, Vision-Language tracking, Deep learning",
+      "email": "joni.kamarainen@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://webpages.tuni.fi/vision/public_pages/JoniKamarainen/",
+      "google_scholar": "https://scholar.google.com/citations?user=r6Y4nacAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/k/JoniKristianKamarainen",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Vision Group — Focuses on computer vision, machine learning, and multimodal processing.",
+      "funding": null,
+      "sample_publications": [
+        "RGBD Object Tracking: An In-depth Review (2022, arXiv)",
+        "Difference Predictive Coding for Training Spiking Neural Networks (2026, OpenReview)",
+        "State-Conditioned Adversarial Subgoal Generation (2023, AAAI)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile ('joni.kamarainen ät tuni.fi'). Actively publishes in Vision-Language and Multimodal tracking.",
+      "sources": [
+        "https://webpages.tuni.fi/vision/public_pages/JoniKamarainen/",
+        "https://openreview.net/profile?id=~Joni-kristian_Kamarainen1"
+      ]
+    },
+    {
+      "name": "Alexandros Iosifidis",
+      "department": "Computing Sciences",
+      "research_focus": "Machine Learning, Computational Intelligence, Large Language Models for Text Analysis, Multimodal processing",
+      "email": "alexandros.iosifidis@tuni.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.tuni.fi/en/people/alexandros-iosifidis",
+      "website": "https://sites.google.com/view/iosifidis",
+      "google_scholar": "https://scholar.google.com/citations?user=KjsL0KEAAAAJ",
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/01/9539",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Intelligence group (CoIn) — Machine learning and deep learning applications spanning vision, finance, and text.",
+      "funding": "Foundation PS Professorship; Horizon Europe (HEU) projects: OPERA (€1.66M TAU share / €14.35M total), Efficient Foundation Model Inference (€400k TAU share / €7.98M total); Past/AU grants: MARVEL (€334,610 AU share / €5.99M total), PANDORA (€464,481 AU share / €8.99M total), TOAST (€905,364 AU share / €2.74M total). Other: Villum Synergy (2.99M DKK), Independent Research Fund Denmark (6.19M DKK), Nordforsk NUEI (4.99M NOK), Industriens Fond (4.56M DKK). Academy of Finland Postdoctoral Research Fellowship (2016).",
+      "sample_publications": [
+        "Are LLM-based methods good enough for detecting unfair terms of service? (2024, arXiv)",
+        "LOBERT: Generative AI Foundation Model for Limit Order Book Messages (2025, arXiv)",
+        "Text-to-image synthesis method evaluation based on visual patterns (2020, ICASSP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Recently returned to Tampere University (as of April 2025) under a new AI Professorship.",
+      "sources": [
+        "https://www.tuni.fi/en/tau/news-and-events/award-winning-professor-alexandros-iosifidis-returns-tampere",
+        "https://sites.google.com/view/iosifidis"
+      ]
+    },
+    {
+      "name": "Jyrki Nummenmaa",
+      "department": "Computing Sciences",
+      "research_focus": "Natural Language Processing, Text Mining, Question Answering, Political Text Analysis",
+      "email": "jyrki.nummenmaa@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.tuni.fi/fi/ihmiset/jyrki-nummenmaa",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Tampere NLP Group (Leader) — Employs rule-based, ML, and RAG approaches for QA and narrative analysis.",
+      "funding": "Strategic Research Council (DECA consortium)",
+      "sample_publications": [
+        "A Dataset Generation Method for Bias Evaluation in Retrieval-Augmented Generation (2026)",
+        "Computational Recognition of Narratives (2024, Narrative Inquiry)",
+        "Fair Neighbor Embedding (2023, ICML)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Leads the core TAU NLP Group. Actively developing bias evaluation techniques for LLMs/RAG.",
+      "sources": [
+        "https://www.tuni.fi/fi/ihmiset/jyrki-nummenmaa",
+        "https://www.tuni.fi/en/tau/research/tampere-natural-language-processing-nlp-group"
+      ]
+    },
+    {
+      "name": "Roel Pieters",
+      "department": "Automation Technology and Mechanical Engineering",
+      "research_focus": "Cognitive robotics, human-robot collaboration, language-conditioned control using LLMs/VLMs",
+      "email": "roel.pieters@tuni.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.tuni.fi/en/people/roel-pieters",
+      "website": "https://www.tuni.fi/en/people/roel-pieters",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively supervises graduate and doctoral students exploring LLMs integrated with robotics.",
+      "lab_or_projects": "Cognitive Robotics research group — Equips robots with AI skills including LLM-based natural language interaction.",
+      "funding": "HEU SustAInLivWork (€30M total budget, €14.6M from Horizon Europe, €2,468,287 CoE member budget); HEU JARVIS (€10,338,223.75 total budget, Grant 101135708).",
+      "sample_publications": [
+        "A Conversational Framework for Human-Robot Collaborative Manipulation with Distributed Generative AI models (2026)",
+        "LMPVC and Policy Bank: Adaptive voice control for industrial robots with code generating LLMs and reusable Pythonic policies (2025, arXiv)",
+        "Human-robot collaborative visual inspection with Large Language Models (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Department is CS-adjacent (Robotics/Automation) heavily publishing in applied AI/LLMs. Official email could not be definitively verified from sources.",
+      "sources": [
+        "https://www.tuni.fi/en/people/roel-pieters",
+        "https://www.tuni.fi/en/tau/news-and-events/professor-roel-pieters-wants-humans-and-robots-be-better-partners"
+      ]
+    },
+    {
+      "name": "Markku Turunen",
+      "department": "Computing Sciences / Interactive Technology",
+      "research_focus": "Spoken dialogue systems, Human-Computer Interaction, Pervasive interaction, Multimodal interaction",
+      "email": "markku.turunen@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.markkuturunen.fi/",
+      "google_scholar": "https://scholar.google.fi/citations?user=i8m5Nh8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Listed as currently supervising 12 active Ph.D. students.",
+      "lab_or_projects": "Pervasive Interaction research group (Leader)",
+      "funding": "Business Finland; Academy of Finland (Digital Language Typology)",
+      "sample_publications": [
+        "Jaspis - a framework for multilingual adaptive speech applications",
+        "Subjective evaluation of spoken dialogue systems using SER VQUAL method"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly cited in spoken dialog systems and natural language technology.",
+      "sources": [
+        "https://scholar.google.fi/citations?user=i8m5Nh8AAAAJ",
+        "https://www.markkuturunen.fi/work/"
+      ]
+    },
+    {
+      "name": "Konstantinos (Kostas) Stefanidis",
+      "department": "Computing Sciences",
+      "research_focus": "Fairness-aware AI, Recommender Systems, Data Integration, Information Retrieval",
+      "email": "konstantinos.stefanidis@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.tuni.fi/konstantinos.stefanidis/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/76/3486",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Profile states he actively supervises multiple PhD students.",
+      "lab_or_projects": "Data Science Laboratory / Recommender Systems group — Researching bias and fairness in data-driven AI systems and RAG.",
+      "funding": "Research Council of Finland (ALTER project)",
+      "sample_publications": [
+        "A Dataset Generation Method for Bias Evaluation in Retrieval-Augmented Generation (2026)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Email de-obfuscated from personal profile. Strongly focuses on the intersection of data management and fair AI/LLMs.",
+      "sources": [
+        "https://homepages.tuni.fi/konstantinos.stefanidis/",
+        "https://www.tuni.fi/en/people/konstantinos-stefanidis"
+      ]
+    },
+    {
+      "name": "Frank Emmert-Streib",
+      "department": "Faculty of Medicine and Health Technology",
+      "research_focus": "Text mining electronic health records, clinical NLP, predictive modeling, digital twins",
+      "email": "frank.emmert-streib@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.bio-complexity.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/99/3214",
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervises a team including 3 PhD students.",
+      "lab_or_projects": "Predictive Society and AI (PSAI) Lab — Interdisciplinary AI group working on text mining and NLP for medical data.",
+      "funding": null,
+      "sample_publications": [
+        "Evaluation of Question Answering Systems: Complexity of Judging a Natural Language (2025, ACM Computing Surveys)",
+        "Threshold-Learned CNN for Multi-Label Text Classification of Electronic Health Records (2023, IEEE Access)",
+        "A data-centric review of deep transfer learning with applications to text data (2022, Inf. Sci.)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment handling CS methodologies (NLP/Text Mining) applied to Biomedicine.",
+      "sources": [
+        "https://www.tuni.fi/en/people/frank-emmert-streib",
+        "http://www.bio-complexity.com/"
+      ]
+    },
+    {
+      "name": "Juho Hamari",
+      "department": "Computing Sciences",
+      "research_focus": "Gamification, AI-assisted learning, LLMs in education, Context-aware companion robots",
+      "email": "juho.hamari@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Research Centre of Gameful Realities (Head)",
+      "funding": "Academy of Finland Center of Excellence in Game Culture Studies",
+      "sample_publications": [
+        "AwaR(e)obot: Towards Designing and Generating Context-Aware Companion Robot Behavior Using LLMs (2026, ICSR+AI)",
+        "AI-Assisted Learning with ChatGPT and Large Language Models: Implications for Higher Education (2023)",
+        "Academic Writing with GPT-3.5 (ChatGPT) (2023, Mindtrek)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied LLM domain regarding technology in education and human-computer interactions.",
+      "sources": [
+        "https://researchportal.tuni.fi/en/persons/juho-hamari/",
+        "https://researchportal.tuni.fi/en/publications/ai-assisted-learning-with-chatgpt-and-large-language-models-impli/"
+      ]
+    },
+    {
+      "name": "Jaakko Peltonen",
+      "department": "Computing Sciences",
+      "research_focus": "Text Mining, Exploratory Search, Machine Learning, Narrative recognition",
+      "email": "jaakko.peltonen@tuni.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://homepages.tuni.fi/jaakko.peltonen/",
+      "google_scholar": "https://scholar.google.com/citations?user=WFYU6DkAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising multiple doctoral students.",
+      "lab_or_projects": "Statistical Machine Learning and Exploratory Data Analysis (SMiLE) group (Leader); member of Tampere NLP group.",
+      "funding": "Academy of Finland Centre of Excellence in Game Culture Studies",
+      "sample_publications": [
+        "Computational Recognition of Narratives (2024, Narrative Inquiry)",
+        "Fair Neighbor Embedding (2023, ICML)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with Jyrki Nummenmaa on text mining and data analysis tasks.",
+      "sources": [
+        "https://www.tuni.fi/fi/ihmiset/jaakko-peltonen",
+        "https://homepages.tuni.fi/jaakko.peltonen/"
+      ]
+    },
+    {
+      "name": "Mark van Gils",
+      "department": "Faculty of Medicine and Health Technology",
+      "research_focus": "Decision support for health, Trustworthy AI, Clinical NLP for unstructured notes",
+      "email": "mark.vangils@vtt.fi",
+      "email_status": "double-check",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Decision Support for Health group (Leader)",
+      "funding": null,
+      "sample_publications": [
+        "Trustworthy Federated Machine Learning in Healthcare: A Sociotechnical and Risk-Based Evaluation Using the Z-Inspection® Method (2026)",
+        "Design and Application of a Generic Clinical Decision Support System for Multiscale Data"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Joint appointment/VTT cross-affiliation. Applied ML/NLP in medicine.",
+      "sources": [
+        "https://researchportal.tuni.fi/en/persons/mark-van-gils/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450525/"
+      ]
+    },
+    {
+      "name": "Mary Nurminen",
+      "department": "Faculty of Information Technology and Communication Sciences / Language Studies",
+      "research_focus": "Machine Translation, LLMs in digital communication, AI translation literacy",
+      "email": "mary.nurminen@tuni.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.tuni.fi/en/people/mary-nurminen",
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Moviko (Multilingual Communication and Translation Studies)",
+      "funding": null,
+      "sample_publications": [
+        "Investigating the Influence of Context in the Use and Reception of Raw Machine Translation (2021, PhD thesis)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "University Lecturer actively teaching Machine Translation technologies. Works primarily in Translation Studies (computational adjacent).",
+      "sources": [
+        "https://www.tuni.fi/en/tau/news-and-events/ai-translation-requires-ai-literacy-mary-nurminen-shares-her-tips-ai-assisted",
+        "https://opiskelijanopas.tuni.fi/en/tampere-university/curriculum/course-units/otm-89f8b81b-ee76-44ee-8369-41cb48e1186f?year=2025"
+      ]
+    }
+  ]
+}

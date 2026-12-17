@@ -1,0 +1,385 @@
+{
+  "university": "University of Rochester",
+  "short_name": "URochester",
+  "country": "United States",
+  "domain": "rochester.edu",
+  "us_news_cs_rank": 54,
+  "collected": "2026-06-28",
+  "professor_count": 14,
+  "professors": [
+    {
+      "name": "Hangfeng He",
+      "department": "Department of Computer Science; Goergen Institute for Data Science and Artificial Intelligence",
+      "research_focus": "Natural Language Processing, Large Language Models (LLM), reasoning in LLMs, interpreting deep neural networks, LLM-as-a-judge, uncertainty quantification",
+      "email": "hangfeng.he@rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hornhehhf.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=BbpI6QoAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Analyzing Uncertainty of LLM-as-a-Judge: Interval Evaluations with Conformal Prediction (2025, EMNLP)",
+        "SocREval: Large Language Models with the Socratic Method for Reference-Free Reasoning Evaluation (2024, NAACL)",
+        "Rethinking with Retrieval: Faithful Large Language Model Inference (2023, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Primary in CS, affiliated with Goergen Institute. Strong recent publications explicitly focused on LLM reasoning and evaluation.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/hangfeng_he/index.html",
+        "https://hornhehhf.github.io/"
+      ]
+    },
+    {
+      "name": "Chenliang Xu",
+      "department": "Department of Computer Science; Goergen Institute for Data Science and Artificial Intelligence",
+      "research_focus": "Vision-Language Models (VLM), Video Understanding, Multimodal AI, Audio-Visual Learning, Text-to-Video generation",
+      "email": "chenliang.xu@rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cliangxu.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=54HfyDIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — states \"Prospective Students: Please apply to the URCS PhD program and mention my name in your personal statement\".",
+      "lab_or_projects": null,
+      "funding": "DARPA MILLY grant ($5,913,977); ARPA-H AI-powered mobile clinics grant ($25M); NIH R01EY034562; NSF 2202124; NNSA NA0004078. Also supported by DOE, Meta, and Sony.",
+      "sample_publications": [
+        "Caption Anything in Video: Fine-grained Object-centric Captioning via Spatiotemporal Multimodal Prompting (2026, AAAI)",
+        "Video-LMM Post-Training: A Deep Dive into Video Reasoning with Large Multimodal Models (2025, arXiv)",
+        "TDMM-LM: Bridging Facial Understanding and Animation via Language Models (2024, CVPR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "High profile VLM researcher. Directly working on Large Multimodal Models and video reasoning.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/xu_chenliang/index.html",
+        "https://cliangxu.github.io/"
+      ]
+    },
+    {
+      "name": "Jiebo Luo",
+      "department": "Department of Computer Science",
+      "research_focus": "Computer Vision, Multimodal AI, Natural Language Processing, Computational Social Science, Vision-Language Models",
+      "email": "jluo@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rochester.edu/u/jluo/",
+      "google_scholar": "https://scholar.google.com/citations?user=E12onj8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "SoMeLVLM: A Large Vision Language Model for Social Media Processing (2024, ACL Findings)",
+        "MMCOMPOSITION: Revisiting the Compositionality of Pre-trained Vision-Language Models (2024, TMLR)",
+        "Improving Pretrained Language Model Fine-Tuning With Noise Stability Regularization (2023, TNNLS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly cited researcher; recent work explicitly models LLM/VLM integration for social media.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/luo_jiebo/index.html",
+        "https://aclanthology.org/2024.findings-acl.140/"
+      ]
+    },
+    {
+      "name": "Christopher Kanan",
+      "department": "Department of Computer Science; Department of Brain and Cognitive Sciences",
+      "research_focus": "Deep Learning, Continual Learning, Vision-Language Models, Visual Question Answering (VQA), Medical Computer Vision",
+      "email": "ckanan@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://chriskanan.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"If interested in joining my lab as a PhD student, please click here.\"",
+      "lab_or_projects": null,
+      "funding": "NSF CAREER award: Brain-inspired Methods for Continual Learning of Large-scale Vision and Language Tasks (2022-2026) — $549,988",
+      "sample_publications": [
+        "Improving Multimodal Large Language Models Using Continual Learning (2026, PMLR/CoLLAs)",
+        "Revisiting Multi-Modal LLM Evaluation (2024, CVPRW)",
+        "BloomVQA: Assessing Hierarchical Multi-modal Comprehension (2020, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment. Heavily invested in making MLLMs robust against catastrophic forgetting.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/kanan_chris/index.html",
+        "https://chriskanan.com/"
+      ]
+    },
+    {
+      "name": "Ehsan Hoque",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI, Human-Computer Interaction, Affective Computing, Large Language Models for Clinical and Social Skills",
+      "email": "mehoque@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://hoques.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Rochester Human-Computer Interaction (ROC HCI) Lab — Co-director",
+      "funding": "NSF CAREER Award (2018), Google exploreCSR grant",
+      "sample_publications": [
+        "Large Language Model-Based Patient Simulation to Foster Communication Skills in Health Care Professionals: User-Centered Development and Usability Study (2026, JMIR Preprint)",
+        "How LLMs Fail to Support Fact-Checking (2025, IDeaS)",
+        "Replicating Human Motivated Reasoning Studies with LLMs (2026, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active applications of LLMs to behavioral modeling, conversation simulation, and fact-checking.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/hoque_m.ehsan/index.html",
+        "https://hoques.com/"
+      ]
+    },
+    {
+      "name": "Daniel Gildea",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Processing, Machine Translation, Semantic Parsing, Text Generation",
+      "email": "gildea@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rochester.edu/u/gildea/",
+      "google_scholar": "https://scholar.google.com/citations?user=AAJjmoIAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Hierarchical Context Tagging for Utterance Rewriting (2022, AAAI)",
+        "Rewarding Semantic Similarity under Optimized Alignments for AMR-to-Text Generation (2022, ACL)",
+        "Sequence-to-sequence AMR Parsing with Ancestor Information (2022, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core NLP focus, working extensively in AMR parsing and sequence-to-sequence text generation.",
+      "sources": [
+        "https://www.cs.rochester.edu/u/gildea/",
+        "https://www.cs.rochester.edu/people/faculty/gildea_daniel/index.html"
+      ]
+    },
+    {
+      "name": "Aaron Steven White",
+      "department": "Department of Linguistics; Department of Computer Science",
+      "research_focus": "Computational Semantics, Semantic Parsing, Information Extraction, Lexical Semantics, NLP",
+      "email": "aaron.white@rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://aaronstevenwhite.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=R-ZVWNEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Formal and Computational Semantics Lab (FACTS.lab) — Director",
+      "funding": null,
+      "sample_publications": [
+        "Decomposing and Recomposing Event Structure (2022, TACL)",
+        "Joint Universal Syntactic and Semantic Parsing (2021, TACL)",
+        "On Event Individuation for Document-Level Information Extraction (2023, EMNLP Findings)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Linguistics and CS. Directs the Center for Language Sciences. Highly active in computational semantics.",
+      "sources": [
+        "https://aaronstevenwhite.io/",
+        "https://www.sas.rochester.edu/lin/people/faculty/index.html"
+      ]
+    },
+    {
+      "name": "C.M. Downey",
+      "department": "Department of Linguistics; Data Science",
+      "research_focus": "Natural Language Processing (NLP), Low-Resource NLP, Multilingual NLP, Computational Linguistics",
+      "email": "c.m.downey@rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cmdowney.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=IlnDTccAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "UR Under-Resourced NLP Lab",
+      "funding": "Empire AI Beta Allocation (2025) — Rapid Adaptation of ASR Models in Data-Scarce Scenarios",
+      "sample_publications": [
+        "Linguistically Informed Evaluation of Multilingual ASR for African Languages (2026, AfricaNLP)",
+        "Targeted Multilingual Adaptation for Low-resource Language Families (2024, EMNLP Findings)",
+        "Embedding Structure Matters: Comparing Methods to Adapt Multilingual Vocabularies to New Languages (2023, MRL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined UR in 2024 as Assistant Professor. Strong focus on multilingual and low-resource NLP.",
+      "sources": [
+        "https://cmdowney.io/",
+        "https://www.sas.rochester.edu/lin/people/faculty/downey-christopher/index.html"
+      ]
+    },
+    {
+      "name": "Zhen Bai",
+      "department": "Department of Computer Science",
+      "research_focus": "Human-Computer Interaction, Educational Technology, AI Literacy, Generative AI for Education, Tangible User Interfaces",
+      "email": "zbai@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zhenbai.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=E12onj8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"For prospective students interested in PhD research opportunities, please find details here.\"",
+      "lab_or_projects": "inter.play lab and ROCHCI group — Assistant Professor and Co-Director",
+      "funding": "NSF CAREER Award, Google Inclusion Research Award",
+      "sample_publications": [
+        "AGen: Personalized Analogy Generation through Large Language Model (2025, AIED)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Applied domain: exploring LLM usage for science/analogy generation and AI demystification for children.",
+      "sources": [
+        "https://zhenbai.io/",
+        "https://www.cs.rochester.edu/people/faculty/bai-zhen/index.html"
+      ]
+    },
+    {
+      "name": "Gourab Ghoshal",
+      "department": "Department of Physics and Astronomy; Department of Computer Science",
+      "research_focus": "Computational Social Science, Complex Systems, Network Science, LLMs for Fact-Checking",
+      "email": "gghoshal@pas.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Replicating Human Motivated Reasoning Studies with LLMs (2026, arXiv)",
+        "How LLMs Fail to Support Fact-Checking (2025, IDeaS)",
+        "An Empirical Analysis of LLMs for Countering Misinformation (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS. Strong recent publications integrating LLMs with computational social science to evaluate misinformation.",
+      "sources": [
+        "https://sicss.io/2025/rochester/people",
+        "https://www.cs.rochester.edu/people/faculty/index.html"
+      ]
+    },
+    {
+      "name": "Mujdat Cetin",
+      "department": "Department of Electrical and Computer Engineering; Department of Computer Science",
+      "research_focus": "Data Science, Signal Processing, Brain-Computer Interfaces (BCI), Neural Tokenizers mapped to LLMs",
+      "email": "mujdat.cetin@rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://labsites.rochester.edu/sdis/mcetin/people/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Signal, Data, and Imaging Science Lab (SDIS)",
+      "funding": null,
+      "sample_publications": [
+        "Large-scale multi-channel autoregressive pre-training (2025, arXiv)",
+        "The First Brain-Computer Interface Utilizing a Turkish Language Model (2013, IEEE)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Director of Goergen Institute. Very active in using LLMs and NLP techniques in physiological signals (EEG/BCI).",
+      "sources": [
+        "https://www.hajim.rochester.edu/ece/people/faculty/cetin_mujdat/",
+        "https://arxiv.org/html/2409.00101v3"
+      ]
+    },
+    {
+      "name": "Cantay Caliskan",
+      "department": "Goergen Institute for Data Science and Artificial Intelligence",
+      "research_focus": "Computational Social Science, Generative AI, Natural Language Processing, Network Analysis",
+      "email": "cantay.caliskan@rochester.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.hajim.rochester.edu/dsc/people/faculty/caliskan-cantay/index.html",
+      "website": "https://www.cantaycaliskan.net/",
+      "google_scholar": "https://scholar.google.com/citations?user=fUkrPC8AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I want to do research with Cantay!\" listed on website",
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Using Generative AI to Calculate Party Positions: A Comparison of Human Experts and Large Language Models (2025, Journal of Political Institutions and Political Economy)",
+        "Stochastic Gradient Descent-based Inference for Dynamic Network Models with Attractors (2025, Journal of Computational and Graphical Statistics)",
+        "Disentangling positive and negative partisanship in social media interactions using a coevolving latent space network with attractors model (2023, Journal of the Royal Statistical Society Series A)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Associate Professor of Instruction; explicit stated interest in Generative AI and NLP for policy insights.",
+      "sources": [
+        "https://www.cantaycaliskan.net/",
+        "https://www.hajim.rochester.edu/dsc/people/faculty/caliskan-cantay/index.html"
+      ]
+    },
+    {
+      "name": "Lenhart K. Schubert",
+      "department": "Department of Computer Science",
+      "research_focus": "Language and dialogue, Semantic Parsing, Knowledge representation and inference, Schema learning, LLMs for knowledge mining",
+      "email": "schubert@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rochester.edu/~schubert/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Large language models as a tool for mining object knowledge (2025, JOWO)",
+        "Language models benefit from preparation with elicited knowledge (2024, arXiv)",
+        "Logical story representations via FrameNet + semantic parsing (2022, NAACL Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Professor Emeritus (retired 2021/2024) but still publishing actively in 2024/2025 on LLMs and reasoning.",
+      "sources": [
+        "https://www.cs.rochester.edu/~schubert/",
+        "https://www.cs.rochester.edu/people/faculty/schubert_lenhart/index.html"
+      ]
+    },
+    {
+      "name": "James F. Allen",
+      "department": "Department of Computer Science",
+      "research_focus": "Natural Language Understanding, Discourse, Knowledge representation, Conversational Agents, Dialogue Systems",
+      "email": "james@cs.rochester.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.rochester.edu/~james/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "PLOW: A collaborative task learning agent (2007, AAAI)",
+        "Linking Semantic and Knowledge Representation in a Multi-Domain Dialogue System (2007, Logic and Computation)"
+      ],
+      "venue_tier": "A",
+      "activity": "earlier work",
+      "notes": "Professor Emeritus (retired 2021). Highly influential legacy researcher in NLP, dialogue systems, and temporal logic.",
+      "sources": [
+        "https://www.cs.rochester.edu/people/faculty/allen_james/index.html",
+        "https://www.aclweb.org/portal/content/james-f-allen-retirement-celebration-mini-symposium"
+      ]
+    }
+  ]
+}

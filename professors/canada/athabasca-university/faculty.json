@@ -1,0 +1,296 @@
+{
+  "university": "Athabasca University",
+  "short_name": "AU",
+  "country": "Canada",
+  "domain": "athabascau.ca",
+  "collected": "2026-07-03",
+  "professor_count": 11,
+  "professors": [
+    {
+      "name": "Maiga Chang",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Natural language processing, chatbots for learning, authorship forensics for AI-generated text, generative AI in education",
+      "email": "maigac@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://maiga.athabascau.ca",
+      "google_scholar": "https://scholar.google.ca/citations?user=89P8c_0AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Actively recruiting students for NSERC USRA research projects related to LLMs and NLP. Prospective PhD applicants should contact him ahead of the December 2026/January 2027 deadlines for the Fall 2027 admission cycle.",
+      "lab_or_projects": "VIP Research Group — Exploring AI and NLP-based summary generation, ChatbotLLM, and Note Takers App with GenAI",
+      "funding": "NSERC USRA (Undergraduate Student Research Awards) on Large Language Models and AI text generation",
+      "sample_publications": [
+        "Written by Human or ChatGPT - Authorship Forensics in the Era of Generative AI (2025, ICIET)",
+        "A Generative Artificial Intelligence Empowered Chatbot: System Usability and Student Teachers' Experience (2024, ITS)",
+        "Ask4Summary: A Summary Generation Moodle Plugin Using Natural Language Processing Techniques (2022, ICCE)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "IEEE Computer Society Distinguished Visitor (2023-2025); authored over 240 publications with 1,367 citations; developed specific LLM applications including Ask4Summary and Note Takers App v1.0.6.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/maiga-chang.html",
+        "https://maiga.athabascau.ca/",
+        "https://pure.athabascau.ca/en/persons/maiga-chang/"
+      ]
+    },
+    {
+      "name": "Fuhua (Oscar) Lin",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Educational Knowledge Graphs via LLMs, LLM-powered adaptive practicing systems, AI in education, intelligent software agents",
+      "email": "oscarl@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://oscar.athabascau.ca",
+      "google_scholar": "https://scholar.google.com/citations?user=iFIeZpAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Co-supervising PhD theses and supervising Master's students in information systems. Contact ahead of the December 2026/January 2027 application deadlines for Fall 2027 entry.",
+      "lab_or_projects": "Intelligent Educational Systems group — Immersive and intelligent educational environments powered by AI",
+      "funding": "NSERC Discovery Grants, NSERC Engage grants, CFI (Canada Foundation for Innovation) Leaders Opportunity Fund",
+      "sample_publications": [
+        "Educational knowledge graph creation and augmentation via LLMs (2024, ITS)",
+        "An LLM-Powered Adaptive Practicing System (2023, AIED)",
+        "Generative AI's Role in Computer Science Classrooms: A Rapid Mapping Review (2026, Washington DC Conf on Education)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Chair of School of Computing and Information Systems; utilizes GPT-4 for course modeling and Educational Knowledge Graph (EduKG) construction.",
+      "sources": [
+        "https://adapt.athabascau.ca/wp/project-associates-2/fuhua-oscar-lin/",
+        "https://pure.athabascau.ca/en/persons/fuhua-lin/"
+      ]
+    },
+    {
+      "name": "Dunwei (Grant) Wen",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Statistical language processing, deep learning algorithms for NLP, text analytics, automated question-answering systems",
+      "email": "dunweiw@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=7R83KqgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Explicitly states supervising graduate students in AI, machine learning, and natural language processing. Candidates should reach out before the December 2026/January 2027 deadlines for Fall 2027.",
+      "lab_or_projects": "Deep learning methods for interpreting semantic information in natural language text and sequential data",
+      "funding": "NSERC of Canada, RIG (Research Incentive Grant) of Athabasca University",
+      "sample_publications": [
+        "Automated Grading of Discussion Posts in Online Courses (2025, IEEE Smart World Congress)",
+        "Instructor-Aided Asynchronous Question Answering System for Online Education and Distance Learning (2012, IRRODL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Chair of the School of Computing and Information Systems; actively teaches Statistical Language Processing for Text Analytics.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/dunwei-grant-wen.html",
+        "https://pure.athabascau.ca/en/persons/dunwei-wen/"
+      ]
+    },
+    {
+      "name": "Sabine Graf",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Personalizing education with AI, using large language models (LLMs) to generate personalized exam questions and automated feedback",
+      "email": "sabineg@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising students and actively recruiting research assistants for LLM and generative AI projects. Contact before the December 2026/January 2027 deadlines for Fall 2027 entry.",
+      "lab_or_projects": "The Future of Learning — Developing self-correcting architectures and RAG for language models in education",
+      "funding": "NSERC USRA (Undergraduate Student Research Awards) on language models and generative AI",
+      "sample_publications": [
+        "Language model for generating meaningful, engaging, and pedagogically sound questions (2026, working paper/project)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Current research is heavily aligned with LLMs (RAG, self-correcting architectures, personalized feedback).",
+      "sources": [
+        "https://www.athabascau.ca/news/research-and-innovation/education-and-technology/ai-research-sabine-graf.html",
+        "https://www.athabascau.ca/science-and-technology/research-and-projects/research-opportunity/the-future-of-learning.html"
+      ]
+    },
+    {
+      "name": "Xiaokun Zhang",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Retrieval-Augmented Generation (RAG), Chatbots, Generative AI tools, Educational Knowledge Graphs via LLMs",
+      "email": "xiaokunz@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "AI Chatbots in Education: Challenges and Opportunities (2025, Information)",
+        "Enhancing Project-Based Learning with a GenAI Tool Based on Retrieval: Augmented Generation and Knowledge Graphs (2024)",
+        "Educational Knowledge Graph Creation and Augmentation via LLMs (2024, ITS)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Highly active in the intersection of LLMs, RAG, and education technology.",
+      "sources": [
+        "https://pure.athabascau.ca/en/persons/xiaokun-zhang/",
+        "https://www.athabascau.ca/science-and-technology/our-people/xiaokun-zhang.html"
+      ]
+    },
+    {
+      "name": "Jason Bernard",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Educational technology, using language models for automated question generation and answering, grammatical inference",
+      "email": "jason.bernard@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=R-CGF4QAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Notes explicitly welcoming students interested in interpretable AI models, grammars, and adaptive educational systems. Target contact before December 2026/January 2027 for Fall 2027 admissions.",
+      "lab_or_projects": "Automated question generation using language models (collaborative project with McMaster University)",
+      "funding": "NSERC Postdoctoral Fellowship, CGS-D (Canada Graduate Scholarships-Doctoral) (past awards)",
+      "sample_publications": [
+        "Automated grading of anatomical objective structured practical examinations using decision trees: An artificial intelligence approach (2024, Anatomical Sciences Education)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works closely with Dr. Sabine Graf on LLM projects for educational feedback.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/jason-bernard.html",
+        "https://pure.athabascau.ca/en/persons/jason-bernard/"
+      ]
+    },
+    {
+      "name": "M. Ali Akber Dewan",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Educational data mining, NLP for low-resource languages, text classification, multimodal affective computing, student engagement detection",
+      "email": "adewan@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Supervising graduate students to build educational dashboards and text analytics tools. Contact before the December 2026/January 2027 deadlines for Fall 2027 entry.",
+      "lab_or_projects": "AI-Based Student Engagement Detection combining textual analysis of written submissions and multimodal computer vision",
+      "funding": "NSERC Discovery Grant (2020-2026), Alberta Innovates Advance Program Grant",
+      "sample_publications": [
+        "AFuNet: an attention-based fusion network to classify texts in a resource-constrained language (2025, ACL/EMNLP related concepts)",
+        "AVaTER: A Multimodal Approach of Recognizing Emotion using Cross-modal Attention Technique (2024)",
+        "Score_IsAll_You_Need at BLP-2023 (Bangla Language Processing) Task 1: A Hierarchical Classification Approach to Detect Violence Inciting Text using Transformers (2023, BLP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Focuses on multimodal NLP utilizing specific Transformer architectures such as Bangla BERT, GAN-BERT, and MuRIL BERT for emotion classification and hate speech detection.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/ali-dewan.html",
+        "https://pure.athabascau.ca/en/persons/ali-dewan/"
+      ]
+    },
+    {
+      "name": "Qing (Ching) Tan",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Sentiment analysis using deep learning, NLP for maritime case law, location-based AI technologies",
+      "email": "qingt@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Telepresence robotics and legal NLP sentiment analysis frameworks",
+      "funding": null,
+      "sample_publications": [
+        "Sentiment analysis of Canadian maritime case law: a sentiment case law and deep learning approach (2024, Arab J Sci Eng)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Works in applied domains (Legal NLP) leveraging deep neural networks including CNN + LSTM (Convolutional Neural Network + Long Short-Term Memory) architectures for text sentiment analysis.",
+      "sources": [
+        "https://pure.athabascau.ca/en/persons/qing-tan/",
+        "https://www.researchgate.net/publication/381289314_Sentiment_analysis_of_Canadian_maritime_case_law_a_sentiment_case_law_and_deep_learning_approach"
+      ]
+    },
+    {
+      "name": "Vivekanandan S. Kumar (Vive Kumar)",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Automated Essay Scoring, Deep Learning, Anthropomorphic Pedagogical Agents, Causal Modelling",
+      "email": "vive@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://vivek.athabascau.ca/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Development of Anthropomorphic Pedagogical Agents",
+      "funding": "NSERC Discovery Grant on Anthropomorphic Pedagogical Agents, SSHRC, CFI",
+      "sample_publications": [
+        "Cognification in Learning, Teaching, and Training (2022, Canadian Journal of Learning and Technology)",
+        "Automated Essay Scoring and the Deep Learning Black Box: How Are Rubric Scores Determined? (2021, IJAIED)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Research frequently intersects NLP via text analytics and automated essay scoring.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/vive-kumar.html",
+        "https://loop.frontiersin.org/people/1610981/overview"
+      ]
+    },
+    {
+      "name": "Jon Dron",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "Social computing, educational Generative AI research, learning technologies",
+      "email": "jond@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://jondron.ca",
+      "google_scholar": "https://scholar.google.com/citations?user=iE7eHXcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "Venturing into the Unknown: Critical Insights into Grey Areas and Pioneering Future Directions in Educational Generative AI Research (2025, TechTrends)",
+        "Teaching Crowds: Learning & Social Media (2014, Book)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline — applied domain. Research applies GenAI conceptually to online learning rather than core model architecture/engineering.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/jon-dron.html",
+        "https://jondron.ca/about-me/short-biographies/"
+      ]
+    },
+    {
+      "name": "Stella George",
+      "department": "School of Computing and Information Systems",
+      "research_focus": "AI Ethics, societal impact of AI, emotional alignment in artificially intelligent agents",
+      "email": "stellag@athabascau.ca",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=GCpgEdMAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": null,
+      "funding": null,
+      "sample_publications": [
+        "From sex and therapy bots to virtual assistants and tutors: how emotional should artificially intelligent agents be?"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Legacy/Borderline — verify manually. Works on AI ethics and human-computer interactions regarding emotional AI agents; NLP usage is incidental.",
+      "sources": [
+        "https://www.athabascau.ca/science-and-technology/our-people/stella-george.html"
+      ]
+    }
+  ]
+}

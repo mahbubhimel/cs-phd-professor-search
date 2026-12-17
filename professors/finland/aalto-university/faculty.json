@@ -1,0 +1,441 @@
+{
+  "university": "Aalto University",
+  "short_name": "Aalto",
+  "country": "Finland",
+  "domain": "aalto.fi",
+  "collected": "2026-07-03",
+  "professor_count": 16,
+  "professors": [
+    {
+      "name": "Pekka Marttinen",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models, Reinforcement Learning, Probabilistic Machine Learning, Health AI, applied to real-world constraints such as uncertainty quantification in medical diagnoses using clinical records.",
+      "email": "pekka.marttinen@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.ics.aalto.fi/~pemartti/",
+      "google_scholar": "https://scholar.google.com/citations?user=id47-5cAAAAJ&hl=fi",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Head of Macadamia major, actively supervises multiple PhD researchers",
+      "lab_or_projects": "Machine Learning for Health (Aalto-ML4H) / FCAI - Focuses on developing probabilistic ML and LLM methodologies tailored for robust and interpretable healthcare applications.",
+      "funding": "Research Council of Finland (FCAI Coordinating Professor)",
+      "sample_publications": [
+        "Generating Code World Models with Large Language Models Guided by Monte Carlo Tree Search (2024, NeurIPS)",
+        "Kernel Language Entropy: Fine-grained Uncertainty Quantification for LLMs from Semantic Similarities (2024, NeurIPS)",
+        "Learn2Reg 2024: New Benchmark Datasets Driving Progress on New Challenges (2025, The Journal of Machine Learning for Biomedical Imaging)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/pekka-marttinen",
+        "https://users.ics.aalto.fi/~pemartti/"
+      ]
+    },
+    {
+      "name": "Francesco Croce",
+      "department": "Department of Computer Science",
+      "research_focus": "Multimodal foundation models, Vision-Language Models, Adversarial robustness, Jailbreaks, addressing real-world constraints such as securing computer use agents from malicious prompt injections.",
+      "email": "francesco.croce@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://fra31.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=laq9cq0AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"I'm recruiting PhD students through the ELLIS PhD Program\"",
+      "lab_or_projects": "ELLIS Institute Finland PI - Focuses on evaluating and enhancing the adversarial robustness and alignment of large vision-language models.",
+      "funding": "ELLIS Institute Finland",
+      "sample_publications": [
+        "Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models (2024, ECCV)",
+        "Long Is More for Alignment: A Simple but Tough-to-Beat Baseline for Instruction Fine-Tuning (2024, ICML)",
+        "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents (2025, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/francesco-croce",
+        "https://fra31.github.io/"
+      ]
+    },
+    {
+      "name": "Haoye Tian",
+      "department": "Department of Computer Science",
+      "research_focus": "LLM for Software Engineering, Automated Program Repair, Code generation, addressing real-world constraints such as applying LLM-based repair safely to enterprise codebases without leaking proprietary data in federated environments.",
+      "email": "haoye.tian@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://haoyetiancoder.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=HalPbbEAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"seeking highly motivated PhD candidate to join my group\"",
+      "lab_or_projects": "AI & Software Engineering Research Group - Focuses on the intersection of AI and software maintenance, specializing in code representation learning and automated vulnerability patching.",
+      "funding": null,
+      "sample_publications": [
+        "When Fine-Tuning LLMs Meets Data Privacy: An Empirical Study of Federated Learning in LLM-Based Program Repair (2025, ACM TOSEM)",
+        "Unlocking LLM Repair Capabilities in Low-Resource Programming Languages Through Cross-Language Translation and Multi-Agent Refinement (2025, Preprint/ArXiv)",
+        "Less Is More: Failing Test Generation with Large Language Models (2026, ACL)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/haoye-tian",
+        "https://haoyetiancoder.github.io/"
+      ]
+    },
+    {
+      "name": "Azade Farshad",
+      "department": "Department of Computer Science",
+      "research_focus": "Deep Generative Models, Diffusion Models, Medical VQA (Visual Question Answering) and Vision-Language AI, grounding research in real-world clinical constraints such as synthesizing variable multimodal MRI scans when original modality data is missing.",
+      "email": "azade.farshad@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=VKZtH1MAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"focused on hiring PhD students and postdocs with strengths in both general and medical applications of AI\"",
+      "lab_or_projects": "ELLIS Institute Finland PI - Focuses on generative models, semantic scene modeling, and graph learning for advancing healthcare and medical imaging applications.",
+      "funding": "ELLIS Institute Finland",
+      "sample_publications": [
+        "Conformable Convolution for Topologically Constrained Learning of Complex Anatomical Structures (2026, AAAI)",
+        "HieraSurg: Hierarchy-Aware Diffusion Model for Surgical Video Generation (2025, MICCAI (Medical Image Computing and Computer Assisted Intervention))",
+        "Physics-Informed Latent Diffusion for Multimodal Brain MRI Synthesis (2025, MICCAI Workshops)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/azade-farshad",
+        "https://www.ellisinstitute.fi/meet-our-new-pis-azade-farshad-advances-ai-for-medical-applications"
+      ]
+    },
+    {
+      "name": "Bo Zhao",
+      "department": "Department of Computer Science",
+      "research_focus": "Data management for ML pipelines, RAG/GraphRAG (Retrieval-Augmented Generation / Graph Retrieval-Augmented Generation) under latency budgets, Distributed LLM training, solving real-world infrastructure constraints such as reducing intermediate state memory bottlenecks during shared sequential pattern matching.",
+      "email": "bo.zhao@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://zbjob.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"recruiting PhD students and postdoctoral researchers in data management systems, ML systems\"",
+      "lab_or_projects": "AI & Data-Intensive Systems Group (ADIS) - Focuses on co-designing software stack layers to improve the scalability, performance, and energy efficiency of data-intensive machine learning systems.",
+      "funding": "LUMI AI Factory project, FCAI, HIIT",
+      "sample_publications": [
+        "BAT: Efficient Generative Recommender Serving with Bipartite Attention (2026, ASPLOS)",
+        "Sharp : Shared State Reduction for Efficient Matching of Sequential Patterns (2026, VLDB)",
+        "EARL: Efficient Agentic RL Post-Training for LLMs under Dynamic Context Lengths (2025, SOSP Workshops)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/bo-zhao",
+        "https://zbjob.github.io/"
+      ]
+    },
+    {
+      "name": "Ville Kyrki",
+      "department": "Department of Electrical Engineering and Automation",
+      "research_focus": "Vision-Language-Action (VLA) models, LLMs for trajectory prediction, Robotics with natural language, addressing real-world constraints such as allowing robotic systems to reliably manipulate visually indistinguishable duplicate objects via complex linguistic commands.",
+      "email": "ville.kyrki@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": "https://dblp.org/pid/07/2806",
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Intelligent Robotics research group - Focuses on bridging computer vision, natural language understanding, and robotic control for embodied AI and manipulation tasks.",
+      "funding": "FCAI",
+      "sample_publications": [
+        "IA-VLA: Input Augmentation for Vision-Language-Action models in settings with semantically complex tasks (2025, Preprint/ArXiv)",
+        "Exploring Large Language Models for Trajectory Prediction: A Technical Perspective (2024, Preprint/ArXiv)",
+        "QuASH: Using Natural-Language Heuristics to Query Visual-Language Robotic Maps (2025, Preprint/ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/ville-kyrki",
+        "https://dblp.org/pid/07/2806"
+      ]
+    },
+    {
+      "name": "Juho Leinonen",
+      "department": "Department of Computer Science",
+      "research_focus": "Generative AI in education, LLMs for computing education, automated hints and program repair via LLMs, solving real-world pedagogical constraints like ensuring AI-generated coding hints adapt dynamically to a novice student's specific reading level and context.",
+      "email": "juho.2.leinonen@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://juholeinonen.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=mRn2oboAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — \"Now, as an assistant professor, I can expand the group\"",
+      "lab_or_projects": "Large Language Models for Computing Education - Focuses on analyzing the pedagogical impact and optimizing the generation of LLM-based feedback and tutoring tools for programming novices.",
+      "funding": "Research Council of Finland (Academy Research Fellow)",
+      "sample_publications": [
+        "Howzat? Appealing to Expert Judgement for Evaluating Human and AI Next-Step Hints for Novice Programmers (2025, Preprint/ArXiv)",
+        "Evaluating LLM-generated Worked Examples in an Introductory Programming Course (2024, ACE)",
+        "Next Steps for Next-step Hints: Lessons Learned from Teacher Evaluations of Automatic Programming Hints (2021, Educational Data Mining Conference)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/juho-leinonen",
+        "https://juholeinonen.com/"
+      ]
+    },
+    {
+      "name": "Arno Solin",
+      "department": "Department of Computer Science",
+      "research_focus": "Language model priors for causal discovery, scalable inference, LLM integrations, tackling real-world probabilistic constraints such as using noisy LMs to extract causal graphs when expert knowledge is scarce and observational data arrives in incomplete batches.",
+      "email": "arno.solin@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Director of AI-DOC recruiting round",
+      "lab_or_projects": "Finnish Doctoral Program Network in Artificial Intelligence (AI-DOC) Director - Focuses on uncertainty quantification, robustness, and developing scalable probabilistic inference methods for deep learning.",
+      "funding": "FCAI Coordinating Professor",
+      "sample_publications": [
+        "Sequential Causal Discovery with Noisy Language Model Priors (2026, TMLR)",
+        "Differentially Private Continual Learning using Pre-Trained Models (2024, ICLR)",
+        "DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick (2025, Preprint/ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/arno-solin",
+        "https://arxiv.org/pdf/2506.16234"
+      ]
+    },
+    {
+      "name": "Mikko Kurimo",
+      "department": "Department of Information and Communications Engineering",
+      "research_focus": "Automatic speech recognition, NLP, spoken language modeling, multilingual processing, addressing real-world accessibility constraints such as developing robust speech rating and training systems for children with speech sound disorders using self-supervised models.",
+      "email": "mikko.kurimo@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://users.ics.aalto.fi/mikkok/",
+      "google_scholar": "https://scholar.google.com/citations?user=y8QeCBoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "AaltoASR - Focuses on deep learning methods for automatic speech recognition and unsupervised subword language modeling for morphologically complex and low-resource languages.",
+      "funding": "Tekes, EU H2020",
+      "sample_publications": [
+        "Self-Supervised App-Based Speech Training for Children With Speech Sound Disorder—A Single-Case Experimental Design Study (2026, International Journal of Language & Communication Disorders)",
+        "A study on the layer-wise transferability of self-supervised learning features for children's speech processing tasks (2026, Speech Communication)",
+        "Autoencoder Based Optimized SSL Representations: Complexity Minimization and Improved Dysarthric ASR (2026, NCC)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/mikko-kurimo",
+        "https://users.ics.aalto.fi/mikkok/"
+      ]
+    },
+    {
+      "name": "Christian Guckelsberger",
+      "department": "Department of Computer Science",
+      "research_focus": "Creative AI, GenAI in games, LLM-based program search and content generation, addressing real-world deployment constraints like integrating generative AI into the professional game development pipeline while managing computational intrinsic motivation.",
+      "email": "christian.guckelsberger@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://gaigresearch.github.io/members/Christian-Guckelsberger",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Autotelic Interaction Research (AIR) group - Focuses on computational creativity, analyzing how AI can autonomously generate content and interact with players based on intrinsic motivation.",
+      "funding": "FCAI",
+      "sample_publications": [
+        "Making the Making Visible: How Process Evidence and Individual Differences Affect People's Creativity Judgments of Text-to-Image Generative AI (2024, CHI PLAY)",
+        "Generative AI in Game Development: A Qualitative Research Synthesis (2026, CHI (Conference on Human Factors in Computing Systems))",
+        "LLM-based Program Search for Games (2024, Dagstuhl Reports)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.aalto.fi/en/people/christian-guckelsberger",
+        "https://research.aalto.fi/en/persons/christian-guckelsberger/"
+      ]
+    },
+    {
+      "name": "Eric Malmi",
+      "department": "Department of Computer Science",
+      "research_focus": "Large Language Models, AI in social sciences and humanities, solving real-world archival constraints such as using collective entity resolution methods to computationally infer large-scale historical family trees from fragmented population records.",
+      "email": "eric.malmi@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ELLIS Institute Finland - Focuses on the intersection of natural language understanding, graph algorithms, and entity resolution for computational social science.",
+      "funding": "ELLIS Institute Finland",
+      "sample_publications": [
+        "AncestryAI: A Tool for Exploring Computationally Inferred Family Trees (2017, WWW)",
+        "Automatic prediction of discourse connectives (2018, LREC)",
+        "Effects of Research Paper Promotion via ArXiv and X (2025, ICWSM)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint industry appointment — Adjunct Professor at Aalto (1 day/week) and DeepMind (4 days/week). Operational constraint: Because he is an adjunct (1 day/week), he generally cannot serve as the sole primary PhD supervisor at Aalto University and would require a full-time Aalto faculty co-supervisor for a PhD applicant.",
+      "sources": [
+        "https://www.ellisinstitute.fi/meet-our-new-faculty-eric-malmi"
+      ]
+    },
+    {
+      "name": "Nitin Sawhney",
+      "department": "Department of Computer Science",
+      "research_focus": "Conversational AI, Voice Interaction, AI and Society, crisis narratives NLP, addressing real-world civic constraints such as leveraging computational analytics to detect hate speech and bot-driven misinformation during public health crises.",
+      "email": "nitin.sawhney@aalto.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://arxiv.org/html/2403.11786v1",
+      "website": "https://nitinsawhney.org/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "CRAI-CIS (CRitical AI and Crisis Interrogatives) - Focuses on societally-engaged research applying responsible AI, HCI, and computational social science to analyze crisis discourses and democratize algorithmic services.",
+      "funding": "Research Council of Finland, Kone Foundation",
+      "sample_publications": [
+        "From Prejudice to Marginalization: Tracing the Forms of Online Hate Speech Targeting LGBTQ+ and Muslim Communities (2025, New Media and Society)",
+        "Unveiling the Veiled Threat: The Impact of Bots on COVID-19 Health Communication (2024, Social Science Computer Review)",
+        "Setting the misinformation agenda: Modeling COVID-19 narratives in Twitter communities (2024, New Media & Society)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://nitinsawhney.org/",
+        "https://aiforgood.itu.int/speaker/nitin-sawhney/"
+      ]
+    },
+    {
+      "name": "Juhi Kulshrestha",
+      "department": "Department of Computer Science",
+      "research_focus": "Computational Social Science, NLP for bias/misinformation, ChatGPT users analysis, addressing real-world societal constraints like identifying and quantifying the digital divide in generative AI adoption through web-tracking data.",
+      "email": "juhi.kulshrestha@aalto.fi",
+      "email_status": "double-check",
+      "email_source_url": "https://www.aalto.fi/en/people/juhi-kulshrestha",
+      "website": "https://www.juhikulshrestha.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Social Science & Algorithmic Audits - Focuses on leveraging large-scale digital trace data to investigate algorithmic bias, online political discourse, and platform accountability.",
+      "funding": null,
+      "sample_publications": [
+        "Characteristics of ChatGPT users from Germany: Implications for the digital divide from web tracking data (2025, PLoS ONE)",
+        "Opting out of generative AI: a behavioral experiment examining the role of education in Perplexity AI avoidance (2026, Telematics and Informatics)",
+        "Sleep During the COVID-19 Pandemic: Longitudinal Observational Study Combining Multisensor Data With Questionnaires (2024, JMIR Mhealth Uhealth)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.aalto.fi/en/people/juhi-kulshrestha",
+        "https://www.juhikulshrestha.com/"
+      ]
+    },
+    {
+      "name": "Robin Welsch",
+      "department": "Department of Computer Science",
+      "research_focus": "Human interaction with GenAI, AI ghostwriter effect, Text-to-Image evaluations, solving real-world psychological constraints such as quantifying how user memory and metacognition are distorted when relying on AI for content creation.",
+      "email": "robin.welsch@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=EYAMLKYAAAAJ&hl=de",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Engineering Psychology group - Focuses on understanding the psychological impacts of human-computer interaction, specifically user expectations, trust, and cognitive effects of engaging with AI and AR/VR systems.",
+      "funding": null,
+      "sample_publications": [
+        "The AI Memory Gap: Users Misremember What They Created With AI or Without (2024, CHI PLAY)",
+        "Making the Making Visible: How Process Evidence and Individual Differences Affect People's Creativity Judgments of Text-to-Image Generative AI (2024, CHI PLAY)",
+        "I Feel My Abs: Exploring Non-standing VR Locomotion (2023, CHI PLAY)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.aalto.fi/en/people/robin-welsch",
+        "https://research.aalto.fi/en/persons/robin-welsch/"
+      ]
+    },
+    {
+      "name": "Janne Lindqvist",
+      "department": "Department of Computer Science",
+      "research_focus": "HCI (Human-Computer Interaction), Mining Game Reviews using Large Language Models, Usable Security, addressing real-world usability constraints like adapting complex security and privacy protocols so they do not induce information overload in typical users.",
+      "email": "janne.lindqvist@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Helsinki-Aalto Institute for Cybersecurity (HAIC) - Focuses on human-computer interaction, usable security and privacy, and applying system modeling to social psychology and online behavior.",
+      "funding": "HAIC Director",
+      "sample_publications": [
+        "Personal Information Practices and Technologies Predict Information Overload Indirectly Through Affects (2026, ACM TOCHI)",
+        "Channel Switching and Adaptive Behaviors in Multichannel Communication (2025, PACM HCI)",
+        "Temporal Bayesian Network Modeling Approach to Evaluating the Emotional Cascade Model of Borderline Personality Disorder (2020, Personality Disorders)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — applied domain",
+      "sources": [
+        "https://www.aalto.fi/en/people/janne-lindqvist",
+        "https://research.aalto.fi/en/persons/janne-lindqvist/"
+      ]
+    },
+    {
+      "name": "Tom Bäckström",
+      "department": "Department of Information and Communications Engineering",
+      "research_focus": "Privacy in Speech and Language Processing, voice anonymisation, addressing real-world security constraints such as preventing identity disclosure through similarity rankings when processing highly sensitive biometric voice databases.",
+      "email": "tom.backstrom@aalto.fi",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Speech Interaction Technology - Focuses on ethically sustainable and privacy-preserving speech communications technology, including the design and modeling of secure speech interfaces.",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating voice anonymisation using similarity rank disclosure (2026, Odyssey)",
+        "Beyond User-centric: Modelling Privacy and Fairness Effects of Speech Interfaces on Community- and Society-Levels (2025, Symposium on Security and Privacy in Speech Communication)",
+        "Privacy Disclosure of Similarity Rank in Speech and Language Processing (2025, Preprint/ArXiv)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": "Borderline — primarily speech processing, but touches NLP privacy",
+      "sources": [
+        "https://www.aalto.fi/en/people/tom-backstrom",
+        "https://research.aalto.fi/en/persons/tom-b%C3%A4ckstr%C3%B6m/"
+      ]
+    }
+  ]
+}

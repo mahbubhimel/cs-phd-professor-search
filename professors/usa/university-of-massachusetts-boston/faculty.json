@@ -1,0 +1,324 @@
+{
+  "university": "University of Massachusetts, Boston",
+  "short_name": "UMass Boston",
+  "country": "United States",
+  "domain": "umb.edu",
+  "us_news_cs_rank": 133,
+  "collected": "2026-06-29",
+  "professor_count": 12,
+  "professors": [
+    {
+      "name": "Shichao Pei",
+      "department": "Computer Science",
+      "research_focus": "Foundation models, LLM (Large Language Model) agents, AI (Artificial Intelligence) safety, collaborative continual learning, data-efficient ML (Machine Learning)",
+      "email": "Shichao.Pei@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://scpei.github.io/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Fully funded Ph.D. students (2026 Spring); Remote interns.",
+      "lab_or_projects": "E2B for Research program (AI agent support); Smart Connections: Building a Friend Recommendation AI",
+      "funding": "Google Gemini Academic Program Award (Jan 2026); Open Philanthropy (Aug 2025); NAIRR Pilot Award (June 2025); NSF CRII (June 2025)",
+      "sample_publications": [
+        "Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways (2026, ACM Internet Measurement Conference)",
+        "Collaborative Continual Learning (2025, ICLR)",
+        "Foundation Multi-Step Models (2024, AAAI / EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://scpei.github.io/",
+        "https://www.umb.edu/directory/shichaopei/"
+      ]
+    },
+    {
+      "name": "Xiaohui Liang",
+      "department": "Computer Science",
+      "research_focus": "Clinical NLP (Natural Language Processing), dementia detection via voice and LLMs, privacy in OVLMs (Online Vision-Language Models)",
+      "email": "Xiaohui.Liang@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.faculty.umb.edu/xiaohui.liang/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — looking for self-motivated PhD students interested in voice analysis, data mining, deep learning.",
+      "lab_or_projects": "Mobile Computing and Privacy (MobCP) Lab",
+      "funding": "NIH NIA R01-AG067416 (Exploiting Voice Assistant Systems for Early Detection of Cognitive Decline, $711,692 UMB share)",
+      "sample_publications": [
+        "Adversarial Text Generation using Large Language Models for Dementia Detection (2024, EMNLP)",
+        "Assessing Privacy Preservation and Utility in Online Vision-Language Models (2026, Preprint)",
+        "Focus Directions Make Your Language Models Pay More Attention to Relevant Contexts (2026, ICLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Email de-obfuscated from profile (Xiaohui.Liang~at~umb.edu)",
+      "sources": [
+        "https://www.faculty.umb.edu/xiaohui.liang/",
+        "https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Funda Durupinar Babur",
+      "department": "Computer Science",
+      "research_focus": "Conversational agents, multi-modal personality expression, LLM-driven embodied virtual humans",
+      "email": "Funda.DurupinarBabur@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/site/fdurupinar/home",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Anthropomorphic AI toolkit for interacting with embodied IVAs with LLM foundations",
+      "funding": null,
+      "sample_publications": [
+        "Using LLMs to Animate Interactive Story Characters with Emotions and Personality (2024, IEEE)",
+        "A Conversational Agent Framework with Multi-modal Personality Expression (2021, ACM Transactions on Graphics)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/site/fdurupinar/home",
+        "https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Daniel Haehn",
+      "department": "Computer Science",
+      "research_focus": "Multimodal LLMs, graphical perception, visualization, computer vision and language",
+      "email": "daniel.haehn@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://danielhaehn.com/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Evaluating Graphical Perception with Llama 3.2b vision models",
+      "funding": null,
+      "sample_publications": [
+        "Evaluate 'Graphical Perception' with Multimodal Large Language Models (2025, IEEE PacificVis)",
+        "ChartAssisstant: A universal chart multimodal language model via chart-to-table pre-training and multitask instruction tuning (2024, ACL Findings)",
+        "Adversarial Text Generation using Large Language Models for Dementia Detection (2024, EMNLP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://danielhaehn.com/CV.pdf",
+        "https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Ozgun Babur",
+      "department": "Computer Science",
+      "research_focus": "BioNLP (Biomedical Natural Language Processing), pathway extraction, automated machine reading, computational biology",
+      "email": "Ozgun.Babur@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://sites.google.com/view/ozgunbabur",
+      "google_scholar": "https://scholar.google.com/citations?user=s7Kx6H8AAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Looking for PhD students. Please see this page for information.",
+      "lab_or_projects": "Bob with Bioagents, CLARE system (human-machine dialogue systems for biocuration)",
+      "funding": "DARPA Communicating with Computers (CwC) program",
+      "sample_publications": [
+        "Biofactoid: NLP tools for capturing biological knowledge (2021, eLife)",
+        "Large-scale automated machine reading discovers new cancer driving mechanisms (2018, Database)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://sites.google.com/view/ozgunbabur",
+        "https://scholar.google.com/citations?user=s7Kx6H8AAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Ping Chen",
+      "department": "Engineering",
+      "research_focus": "Natural Language Processing, LLM-based Question Answering, R-RAG (Reference answer and rubric based Retrieval-Augmented Generation) for automatic grading",
+      "email": "Ping.Chen@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://www.cs.umb.edu/~pchen",
+      "google_scholar": "https://scholar.google.com/citations?user=sVuVLNoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Artificial Intelligence Lab (Director)",
+      "funding": null,
+      "sample_publications": [
+        "Reference answer and rubric based retrieval augmented generation (R-RAG) approach (2025, arXiv)",
+        "A Lexical Knowledge Representation Model for Natural Language Understanding (2025, J. HEP)"
+      ],
+      "venue_tier": "B",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.umb.edu/~pchen/",
+        "https://www.umb.edu/directory/pingchen/"
+      ]
+    },
+    {
+      "name": "Wei Ding",
+      "department": "Computer Science",
+      "research_focus": "Computational semantics, NLP, Applied AI",
+      "email": "wei.ding@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.umb.edu/~ding/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Paul English Applied AI Institute (Executive Director)",
+      "funding": "NSF, NIH, NASA, DOE (historical/ongoing)",
+      "sample_publications": [
+        "Reference answer and rubric based retrieval augmented generation (R-RAG) approach (2025, arXiv)",
+        "A Lexical Knowledge Representation Model for Natural Language Understanding (2025, J. HEP)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://www.cs.umb.edu/~ding/resume/CV.pdf",
+        "https://en.wikipedia.org/wiki/Wei_Ding"
+      ]
+    },
+    {
+      "name": "Tarikul Islam Papon",
+      "department": "Computer Science",
+      "research_focus": "Data systems for LLMs, agentic workflows, KV (Key-Value) cache footprint optimization for LLM inference",
+      "email": "T.Papon@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": "https://scholar.google.com/citations?user=dwKLrWIAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Prediction-guided scheduling frameworks for standalone LLM inference and API-augmented (Application Programming Interface-augmented) LLMs",
+      "funding": null,
+      "sample_publications": [
+        "MCTuner: Spatial Decomposition-Enhanced Database Tuning via LLM-Guided Exploration (2026, SIGMOD)",
+        "Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective (2026, SIGMOD)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": null,
+      "sources": [
+        "https://scholar.google.com/citations?user=dwKLrWIAAAAJ&hl=en",
+        "https://www.umb.edu/directory/?keywords=Chia+Po+Cheng&page=3"
+      ]
+    },
+    {
+      "name": "Stephen Chang",
+      "department": "Computer Science",
+      "research_focus": "Software Engineering AI, CodeGen models, evaluating code generation with NLP metrics",
+      "email": "Stephen.Chang@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Code generation model evaluation (test-to-code problem)",
+      "funding": null,
+      "sample_publications": [
+        "Evaluating Large Language Models on code clone detection (2024, ICCQ)",
+        "Comparative analysis of code generation model performance with evaluation using common NLP metrics (2023, ICCQ)"
+      ],
+      "venue_tier": null,
+      "activity": "related field",
+      "notes": "Borderline - applied domain",
+      "sources": [
+        "https://www.iccq.ru/2023.html",
+        "https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/"
+      ]
+    },
+    {
+      "name": "Yinxin Wan",
+      "department": "Computer Science",
+      "research_focus": "LLM API (Application Programming Interface) security, behavioral consistency of commercial LLM gateways, Smart Home Agents",
+      "email": "Yinxin.Wan@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.cs.umb.edu/~ywan/",
+      "google_scholar": "https://scholar.google.com.py/citations?user=7JufleoAAAAJ&hl=en",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "GateScope measurement framework for commercial LLM gateways",
+      "funding": "Co-PI Weymouth Government ($99,996)",
+      "sample_publications": [
+        "Behavioral Consistency and Transparency Analysis on Large Language Model API Gateways (2026, ACM IMC)",
+        "DomusMind: A Benchmark for Evaluating Lifelong Smart Home Agents Under Drift (2026, ICLR Workshop)"
+      ],
+      "venue_tier": "A",
+      "activity": "related field",
+      "notes": "Borderline - applied domain. Email de-obfuscated from profile.",
+      "sources": [
+        "https://www.cs.umb.edu/~ywan/",
+        "https://scholar.google.com.py/citations?user=7JufleoAAAAJ&hl=en"
+      ]
+    },
+    {
+      "name": "Kenneth Fletcher",
+      "department": "Computer Science",
+      "research_focus": "Recommender systems utilizing Knowledge Graphs and NLP/Transformer architectures",
+      "email": "Kenneth.Fletcher@umb.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": null,
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "ELECTRA-KG for sequence classification in recommender systems",
+      "funding": null,
+      "sample_publications": [
+        "A Hybrid Transformer-Knowledge Graph-Based Recommender System (2024, PhD thesis of supervisee Benjamin Kwapong)"
+      ],
+      "venue_tier": "B",
+      "activity": "related field",
+      "notes": "Borderline - applied domain",
+      "sources": [
+        "https://scholarworks.umb.edu/doctoral_dissertations/712/",
+        "https://www.umb.edu/science-mathematics/academic-departments/computer-science/faculty-staff/"
+      ]
+    },
+    {
+      "name": "George Mikros",
+      "department": "Applied Linguistics",
+      "research_focus": "Computational stylistics, forensic linguistics, explainable AI in readability analysis",
+      "email": "Georgios.Mikros@umb.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://www.umb.edu/directory/georgiosmikros/",
+      "website": "http://users.uoa.gr/~gmikros/",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": null,
+      "lab_or_projects": "Computational Stylistics Lab",
+      "funding": null,
+      "sample_publications": [
+        "Automatic Text Readability Analysis Towards Explainable AI models in Applied Linguistics (2021)"
+      ],
+      "venue_tier": null,
+      "activity": "active",
+      "notes": "Joint appointment / Adjunct status at UMass Boston (Primary appointment at Hamad Bin Khalifa University / U of Athens).",
+      "sources": [
+        "http://users.uoa.gr/~gmikros/",
+        "https://www.hbku.edu.qa/en/staff/george-mikros"
+      ]
+    }
+  ]
+}

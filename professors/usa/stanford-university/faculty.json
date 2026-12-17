@@ -1,0 +1,456 @@
+{
+  "university": "Stanford University",
+  "short_name": "Stanford",
+  "country": "United States",
+  "domain": "stanford.edu",
+  "us_news_cs_rank": 2,
+  "collected": "2026-06-29",
+  "professor_count": 17,
+  "professors": [
+    {
+      "name": "Christopher Manning",
+      "department": "Linguistics, Computer Science",
+      "research_focus": "Natural Language Processing (NLP), Natural Language Understanding, Large Language Models, representations, dependency parsing",
+      "email": "manning@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://nlp.stanford.edu/~manning/",
+      "google_scholar": "https://scholar.google.com/citations?user=1zmDOdwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "not-taking",
+      "phd_openings_note": "Not recruiting / On leave from 10/01/2025 to 06/30/2026",
+      "lab_or_projects": "Stanford Artificial Intelligence Laboratory (SAIL), Stanford NLP Group",
+      "funding": null,
+      "sample_publications": [
+        "NNetscape Navigator: Complex Demonstrations for Web Agents Without a Demonstrator (2024, ArXiv/ACL)",
+        "Towards Ecologically Valid Research on Language User Interfaces (2020, ArXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in Linguistics and Computer Science. Director of SAIL (2018-2025). Highly cited researcher in NLP, recipient of the 2024 IEEE John von Neumann Medal and 3 successive ACL Test of Time Awards (2023-2025)",
+      "sources": [
+        "https://profiles.stanford.edu/chris-manning",
+        "https://nlp.stanford.edu/people/"
+      ]
+    },
+    {
+      "name": "Yejin Choi",
+      "department": "Computer Science",
+      "research_focus": "Commonsense reasoning, Large Language Models, AI safety, pluralistic alignment, Vision-Language Models",
+      "email": "yejinc@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://yejinc.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=vhP-tlcAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab recruiting for NLP and AI alignment",
+      "lab_or_projects": "Pluralistic Alignment & AI for humanity; Alternative Training and Inference Algorithms",
+      "funding": "MacArthur Fellow, AI2050 Senior Fellow (Schmidt Sciences)",
+      "sample_publications": [
+        "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models (2024)",
+        "Investigating machine moral judgement through the Delphi experiment (2021)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joined Stanford faculty recently (2025/2026). Previously at UW/AI2. Focuses on pluralistic alignment (e.g., developing 'Delphi' to model human moral judgments and handle situations where human annotators disagree on ethical norms)",
+      "sources": [
+        "https://profiles.stanford.edu/yejin-choi",
+        "https://hai.stanford.edu/people/yejin-choi"
+      ]
+    },
+    {
+      "name": "Percy Liang",
+      "department": "Computer Science",
+      "research_focus": "Foundation models, LLM evaluation (HELM - Holistic Evaluation of Language Models), robustness, semantic parsing, interpretability",
+      "email": "pliang@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.stanford.edu/~pliang/",
+      "google_scholar": "https://scholar.google.com/citations?user=pouyVyUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — directs CRFM, strong focus on open development (Marin)",
+      "lab_or_projects": "Center for Research on Foundation Models (CRFM) — Director",
+      "funding": "NSF CAREER Award, PECASE (Presidential Early Career Award for Scientists and Engineers)",
+      "sample_publications": [
+        "Foundation model transparency reports (2024, arXiv)",
+        "Holistic evaluation of language models (2023, Ann NY Acad Sci)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Director of Stanford CRFM. Focuses on open development of foundation models (Marin).",
+      "sources": [
+        "https://profiles.stanford.edu/percy-liang",
+        "https://cs.stanford.edu/~pliang/"
+      ]
+    },
+    {
+      "name": "Dan Jurafsky",
+      "department": "Linguistics, Computer Science",
+      "research_focus": "Computational linguistics, NLP for social sciences, human-computer dialogue, LLM concept representations",
+      "email": "jurafsky@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://web.stanford.edu/~jurafsky/",
+      "google_scholar": "https://scholar.google.com/citations?user=uZg9l58AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for computational social science and NLP",
+      "lab_or_projects": "Stanford NLP Group",
+      "funding": "MacArthur Fellowship, NSF",
+      "sample_publications": [
+        "HumT DumT: Measuring and controlling human-like language in LLMs (2024)",
+        "Beyond Tokens: Concept-Level Training Objectives for LLMs (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment; Department Chair of Linguistics. Co-author of the leading textbook 'Speech and Language Processing' (widely adopted globally, currently in its 3rd edition draft as of 2024/2026).",
+      "sources": [
+        "https://www.cs.stanford.edu/people/dan-jurafsky",
+        "https://profiles.stanford.edu/dan-jurafsky"
+      ]
+    },
+    {
+      "name": "Tatsunori Hashimoto",
+      "department": "Computer Science",
+      "research_focus": "Robust machine learning, trustworthy LLMs, statistical NLP, instruction-following models",
+      "email": "thashim@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://thashim.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5ygiTwsAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting via CS department",
+      "lab_or_projects": "Stanford NLP Group / Statistical Machine Learning Group",
+      "funding": "Kavli fellow, Sony and Amazon research award",
+      "sample_publications": [
+        "Empowering instruction following research with language models as simulators (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Active in evaluating and critiquing LLMs.",
+      "sources": [
+        "https://profiles.stanford.edu/tatsunori-hashimoto",
+        "https://www.cs.stanford.edu/people/tatsunori-hashimoto"
+      ]
+    },
+    {
+      "name": "Diyi Yang",
+      "department": "Computer Science",
+      "research_focus": "Human-centered NLP, socially aware natural language processing, computational social science",
+      "email": "diyiy@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://cs.stanford.edu/~diyiy/",
+      "google_scholar": "https://scholar.google.com/citations?user=j9jhYqQAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — 'We are actively looking for students and postdocs... students with backgrounds that are underrepresented... are especially encouraged to apply'",
+      "lab_or_projects": "Social and Language Technologies Lab",
+      "funding": "NSF CAREER Award (2022), ONR Young Investigator Award (2023), Sloan Research Fellowship (2024)",
+      "sample_publications": [
+        "Social Skill Training with Large Language Models (2024, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Highly active in multicultural and multilingual AI evaluations (e.g., created the Multi-VALUE benchmark covering 50+ English dialects and DADA for dialectal adaptation)",
+      "sources": [
+        "https://nlp.stanford.edu/people/",
+        "https://cs.stanford.edu/~diyiy/group.html"
+      ]
+    },
+    {
+      "name": "Christopher Potts",
+      "department": "Linguistics, Computer Science (courtesy)",
+      "research_focus": "Context-dependent language use, model interpretability, neural information retrieval, RAG (Retrieval-Augmented Generation - a framework allowing models to retrieve relevant context from external knowledge bases at query time)",
+      "email": "cgpotts@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://web.stanford.edu/~cgpotts/",
+      "google_scholar": "https://scholar.google.com/citations?user=3j08YoAAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — actively publishing in 2026, recruiting for NLP/Semantics",
+      "lab_or_projects": "Stanford NLP Group, Stanford AI Lab",
+      "funding": "Amazon Scholar",
+      "sample_publications": [
+        "Why larger models learn more: Effects of capacity, interference, and rare-task retention (2026, arXiv)",
+        "PreFT: Prefill-only finetuning for efficient inference (2026, arXiv)",
+        "Composing policy gradients and prompt optimization for language model programs (2025, ACM)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Courtesy appointment in CS. Major contributor to information retrieval and NLP research.",
+      "sources": [
+        "https://nlp.stanford.edu/people/",
+        "https://brightquery.ai/adv-panel/"
+      ]
+    },
+    {
+      "name": "Douwe Kiela",
+      "department": "Symbolic Systems",
+      "research_focus": "Retrieval-Augmented Generation (RAG - a framework allowing models to retrieve relevant context from external knowledge bases at query time), grounded AI agents, multimodal ML",
+      "email": "dkiela@stanford.edu",
+      "email_status": "double-check",
+      "email_source_url": "https://symsys.stanford.edu/people/douwe-hendrik-kiela-0",
+      "website": "https://douwekiela.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=Q0piorUAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — Adjunct Professor / CEO of Contextual AI",
+      "lab_or_projects": "Contextual AI (CEO)",
+      "funding": null,
+      "sample_publications": [
+        "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020, NeurIPS)",
+        "Retrieval Augmentation Reduces Hallucination in Conversation"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Adjunct Professor in an eligible CS-adjacent program (Symbolic Systems). Co-authored foundational paper on RAG.",
+      "sources": [
+        "https://profiles.stanford.edu/douwe-kiela",
+        "https://en.wikipedia.org/wiki/Douwe_Kiela"
+      ]
+    },
+    {
+      "name": "Ludwig Schmidt",
+      "department": "Computer Science, Stanford Data Science",
+      "research_focus": "Open-source machine learning datasets, OpenCLIP (an open-source implementation of OpenAI's Contrastive Language-Image Pretraining), reliable generalization, LLMs, DCLM (DataComp for Language Models), and LAION-5B (a large-scale open dataset of 5 billion image-text pairs)",
+      "email": "ludwigsc@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://people.csail.mit.edu/ludwigs/",
+      "google_scholar": "https://scholar.google.com/citations?user=SWMKy70AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recent move to Stanford (2024), building lab",
+      "lab_or_projects": "OpenCLIP, DCLM, and LAION-5B datasets",
+      "funding": null,
+      "sample_publications": [
+        "DataComp-LM: In search of the next generation of training sets for language models (2024, NeurIPS)",
+        "DataComp: In search of the next generation of multimodal datasets (2023)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Core SDS faculty and CS appointee. Also a researcher at Anthropic/LAION.",
+      "sources": [
+        "https://profiles.stanford.edu/ludwig-schmidt",
+        "https://datascience.stanford.edu/news/meet-new-sds-faculty-ludwig-schmidt"
+      ]
+    },
+    {
+      "name": "Tengyu Ma",
+      "department": "Computer Science",
+      "research_focus": "LLM optimization, learning theory, language model pre-training, mathematical reasoning (STP - Self-play Theorem Proving)",
+      "email": "tengyuma@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ai.stanford.edu/~tengyuma/",
+      "google_scholar": "https://scholar.google.com/citations?user=i38QlUwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active in CS/Stats",
+      "lab_or_projects": "Sophia optimizer development",
+      "funding": null,
+      "sample_publications": [
+        "STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving (2025, ICML)",
+        "Larger language models do in-context learning differently (2024, ICLR)",
+        "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining (2023, NeurIPS)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Developed the Sophia optimizer to speed up LLM pretraining.",
+      "sources": [
+        "https://ai.stanford.edu/~tengyuma/",
+        "https://openreview.net/profile?id=~Tengyu_Ma1"
+      ]
+    },
+    {
+      "name": "Sanmi Koyejo",
+      "department": "Computer Science",
+      "research_focus": "Trustworthy AI, LLM capabilities evaluation, AI safety, red-teaming language models, algorithmic fairness",
+      "email": "sanmi@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://cs.stanford.edu/~sanmi",
+      "google_scholar": "https://scholar.google.com/citations?user=EaaOeJwAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — directing STAIR lab",
+      "lab_or_projects": "Stanford Trustworthy AI Research (STAIR) lab",
+      "funding": "NSF CAREER Award, PECASE (Presidential Early Career Award for Scientists and Engineers)",
+      "sample_publications": [
+        "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models (2024)",
+        "Are emergent abilities of large language models a mirage? (2023, NeurIPS)",
+        "The Sound of Syntax: Finetuning and Comprehensive Evaluation of Language Models for Speech Pathology (2025)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works heavily on LLM evaluation for low-resource languages and clinical contexts.",
+      "sources": [
+        "https://profiles.stanford.edu/sanmi-koyejo",
+        "https://cs.stanford.edu/~sanmi/"
+      ]
+    },
+    {
+      "name": "Fei-Fei Li",
+      "department": "Computer Science",
+      "research_focus": "Computer vision, spatial intelligence, Vision-Language Models, Generative AI",
+      "email": "feifeili@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "http://svl.stanford.edu",
+      "google_scholar": null,
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — active lab (Stanford Vision and Learning Lab) and World Labs",
+      "lab_or_projects": "Stanford Vision and Learning Lab; World Labs (Spatial Intelligence)",
+      "funding": "W.M. Keck Foundation, NSF",
+      "sample_publications": [
+        "Detect-and-Guide: Self-regulation of Diffusion Models for Safe Text-to-Image Generation via Guideline Token Optimization (2025, CVPR)",
+        "InfoCons: Identifying Interpretable Critical Concepts in Point Clouds via Information Theory (2025, ICML)",
+        "Unified Safe In-context Image Generation in Multimodal Diffusion Transformers via Restricting Unsafe Information Flows (2026, ICML)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Co-Director of HAI. Focus is shifting extensively to generative AI and spatial intelligence models.",
+      "sources": [
+        "https://profiles.stanford.edu/fei-fei-li",
+        "https://hai.stanford.edu/"
+      ]
+    },
+    {
+      "name": "Shuran Song",
+      "department": "Electrical Engineering, Computer Science (courtesy)",
+      "research_focus": "Robotics, Embodied AI, Vision-Language Models for robotics, language-guided robot skill acquisition",
+      "email": "shurans@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://shurans.github.io/",
+      "google_scholar": "https://scholar.google.com/citations?user=5031vK4AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — directing REAL@Stanford",
+      "lab_or_projects": "Robotics and Embodied AI Lab (REAL@Stanford)",
+      "funding": "NSF CAREER Award (2022), Sloan Research Fellowship (2022)",
+      "sample_publications": [
+        "Diffusion policy: Visuomotor policy learning via action diffusion (2024, IJRR)",
+        "TidyBot: personalized robot assistance with large language models (2023, Autonomous Robots)",
+        "Scaling Up and Distilling Down: Language-Guided Robot Skill Acquisition (2023, JMLR)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Works at the intersection of VLMs/LLMs and robotic control.",
+      "sources": [
+        "https://profiles.stanford.edu/shuran-song",
+        "https://shurans.github.io/"
+      ]
+    },
+    {
+      "name": "Chelsea Finn",
+      "department": "Computer Science, Electrical Engineering",
+      "research_focus": "Embodied AI, meta-learning, reinforcement learning, fast few-shot adaptation for visual perception",
+      "email": "cbfinn@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://ai.stanford.edu/~cbfinn/",
+      "google_scholar": "https://scholar.google.com/citations?user=vfPE6hgAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — Prospective students and post-docs, please see this page",
+      "lab_or_projects": "Intelligence through Robotic Interaction at Scale (IRIS) Lab",
+      "funding": "ONR Young Investigator (2021), PECASE (Presidential Early Career Award for Scientists and Engineers) (2025), Sloan Research Fellowship (2023)",
+      "sample_publications": [
+        "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies (2026, CVPR)",
+        "Meta-Harness: Learning Agent-State Construction from Long Histories (2026)",
+        "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry (2026)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Focuses on broad intelligence generation for embodied agents via ML.",
+      "sources": [
+        "https://profiles.stanford.edu/chelsea-finn",
+        "https://engineering.stanford.edu/people/chelsea-finn"
+      ]
+    },
+    {
+      "name": "James Zou",
+      "department": "Biomedical Data Science, Computer Science (courtesy), Electrical Engineering (courtesy)",
+      "research_focus": "Biomedical LLMs, ML reliability, AI for Science, generative AI evaluation",
+      "email": "jamesz@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.james-zou.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=23ZXZvEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — AI for Science Lab is active",
+      "lab_or_projects": "Stanford AI for Science Lab",
+      "funding": "NSF CAREER Award (2020), Chan-Zuckerberg Investigator (2023)",
+      "sample_publications": [
+        "Language models cannot reliably distinguish belief from knowledge and fact (2025)",
+        "Optimizing generative AI by backpropagating language model feedback (2025)",
+        "Quantifying large language model usage in scientific papers (2024)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Courtesy CS appointment satisfies department filter. Highly active in applied biomedical LLMs.",
+      "sources": [
+        "https://profiles.stanford.edu/james-zou",
+        "https://med.stanford.edu/profiles/james-zou"
+      ]
+    },
+    {
+      "name": "Dora Demszky",
+      "department": "Graduate School of Education, Computer Science (courtesy)",
+      "research_focus": "Education NLP, dialogic instruction, automated feedback via LLMs",
+      "email": "ddemszky@stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.dorademszky.com/",
+      "google_scholar": "https://scholar.google.com/citations?user=VpRea28AAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "signal",
+      "phd_openings_note": "Yes — recruiting for Education Data Science",
+      "lab_or_projects": "Education Data Science, M-Powering Teachers tool",
+      "funding": "HAI Hoffman-Yee grant",
+      "sample_publications": [
+        "Can Automated Feedback Improve Teachers' Uptake of Student Ideas (2022)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Joint appointment in CS satisfies department requirement. Heavily applies NLP to educational settings.",
+      "sources": [
+        "https://www.cs.stanford.edu/people/dora-demszky",
+        "https://edworkingpapers.com/sites/default/files/ai21_483_v3.pdf"
+      ]
+    },
+    {
+      "name": "Andrew Ng",
+      "department": "Computer Science (Adjunct)",
+      "research_focus": "Agentic workflows, machine learning systems, applied AI",
+      "email": "ang@cs.stanford.edu",
+      "email_status": "listed",
+      "email_source_url": null,
+      "website": "https://www.andrewng.org/",
+      "google_scholar": "https://scholar.google.com/citations?user=mG4imMEAAAAJ",
+      "dblp_or_semantic_scholar": null,
+      "phd_openings": "unknown",
+      "phd_openings_note": "No active openings found — primarily focusing on AI Fund and DeepLearning.AI",
+      "lab_or_projects": "Stanford Machine Learning Group",
+      "funding": "AI Fund",
+      "sample_publications": [
+        "Agent Laboratory: Using LLM Agents as Research Assistants (2025, arXiv)"
+      ],
+      "venue_tier": "A",
+      "activity": "active",
+      "notes": "Currently focused heavily on LLM agentic design patterns and developer workflows (e.g., workflows where LLMs recursively act as researchers, reviewing their own generated code and using tools to autonomously execute complex tasks, as seen in his Agent Laboratory framework)",
+      "sources": [
+        "https://stanfordmlgroup.github.io/",
+        "https://online.stanford.edu/instructors/andrew-ng"
+      ]
+    }
+  ]
+}
